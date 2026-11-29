@@ -95,6 +95,9 @@ def main() -> int:
             continue
 
         quote_cell = row[header.index("Trích nguyên văn")]
+        if quote_cell.count("\u201c") != quote_cell.count("\u201d"):
+            errors.append(f"dòng {lineno} ({rid}): trích dẫn chưa đóng dấu ngoặc kép")
+            continue
         parts = [p.strip() for p in re.findall(r"\u201c([^\u201d]*)\u201d", quote_cell)]
         if not parts and quote_cell.strip():
             parts = [strip_quotes(quote_cell)]

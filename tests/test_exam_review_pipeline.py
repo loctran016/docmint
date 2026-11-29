@@ -7,6 +7,7 @@ from src.llm import exam_solver
 from src.llm.exam_preprocessor import (
     QuestionItem,
     _build_reviewed,
+    _review_chunks,
     _validate_review_items,
     mark_duplicate_options,
 )
@@ -26,6 +27,23 @@ def _question(**kwargs):
     }
     values.update(kwargs)
     return QuestionItem(**values)
+
+
+def test_review_chunks_batch_thirty_questions_across_pages():
+    questions = [
+        QuestionItem(
+            id=f"Q{i}",
+            q_num=str(i),
+            stem=f"Câu hỏi {i}",
+            page_idx=i // 3,
+        )
+        for i in range(31)
+    ]
+
+    chunks = _review_chunks(questions)
+
+    assert [len(chunk) for chunk in chunks] == [30, 1]
+    assert len({q.page_idx for q in chunks[0]}) > 1
 
 
 def test_review_split_keeps_ids_question_numbers_and_raw_key():
@@ -65,7 +83,7 @@ def test_review_rejects_new_number_not_in_source():
     }])
 
     assert items is None
-    assert "số liệu mới" in reason
+    assert "số liệu/đơn vị mới" in reason
 
 
 def test_review_normalizes_empty_option_to_empty_answer_marker():
@@ -73,7 +91,12 @@ def test_review_normalizes_empty_option_to_empty_answer_marker():
     items, reason = _validate_review_items(question, [{
         "q_num": "59",
         "stem": question.stem,
-        "options": ["A. Có", "B.", "C. Có thể", "D. Không"],
+        "options": [
+            question.options[0],
+            "B.",
+            question.options[2],
+            question.options[3],
+        ],
     }])
 
     assert reason == ""
@@ -91,7 +114,7 @@ def test_duplicate_options_keep_raw_key_decimal_distinction_and_are_idempotent()
 
     first_log = mark_duplicate_options([question])
     assert question.options == [
-        "A. đáp án trùng",
+        "A. đáp án trùng với C",
         "B. 15 mg",
         "C. 1,5 mg",
         "D. đáp án trống",
@@ -115,7 +138,7 @@ def test_review_rejects_reordered_option_bodies():
     }])
 
     assert items is None
-    assert "option" in reason.lower()
+    assert "bị thay đổi/đảo chỗ" in reason
 
 
 def test_review_rejects_changed_numeric_unit():

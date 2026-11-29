@@ -4,6 +4,8 @@ import types
 
 import pytest
 
+from src.core import common
+from src.llm import exam_solver
 from src.llm.exam_preprocessor import (
     QuestionItem,
     configure_formula_mode,
@@ -120,6 +122,69 @@ def test_auto_save_resume_counts_and_missing_batches(tmp_path):
     ]
     assert len(loaded_batches) == 2
     assert len(missing) == 4
+
+
+def test_step3_preserves_old_cache_and_backups_each_new_result(
+    tmp_path,
+    monkeypatch,
+):
+    import json
+
+    cache_path = tmp_path / "exam_step3_rag.json"
+    question = QuestionItem(
+        id="Q1",
+        q_num="1",
+        stem="Câu hỏi mới",
+        options=["A. Một", "B. Hai"],
+        bucket="short",
+    )
+    cache_path.write_text(
+        json.dumps({
+            "exam_id": "exam",
+            "rag_by_id": {"Q1": "dữ liệu cũ", "Q0": "câu cũ đã bỏ"},
+            "hash_by_id": {"Q1": "hash-khác"},
+        }),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(
+        exam_solver, "_resolve_cache_path", lambda *args: cache_path
+    )
+
+    class FakeNotebookClient:
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            return None
+
+    async def ask_with_retry(*args, **kwargs):
+        return '{"rag":[{"id":"Q1","facts":"dữ liệu mới"}]}'
+
+    monkeypatch.setattr(
+        common, "notebooklm_client", lambda **kwargs: FakeNotebookClient()
+    )
+    monkeypatch.setattr(common, "ask_with_retry", ask_with_retry)
+
+    result = asyncio.run(
+        exam_solver._step3_rag(
+            "exam", [question], {}, "notebook", False, tmp_path / "checkpoint"
+        )
+    )
+
+    saved = json.loads(cache_path.read_text(encoding="utf-8"))
+    backups = sorted(tmp_path.glob(f"{cache_path.name}.bak.*"))
+    backup_data = [
+        json.loads(path.read_text(encoding="utf-8")) for path in backups
+    ]
+    assert result == {"Q1": "dữ liệu mới"}
+    assert saved["rag_by_id"] == {
+        "Q1": "dữ liệu mới",
+        "Q0": "câu cũ đã bỏ",
+    }
+    assert saved["hash_by_id"]["Q1"] == exam_solver._q_hash(question)
+    assert len(backups) == 2
+    assert any(data["rag_by_id"]["Q1"] == "dữ liệu cũ" for data in backup_data)
+    assert any(data["rag_by_id"]["Q1"] == "dữ liệu mới" for data in backup_data)
 
 
 def test_llm_router_uses_deepseek_before_gemini(monkeypatch):

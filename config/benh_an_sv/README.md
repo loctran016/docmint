@@ -6,8 +6,10 @@
 - `skills/benh-an-kham-lam-sang`: đề nghị khám và nghiệm pháp từ các dòng chẩn đoán và loại trừ của nguyên nhân còn nghi.
 - `skills/benh-an-trich-kien-thuc`: trích kiến thức từ một chương sách vào file kiến thức.
 - `checklists/`: câu hỏi để không bỏ sót triệu chứng (`dau-nguc.md`, `kho-tho.md`), `CAUSES.md` (mã nguyên nhân dùng chung), `INDEX.md`.
-- `knowledge/`: kiến thức theo nguyên nhân từ sách của bạn. `dau-nguc.md` (từ Bài 1), `_TEMPLATE.md`, `INDEX.md`, `sources/` (văn bản chương), `_old/` (bản v1).
+- `knowledge/`: kiến thức theo nguyên nhân từ sách của bạn. `dau-nguc.md`, `dau-bung.md`, `_TEMPLATE.md`, `INDEX.md`, `sources/` (văn bản chương), `_old/` (bản v1).
+- `diseases/` và `cls/`: thẻ bệnh theo khoa và hướng dẫn đọc kết quả cận lâm sàng.
 - `tools/kiem_tra_kien_thuc.py`: kiểm tra trích dẫn có thật trong chương, mã hợp lệ, giá trị Loại hợp lệ.
+- `tools/make_knowledge.py`: kiểm tra, tách các dòng trích dẫn gộp và cập nhật INDEX; gọi từ repo root qua `Makefile`.
 
 ## Cấu trúc kiến thức (theo nguyên nhân)
 Mỗi nguyên nhân có một khối. Mỗi dòng gắn Nguồn dữ kiện (BS bệnh sử, TC tiền căn, K khám, CLS) và Loại (G gợi ý, C chẩn đoán, L loại trừ, IN ít nghĩ, LY lưu ý, CPL chưa phân loại). Khám lâm sàng được đề nghị từ các dòng K loại C và L của nguyên nhân còn nghi.
@@ -22,11 +24,11 @@ Sau đó dán cả bốn thứ (bệnh án, 3 kết quả) sang Claude để ki�
 ## Thêm kiến thức cho một triệu chứng
 1. Lưu văn bản chương thành `knowledge/sources/<trieu-chung>_<bai>.txt` (nên dùng file gốc hoặc OCR của bạn).
 2. Đưa AI: skill `benh-an-trich-kien-thuc` + `knowledge/_TEMPLATE.md` + `checklists/CAUSES.md` + checklist của triệu chứng + văn bản chương. Lưu kết quả thành `knowledge/<trieu-chung>.md`.
-3. Duyệt "mã đề xuất" AI nêu, thêm vào `checklists/CAUSES.md`; thêm một dòng vào `knowledge/INDEX.md`.
-4. Chạy: `python tools/kiem_tra_kien_thuc.py knowledge/<trieu-chung>.md --nguon knowledge/sources/<trieu-chung>_<bai>.txt --causes checklists/CAUSES.md`
-5. Duyệt cột Loại, các dòng "[mã suy ra]" và CPL; xong thì đổi `trang_thai` thành DA_RA_SOAT.
+3. Duyệt "mã đề xuất" AI nêu, thêm các mã đã chấp thuận vào `checklists/CAUSES.md`.
+4. Từ repo root, chạy `make knowledge-all NAME=<trieu-chung>` để kiểm tra, tự tách trích dẫn gộp an toàn và cập nhật hai INDEX khi kiểm tra đạt.
+5. Duyệt cột Loại, các dòng "[mã suy ra]" và CPL; kiểm tra trích dẫn trong sách; sau khi duyệt mới đổi `trang_thai` thành `DA_RA_SOAT`.
 
 ## Lưu ý
 - Kiểm tra tự động chỉ chứng minh trích dẫn có trong sách, không chứng minh sách đúng hay Loại được xếp hợp lý.
 - Bản chép chương trong `knowledge/sources/dau-nguc_bai1.txt` do Claude chép lại từ đoạn bạn gửi; hãy thay bằng file gốc rồi chạy lại kiểm tra.
-- `benh_an_sv.py` hiện chỉ nạp checklist và CAUSES, chưa nạp `knowledge/`. Xem HUONG_DAN_TIEP_THEO.md để nối.
+- `src/llm/benh_an_sv.py` đã nạp `knowledge/` cho các bước biện luận và khám; trạng thái `NHAP` được giữ trong metadata để báo kiến thức chưa được duyệt.

@@ -100,10 +100,10 @@ class QuestionItem:
   bucket: str = "direct_recall"
   page_idx: int = 0
   page_has_img: bool = False
-  # Dùng cho bước AI review (không đi vào payload giải đề)
+  # Dùng cho bước rà soát trích xuất (không đi vào payload giải đề)
   colored_fragments: list[str] = field(default_factory=list)
   colored_opt_idx: list[int] = field(default_factory=list)
-  # True khi nội dung đã bị AI review/quy tắc sửa -> cache NotebookLM cũ (theo id) không còn tin được
+  # True khi nội dung đã được rà soát/sửa -> cache NotebookLM cũ (theo id) không còn tin được
   reviewed: bool = False
 
 
@@ -297,7 +297,7 @@ def parse_questions(
 # ---------------------------------------------------------------------------
 REVIEW_PROMPT_VERSION = "2026-11-v3"
 REVIEW_DPI = 110
-REVIEW_CHUNK_SIZE = 8
+REVIEW_CHUNK_SIZE = 30
 REVIEW_MIN_SIMILARITY = 0.6
 EMPTY_ANSWER_TEXT = "đáp án trống"
 
@@ -498,7 +498,7 @@ def _review_chunks(questions: list[QuestionItem]) -> list[list[QuestionItem]]:
   chunks: list[list[QuestionItem]] = []
   cur: list[QuestionItem] = []
   for q in questions:
-    if cur and (q.page_idx != cur[0].page_idx or len(cur) >= REVIEW_CHUNK_SIZE):
+    if len(cur) >= REVIEW_CHUNK_SIZE:
       chunks.append(cur)
       cur = []
     cur.append(q)
@@ -743,7 +743,7 @@ def _write_review_log(
   for e in entries:
     counts[e["type"]] = counts.get(e["type"], 0) + 1
   lines = [
-      f"# AI review log: {Path(pdf_path).name}",
+      f"# Gemini Flash - rà soát PDF: {Path(pdf_path).name}",
       f"- Model: `{model}` | prompt: `{REVIEW_PROMPT_VERSION}`",
       "- Tổng hợp: " + (", ".join(f"{k}={v}" for k, v in sorted(counts.items())) or "không có thay đổi"),
       "",
@@ -778,7 +778,7 @@ def review_questions_with_ai(
   try:
     return _review_questions_impl(questions, doc, pdf_path, force)
   except Exception as exc:  # noqa: BLE001
-    print(f"[AI Review] ⚠ Bỏ qua review do lỗi: {exc}", flush=True)
+    print(f"[Gemini Flash - Rà soát PDF] ⚠ Bỏ qua do lỗi: {exc}", flush=True)
     return questions
 
 
@@ -790,9 +790,10 @@ def _review_questions_impl(
 ) -> list[QuestionItem]:
   keys = _review_keys()
   if not keys:
-    print("[AI Review] Bỏ qua: chưa cấu hình GEMINI_API_KEY(S).", flush=True)
+    print("[Gemini Flash - Rà soát PDF] Bỏ qua: chưa cấu hình GEMINI_API_KEY(S).", flush=True)
     return questions
   model = _review_model()
+  log_tag = f"[Gemini Flash - Rà soát PDF: {Path(pdf_path).name}]"
   cache_path, log_path = _review_cache_paths(pdf_path)
   fingerprint = _review_fingerprint(questions, model, pdf_path)
 
@@ -802,7 +803,7 @@ def _review_questions_impl(
       if cached.get("fingerprint") == fingerprint:
         restored = [QuestionItem(**d) for d in cached["questions"]]
         print(
-            f"[AI Review] Dùng lại kết quả review đã lưu ({len(restored)} câu). "
+            f"{log_tag} Dùng lại kết quả đã lưu ({len(restored)} câu). "
             f"Log: {log_path}", flush=True,
         )
         return restored
@@ -821,16 +822,16 @@ def _review_questions_impl(
   }
 
   chunks = _review_chunks(questions)
-  print(f"[AI Review] {len(questions)} câu / {len(chunks)} nhóm → {model}", flush=True)
+  print(f"{log_tag} {len(questions)} câu / {len(chunks)} nhóm → {model}", flush=True)
   entries: list[dict[str, Any]] = []
   result: list[QuestionItem] = []
   had_error = False
 
   for ci, chunk in enumerate(chunks, start=1):
     ids = {q.id for q in chunk}
-    pages = [chunk[0].page_idx]
+    pages = sorted({q.page_idx for q in chunk})
     if len(chunk[-1].options) < 4:
-      pages.append(chunk[-1].page_idx + 1)
+      pages = sorted({*pages, chunk[-1].page_idx + 1})
     payload = [{
         "source_id": q.id, "q_num": q.q_num, "stem": q.stem,
         "options": q.options, "student_note": q.student_note,
@@ -848,7 +849,7 @@ def _review_questions_impl(
       had_error = True
       entries.append({"type": "error", "source_id": f"nhóm {ci}",
                       "reason": str(exc)})
-      print(f"  ⚠ [AI Review {ci}/{len(chunks)}] lỗi: {exc}", flush=True)
+      print(f"  ⚠ {log_tag} {ci}/{len(chunks)} lỗi: {exc}", flush=True)
       result.extend(chunk)
       continue
 
@@ -886,7 +887,7 @@ def _review_questions_impl(
           "before": _snap(q), "after": [_snap(x) for x in new_items],
       })
       result.extend(new_items)
-    print(f"  ✓ [AI Review {ci}/{len(chunks)}] xong", flush=True)
+    print(f"  ✓ {log_tag} {ci}/{len(chunks)} xong", flush=True)
 
   _write_review_log(log_path, pdf_path, model, entries)
   if not had_error:
@@ -901,7 +902,7 @@ def _review_questions_impl(
   for e in entries:
     summary[e["type"]] = summary.get(e["type"], 0) + 1
   print(
-      f"[AI Review] {len(questions)} → {len(result)} câu | "
+      f"{log_tag} {len(questions)} → {len(result)} câu | "
       + (", ".join(f"{k}={v}" for k, v in sorted(summary.items())) or "không có thay đổi")
       + f" | Log: {log_path}",
       flush=True,
@@ -1169,12 +1170,12 @@ def parse_args() -> argparse.Namespace:
   parser.add_argument(
       "--no-ai-review",
       action="store_true",
-      help="Tắt bước AI (Gemini Flash) rà soát lỗi sau khi parse.",
+      help="Tắt bước rà soát trích xuất sau khi parse.",
   )
   parser.add_argument(
       "--force-review",
       action="store_true",
-      help="Bỏ qua cache AI review và gọi lại.",
+      help="Bỏ qua cache rà soát trích xuất và gọi lại.",
   )
   return parser.parse_args()
 

@@ -17,7 +17,7 @@
 | Checklist đau ngực, khó thở | Có. Thẻ trong checklist là NHÁP (mình gắn), không dùng để biện luận nữa. |
 | Kiến thức đau ngực (từ sách) | Có, xếp theo nguyên nhân. Trích dẫn đã kiểm tra tự động. **Cột Loại do quy tắc tự động xếp, bạn cần duyệt.** Chưa có dòng L (loại trừ) vì Bài 1 không dùng chữ "loại trừ" cho một nguyên nhân cụ thể. |
 | Wells, Framingham | Chưa có. Khối tiêu chuẩn để trống chờ nguồn của bạn. |
-| Code nạp `knowledge/` | **Chưa có.** Làm bằng Prompt B bên dưới. |
+| Code nạp `knowledge/` | Đã nối trong `src/llm/benh_an_sv.py`; dữ liệu được đưa vào bước biện luận/khám và bundle Claude, trạng thái được ghi trong `meta.json`. |
 | Kiến thức/checklist tiêu hóa (XHTH, vàng da, bụng to, tiêu chảy–táo bón, sụt cân) | Chưa làm. Nội dung có trong slide thầy từ slide 15 trở đi. |
 | Hậu kiểm đầu ra trong code, `case-reviewer` | Chưa làm, để sau. |
 
@@ -29,7 +29,7 @@
 
 **Bước 3. Chạy thử một bệnh án đã ẩn danh** (PDF từ Word). Lỗi thì lấy: `benh_an_sv.log` và `meta.json` trong thư mục kết quả. Chạy được thì xem `01_trich_xuat.md`, `02_ma_tran.md`, `03_kham.md`.
 
-**Bước 4. Nối kiến thức vào code.** Khi bước 3 chạy được, dán Prompt B cho Copilot.
+**Bước 4. Nối kiến thức vào code.** Đã hoàn thành trong `src/llm/benh_an_sv.py`; không chạy lại Prompt B bên dưới.
 
 **Bước 5. Duyệt file kiến thức đau ngực** (`knowledge/dau-nguc.md`):
 
@@ -56,7 +56,7 @@ Tuân theo Copilot instructions hiện có của repo. Không thêm mục menu. 
 4. Báo cáo lại các file đã sửa kèm diff ngắn.
 ```
 
-## 5. Prompt B (dán cho Copilot): nối thư mục kiến thức
+## 5. Prompt B (đã hoàn thành; chỉ giữ làm lịch sử): nối thư mục kiến thức
 
 Chỉ dán khi Bước 3 đã chạy được.
 

@@ -234,6 +234,8 @@
   - `--verbose`: hiển thị chi tiết log nội bộ.
 - Resolve subject trước Step 1 bằng `--subject`, thư mục cha `workspace/de_thi/<subject>/` hoặc prompt lấy subject slug từ title trang đầu.
 - CLI input mặc định là `workspace/de_thi/`.
+- Thứ tự chạy thực tế trong `exam_solver.py`: Python parse PDF, sau đó Gemini Flash rà soát kết quả parse theo lô tối đa 30 câu (nếu bật; có thể dùng cache) trước gate xác nhận pipeline; tiếp theo NotebookLM chạy Step 2 phân loại và Step 3 truy xuất RAG; cuối cùng bộ định tuyến LLM chạy Step 4 giải đề rồi Step 5 audit/xuất kết quả. Lô 30 câu chỉ áp dụng cho Gemini Flash, không áp dụng cho NotebookLM. Rà soát Gemini Flash là bước tiền xử lý PDF, không phải trích xuất từ NotebookLM.
+- NotebookLM hoàn tất Step 2/3 trước khi kết quả và ngữ cảnh RAG được chuyển cho luồng giải đề. “Gemini giải đề” không nhất thiết là Gemini Flash: giữ provider routing hiện có (DeepSeek nếu bật → Gemini API → Gemini Web; `--backend web` ép Gemini Web).
 - Step 1: Parse PDF bằng PyMuPDF qua bộ preprocess/routing hiện có, rồi chia luồng Image (nhóm 8), Long/Clinical (nhóm 7 hoặc stem >=30 từ/case lâm sàng) và Short (hint_group 1..6).
 - Step 2: Chỉ phân loại môn cho câu Short theo nhóm 1–6; không giải đáp án. Gom tối đa 18 câu Short vào một tin nhắn NotebookLM, mỗi câu gồm `id`, `stem` và `options`. Kết quả ghi cache `_step2_grouped.json`; câu không được NotebookLM phân loại sẽ dùng dự phòng `hint_group`, hoặc nhóm 4 nếu không có hint hợp lệ.
 - Giữa Step 2 và Step 3: in phân bố nhóm 1–8 bằng `_print_distribution()`. Khi chưa đủ cache cho Step 3, code hỏi xác nhận bằng chuỗi:
@@ -241,7 +243,7 @@
   - code khởi đầu chuỗi bằng `"Tiếp tục truy xuất dữ liệu từ Gemini Notebook? [Y/n]"` ở logic xác nhận nhưng cũng có thể thêm số liệu tiến độ hoặc số câu còn lại.
   - `--yes` bỏ qua gate xác nhận này.
 - NotebookLM: dùng `NotebookLMClient.from_storage()` thông qua `common.notebooklm_client()` và `common.read_notebook_id()`; không tạo luồng auth NotebookLM khác.
-- Step 3: Hỏi NotebookLM từng câu lý thuyết thuộc Short + Long/Clinical để lấy kiến thức từ giáo trình, dùng `rag_by_id` trong cache `_step3_rag.json`. Không RAG cho câu ảnh.
+- Step 3: Hỏi NotebookLM từng câu lý thuyết thuộc Short + Long/Clinical (mỗi request một câu) để lấy kiến thức từ giáo trình, dùng `rag_by_id` trong cache `_step3_rag.json`. Không RAG cho câu ảnh; không gom câu Step 3 thành lô 18 hoặc 30.
 - Khi chạm quota/rate limit ở Step 3, code in trạng thái đã lưu tiến độ rồi hỏi input:
   - `[1] Chờ 60s rồi thử tiếp`;
   - `[2] Dừng tại đây`.

@@ -212,6 +212,17 @@ def _atomic_json_write(path: Path, data: Any) -> None:
     os.replace(tmp_path, path)
 
 
+def _backup_notebook_cache(path: Path) -> Path | None:
+    if not path.is_file():
+        return None
+    timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    backup_path = path.with_name(f"{path.name}.bak.{timestamp}")
+    tmp_path = backup_path.with_name(backup_path.name + ".tmp")
+    shutil.copy2(path, tmp_path)
+    os.replace(tmp_path, backup_path)
+    return backup_path
+
+
 def _resolve_cache_path(stem: str, suffix: str) -> Path:
     """Resolve NFC/NFD cache names while preserving an existing cache filename."""
     stem_nfc = unicodedata.normalize("NFC", stem)
@@ -353,12 +364,29 @@ async def _step2_classify(
                 if q is not None and _cache_entry_valid(q, hashes):
                     group_by_id[str(k)] = int(v)
             if all(q.id in group_by_id for q in short_all):
+                print(
+                    f"[Phân nhóm lại bằng Notebook] Dùng cache "
+                    f"({len(group_by_id)}/{len(short_all)} câu Short).",
+                    flush=True,
+                )
                 return group_by_id
 
     short = [q for q in short_all if q.id not in group_by_id]
+    if short:
+        print(
+            f"[Phân nhóm lại bằng Notebook] Cần phân loại {len(short)} câu Short "
+            f"(tối đa 18 câu mỗi request).",
+            flush=True,
+        )
     async with common.notebooklm_client(chat_timeout=300) as client:
         for start in range(0, len(short), 18):
             chunk = short[start:start + 18]
+            print(
+                f"  → [Phân nhóm lại bằng Notebook] Request "
+                f"{start // 18 + 1}/{(len(short) + 17) // 18}: "
+                f"{len(chunk)} câu.",
+                flush=True,
+            )
             payload = [
                 {"id": q.id, "stem": q.stem, "options": q.options}
                 for q in chunk
@@ -417,18 +445,49 @@ async def _step3_rag(
     checkpoint_dir: Path | None = None,
 ) -> dict[str, str]:
     notebook_cache_path = _resolve_cache_path(exam_id, "step3_rag")
+    checkpoint_cache_path = (
+        checkpoint_dir / "notebook_rag.json" if checkpoint_dir is not None else None
+    )
+    saved_cache = _load_json(notebook_cache_path)
+    if (
+        not saved_cache.get("rag_by_id")
+        and checkpoint_cache_path is not None
+        and checkpoint_cache_path.is_file()
+    ):
+        saved_cache = _load_json(checkpoint_cache_path)
+    saved_rag = (
+        dict(saved_cache["rag_by_id"])
+        if isinstance(saved_cache.get("rag_by_id"), dict)
+        else {}
+    )
+    saved_hashes = (
+        dict(saved_cache["hash_by_id"])
+        if isinstance(saved_cache.get("hash_by_id"), dict)
+        else {}
+    )
+    cache_sources_backed_up = False
     theory_ids, rag_by_id, done = _rag_cache_state(
         exam_id, questions, checkpoint_dir, force
     )
     theory_count = len(theory_ids)
     hash_by_q = {q.id: _q_hash(q) for q in questions}
     if done == theory_count:
+        print(
+            f"[Trích xuất từ Notebook] Dùng cache RAG "
+            f"({done}/{theory_count} câu lý thuyết).",
+            flush=True,
+        )
         return rag_by_id
 
     theory_questions = [
         q for q in questions
         if q.bucket in {"short", "long_clinical"} and q.id not in rag_by_id
     ]
+    print(
+        f"[Trích xuất từ Notebook] Cần truy xuất {len(theory_questions)} câu "
+        f"lý thuyết (mỗi request một câu; đã có {done}/{theory_count}).",
+        flush=True,
+    )
     async with common.notebooklm_client(chat_timeout=300) as client:
         for q in theory_questions:
             payload = [{"id": q.id, "stem": q.stem, "options": q.options}]
@@ -473,15 +532,29 @@ async def _step3_rag(
                     facts = str(item.get("facts") or "").strip()
                     break
             rag_by_id[q.id] = facts
+            if not cache_sources_backed_up:
+                _backup_notebook_cache(notebook_cache_path)
+                if checkpoint_cache_path is not None:
+                    _backup_notebook_cache(checkpoint_cache_path)
+                cache_sources_backed_up = True
+            saved_rag.update(rag_by_id)
+            saved_hashes.update({
+                k: hash_by_q[k] for k in rag_by_id if k in hash_by_q
+            })
             _atomic_json_write(
                 notebook_cache_path,
                 {
                     "exam_id": exam_id,
-                    "rag_by_id": rag_by_id,
-                    "hash_by_id": {
-                        k: hash_by_q[k] for k in rag_by_id if k in hash_by_q
-                    },
+                    "rag_by_id": saved_rag,
+                    "hash_by_id": saved_hashes,
                 },
+            )
+            _backup_notebook_cache(notebook_cache_path)
+            done = sum(1 for q_id in theory_ids if q_id in rag_by_id)
+            print(
+                f"  ✓ [Trích xuất từ Notebook {done}/{theory_count}] "
+                f"{q.id} đã lưu.",
+                flush=True,
             )
     return rag_by_id
 
@@ -1147,7 +1220,7 @@ async def run_pipeline(
         try:
             for job in jobs:
                 name = job.pdf_path.name
-                print(f"[NotebookLM] ▶ {name}", flush=True)
+                print(f"[NotebookLM - Trích xuất] ▶ {name}", flush=True)
                 try:
                     nb = await _stage_notebook(job, force, notebook_id)
                 except NotebookStop as exc:
@@ -1155,9 +1228,9 @@ async def run_pipeline(
                     break
                 except Exception as exc:  # noqa: BLE001
                     failures.append(f"{name} (NotebookLM): {exc}")
-                    print(f"[NotebookLM] ✗ {name}: {exc}", flush=True)
+                    print(f"[NotebookLM - Trích xuất] ✗ {name}: {exc}", flush=True)
                     continue
-                print(f"[NotebookLM] ✓ {name} → chuyển sang luồng giải đề", flush=True)
+                print(f"[NotebookLM - Trích xuất] ✓ {name} → chuyển sang luồng giải đề", flush=True)
                 await queue.put((job, nb))
         finally:
             await queue.put(None)
