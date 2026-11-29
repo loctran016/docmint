@@ -186,17 +186,22 @@ def test_deepseek_enabled_allows_router_to_select_it(monkeypatch):
 
 
 def test_three_file_pipeline_overlaps_stages_without_parallel_notebook_calls(
-    monkeypatch,
+    monkeypatch, tmp_path
 ):
-    asyncio.run(_check_three_file_pipeline(monkeypatch))
+    asyncio.run(_check_three_file_pipeline(monkeypatch, tmp_path))
 
 
-async def _check_three_file_pipeline(monkeypatch):
+async def _check_three_file_pipeline(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    monkeypatch.setattr(exam_solver, "DEFAULT_CACHE_DIR", tmp_path / "cache")
+    pdfs = [tmp_path / f"{i}.pdf" for i in range(3)]
+    for path in pdfs:
+        path.write_bytes(b"test")
     jobs = [
         exam_solver.ExamJob(
-            Path(f"{i}.pdf"), Path("/tmp"), "test", "Test", "off", []
+            path, Path("/tmp"), "test", "Test", "off", []
         )
-        for i in range(3)
+        for path in pdfs
     ]
     notebook_events = []
     events = []
@@ -248,16 +253,21 @@ async def _check_three_file_pipeline(monkeypatch):
     assert elapsed < len(jobs) * (notebook_delay + solve_delay)
 
 
-def test_notebook_stop_still_solves_files_already_completed(monkeypatch):
-    asyncio.run(_check_notebook_stop_drains_completed_files(monkeypatch))
+def test_notebook_stop_still_solves_files_already_completed(monkeypatch, tmp_path):
+    asyncio.run(_check_notebook_stop_drains_completed_files(monkeypatch, tmp_path))
 
 
-async def _check_notebook_stop_drains_completed_files(monkeypatch):
+async def _check_notebook_stop_drains_completed_files(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    monkeypatch.setattr(exam_solver, "DEFAULT_CACHE_DIR", tmp_path / "cache")
+    pdfs = [tmp_path / f"{i}.pdf" for i in range(3)]
+    for path in pdfs:
+        path.write_bytes(b"test")
     jobs = [
         exam_solver.ExamJob(
-            Path(f"{i}.pdf"), Path("/tmp"), "test", "Test", "off", []
+            path, Path("/tmp"), "test", "Test", "off", []
         )
-        for i in range(3)
+        for path in pdfs
     ]
     solved = []
 

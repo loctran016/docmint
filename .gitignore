@@ -3,6 +3,7 @@
 tessdata/
 workspace/
 .cache/
+logs/
 .venv/
 .pytest_cache/
 __pycache__/

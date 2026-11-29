@@ -9,6 +9,8 @@ import re
 import shutil
 import subprocess
 import sys
+import hashlib
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -112,6 +114,37 @@ DE_THI_DIR = WORKSPACE_DIR / "de_thi"
 GIAI_DE_DIR = WORKSPACE_DIR / "ket_qua" / "giai_de"
 EXAM_CACHE_DIR = ROOT_DIR / ".cache" / "exam_solver"
 EXAM_IMG_DIR = ROOT_DIR / ".cache" / "exam_imgs"
+
+
+def make_file_key(file_path: str | Path, max_length: int = 180) -> str:
+    """Create a stable filesystem-safe key from the path and its absolute location."""
+    path = Path(file_path).resolve()
+    try:
+        relative_parent = path.parent.relative_to(ROOT_DIR.resolve())
+    except ValueError:
+        relative_parent = Path(os.path.relpath(path.parent, ROOT_DIR.resolve()))
+    folder = "_".join(relative_parent.parts)
+    name = path.name
+    raw = f"{folder}__{name}" if folder else name
+    safe = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", unicodedata.normalize("NFC", raw))
+    digest = hashlib.sha256(os.fsencode(str(path))).hexdigest()[:8]
+    suffix = f"__{digest}"
+    if len(safe) + len(suffix) > max_length:
+        available = max(1, max_length - len(suffix) - 3)
+        prefix_len = (available + 1) // 2
+        suffix_len = available - prefix_len
+        safe = f"{safe[:prefix_len]}...{safe[-suffix_len:] if suffix_len else ''}"
+    return f"{safe}{suffix}"
+
+
+def file_sha256(file_path: str | Path) -> str:
+    """Hash a source file without loading its full contents into memory."""
+    digest = hashlib.sha256()
+    with Path(file_path).open("rb") as source:
+        for chunk in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
 
 NOT_FOUND_PHRASE = "không tìm thấy bài này trong nguồn"
 MASTER_FILES = [GIAO_TRINH_FILE.name, "bai.txt"]   # danh sách chung (bai.txt là tên cũ)
@@ -647,7 +680,32 @@ def finish_obsidian(args, root):
 
 
 # ------------------------------------------------------------------- hỏi AI
-async def ask_with_retry(client, notebook_id, prompt, *, max_retry=3, timeout=300):
+class NotebookRateLimited(Exception):
+    """NotebookLM rejected a request because of a rate or quota limit."""
+
+
+def is_notebook_rate_limited(exc: BaseException) -> bool:
+    error_name = type(exc).__name__.lower()
+    message = str(exc).lower()
+    if error_name == "chaterror" and "rate limit" in message:
+        return True
+    text = f"{error_name}: {message}"
+    return bool(re.search(r"\b429\b", text)) or any(token in text for token in (
+        "too many requests",
+        "resource exhausted",
+        "quota",
+    ))
+
+
+async def ask_with_retry(
+    client,
+    notebook_id,
+    prompt,
+    *,
+    max_retry=3,
+    timeout=300,
+    raise_on_rate_limit: bool = False,
+):
     for attempt in range(1, max_retry + 1):
         try:
             result = await asyncio.wait_for(
@@ -658,7 +716,18 @@ async def ask_with_retry(client, notebook_id, prompt, *, max_retry=3, timeout=30
             return str(answer)
         except Exception as e:  # noqa: BLE001
             msg = str(e) or "(không có nội dung lỗi)"
-            print(f"  Lỗi (lần {attempt}/{max_retry}): {type(e).__name__}: {msg}")
+            message = f"  Lỗi (lần {attempt}/{max_retry}): {type(e).__name__}: {msg}"
+            try:
+                from src.llm.exam_logging import current_logger
+            except ImportError:
+                current_logger = None
+            logger = current_logger() if current_logger else None
+            if logger:
+                logger.write(f"{message}\n")
+            else:
+                print(message)
+            if raise_on_rate_limit and is_notebook_rate_limited(e):
+                raise NotebookRateLimited(msg) from e
             if attempt < max_retry:
                 await asyncio.sleep(10 * attempt)
     return None

@@ -4,6 +4,11 @@ import argparse
 import sys
 from pathlib import Path
 
+try:
+  import readline  # noqa: F401
+except ImportError:
+  pass
+
 ROOT_DIR = Path(__file__).resolve().parents[2]
 if str(ROOT_DIR) not in sys.path:
   sys.path.insert(0, str(ROOT_DIR))
@@ -21,11 +26,14 @@ from typing import Any, Optional
 import pymupdf as fitz
 
 from src.core import common
-from src.core.pdf_utils import PDFError, open_pdf, log_pdf_error
+from src.core.pdf_utils import PDFError, open_pdf
 from src.core.quality_check import clean_exam_text
 from src.core.quality_check import normalize_nfc as _normalize_nfc
 from src.core.quality_check import slugify_vi as _slugify_vi
 from src.core.ai_client import extract_clean_json, parse_list
+from src.llm.exam_logging import current_logger, log_print, log_prompt, terminal_prompt
+
+print = log_print
 
 ROOT_DIR = common.REPO_ROOT
 CONFIG_DIR = common.CONFIG_DIR
@@ -704,9 +712,16 @@ def _snap(q: QuestionItem) -> dict[str, Any]:
 
 
 def _review_cache_paths(pdf_path: str | Path) -> tuple[Path, Path]:
-  review_dir = Path(common.EXAM_CACHE_DIR) / "exam_review"
-  stem = unicodedata.normalize("NFC", Path(pdf_path).stem)
-  return review_dir / f"{stem}_review.json", review_dir / f"{stem}_review_log.md"
+  source = Path(pdf_path)
+  file_key = common.make_file_key(source)
+  source_hash = common.file_sha256(source)
+  review_dir = (
+      Path(common.EXAM_CACHE_DIR) / file_key / source_hash / "review"
+  )
+  return (
+      review_dir / f"{file_key}_review.json",
+      review_dir / f"{file_key}_review_log.md",
+  )
 
 
 def _pdf_digest(pdf_path: str | Path) -> str:
@@ -800,7 +815,10 @@ def _review_questions_impl(
   if not force and cache_path.is_file():
     try:
       cached = json.loads(cache_path.read_text(encoding="utf-8"))
-      if cached.get("fingerprint") == fingerprint:
+      if (
+          cached.get("source_hash") == _pdf_digest(pdf_path)
+          and cached.get("fingerprint") == fingerprint
+      ):
         restored = [QuestionItem(**d) for d in cached["questions"]]
         print(
             f"{log_tag} Dùng lại kết quả đã lưu ({len(restored)} câu). "
@@ -893,7 +911,8 @@ def _review_questions_impl(
   if not had_error:
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(
-        json.dumps({"fingerprint": fingerprint,
+      json.dumps({"source_hash": _pdf_digest(pdf_path),
+                  "fingerprint": fingerprint,
                     "questions": [asdict(q) for q in result]},
                    ensure_ascii=False, indent=2),
         encoding="utf-8",
@@ -943,7 +962,7 @@ def preprocess_pdf(
         )
       return questions
   except PDFError as exc:
-    log_pdf_error(pdf_path, exc)
+    print(f"[PDF] {Path(pdf_path).name}: {exc}", flush=True)
     return []
 
 
@@ -966,24 +985,30 @@ def configure_formula_mode(questions: list[QuestionItem]) -> str:
   if len(matches) > 15:
     print(f"  ... và {len(matches) - 15} câu khác")
 
-  print(
+  prompt = (
       "Chế độ formula_work:\n"
       "  [1] Chỉ câu tính toán (mặc định nếu phát hiện phép tính)\n"
       "  [2] Toàn bộ câu hỏi (kể cả câu lý thuyết và phép tính)\n"
       "  [3] Chỉ câu lý thuyết (không tạo công thức tính; Tắt formula_work)\n"
-      f"  (Enter={default_choice}): ",
-      end="",
-      flush=True,
+      f"  (Enter={default_choice}): "
   )
+  log_prompt(prompt)
   try:
     choice = input().strip() or default_choice
   except EOFError:
+    if current_logger() is not None:
+      current_logger().write("\n", update_status=False)
+      terminal_prompt("\n")
     print()
     print(
         "Không có dữ liệu tương tác; dùng mặc định "
         f"{default_choice}."
     )
     choice = default_choice
+  else:
+    logger = current_logger()
+    if logger is not None:
+      logger.write("\n", update_status=False)
   return {"1": "calc_only", "2": "all", "3": "off"}.get(choice, "calc_only")
 
 

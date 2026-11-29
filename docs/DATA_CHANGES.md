@@ -1,0 +1,3 @@
+# Nhật ký thay đổi dữ liệu
+
+- 2026-11-30 03:56:32 +1400 | Sao lưu rồi xóa hai manifest `source.json` phát sinh từ pytest trong `.cache/exam_solver/.._.._.._tmp_pytest-of-loctran016_pytest-20_test_main_runs_each_pdf_before0_input__first.pdf__eba77b5d/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855/` và `.cache/exam_solver/.._.._.._tmp_pytest-of-loctran016_pytest-20_test_main_runs_each_pdf_before0_input__second.pdf__0b441bf9/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855/`; lý do: dọn artifact kiểm thử, không đụng cache người dùng. Bản sao: `/home/loctran016/.copilot/session-state/b72a5340-8718-4b2f-83f0-e4edab9a8c6f/files/cache-manifest-backup-20261130T035632/{first-source.json,second-source.json}`.

@@ -1,6 +1,7 @@
 import asyncio
 import sys
 import types
+from pathlib import Path
 
 import pytest
 
@@ -124,6 +125,321 @@ def test_auto_save_resume_counts_and_missing_batches(tmp_path):
     assert len(missing) == 4
 
 
+def test_step2_classification_sends_at_most_ten_questions_per_request(
+    tmp_path,
+    monkeypatch,
+):
+    import json
+
+    cache_path = tmp_path / "exam_step2_grouped.json"
+    monkeypatch.setattr(
+        exam_solver, "_resolve_cache_path", lambda *args: cache_path
+    )
+    monkeypatch.setattr(
+        exam_solver,
+        "render_prompt",
+        lambda name, **kwargs: kwargs["data"],
+    )
+
+    class FakeNotebookClient:
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            return None
+
+    requests = []
+
+    async def ask_with_retry(client, notebook_id, prompt, **kwargs):
+        requests.append(json.loads(prompt))
+        return '{"groups":[]}'
+
+    monkeypatch.setattr(
+        common, "notebooklm_client", lambda **kwargs: FakeNotebookClient()
+    )
+    monkeypatch.setattr(common, "ask_with_retry", ask_with_retry)
+    questions = [
+        QuestionItem(
+            id=f"Q{i}",
+            q_num=str(i),
+            stem=f"Câu hỏi {i}",
+            bucket="short",
+            hint_group=1,
+        )
+        for i in range(21)
+    ]
+
+    grouped = asyncio.run(
+        exam_solver._step2_classify("exam", questions, "notebook", False)
+    )
+
+    assert [len(request) for request in requests] == [10, 10, 1]
+    assert len(grouped) == 21
+
+
+def test_notebook_rate_limit_detection_uses_chaterror_name_and_limit_text():
+    class ChatError(Exception):
+        pass
+
+    assert common.is_notebook_rate_limited(
+        ChatError("Chat request was rate limited")
+    )
+    assert common.is_notebook_rate_limited(
+        RuntimeError("HTTP 429: too many requests")
+    )
+    assert not common.is_notebook_rate_limited(ChatError("Request rejected"))
+    assert not common.is_notebook_rate_limited(
+        RuntimeError("Request rejected")
+    )
+
+
+def test_notebook_rate_limit_detection_ignores_429_inside_ids():
+    class ChatError(Exception):
+        pass
+
+    assert not common.is_notebook_rate_limited(
+        RuntimeError("Request failed for notebook 8f3a4294-1b2c")
+    )
+    assert not common.is_notebook_rate_limited(
+        RuntimeError("Request failed for item 14290")
+    )
+    assert common.is_notebook_rate_limited(
+        RuntimeError("HTTP 429: too many requests")
+    )
+    assert common.is_notebook_rate_limited(
+        ChatError("Chat request was rate limited or rejected by the API")
+    )
+
+
+def test_ask_with_retry_raises_rate_limit_without_short_retries(capsys):
+    class ChatError(Exception):
+        pass
+
+    class FakeChat:
+        calls = 0
+
+        async def ask(self, notebook_id, prompt):
+            self.calls += 1
+            raise ChatError(
+                "Chat request was rate limited or rejected by the API"
+            )
+
+    class FakeClient:
+        chat = FakeChat()
+
+    with pytest.raises(common.NotebookRateLimited):
+        asyncio.run(common.ask_with_retry(
+            FakeClient(), "notebook", "prompt", raise_on_rate_limit=True
+        ))
+
+    assert FakeClient.chat.calls == 1
+    assert capsys.readouterr().out.count("Lỗi (lần 1/3)") == 1
+
+
+def test_step2_rate_limit_saves_only_classified_questions(tmp_path, monkeypatch):
+    import json
+
+    cache_path = tmp_path / "step2.json"
+    monkeypatch.setattr(
+        exam_solver, "_resolve_cache_path", lambda *args: cache_path
+    )
+    monkeypatch.setattr(exam_solver, "STEP2_CLASSIFY_BATCH_SIZE", 1)
+    monkeypatch.setattr(exam_solver, "render_prompt", lambda name, **kwargs: kwargs["data"])
+
+    class FakeNotebookClient:
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            return None
+
+    calls = 0
+
+    async def ask_with_retry(*args, **kwargs):
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            return '{"groups":[{"id":"Q1","group_id":2}]}'
+        raise common.NotebookRateLimited("quota")
+
+    async def no_wait(seconds):
+        return None
+
+    monkeypatch.setattr(asyncio, "sleep", no_wait)
+    monkeypatch.setattr(
+        common, "notebooklm_client", lambda **kwargs: FakeNotebookClient()
+    )
+    monkeypatch.setattr(common, "ask_with_retry", ask_with_retry)
+    questions = [
+        QuestionItem(id=f"Q{i}", q_num=str(i), stem=f"Câu {i}", bucket="short")
+        for i in (1, 2)
+    ]
+
+    with pytest.raises(exam_solver.NotebookStop):
+        asyncio.run(
+            exam_solver._step2_classify("exam", questions, "notebook", False)
+        )
+
+    saved = json.loads(cache_path.read_text(encoding="utf-8"))
+    assert saved["group_by_id"] == {"Q1": 2}
+    assert saved["hash_by_id"] == {"Q1": exam_solver._q_hash(questions[0])}
+
+
+def test_empty_rag_cleanup_removes_empty_values_once(tmp_path, monkeypatch):
+    import json
+
+    monkeypatch.setattr(exam_solver, "DEFAULT_CACHE_DIR", tmp_path / "cache")
+    file_key = "source"
+    source_hash = "hash"
+    rag_path = exam_solver._resolve_cache_path(
+        file_key, "step3_rag", source_hash
+    )
+    checkpoint_dir = tmp_path / "checkpoints"
+    checkpoint_path = checkpoint_dir / "notebook_rag.json"
+    rag_path.parent.mkdir(parents=True)
+    checkpoint_dir.mkdir()
+    content = {
+        "exam_id": "exam",
+        "source_hash": source_hash,
+        "rag_by_id": {"Q1": " ", "Q2": "facts"},
+        "hash_by_id": {"Q1": "h1", "Q2": "h2"},
+    }
+    for path in (rag_path, checkpoint_path):
+        path.write_text(json.dumps(content), encoding="utf-8")
+
+    exam_solver._cleanup_empty_rag_once(
+        file_key, source_hash, checkpoint_dir
+    )
+
+    for path in (rag_path, checkpoint_path):
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        assert saved["rag_by_id"] == {"Q2": "facts"}
+        assert saved["hash_by_id"] == {"Q2": "h2"}
+        assert saved["empty_rag_cleaned"] is True
+        assert list(path.parent.glob(f"{path.name}.bak.*"))
+
+    saved = json.loads(rag_path.read_text(encoding="utf-8"))
+    saved["rag_by_id"]["Q3"] = ""
+    rag_path.write_text(json.dumps(saved), encoding="utf-8")
+    exam_solver._cleanup_empty_rag_once(file_key, source_hash, checkpoint_dir)
+    assert "Q3" in json.loads(rag_path.read_text(encoding="utf-8"))["rag_by_id"]
+
+
+def test_step3_rate_limit_does_not_save_empty_result(tmp_path, monkeypatch):
+    import json
+
+    cache_path = tmp_path / "exam_step3_rag.json"
+    monkeypatch.setattr(
+        exam_solver, "_resolve_cache_path", lambda *args: cache_path
+    )
+
+    class FakeNotebookClient:
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            return None
+
+    calls = 0
+
+    async def ask_with_retry(*args, **kwargs):
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            return '{"rag":[{"id":"Q1","facts":"dữ liệu Q1"}]}'
+        raise common.NotebookRateLimited("rate limited")
+
+    sleeps = []
+
+    async def no_wait(seconds):
+        sleeps.append(seconds)
+
+    monkeypatch.setattr(asyncio, "sleep", no_wait)
+    monkeypatch.setattr(
+        common, "notebooklm_client", lambda **kwargs: FakeNotebookClient()
+    )
+    monkeypatch.setattr(common, "ask_with_retry", ask_with_retry)
+    questions = [
+        QuestionItem(
+            id=f"Q{i}",
+            q_num=str(i),
+            stem=f"Câu hỏi {i}",
+            options=["A. Một", "B. Hai"],
+            bucket="short",
+        )
+        for i in (1, 2)
+    ]
+
+    with pytest.raises(exam_solver.NotebookStop):
+        asyncio.run(
+            exam_solver._step3_rag(
+                "exam", questions, {}, "notebook", False, tmp_path / "checkpoint"
+            )
+        )
+
+    saved = json.loads(cache_path.read_text(encoding="utf-8"))
+    assert saved["rag_by_id"] == {"Q1": "dữ liệu Q1"}
+    assert "Q2" not in saved["rag_by_id"]
+    assert "Q2" not in saved["hash_by_id"]
+    assert all(value.strip() for value in saved["rag_by_id"].values())
+    assert sleeps == [exam_solver.NOTEBOOK_RATE_LIMIT_WAIT_SECONDS]
+
+
+def test_step3_rate_limit_waits_then_succeeds(tmp_path, monkeypatch):
+    import json
+
+    cache_path = tmp_path / "exam_step3_rag.json"
+    monkeypatch.setattr(
+        exam_solver, "_resolve_cache_path", lambda *args: cache_path
+    )
+
+    class FakeNotebookClient:
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            return None
+
+    calls = 0
+
+    async def ask_with_retry(*args, **kwargs):
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            raise common.NotebookRateLimited("rate limited")
+        return '{"rag":[{"id":"Q1","facts":"dữ liệu sau khi chờ"}]}'
+
+    sleeps = []
+
+    async def no_wait(seconds):
+        sleeps.append(seconds)
+
+    monkeypatch.setattr(asyncio, "sleep", no_wait)
+    monkeypatch.setattr(
+        common, "notebooklm_client", lambda **kwargs: FakeNotebookClient()
+    )
+    monkeypatch.setattr(common, "ask_with_retry", ask_with_retry)
+    question = QuestionItem(
+        id="Q1",
+        q_num="1",
+        stem="Câu hỏi 1",
+        options=["A. Một", "B. Hai"],
+        bucket="short",
+    )
+
+    result = asyncio.run(
+        exam_solver._step3_rag(
+            "exam", [question], {}, "notebook", False, tmp_path / "checkpoint"
+        )
+    )
+
+    saved = json.loads(cache_path.read_text(encoding="utf-8"))
+    assert result == {"Q1": "dữ liệu sau khi chờ"}
+    assert sleeps == [exam_solver.NOTEBOOK_RATE_LIMIT_WAIT_SECONDS]
+    assert saved["rag_by_id"] == {"Q1": "dữ liệu sau khi chờ"}
+    assert calls == 2
+
+
 def test_step3_preserves_old_cache_and_backups_each_new_result(
     tmp_path,
     monkeypatch,
@@ -182,9 +498,82 @@ def test_step3_preserves_old_cache_and_backups_each_new_result(
         "Q0": "câu cũ đã bỏ",
     }
     assert saved["hash_by_id"]["Q1"] == exam_solver._q_hash(question)
-    assert len(backups) == 2
+    assert len(backups) == 3
+    assert saved["empty_rag_cleaned"] is True
     assert any(data["rag_by_id"]["Q1"] == "dữ liệu cũ" for data in backup_data)
     assert any(data["rag_by_id"]["Q1"] == "dữ liệu mới" for data in backup_data)
+
+
+def test_main_runs_each_pdf_before_preprocessing_the_next(tmp_path, monkeypatch):
+    input_dir = tmp_path / "input"
+    input_dir.mkdir()
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    monkeypatch.setattr(exam_solver, "DEFAULT_CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setattr(exam_solver, "DEFAULT_IMG_DIR", tmp_path / "images")
+    pdfs = [input_dir / "first.pdf", input_dir / "second.pdf"]
+    for path in pdfs:
+        path.touch()
+    events = []
+
+    monkeypatch.setattr(
+        exam_solver,
+        "parse_args",
+        lambda: types.SimpleNamespace(
+            deepseek=False,
+            subject="",
+            input_path=None,
+            out=None,
+            formula_mode="off",
+            yes=True,
+            no_ai_review=False,
+            force=False,
+            web_model="",
+            web_gem="",
+            backend="auto",
+        ),
+    )
+    monkeypatch.setattr(exam_solver, "_load_dotenv_best_effort", lambda: None)
+    monkeypatch.setattr(exam_solver, "_configure_deepseek", lambda: False)
+    monkeypatch.setattr(
+        common,
+        "resolve_dir",
+        lambda name, default, override=None: (
+            (input_dir if name == "giai_de_input" else tmp_path / "output"),
+            False,
+        ),
+    )
+    monkeypatch.setattr(common, "announce_default_dirs", lambda *args: None)
+    monkeypatch.setattr(exam_solver, "detect_subject_slug", lambda path: "test")
+    monkeypatch.setattr(
+        exam_solver, "detect_subject_label", lambda path, subject: "Test"
+    )
+
+    def preprocess(path, *args, **kwargs):
+        events.append(("preprocess", Path(path).name))
+        return [QuestionItem(id="Q1", q_num="1", stem="Câu hỏi")]
+
+    monkeypatch.setattr(exam_solver, "preprocess_pdf", preprocess)
+    monkeypatch.setattr(exam_solver, "_notebook_gate", lambda *args: True)
+
+    async def run_pipeline(jobs, **kwargs):
+        name = jobs[0].pdf_path.name
+        events.append(("pipeline-start", name))
+        await asyncio.sleep(0)
+        events.append(("pipeline-done", name))
+        return [], ""
+
+    monkeypatch.setattr(exam_solver, "run_pipeline", run_pipeline)
+
+    asyncio.run(exam_solver._main_async())
+
+    assert events == [
+        ("preprocess", "first.pdf"),
+        ("pipeline-start", "first.pdf"),
+        ("pipeline-done", "first.pdf"),
+        ("preprocess", "second.pdf"),
+        ("pipeline-start", "second.pdf"),
+        ("pipeline-done", "second.pdf"),
+    ]
 
 
 def test_llm_router_uses_deepseek_before_gemini(monkeypatch):

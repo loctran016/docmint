@@ -237,7 +237,7 @@
 - Thứ tự chạy thực tế trong `exam_solver.py`: Python parse PDF, sau đó Gemini Flash rà soát kết quả parse theo lô tối đa 30 câu (nếu bật; có thể dùng cache) trước gate xác nhận pipeline; tiếp theo NotebookLM chạy Step 2 phân loại và Step 3 truy xuất RAG; cuối cùng bộ định tuyến LLM chạy Step 4 giải đề rồi Step 5 audit/xuất kết quả. Lô 30 câu chỉ áp dụng cho Gemini Flash, không áp dụng cho NotebookLM. Rà soát Gemini Flash là bước tiền xử lý PDF, không phải trích xuất từ NotebookLM.
 - NotebookLM hoàn tất Step 2/3 trước khi kết quả và ngữ cảnh RAG được chuyển cho luồng giải đề. “Gemini giải đề” không nhất thiết là Gemini Flash: giữ provider routing hiện có (DeepSeek nếu bật → Gemini API → Gemini Web; `--backend web` ép Gemini Web).
 - Step 1: Parse PDF bằng PyMuPDF qua bộ preprocess/routing hiện có, rồi chia luồng Image (nhóm 8), Long/Clinical (nhóm 7 hoặc stem >=30 từ/case lâm sàng) và Short (hint_group 1..6).
-- Step 2: Chỉ phân loại môn cho câu Short theo nhóm 1–6; không giải đáp án. Gom tối đa 18 câu Short vào một tin nhắn NotebookLM, mỗi câu gồm `id`, `stem` và `options`. Kết quả ghi cache `_step2_grouped.json`; câu không được NotebookLM phân loại sẽ dùng dự phòng `hint_group`, hoặc nhóm 4 nếu không có hint hợp lệ.
+- Step 2: Chỉ phân loại môn cho câu Short theo nhóm 1–6; không giải đáp án. Gom tối đa 10 câu Short vào một tin nhắn NotebookLM, mỗi câu gồm `id`, `stem` và `options`. Kết quả ghi cache `_step2_grouped.json`; câu không được NotebookLM phân loại sẽ dùng dự phòng `hint_group`, hoặc nhóm 4 nếu không có hint hợp lệ.
 - Giữa Step 2 và Step 3: in phân bố nhóm 1–8 bằng `_print_distribution()`. Khi chưa đủ cache cho Step 3, code hỏi xác nhận bằng chuỗi:
   - khi chưa trích xuất câu nào: `"Tiếp tục truy xuất dữ liệu từ Gemini Notebook? (chỉ truy xuất {theory_count} câu lý thuyết, còn lại {image_count} câu hình ảnh) [Y/n]: "`;
   - code khởi đầu chuỗi bằng `"Tiếp tục truy xuất dữ liệu từ Gemini Notebook? [Y/n]"` ở logic xác nhận nhưng cũng có thể thêm số liệu tiến độ hoặc số câu còn lại.
@@ -252,4 +252,4 @@
 - Step 5: Audit Python bằng cách so sánh `answer` với `raw_key` thành `verified`/`conflict`/`ai_only`; cổng `validate_exam_data` phải chạy trước khi xuất dữ liệu. Xuất `<exam_id>.json`, `bank.json` và `exams-manifest.json` dưới thư mục môn trong `workspace/ket_qua/giai_de/`, kèm assets câu ảnh.
 - Cổng xuất đề và bank không ghi file khi validation thất bại.
 - Không chạy lại script migration hoặc validation lên JSON hiện có trong `workspace/ket_qua/giai_de/`.
-- “Batch 18” chỉ áp dụng cho Step 2 để gom tối đa 18 câu Short vào một tin nhắn NotebookLM; không phải batch giải đáp án ở Step 4.
+- “Batch 10” chỉ áp dụng cho Step 2 để gom tối đa 10 câu Short vào một tin nhắn NotebookLM; không phải batch giải đáp án ở Step 4. Step 3 vẫn truy xuất từng câu một.

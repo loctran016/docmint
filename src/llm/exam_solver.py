@@ -16,7 +16,7 @@ import sys
 import time
 import unicodedata
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -55,6 +55,17 @@ from src.core.quality_check import (
     normalize_nfc,
     validate_exam_data,
 )
+from src.llm.exam_logging import (
+    ExamFileLogger,
+    activate_logger,
+    cache_write_lock,
+    current_logger,
+    log_print,
+    restore_logger,
+    terminal_prompt,
+)
+
+print = log_print
 
 DEFAULT_INPUT = common.DE_THI_DIR
 DEFAULT_OUTPUT = common.GIAI_DE_DIR
@@ -70,10 +81,12 @@ GROUP_NAMES = {
     7: "Lâm sàng (Câu dài)",
     8: "Hình ảnh",
 }
+STEP2_CLASSIFY_BATCH_SIZE = 10
+NOTEBOOK_RATE_LIMIT_WAIT_SECONDS = 15 * 60
 
 
 class NotebookStop(Exception):
-    """Dừng luồng NotebookLM (do người dùng chọn khi chạm quota)."""
+    """Dừng luồng NotebookLM khi rate limit vẫn còn sau lần chờ."""
 
 
 _TRUTHY = {"1", "true", "yes", "y", "on", "bật", "bat"}
@@ -156,8 +169,21 @@ def _fix_surrogates(text: str) -> str:
 
 
 def prompt_input(msg: str) -> str:
-    print(msg, end="", flush=True)
-    return _fix_surrogates(input())
+    logger = current_logger()
+    if logger is not None:
+        logger.write(msg, update_status=False)
+        terminal_prompt(msg)
+    else:
+        print(msg, end="", flush=True)
+    try:
+        answer = input()
+    except EOFError:
+        if logger is not None:
+            logger.write("\n", update_status=False)
+        raise
+    if logger is not None:
+        logger.write("\n", update_status=False)
+    return _fix_surrogates(answer)
 
 
 def _strict_null(value: Any) -> Any:
@@ -201,15 +227,32 @@ def _valid_batch_cache(entry: Any, subbatch: dict[str, Any]) -> bool:
     )
 
 
-def _atomic_json_write(path: Path, data: Any) -> None:
+def _atomic_json_write(
+    path: Path,
+    data: Any,
+    *,
+    merge_existing: bool = True,
+) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp_path = path.with_name(path.name + ".tmp")
     data = normalize_nfc(data)
-    tmp_path.write_text(
-        json.dumps(data, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
-    os.replace(tmp_path, path)
+    with cache_write_lock(path):
+        if merge_existing and isinstance(data, dict) and path.is_file():
+            current = _load_json(path)
+            if (
+                current.get("source_hash") == data.get("source_hash")
+                and data.get("source_hash")
+            ):
+                for key in ("batches", "group_by_id", "rag_by_id", "hash_by_id"):
+                    old_values = current.get(key)
+                    new_values = data.get(key)
+                    if isinstance(old_values, dict) and isinstance(new_values, dict):
+                        data[key] = {**old_values, **new_values}
+        tmp_path.write_text(
+            json.dumps(data, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        os.replace(tmp_path, path)
 
 
 def _backup_notebook_cache(path: Path) -> Path | None:
@@ -223,38 +266,50 @@ def _backup_notebook_cache(path: Path) -> Path | None:
     return backup_path
 
 
-def _resolve_cache_path(stem: str, suffix: str) -> Path:
-    """Resolve NFC/NFD cache names while preserving an existing cache filename."""
-    stem_nfc = unicodedata.normalize("NFC", stem)
-    stem_nfd = unicodedata.normalize("NFD", stem)
-    target_names = {
-        unicodedata.normalize("NFC", f"{stem_nfc}_{suffix}.json"),
-        unicodedata.normalize("NFC", f"{stem_nfd}_{suffix}.json"),
-    }
-    if DEFAULT_CACHE_DIR.is_dir():
-        for candidate in DEFAULT_CACHE_DIR.iterdir():
-            if candidate.is_file():
-                candidate_name = unicodedata.normalize("NFC", candidate.name)
-                if candidate_name in target_names:
-                    return candidate
-    canonical = unicodedata.normalize("NFC", f"{stem}_{suffix}.json")
-    return DEFAULT_CACHE_DIR / canonical
+def _resolve_cache_path(
+    file_key: str | None,
+    suffix: str,
+    source_hash: str | None,
+) -> Path:
+    """Resolve a cache path scoped to one source path and content version."""
+    if not file_key or not source_hash:
+        raise ValueError("Cache đề thi cần file key và hash nội dung nguồn.")
+    return DEFAULT_CACHE_DIR / file_key / source_hash / f"{file_key}_{suffix}.json"
 
 
-def _load_json(path: Path) -> dict[str, Any]:
+def _load_json(path: Path, source_hash: str | None = None) -> dict[str, Any]:
     if not path.is_file():
         return {}
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
+        if source_hash and (
+            not isinstance(data, dict) or data.get("source_hash") != source_hash
+        ):
+            return {}
         return data if isinstance(data, dict) else {}
     except (json.JSONDecodeError, OSError):
         return {}
 
 
-def _exam_checkpoint_dir(subject: str, pdf_path: Path) -> Path:
-    subject_slug = slugify_vi(subject) or "tong-hop"
-    exam_slug = slugify_vi(pdf_path.stem) or "de-thi"
-    return common.EXAM_CACHE_DIR / f"{subject_slug}__{exam_slug}"
+def _exam_checkpoint_dir(
+    file_key: str | None,
+    source_hash: str | None,
+) -> Path:
+    if not file_key or not source_hash:
+        raise ValueError("Checkpoint đề thi cần file key và hash nội dung nguồn.")
+    return DEFAULT_CACHE_DIR / file_key / source_hash / "checkpoints"
+
+
+def _prepare_file_cache(pdf_path: Path) -> tuple[str, str, Path]:
+    file_key = common.make_file_key(pdf_path)
+    source_hash = common.file_sha256(pdf_path)
+    cache_dir = DEFAULT_CACHE_DIR / file_key / source_hash
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    _atomic_json_write(
+        cache_dir / "source.json",
+        {"source_path": str(pdf_path.resolve()), "source_hash": source_hash},
+    )
+    return file_key, source_hash, cache_dir
 
 
 def _is_quota_or_rate_limit(exc: BaseException) -> bool:
@@ -267,6 +322,101 @@ def _is_quota_or_rate_limit(exc: BaseException) -> bool:
         "resource exhausted",
         "too many requests",
     ))
+
+
+async def _ask_notebook_with_rate_limit_wait(
+    client,
+    notebook_id,
+    prompt,
+    *,
+    label: str,
+    max_retry: int = 3,
+    timeout: int = 300,
+):
+    try:
+        return await common.ask_with_retry(
+            client,
+            notebook_id,
+            prompt,
+            max_retry=max_retry,
+            timeout=timeout,
+            raise_on_rate_limit=True,
+        )
+    except common.NotebookRateLimited:
+        retry_at = datetime.now().astimezone() + timedelta(
+            seconds=NOTEBOOK_RATE_LIMIT_WAIT_SECONDS
+        )
+        print(
+            f"⚠ NotebookLM bị rate limit tại {label}. Chờ 15 phút, "
+            f"thử lại lúc {retry_at.strftime('%H:%M')}.",
+            flush=True,
+        )
+        await asyncio.sleep(NOTEBOOK_RATE_LIMIT_WAIT_SECONDS)
+        try:
+            return await common.ask_with_retry(
+                client,
+                notebook_id,
+                prompt,
+                max_retry=max_retry,
+                timeout=timeout,
+                raise_on_rate_limit=True,
+            )
+        except common.NotebookRateLimited as exc:
+            raise NotebookStop(
+                f"Dừng NotebookLM tại {label}: vẫn bị rate limit sau khi chờ. "
+                "Tiến độ đã được lưu; chạy lại lần sau sẽ tiếp tục từ câu/nhóm "
+                "chưa hoàn tất."
+            ) from exc
+
+
+def _cleanup_empty_rag_once(
+    file_key: str | None,
+    source_hash: str | None,
+    checkpoint_dir: Path | None,
+) -> None:
+    cache_paths = [_resolve_cache_path(file_key, "step3_rag", source_hash)]
+    if checkpoint_dir is not None:
+        cache_paths.append(checkpoint_dir / "notebook_rag.json")
+    for cache_path in dict.fromkeys(cache_paths):
+        if not cache_path.is_file():
+            continue
+        cache = _load_json(cache_path)
+        if (
+            source_hash
+            and cache.get("source_hash") not in (None, source_hash)
+        ):
+            continue
+        if cache.get("empty_rag_cleaned") is True:
+            continue
+        _backup_notebook_cache(cache_path)
+        rag_by_id = (
+            cache.get("rag_by_id")
+            if isinstance(cache.get("rag_by_id"), dict)
+            else {}
+        )
+        hash_by_id = (
+            cache.get("hash_by_id")
+            if isinstance(cache.get("hash_by_id"), dict)
+            else {}
+        )
+        empty_ids = [
+            str(question_id)
+            for question_id, value in rag_by_id.items()
+            if not str(value or "").strip()
+        ]
+        for question_id in empty_ids:
+            rag_by_id.pop(question_id, None)
+            hash_by_id.pop(question_id, None)
+        cache["rag_by_id"] = rag_by_id
+        cache["hash_by_id"] = hash_by_id
+        cache["empty_rag_cleaned"] = True
+        _atomic_json_write(cache_path, cache, merge_existing=False)
+        if empty_ids:
+            print(
+                f"Đã dọn {len(empty_ids)} câu RAG trống: "
+                f"{', '.join(empty_ids)}, sẽ trích xuất lại.",
+                flush=True,
+            )
 
 
 def _gemini_notebook_confirmation(
@@ -346,12 +496,14 @@ async def _step2_classify(
     questions: list[QuestionItem],
     notebook_id: str,
     force: bool,
+    file_key: str | None = None,
+    source_hash: str | None = None,
 ) -> dict[str, int]:
-    cache_path = _resolve_cache_path(exam_id, "step2_grouped")
+    cache_path = _resolve_cache_path(file_key, "step2_grouped", source_hash)
     short_all = [q for q in questions if q.bucket == "short"]
     group_by_id: dict[str, int] = {}
     if not force and cache_path.is_file():
-        data = _load_json(cache_path)
+        data = _load_json(cache_path, source_hash)
         if isinstance(data, dict) and isinstance(data.get("group_by_id"), dict):
             hashes = (
                 data["hash_by_id"]
@@ -375,15 +527,16 @@ async def _step2_classify(
     if short:
         print(
             f"[Phân nhóm lại bằng Notebook] Cần phân loại {len(short)} câu Short "
-            f"(tối đa 18 câu mỗi request).",
+            f"(tối đa {STEP2_CLASSIFY_BATCH_SIZE} câu mỗi request).",
             flush=True,
         )
     async with common.notebooklm_client(chat_timeout=300) as client:
-        for start in range(0, len(short), 18):
-            chunk = short[start:start + 18]
+        for start in range(0, len(short), STEP2_CLASSIFY_BATCH_SIZE):
+            chunk = short[start:start + STEP2_CLASSIFY_BATCH_SIZE]
             print(
                 f"  → [Phân nhóm lại bằng Notebook] Request "
-                f"{start // 18 + 1}/{(len(short) + 17) // 18}: "
+                f"{start // STEP2_CLASSIFY_BATCH_SIZE + 1}/"
+                f"{(len(short) + STEP2_CLASSIFY_BATCH_SIZE - 1) // STEP2_CLASSIFY_BATCH_SIZE}: "
                 f"{len(chunk)} câu.",
                 flush=True,
             )
@@ -395,9 +548,41 @@ async def _step2_classify(
                 "exam_solver_step2_classify",
                 data=json.dumps(payload, ensure_ascii=False),
             )
-            result = await common.ask_with_retry(
-                client, notebook_id, prompt, max_retry=3, timeout=300
-            )
+            try:
+                result = await _ask_notebook_with_rate_limit_wait(
+                    client,
+                    notebook_id,
+                    prompt,
+                    label=(
+                        f"file {exam_id}, nhóm câu "
+                        f"{', '.join(q.id for q in chunk)} "
+                        f"({start // STEP2_CLASSIFY_BATCH_SIZE + 1}/"
+                        f"{(len(short) + STEP2_CLASSIFY_BATCH_SIZE - 1) // STEP2_CLASSIFY_BATCH_SIZE})"
+                    ),
+                    max_retry=3,
+                    timeout=300,
+                )
+            except NotebookStop:
+                classified = {
+                    q.id: group_by_id[q.id]
+                    for q in short_all
+                    if q.id in group_by_id
+                }
+                _atomic_json_write(
+                    cache_path,
+                    {
+                        "exam_id": exam_id,
+                        "source_hash": source_hash,
+                        "group_by_id": classified,
+                        "hash_by_id": {
+                            q.id: _q_hash(q)
+                            for q in short_all
+                            if q.id in classified
+                        },
+                    },
+                    merge_existing=False,
+                )
+                raise
             parsed = _extract_clean_json_object(result)
             for item in parsed.get("groups", []) if isinstance(parsed, dict) else []:
                 if not isinstance(item, dict):
@@ -415,6 +600,7 @@ async def _step2_classify(
         cache_path,
         {
             "exam_id": exam_id,
+            "source_hash": source_hash,
             "group_by_id": group_by_id,
             "hash_by_id": {q.id: _q_hash(q) for q in short_all},
         },
@@ -443,18 +629,23 @@ async def _step3_rag(
     notebook_id: str,
     force: bool,
     checkpoint_dir: Path | None = None,
+    file_key: str | None = None,
+    source_hash: str | None = None,
 ) -> dict[str, str]:
-    notebook_cache_path = _resolve_cache_path(exam_id, "step3_rag")
+    notebook_cache_path = _resolve_cache_path(file_key, "step3_rag", source_hash)
     checkpoint_cache_path = (
         checkpoint_dir / "notebook_rag.json" if checkpoint_dir is not None else None
     )
-    saved_cache = _load_json(notebook_cache_path)
+    theory_ids, rag_by_id, done = _rag_cache_state(
+        exam_id, questions, checkpoint_dir, force, file_key, source_hash
+    )
+    saved_cache = _load_json(notebook_cache_path, source_hash)
     if (
         not saved_cache.get("rag_by_id")
         and checkpoint_cache_path is not None
         and checkpoint_cache_path.is_file()
     ):
-        saved_cache = _load_json(checkpoint_cache_path)
+        saved_cache = _load_json(checkpoint_cache_path, source_hash)
     saved_rag = (
         dict(saved_cache["rag_by_id"])
         if isinstance(saved_cache.get("rag_by_id"), dict)
@@ -466,9 +657,6 @@ async def _step3_rag(
         else {}
     )
     cache_sources_backed_up = False
-    theory_ids, rag_by_id, done = _rag_cache_state(
-        exam_id, questions, checkpoint_dir, force
-    )
     theory_count = len(theory_ids)
     hash_by_q = {q.id: _q_hash(q) for q in questions}
     if done == theory_count:
@@ -495,36 +683,15 @@ async def _step3_rag(
                 "exam_solver_step3_rag",
                 data=json.dumps(payload, ensure_ascii=False),
             )
-            while True:
-                try:
-                    answer = await common.ask_with_retry(
-                        client, notebook_id, prompt, max_retry=3, timeout=300
-                    )
-                    break
-                except BaseException as exc:
-                    if not _is_quota_or_rate_limit(exc):
-                        raise
-                    done = sum(1 for q_id in theory_ids if q_id in rag_by_id)
-                    print(
-                        f"⚠ Chạm giới hạn truy xuất Gemini Notebook tại câu "
-                        f"{done}/{theory_count}. Đã tự động lưu tiến độ."
-                    )
-                    try:
-                        choice = (await asyncio.to_thread(
-                            prompt_input,
-                            "Chọn [1] Chờ 60s rồi thử tiếp | "
-                            "[2] Dừng tại đây (lần sau chạy lại sẽ tiếp tục từ câu "
-                            f"{done + 1}) [1/2]: ",
-                        )).strip()
-                    except EOFError:
-                        choice = "2"
-                    if choice == "1":
-                        await asyncio.sleep(60)
-                        continue
-                    raise NotebookStop(
-                        f"Dừng truy xuất Gemini Notebook tại câu {done}/{theory_count}; "
-                        "đã tự động lưu tiến độ."
-                    )
+            done = sum(1 for q_id in theory_ids if q_id in rag_by_id)
+            answer = await _ask_notebook_with_rate_limit_wait(
+                client,
+                notebook_id,
+                prompt,
+                label=f"file {exam_id}, câu {q.id} ({done + 1}/{theory_count})",
+                max_retry=3,
+                timeout=300,
+            )
             parsed = _extract_clean_json_object(answer)
             facts = ""
             for item in parsed.get("rag", []) if isinstance(parsed, dict) else []:
@@ -545,8 +712,10 @@ async def _step3_rag(
                 notebook_cache_path,
                 {
                     "exam_id": exam_id,
+                    "source_hash": source_hash,
                     "rag_by_id": saved_rag,
                     "hash_by_id": saved_hashes,
+                    "empty_rag_cleaned": True,
                 },
             )
             _backup_notebook_cache(notebook_cache_path)
@@ -897,6 +1066,9 @@ class ExamJob:
     subject_label: str
     formula_mode: str
     questions: list[QuestionItem]
+    file_key: str = ""
+    source_hash: str = ""
+    logger: ExamFileLogger | None = None
 
 
 @dataclass
@@ -909,20 +1081,29 @@ class NotebookResult:
 def _rag_cache_state(
     exam_id: str,
     questions: list[QuestionItem],
-    checkpoint_dir: Path,
+    checkpoint_dir: Path | None,
     force: bool,
+    file_key: str | None = None,
+    source_hash: str | None = None,
 ) -> tuple[set[str], dict[str, Any], int]:
+    if not force:
+        _cleanup_empty_rag_once(file_key, source_hash, checkpoint_dir)
     theory_ids = {
         q.id for q in questions
         if q.bucket in {"short", "long_clinical"}
     }
-    notebook_cache = _load_json(_resolve_cache_path(exam_id, "step3_rag"))
+    notebook_cache = _load_json(
+        _resolve_cache_path(file_key, "step3_rag", source_hash),
+        source_hash,
+    )
     if (
         not notebook_cache.get("rag_by_id")
         and checkpoint_dir is not None
         and (checkpoint_dir / "notebook_rag.json").is_file()
     ):
-        notebook_cache = _load_json(checkpoint_dir / "notebook_rag.json")
+        notebook_cache = _load_json(
+            checkpoint_dir / "notebook_rag.json", source_hash
+        )
     if force:
         notebook_cache = {}
     raw_rag = (
@@ -949,9 +1130,10 @@ def _notebook_gate(job: ExamJob, force: bool, yes: bool) -> bool:
     """Hỏi xác nhận NotebookLM TRƯỚC khi chạy song song. False = bỏ qua file này."""
     exam_id = unicodedata.normalize("NFC", job.pdf_path.stem)
     route_and_batch(job.questions, job.formula_mode)  # gán q.bucket
-    checkpoint_dir = _exam_checkpoint_dir(job.subject, job.pdf_path)
+    checkpoint_dir = _exam_checkpoint_dir(job.file_key, job.source_hash)
     theory_ids, _, done = _rag_cache_state(
-        exam_id, job.questions, checkpoint_dir, force
+        exam_id, job.questions, checkpoint_dir, force,
+        job.file_key, job.source_hash,
     )
     theory_count = len(theory_ids)
     image_count = sum(1 for q in job.questions if q.bucket == "image")
@@ -982,14 +1164,17 @@ async def _stage_notebook(
     exam_id = unicodedata.normalize("NFC", job.pdf_path.stem)
     questions = job.questions
     buckets = route_and_batch(questions, job.formula_mode)
-    grouped = await _step2_classify(exam_id, questions, notebook_id, force)
+    grouped = await _step2_classify(
+        exam_id, questions, notebook_id, force, job.file_key, job.source_hash
+    )
     for q in questions:
         if q.bucket == "short":
             q.hint_group = grouped.get(q.id, q.hint_group or 4)
     _print_distribution(questions, grouped)
-    checkpoint_dir = _exam_checkpoint_dir(job.subject, job.pdf_path)
+    checkpoint_dir = _exam_checkpoint_dir(job.file_key, job.source_hash)
     rag = await _step3_rag(
-        exam_id, questions, grouped, notebook_id, force, checkpoint_dir
+        exam_id, questions, grouped, notebook_id, force, checkpoint_dir,
+        job.file_key, job.source_hash,
     )
     return NotebookResult(buckets=buckets, grouped=grouped, rag=rag)
 
@@ -1008,11 +1193,11 @@ async def _stage_solve(
         job.questions, nb.buckets, nb.grouped, nb.rag
     )
     exam_id = unicodedata.normalize("NFC", pdf_path.stem)
-    checkpoint_dir = _exam_checkpoint_dir(job.subject, pdf_path)
+    checkpoint_dir = _exam_checkpoint_dir(job.file_key, job.source_hash)
     ds_enabled = _deepseek_enabled()
     router = _make_router(web_model, web_gem, ds_enabled)
-    cache_path = _resolve_cache_path(exam_id, "step4_batches")
-    cache = {} if force else _load_json(cache_path)
+    cache_path = _resolve_cache_path(job.file_key, "step4_batches", job.source_hash)
+    cache = {} if force else _load_json(cache_path, job.source_hash)
     batch_results = cache.get("batches", {}) if isinstance(cache.get("batches"), dict) else {}
 
     subbatches: list[dict[str, Any]] = []
@@ -1073,18 +1258,6 @@ async def _stage_solve(
                     "questions": enriched,
                 }
             subbatches.append(subbatch)
-
-    if not force:
-        legacy_cache = _load_json(DEFAULT_CACHE_DIR / f"{exam_id}.json")
-        legacy_batches = legacy_cache.get("batches", {})
-        if isinstance(legacy_batches, dict):
-            for key, value in legacy_batches.items():
-                batch_results.setdefault(key, value)
-        checkpoint_cache = _load_json(checkpoint_dir / "llm_batches.json")
-        checkpoint_batches = checkpoint_cache.get("batches", {})
-        if isinstance(checkpoint_batches, dict):
-            for key, value in checkpoint_batches.items():
-                batch_results.setdefault(key, value)
 
     restored_keys = [
         key for key in (_json_hash(batch) for batch in subbatches)
@@ -1147,7 +1320,9 @@ async def _stage_solve(
                 _solve_batch, router, subbatch, backend
             )
             batch_results[key] = {"results": results}
-            _atomic_json_write(cache_path, {"batches": batch_results})
+            _atomic_json_write(
+                cache_path, {"source_hash": job.source_hash, "batches": batch_results}
+            )
             print(
                 f"  ✓ {tag} [Batch {batch_idx}/{total_batches}] Hoàn thành trong "
                 f"{time.monotonic() - started:.1f}s (đã lưu tự động).",
@@ -1155,7 +1330,7 @@ async def _stage_solve(
             )
         except (KeyboardInterrupt, asyncio.CancelledError):
             raise
-        except BaseException as exc:
+        except Exception as exc:
             kind = "hình ảnh" if subbatch.get("image_path") else "lý thuyết"
             print(
                 f"  ⚠ {tag} [Batch {batch_idx}/{total_batches}] Lỗi batch {kind}, "
@@ -1172,7 +1347,9 @@ async def _stage_solve(
                 for q in batch_questions
             ]
             batch_results[key] = {"results": error_results, "error": str(exc)}
-            _atomic_json_write(cache_path, {"batches": batch_results})
+            _atomic_json_write(
+                cache_path, {"source_hash": job.source_hash, "batches": batch_results}
+            )
 
     all_results = {
         item["id"]: item
@@ -1212,26 +1389,49 @@ async def run_pipeline(
     """
     _configure_deepseek()
     notebook_id = common.read_notebook_id()
+    owned_loggers: list[ExamFileLogger] = []
+    for job in jobs:
+        if not job.file_key or not job.source_hash:
+            job.file_key, job.source_hash, _ = _prepare_file_cache(job.pdf_path)
+        if job.logger is None:
+            job.logger = ExamFileLogger(job.pdf_path)
+            owned_loggers.append(job.logger)
     queue: asyncio.Queue[tuple[ExamJob, NotebookResult] | None] = asyncio.Queue()
     failures: list[str] = []
     stop: dict[str, str] = {"msg": ""}
+    started_loggers: set[int] = set()
 
     async def producer() -> None:
         try:
             for job in jobs:
+                logger = job.logger
+                if logger is None:
+                    raise RuntimeError(f"Chưa khởi tạo logger cho {job.pdf_path}.")
+                started_loggers.add(id(logger))
+                token = activate_logger(logger)
                 name = job.pdf_path.name
-                print(f"[NotebookLM - Trích xuất] ▶ {name}", flush=True)
                 try:
+                    print(f"[NotebookLM - Trích xuất] ▶ {name}", flush=True)
                     nb = await _stage_notebook(job, force, notebook_id)
                 except NotebookStop as exc:
                     stop["msg"] = str(exc)
+                    logger.write(f"⚠ {exc}\n")
+                    logger.finish(False)
                     break
                 except Exception as exc:  # noqa: BLE001
                     failures.append(f"{name} (NotebookLM): {exc}")
                     print(f"[NotebookLM - Trích xuất] ✗ {name}: {exc}", flush=True)
+                    logger.exception(exc)
+                    logger.finish(False)
                     continue
+                finally:
+                    restore_logger(token)
+                token = activate_logger(logger)
                 print(f"[NotebookLM - Trích xuất] ✓ {name} → chuyển sang luồng giải đề", flush=True)
-                await queue.put((job, nb))
+                try:
+                    await queue.put((job, nb))
+                finally:
+                    restore_logger(token)
         finally:
             await queue.put(None)
 
@@ -1241,13 +1441,26 @@ async def run_pipeline(
             if item is None:
                 break
             job, nb = item
+            logger = job.logger
+            if logger is None:
+                raise RuntimeError(f"Chưa khởi tạo logger cho {job.pdf_path}.")
+            token = activate_logger(logger)
+            succeeded = True
             try:
                 await _stage_solve(job, nb, web_model, web_gem, force, backend)
             except Exception as exc:  # noqa: BLE001
+                succeeded = False
                 failures.append(f"{job.pdf_path.name} (giải đề): {exc}")
                 print(f"[Giải đề] ✗ {job.pdf_path.name}: {exc}", flush=True)
+                logger.exception(exc)
+            finally:
+                logger.finish(succeeded)
+                restore_logger(token)
 
     await asyncio.gather(producer(), consumer())
+    for logger in owned_loggers:
+        if not logger._finished:
+            logger.finish(id(logger) in started_loggers)
     return failures, stop["msg"]
 
 
@@ -1265,21 +1478,146 @@ async def solve_exam_async(
     ai_review: bool | None = None,
 ) -> None:
     """Giải 1 file (giữ API cũ): NotebookLM rồi giải đề, tuần tự."""
-    questions = preprocess_pdf(
-        pdf_path, DEFAULT_IMG_DIR, ai_review=ai_review, review_force=force
-    )
-    if not questions:
-        raise ValueError(f"Không nhận diện được câu hỏi trong {pdf_path}")
-    job = ExamJob(pdf_path, out_root, subject, subject_label, formula_mode, questions)
-    if not await asyncio.to_thread(_notebook_gate, job, force, yes):
-        raise SystemExit("Đã dừng trước Step 3.")
-    failures, stop = await run_pipeline(
-        [job], force=force, web_model=web_model, web_gem=web_gem, backend=backend
-    )
-    if stop:
-        raise SystemExit(stop)
-    if failures:
-        raise RuntimeError(failures[0])
+    logger = ExamFileLogger(pdf_path)
+    token = activate_logger(logger)
+    try:
+        file_key, source_hash, _ = _prepare_file_cache(pdf_path)
+        questions = preprocess_pdf(
+            pdf_path,
+            DEFAULT_IMG_DIR / file_key / source_hash,
+            ai_review=ai_review,
+            review_force=force,
+        )
+        if not questions:
+            raise ValueError(f"Không nhận diện được câu hỏi trong {pdf_path}")
+        job = ExamJob(
+            pdf_path, out_root, subject, subject_label, formula_mode, questions,
+            file_key, source_hash, logger,
+        )
+        if not await asyncio.to_thread(_notebook_gate, job, force, yes):
+            raise SystemExit("Đã dừng trước Step 3.")
+        failures, stop = await run_pipeline(
+            [job], force=force, web_model=web_model, web_gem=web_gem, backend=backend
+        )
+        if stop:
+            raise SystemExit(stop)
+        if failures:
+            raise RuntimeError(failures[0])
+        logger.finish(True)
+    except Exception as exc:
+        logger.exception(exc)
+        logger.finish(False)
+        raise
+    finally:
+        if not logger._finished:
+            logger.finish(False)
+        restore_logger(token)
+
+
+async def _process_exam_file(
+    pdf_path: Path,
+    out_dir: Path,
+    args: argparse.Namespace,
+    formula_mode: str,
+) -> tuple[bool, list[str], str]:
+    logger = ExamFileLogger(pdf_path)
+    token = activate_logger(logger)
+    failures: list[str] = []
+    try:
+        subject, resolved = _resolve_subject(pdf_path, args.subject)
+        subject_label = ""
+        if not resolved:
+            detected = detect_subject_slug(pdf_path)
+            if args.yes:
+                subject = detected
+                subject_label = detect_subject_label(pdf_path, detected)
+            else:
+                try:
+                    answer = prompt_input(
+                        f"Nhập tên môn học / subject slug (Enter = {detected}): "
+                    ).strip()
+                except EOFError:
+                    print()
+                    print(
+                        f"Không có dữ liệu tương tác; dùng subject mặc định: {detected}"
+                    )
+                    answer = ""
+                answer = _fix_surrogates(answer)
+                subject_label = unicodedata.normalize(
+                    "NFC",
+                    answer or detect_subject_label(pdf_path, detected),
+                )
+                subject = slugify_vi(answer or subject_label) or detected
+        elif args.subject and slugify_vi(args.subject) != args.subject.lower():
+            subject_label = unicodedata.normalize("NFC", args.subject)
+        else:
+            subject_label = detect_subject_label(pdf_path, subject)
+        subject = subject or "tong-hop"
+        subject_label = unicodedata.normalize(
+            "NFC",
+            subject_label or detect_subject_label(pdf_path, subject),
+        )
+
+        file_key, source_hash, _ = _prepare_file_cache(pdf_path)
+        questions = preprocess_pdf(
+            pdf_path,
+            DEFAULT_IMG_DIR / file_key / source_hash,
+            ai_review=False if args.no_ai_review else None,
+            review_force=args.force,
+        )
+        if not questions:
+            print(f"⚠ Không nhận diện được câu hỏi trong {pdf_path}, bỏ qua.")
+            logger.finish(False)
+            return False, failures, ""
+        if not formula_mode:
+            mode = "off" if args.yes else configure_formula_mode(questions)
+        else:
+            mode = formula_mode
+
+        if not args.yes:
+            try:
+                answer = prompt_input(
+                    "Tiếp tục chạy pipeline (bắt đầu gọi API)? [y/N]: "
+                ).strip().lower()
+            except EOFError:
+                print()
+                print("Không có dữ liệu tương tác; dừng trước khi gọi API.")
+                raise SystemExit(1)
+            answer = _fix_surrogates(answer)
+            if answer not in {"y", "yes", "có", "co"}:
+                print(f"Bỏ qua {pdf_path.name} (không gọi API).")
+                logger.finish(True)
+                return False, failures, ""
+
+        job = ExamJob(
+            pdf_path, out_dir, subject, subject_label,
+            mode, questions, file_key, source_hash, logger,
+        )
+        if not _notebook_gate(job, args.force, args.yes):
+            logger.finish(True)
+            return False, failures, ""
+        print(
+            f"\n▶ Bắt đầu pipeline tuần tự cho {pdf_path.name}: "
+            "NotebookLM trước, solver sau.",
+            flush=True,
+        )
+        failures, stop = await run_pipeline(
+            [job],
+            force=args.force,
+            web_model=args.web_model,
+            web_gem=args.web_gem,
+            backend=args.backend,
+        )
+        logger.finish(not failures and not stop)
+        return True, failures, stop
+    except Exception as exc:
+        logger.exception(exc)
+        logger.finish(False)
+        raise
+    finally:
+        if not logger._finished:
+            logger.finish(False)
+        restore_logger(token)
 
 
 def parse_args() -> argparse.Namespace:
@@ -1318,7 +1656,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def main() -> None:
+async def _main_async() -> None:
     for stream in (sys.stdin, sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
@@ -1372,104 +1710,31 @@ def main() -> None:
         raise SystemExit(f"Không tìm thấy PDF trong: {input_path}")
 
     formula_mode = args.formula_mode
-    jobs: list[ExamJob] = []
+    processed_count = 0
+    failures: list[str] = []
+    stop = ""
     for pdf_path in pdfs:
         if re.search(r"[\ud800-\udfff]", str(pdf_path)):
             print(f"⚠ Tên file/thư mục chứa byte không phải UTF-8: {pdf_path!r}")
-        subject, resolved = _resolve_subject(pdf_path, args.subject)
-        subject_label = ""
-        if not resolved:
-            detected = detect_subject_slug(pdf_path)
-            if args.yes:
-                subject = detected
-                subject_label = detect_subject_label(pdf_path, detected)
-            else:
-                try:
-                    answer = prompt_input(
-                        f"Nhập tên môn học / subject slug (Enter = {detected}): "
-                    ).strip()
-                except EOFError:
-                    print()
-                    print(
-                        f"Không có dữ liệu tương tác; dùng subject mặc định: {detected}"
-                    )
-                    answer = ""
-                answer = _fix_surrogates(answer)
-                subject_label = unicodedata.normalize(
-                    "NFC",
-                    answer or detect_subject_label(pdf_path, detected),
-                )
-                subject = slugify_vi(answer or subject_label) or detected
-        else:
-            if args.subject and slugify_vi(args.subject) != args.subject.lower():
-                subject_label = unicodedata.normalize("NFC", args.subject)
-            else:
-                subject_label = detect_subject_label(pdf_path, subject)
-        subject = subject or "tong-hop"
-        subject_label = unicodedata.normalize(
-            "NFC",
-            subject_label or detect_subject_label(pdf_path, subject),
+        was_processed, file_failures, file_stop = await _process_exam_file(
+            pdf_path, out_dir, args, formula_mode
         )
+        processed_count += int(was_processed)
+        failures.extend(file_failures)
+        if file_stop:
+            stop = file_stop
+            break
 
-        questions = preprocess_pdf(
-            pdf_path,
-            DEFAULT_IMG_DIR,
-            ai_review=False if args.no_ai_review else None,
-            review_force=args.force,
-        )
-        if not questions:
-            print(f"⚠ Không nhận diện được câu hỏi trong {pdf_path}, bỏ qua.")
-            continue
-        if not formula_mode:
-            if args.yes:
-                mode = "off"
-            else:
-                mode = configure_formula_mode(questions)
-        else:
-            mode = formula_mode
-
-        if not args.yes:
-            try:
-                answer = prompt_input(
-                    "Tiếp tục chạy pipeline (bắt đầu gọi API)? [y/N]: "
-                ).strip().lower()
-            except EOFError:
-                print()
-                print("Không có dữ liệu tương tác; dừng trước khi gọi API.")
-                raise SystemExit(1)
-            answer = _fix_surrogates(answer)
-            if answer not in {"y", "yes", "có", "co"}:
-                print(f"Bỏ qua {pdf_path.name} (không gọi API).")
-                continue
-
-        job = ExamJob(pdf_path, out_dir, subject, subject_label, mode, questions)
-        if not _notebook_gate(job, args.force, args.yes):
-            continue
-        jobs.append(job)
-
-    if not jobs:
+    if not processed_count:
         print("Không có file nào để chạy.")
         raise SystemExit(0)
 
-    print(
-        f"\n▶ Chạy {len(jobs)} đề: luồng NotebookLM và luồng giải đề chạy gối đầu nhau.",
-        flush=True,
-    )
-    failures, stop = asyncio.run(run_pipeline(
-        jobs,
-        force=args.force,
-        web_model=args.web_model,
-        web_gem=args.web_gem,
-        backend=args.backend,
-    ))
-    if stop:
-        print(f"⚠ {stop}", flush=True)
-    if failures:
-        print("Các file lỗi:", flush=True)
-        for item in failures:
-            print(f"  - {item}", flush=True)
     if stop or failures:
         raise SystemExit(1)
+
+
+def main() -> None:
+    asyncio.run(_main_async())
 
 
 if __name__ == "__main__":
