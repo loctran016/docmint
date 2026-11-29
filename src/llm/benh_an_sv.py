@@ -451,6 +451,7 @@ GLOBAL_RULES = """Bạn hỗ trợ sinh viên Y phân tích BỆNH ÁN SINH VIÊ
 Quy tắc chung, ưu tiên cao nhất, áp dụng cho mọi skill bên dưới:
 - Trả lời bằng tiếng Việt.
 - Chỉ dùng dữ kiện có trong <BENH_AN> hoặc trong kết quả bước trước. Không bịa triệu chứng, dấu hiệu, tiền căn, số đo.
+- Kiến thức theo nguyên nhân nằm trong <KIEN_THUC>; chỉ dùng các dòng có trong đó; trạng thái NHAP nghĩa là kiến thức chưa được người dùng duyệt.
 - Chỉ chọn mục từ các <CHECKLIST> và mã nguyên nhân từ <CAUSES>; nội dung ngoài danh sách phải gắn đúng nhãn mà skill quy định.
 - Không có dữ kiện thì ghi "CHƯA KHAI THÁC" (phần khám: "CHƯA GHI NHẬN"). Im lặng không có nghĩa là KHÔNG.
 - Không đưa chẩn đoán xác định.
@@ -460,6 +461,19 @@ Quy tắc chung, ưu tiên cao nhất, áp dụng cho mọi skill bên dưới:
 
 def _strip_frontmatter(text: str) -> str:
     return re.sub(r"\A---\s*\n.*?\n---\s*\n", "", text, count=1, flags=re.DOTALL)
+
+
+def _read_knowledge(path: Path) -> tuple[str, Optional[str]]:
+    text = _read(path)
+    frontmatter = re.match(r"\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)", text, re.DOTALL)
+    if not frontmatter:
+        return text.strip(), None
+
+    status_match = re.search(r"^trang_thai\s*:\s*(.*?)\s*$", frontmatter.group(1), re.MULTILINE)
+    status = status_match.group(1).strip() if status_match else None
+    if status and status[0:1] in {"'", '"'} and status[-1:] == status[0]:
+        status = status[1:-1]
+    return text[frontmatter.end() :].strip(), status
 
 
 def _tag(name: str, content: str, **attrs: str) -> str:
@@ -475,9 +489,12 @@ def _stage_user(
     causes: str,
     checklists: dict[str, str],
     missing: list[str],
+    knowledge: Optional[dict[str, str]] = None,
 ) -> str:
     parts = [_tag("CAUSES", causes)]
     parts += [_tag("CHECKLIST", text, file=fname) for fname, text in checklists.items()]
+    if key in {"02_ma_tran", "03_kham"}:
+        parts += [_tag("KIEN_THUC", text, file=fname) for fname, text in (knowledge or {}).items()]
 
     if key == "01_trich_xuat":
         if missing:
@@ -510,7 +527,13 @@ Hãy kiểm tra và suy luận tiếp:
 Chỉ ra từng lỗi kèm trích dẫn nguyên văn từ bệnh án. Trả lời bằng tiếng Việt."""
 
 
-def build_claude_bundle(case_text: str, outputs: dict[str, str], checklists: dict[str, str], causes: str) -> str:
+def build_claude_bundle(
+    case_text: str,
+    outputs: dict[str, str],
+    checklists: dict[str, str],
+    causes: str,
+    knowledge: Optional[dict[str, str]] = None,
+) -> str:
     parts = [CLAUDE_REVIEW_PROMPT, _tag("BENH_AN", case_text)]
     labels = {
         "01_trich_xuat": "DS_I_V_TRICH_XUAT",
@@ -522,6 +545,7 @@ def build_claude_bundle(case_text: str, outputs: dict[str, str], checklists: dic
             parts.append(_tag(label, outputs[key]))
     parts.append(_tag("CAUSES", causes))
     parts += [_tag("CHECKLIST", text, file=fname) for fname, text in checklists.items()]
+    parts += [_tag("KIEN_THUC", text, file=fname) for fname, text in (knowledge or {}).items()]
     return "\n\n".join(parts) + "\n"
 
 
@@ -601,6 +625,16 @@ def run_pipeline(
     root = cfg.skills_dir
     causes = _read(root / "checklists" / "CAUSES.md")
     checklists = {e.file: _read(root / "checklists" / e.file) for e in selected}
+    knowledge: dict[str, str] = {}
+    knowledge_status: dict[str, str] = {}
+    for entry in selected:
+        knowledge_path = root / "knowledge" / entry.file
+        if not knowledge_path.is_file():
+            say(f"chưa có kiến thức cho {entry.name}")
+            continue
+        knowledge[entry.file], status = _read_knowledge(knowledge_path)
+        if status is not None:
+            knowledge_status[entry.file] = status
     skills = {folder: _strip_frontmatter(_read(root / "skills" / folder / "SKILL.md")) for _, folder in STAGES}
 
     outputs: dict[str, str] = {}
@@ -619,7 +653,13 @@ def run_pipeline(
             started = time.monotonic()
             system = GLOBAL_RULES + "\n\n# SKILL\n" + skills[folder]
             user = _stage_user(
-                key, case_text=case_text, prev=outputs, causes=causes, checklists=checklists, missing=missing
+                key,
+                case_text=case_text,
+                prev=outputs,
+                causes=causes,
+                checklists=checklists,
+                knowledge=knowledge,
+                missing=missing,
             )
             outputs[key] = get_llm()(system, user, effort=cfg.effort)
             path.write_text(outputs[key], encoding="utf-8")
@@ -628,7 +668,7 @@ def run_pipeline(
         files[key] = path
 
     bundle_path = out_dir / "04_gui_claude.md"
-    bundle_path.write_text(build_claude_bundle(case_text, outputs, checklists, causes), encoding="utf-8")
+    bundle_path.write_text(build_claude_bundle(case_text, outputs, checklists, causes, knowledge), encoding="utf-8")
     files["04_gui_claude"] = bundle_path
 
     meta = {
@@ -638,6 +678,7 @@ def run_pipeline(
         "chief_complaint": used_cc,
         "selected_checklists": [e.file for e in selected],
         "missing_checklists": missing,
+        "knowledge_status": knowledge_status,
         "updated_at": datetime.now().isoformat(timespec="seconds"),
     }
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -756,4 +797,5 @@ def _main() -> int:
     return 0
 
 
-raise SystemExit(_main())
+if __name__ == "__main__":
+    raise SystemExit(_main())

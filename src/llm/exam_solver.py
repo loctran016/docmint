@@ -6,6 +6,7 @@ import argparse
 import asyncio
 import faulthandler
 import hashlib
+import inspect
 import json
 import os
 import re
@@ -14,6 +15,7 @@ import signal
 import sys
 import time
 import unicodedata
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -68,6 +70,79 @@ GROUP_NAMES = {
     7: "Lâm sàng (Câu dài)",
     8: "Hình ảnh",
 }
+
+
+class NotebookStop(Exception):
+    """Dừng luồng NotebookLM (do người dùng chọn khi chạm quota)."""
+
+
+_TRUTHY = {"1", "true", "yes", "y", "on", "bật", "bat"}
+_DEEPSEEK_ENV_NAMES = ("DEEPSEEK_giai_de", "DEEPSEEK_GIAI_DE", "deepseek_giai_de")
+_DEEPSEEK_KEY_VARS = ("DEEPSEEK_API_KEYS", "DEEPSEEK_API_KEY")
+
+
+def _deepseek_enabled() -> bool:
+    """DEEPSEEK_giai_de (mặc định false): true mới cho phép DeepSeek giải đề."""
+    for name in _DEEPSEEK_ENV_NAMES:
+        value = os.getenv(name)
+        if value is not None:
+            return value.strip().lower() in _TRUTHY
+    return False
+
+
+def _configure_deepseek() -> bool:
+    """Khi tắt: gỡ key DeepSeek khỏi môi trường để router không thể chọn DS."""
+    enabled = _deepseek_enabled()
+    if not enabled:
+        # Đặt chuỗi rỗng (không pop) để load_dotenv(override=False) về sau
+        # không nạp lại key từ .env.
+        for var in _DEEPSEEK_KEY_VARS:
+            os.environ[var] = ""
+    print(
+        f"DeepSeek giải đề (DEEPSEEK_giai_de): {'BẬT' if enabled else 'TẮT'}",
+        flush=True,
+    )
+    return enabled
+
+
+def _make_router(web_model: str, web_gem: str, allow_deepseek: bool) -> LLMRouter:
+    kwargs: dict[str, Any] = {"web_model": web_model, "web_gem": web_gem}
+    if "allow_deepseek" in inspect.signature(LLMRouter.__init__).parameters:
+        kwargs["allow_deepseek"] = allow_deepseek
+    router = LLMRouter(**kwargs)
+    if not allow_deepseek and hasattr(router, "deepseek_keys"):
+        # LLMRouter.__init__ gọi load_project_env(override=True) nên key trong
+        # .env được nạp lại; gỡ chúng khỏi router sau khi khởi tạo.
+        router.deepseek_keys = []
+    return router
+
+
+def _load_dotenv_best_effort() -> None:
+    """Nạp .env (nếu có python-dotenv) để đọc DEEPSEEK_giai_de, GEMINI_API_KEY..."""
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        return
+    env_path = Path(common.REPO_ROOT) / ".env"
+    if env_path.is_file():
+        load_dotenv(env_path, override=False)
+
+
+def _q_hash(q: QuestionItem) -> str:
+    return _json_hash(
+        {"stem": q.stem, "options": q.options, "note": q.student_note}
+    )[:16]
+
+
+def _cache_entry_valid(q: QuestionItem, hash_by_id: dict[str, Any]) -> bool:
+    """Cache theo id chỉ dùng được khi nội dung câu không đổi.
+
+    Cache cũ (chưa có hash): chỉ tin nếu câu chưa bị review/quy tắc sửa.
+    """
+    stored = hash_by_id.get(q.id)
+    if stored is not None:
+        return str(stored) == _q_hash(q)
+    return not getattr(q, "reviewed", False)
 
 
 def _fix_surrogates(text: str) -> str:
@@ -262,13 +337,25 @@ async def _step2_classify(
     force: bool,
 ) -> dict[str, int]:
     cache_path = _resolve_cache_path(exam_id, "step2_grouped")
+    short_all = [q for q in questions if q.bucket == "short"]
+    group_by_id: dict[str, int] = {}
     if not force and cache_path.is_file():
         data = _load_json(cache_path)
         if isinstance(data, dict) and isinstance(data.get("group_by_id"), dict):
-            return {str(k): int(v) for k, v in data["group_by_id"].items()}
+            hashes = (
+                data["hash_by_id"]
+                if isinstance(data.get("hash_by_id"), dict)
+                else {}
+            )
+            by_id = {q.id: q for q in questions}
+            for k, v in data["group_by_id"].items():
+                q = by_id.get(str(k))
+                if q is not None and _cache_entry_valid(q, hashes):
+                    group_by_id[str(k)] = int(v)
+            if all(q.id in group_by_id for q in short_all):
+                return group_by_id
 
-    short = [q for q in questions if q.bucket == "short"]
-    group_by_id: dict[str, int] = {}
+    short = [q for q in short_all if q.id not in group_by_id]
     async with common.notebooklm_client(chat_timeout=300) as client:
         for start in range(0, len(short), 18):
             chunk = short[start:start + 18]
@@ -298,7 +385,11 @@ async def _step2_classify(
             group_by_id[q.id] = q.hint_group if q.hint_group in range(1, 7) else 4
     _atomic_json_write(
         cache_path,
-        {"exam_id": exam_id, "group_by_id": group_by_id},
+        {
+            "exam_id": exam_id,
+            "group_by_id": group_by_id,
+            "hash_by_id": {q.id: _q_hash(q) for q in short_all},
+        },
     )
     return group_by_id
 
@@ -325,34 +416,12 @@ async def _step3_rag(
     force: bool,
     checkpoint_dir: Path | None = None,
 ) -> dict[str, str]:
-    legacy_cache_path = _resolve_cache_path(exam_id, "step3_rag")
-    notebook_cache_path = legacy_cache_path
-    legacy_checkpoint_path = (
-        checkpoint_dir / "notebook_rag.json"
-        if checkpoint_dir is not None
-        else None
+    notebook_cache_path = _resolve_cache_path(exam_id, "step3_rag")
+    theory_ids, rag_by_id, done = _rag_cache_state(
+        exam_id, questions, checkpoint_dir, force
     )
-    cache_data = _load_json(notebook_cache_path)
-    rag_by_id = {
-        str(k): str(v)
-        for k, v in cache_data.get("rag_by_id", {}).items()
-    } if isinstance(cache_data.get("rag_by_id"), dict) else {}
-    theory_ids = {
-        q.id for q in questions
-        if q.bucket in {"short", "long_clinical"}
-    }
     theory_count = len(theory_ids)
-    if not rag_by_id and legacy_checkpoint_path is not None:
-        checkpoint = _load_json(legacy_checkpoint_path)
-        if isinstance(checkpoint.get("rag_by_id"), dict):
-            rag_by_id = {
-                str(k): str(v)
-                for k, v in checkpoint["rag_by_id"].items()
-            }
-    if force:
-        rag_by_id = {}
-
-    done = sum(1 for q_id in theory_ids if q_id in rag_by_id)
+    hash_by_q = {q.id: _q_hash(q) for q in questions}
     if done == theory_count:
         return rag_by_id
 
@@ -382,17 +451,18 @@ async def _step3_rag(
                         f"{done}/{theory_count}. Đã tự động lưu tiến độ."
                     )
                     try:
-                        choice = prompt_input(
+                        choice = (await asyncio.to_thread(
+                            prompt_input,
                             "Chọn [1] Chờ 60s rồi thử tiếp | "
                             "[2] Dừng tại đây (lần sau chạy lại sẽ tiếp tục từ câu "
-                            f"{done + 1}) [1/2]: "
-                        ).strip()
+                            f"{done + 1}) [1/2]: ",
+                        )).strip()
                     except EOFError:
                         choice = "2"
                     if choice == "1":
-                        time.sleep(60)
+                        await asyncio.sleep(60)
                         continue
-                    raise SystemExit(
+                    raise NotebookStop(
                         f"Dừng truy xuất Gemini Notebook tại câu {done}/{theory_count}; "
                         "đã tự động lưu tiến độ."
                     )
@@ -405,7 +475,13 @@ async def _step3_rag(
             rag_by_id[q.id] = facts
             _atomic_json_write(
                 notebook_cache_path,
-                {"exam_id": exam_id, "rag_by_id": rag_by_id},
+                {
+                    "exam_id": exam_id,
+                    "rag_by_id": rag_by_id,
+                    "hash_by_id": {
+                        k: hash_by_q[k] for k in rag_by_id if k in hash_by_q
+                    },
+                },
             )
     return rag_by_id
 
@@ -442,6 +518,14 @@ def _validate_results(raw: Any, expected: set[str], require_formula: bool) -> li
     return results
 
 
+STUDENT_NOTE_GUIDE = (
+    "student_note là ghi chú của sinh viên (chữ đỏ/viết tay) KHÔNG thuộc đề gốc. "
+    "Chỉ dùng như gợi ý (hint) tham khảo, có thể sai. Nếu mâu thuẫn với "
+    "rag_context hoặc kiến thức chuẩn thì ưu tiên rag_context/kiến thức chuẩn "
+    "và nêu rõ trong explanation."
+)
+
+
 def _solve_batch(
     router: LLMRouter,
     batch: dict[str, Any],
@@ -451,6 +535,7 @@ def _solve_batch(
     formula_schema = '"str"' if require_formula else "null"
     system = render_prompt("exam_solver_pass1", formula_schema=formula_schema)
     payload = []
+    has_note = False
     for q in batch["questions"]:
         payload.append({
             "id": q["id"],
@@ -459,11 +544,17 @@ def _solve_batch(
             "options": q["options"],
             "rag_context": q.get("rag_context", ""),
         })
+        if q.get("student_note"):
+            payload[-1]["student_note"] = q["student_note"]
+            has_note = True
         if q["group_id"] == 8:
             payload[-1]["image_path"] = q["image_path"]
+    body: dict[str, Any] = {"questions": payload}
+    if has_note:
+        body["student_note_guide"] = STUDENT_NOTE_GUIDE
     raw = router.generate_json(
         system,
-        json.dumps({"questions": payload}, ensure_ascii=False),
+        json.dumps(body, ensure_ascii=False),
         image_path=batch.get("image_path"),
         backend=backend,
     )
@@ -725,79 +816,128 @@ def _merge_bank(subject_dir: Path, subject: str, subject_label: str) -> None:
     _generate_exams_manifest(subject_dir.parent)
 
 
-async def solve_exam_async(
-    pdf_path: Path,
-    out_root: Path,
-    subject: str,
-    subject_label: str,
-    formula_mode: str,
-    web_model: str,
-    web_gem: str,
+@dataclass
+class ExamJob:
+    pdf_path: Path
+    out_root: Path
+    subject: str
+    subject_label: str
+    formula_mode: str
+    questions: list[QuestionItem]
+
+
+@dataclass
+class NotebookResult:
+    buckets: list[dict[str, Any]]
+    grouped: dict[str, int]
+    rag: dict[str, str]
+
+
+def _rag_cache_state(
+    exam_id: str,
+    questions: list[QuestionItem],
+    checkpoint_dir: Path,
     force: bool,
-    yes: bool,
-    backend: str = "auto",
-) -> None:
-    exam_id = unicodedata.normalize("NFC", pdf_path.stem)
-    questions = preprocess_pdf(pdf_path, DEFAULT_IMG_DIR)
-    if not questions:
-        raise ValueError(f"Không nhận diện được câu hỏi trong {pdf_path}")
-
-    buckets = route_and_batch(questions, formula_mode)
-    notebook_id = common.read_notebook_id()
-
-    grouped = await _step2_classify(exam_id, questions, notebook_id, force)
-    for q in questions:
-        if q.bucket == "short":
-            q.hint_group = grouped.get(q.id, q.hint_group or 4)
-
-    _print_distribution(questions, grouped)
-    checkpoint_dir = _exam_checkpoint_dir(subject, pdf_path)
+) -> tuple[set[str], dict[str, Any], int]:
     theory_ids = {
         q.id for q in questions
         if q.bucket in {"short", "long_clinical"}
     }
-    image_count = sum(1 for q in questions if q.bucket == "image")
-    theory_count = len(theory_ids)
-    notebook_cache_path = _resolve_cache_path(exam_id, "step3_rag")
-    notebook_cache = _load_json(notebook_cache_path)
-    if not notebook_cache and (checkpoint_dir / "notebook_rag.json").is_file():
+    notebook_cache = _load_json(_resolve_cache_path(exam_id, "step3_rag"))
+    if (
+        not notebook_cache.get("rag_by_id")
+        and checkpoint_dir is not None
+        and (checkpoint_dir / "notebook_rag.json").is_file()
+    ):
         notebook_cache = _load_json(checkpoint_dir / "notebook_rag.json")
     if force:
         notebook_cache = {}
-    cached_rag = (
+    raw_rag = (
         notebook_cache.get("rag_by_id", {})
         if isinstance(notebook_cache.get("rag_by_id"), dict)
         else {}
     )
+    hashes = (
+        notebook_cache["hash_by_id"]
+        if isinstance(notebook_cache.get("hash_by_id"), dict)
+        else {}
+    )
+    by_id = {q.id: q for q in questions}
+    cached_rag = {
+        str(k): str(v)
+        for k, v in raw_rag.items()
+        if str(k) in by_id and _cache_entry_valid(by_id[str(k)], hashes)
+    }
     done = sum(1 for q_id in theory_ids if q_id in cached_rag)
-    remaining = max(0, theory_count - done)
+    return theory_ids, cached_rag, done
 
+
+def _notebook_gate(job: ExamJob, force: bool, yes: bool) -> bool:
+    """Hỏi xác nhận NotebookLM TRƯỚC khi chạy song song. False = bỏ qua file này."""
+    exam_id = unicodedata.normalize("NFC", job.pdf_path.stem)
+    route_and_batch(job.questions, job.formula_mode)  # gán q.bucket
+    checkpoint_dir = _exam_checkpoint_dir(job.subject, job.pdf_path)
+    theory_ids, _, done = _rag_cache_state(
+        exam_id, job.questions, checkpoint_dir, force
+    )
+    theory_count = len(theory_ids)
+    image_count = sum(1 for q in job.questions if q.bucket == "image")
+    message = _gemini_notebook_confirmation(done, theory_count, image_count)
     if done == theory_count:
-        print(_gemini_notebook_confirmation(done, theory_count, image_count))
-        rag = {str(k): str(v) for k, v in cached_rag.items()}
-    else:
-        if not yes:
-            prompt = _gemini_notebook_confirmation(done, theory_count, image_count)
-            try:
-                answer = prompt_input(prompt).strip().lower()
-            except EOFError:
-                print()
-                raise SystemExit(
-                    "Không có dữ liệu tương tác. Dùng --yes để bỏ gate xác nhận "
-                    "Gemini Notebook."
-                )
-            if answer in {"n", "no", "không", "khong"}:
-                raise SystemExit("Đã dừng trước Step 3.")
-        rag = await _step3_rag(
-            exam_id,
-            questions,
-            grouped,
-            notebook_id,
-            force,
-            checkpoint_dir,
+        print(message)
+        return True
+    if yes:
+        return True
+    try:
+        answer = prompt_input(f"[{job.pdf_path.name}] {message}").strip().lower()
+    except EOFError:
+        print()
+        raise SystemExit(
+            "Không có dữ liệu tương tác. Dùng --yes để bỏ gate xác nhận "
+            "Gemini Notebook."
         )
+    if answer in {"n", "no", "không", "khong"}:
+        print(f"Bỏ qua {job.pdf_path.name} (không trích xuất NotebookLM).")
+        return False
+    return True
 
-    router = LLMRouter(web_model=web_model, web_gem=web_gem)
+
+async def _stage_notebook(
+    job: ExamJob, force: bool, notebook_id: str
+) -> NotebookResult:
+    """Luồng 1: NotebookLM (Step 2 phân loại + Step 3 RAG)."""
+    exam_id = unicodedata.normalize("NFC", job.pdf_path.stem)
+    questions = job.questions
+    buckets = route_and_batch(questions, job.formula_mode)
+    grouped = await _step2_classify(exam_id, questions, notebook_id, force)
+    for q in questions:
+        if q.bucket == "short":
+            q.hint_group = grouped.get(q.id, q.hint_group or 4)
+    _print_distribution(questions, grouped)
+    checkpoint_dir = _exam_checkpoint_dir(job.subject, job.pdf_path)
+    rag = await _step3_rag(
+        exam_id, questions, grouped, notebook_id, force, checkpoint_dir
+    )
+    return NotebookResult(buckets=buckets, grouped=grouped, rag=rag)
+
+
+async def _stage_solve(
+    job: ExamJob,
+    nb: NotebookResult,
+    web_model: str,
+    web_gem: str,
+    force: bool,
+    backend: str,
+) -> None:
+    """Luồng 2: giải đề bằng DeepSeek (nếu bật) / Gemini API / Gemini Web."""
+    pdf_path, out_root = job.pdf_path, job.out_root
+    questions, buckets, grouped, rag = (
+        job.questions, nb.buckets, nb.grouped, nb.rag
+    )
+    exam_id = unicodedata.normalize("NFC", pdf_path.stem)
+    checkpoint_dir = _exam_checkpoint_dir(job.subject, pdf_path)
+    ds_enabled = _deepseek_enabled()
+    router = _make_router(web_model, web_gem, ds_enabled)
     cache_path = _resolve_cache_path(exam_id, "step4_batches")
     cache = {} if force else _load_json(cache_path)
     batch_results = cache.get("batches", {}) if isinstance(cache.get("batches"), dict) else {}
@@ -834,7 +974,7 @@ async def solve_exam_async(
                     group_id = 7
                 else:
                     group_id = grouped.get(q.id, q.hint_group or 4)
-                enriched.append({
+                entry = {
                     "id": q.id,
                     "group_id": group_id,
                     "stem": q.stem,
@@ -842,15 +982,17 @@ async def solve_exam_async(
                     "hint_group": q.hint_group,
                     "image_path": q.image_path,
                     "rag_context": "" if q.bucket == "image" else rag.get(q.id, ""),
-                })
+                }
+                if q.student_note:  # chỉ thêm khi có, để giữ nguyên hash cache cũ
+                    entry["student_note"] = q.student_note
+                enriched.append(entry)
             if not enriched:
                 continue
             if bucket["bucket"] == "image":
-                image_path = enriched[0]["image_path"]
                 subbatch = {
                     "require_formula_work": False,
                     "questions": enriched,
-                    "image_path": image_path,
+                    "image_path": enriched[0]["image_path"],
                 }
             else:
                 subbatch = {
@@ -878,7 +1020,9 @@ async def solve_exam_async(
         ])
     ]
     engines: list[str] = []
-    if parse_list(os.getenv("DEEPSEEK_API_KEYS", "") + "," + os.getenv("DEEPSEEK_API_KEY", "")):
+    if ds_enabled and parse_list(
+        os.getenv("DEEPSEEK_API_KEYS", "") + "," + os.getenv("DEEPSEEK_API_KEY", "")
+    ):
         engines.append("DeepSeek API")
     gemini_keys = parse_list(os.getenv("GEMINI_API_KEYS", "") + "," + os.getenv("GEMINI_API_KEY", ""))
     if gemini_keys:
@@ -890,9 +1034,10 @@ async def solve_exam_async(
     engines.append("Gemini Web")
     if backend == "web":
         engines = ["Gemini Web"]
-    print(f"Engines sẵn sàng: {', '.join(engines)}", flush=True)
+    tag = f"[Giải đề · {pdf_path.name}]"
+    print(f"{tag} Engines sẵn sàng: {', '.join(engines)}", flush=True)
     print(
-        f"[Bước 4 - Giải đề] Tổng {len(subbatches)} batch "
+        f"{tag} Tổng {len(subbatches)} batch "
         f"({len(questions)} câu) | Đã khôi phục từ cache: {len(restored_keys)} batch "
         f"| Cần gọi API: {len(subbatches) - len(restored_keys)} batch.",
         flush=True,
@@ -910,46 +1055,51 @@ async def solve_exam_async(
             subbatch.get("image_path"),
             backend,
         )
+        if not ds_enabled and "deepseek" in f"{batch_engine} {batch_model}".lower():
+            raise RuntimeError(
+                "DEEPSEEK_giai_de đang tắt nhưng router vẫn chọn DeepSeek. "
+                "Hãy cho LLMRouter hỗ trợ tham số allow_deepseek (xem hướng dẫn)."
+            )
         print(
-            f"  → [Batch {batch_idx}/{total_batches}] Đang giải "
+            f"  → {tag} [Batch {batch_idx}/{total_batches}] Đang giải "
             f"{len(batch_questions)} câu (Câu {first_id}–{last_id}) "
             f"bằng {batch_engine} ({batch_model})...",
             flush=True,
         )
         started = time.monotonic()
-        while True:
-            try:
-                results = _solve_batch(router, subbatch, backend=backend)
-                batch_results[key] = {"results": results}
-                _atomic_json_write(
-                    cache_path,
-                    {"batches": batch_results},
-                )
-                elapsed = time.monotonic() - started
-                print(
-                    f"  ✓ [Batch {batch_idx}/{total_batches}] Hoàn thành trong "
-                    f"{elapsed:.1f}s (đã lưu tự động).",
-                    flush=True,
-                )
-                break
-            except BaseException as exc:
-                kind = "hình ảnh" if subbatch.get("image_path") else "lý thuyết"
-                print(
-                    f"  ⚠ [Batch {batch_idx}/{total_batches}] Lỗi batch {kind}, "
-                    f"đã ghi nhận và tiếp tục: {exc}",
-                    flush=True,
-                )
-                error_results = []
-                for q in batch_questions:
-                    error_results.append({
-                        "id": q["id"],
-                        "answer": None,
-                        "explanation": f"Lỗi batch {kind}: {exc}",
-                        "status": "ai_only",
-                    })
-                batch_results[key] = {"results": error_results, "error": str(exc)}
-                _atomic_json_write(cache_path, {"batches": batch_results})
-                break
+        try:
+            # _solve_batch là hàm đồng bộ/blocking → đẩy sang thread để luồng
+            # NotebookLM của file kế tiếp không bị chặn.
+            results = await asyncio.to_thread(
+                _solve_batch, router, subbatch, backend
+            )
+            batch_results[key] = {"results": results}
+            _atomic_json_write(cache_path, {"batches": batch_results})
+            print(
+                f"  ✓ {tag} [Batch {batch_idx}/{total_batches}] Hoàn thành trong "
+                f"{time.monotonic() - started:.1f}s (đã lưu tự động).",
+                flush=True,
+            )
+        except (KeyboardInterrupt, asyncio.CancelledError):
+            raise
+        except BaseException as exc:
+            kind = "hình ảnh" if subbatch.get("image_path") else "lý thuyết"
+            print(
+                f"  ⚠ {tag} [Batch {batch_idx}/{total_batches}] Lỗi batch {kind}, "
+                f"đã ghi nhận và tiếp tục: {exc}",
+                flush=True,
+            )
+            error_results = [
+                {
+                    "id": q["id"],
+                    "answer": None,
+                    "explanation": f"Lỗi batch {kind}: {exc}",
+                    "status": "ai_only",
+                }
+                for q in batch_questions
+            ]
+            batch_results[key] = {"results": error_results, "error": str(exc)}
+            _atomic_json_write(cache_path, {"batches": batch_results})
 
     all_results = {
         item["id"]: item
@@ -967,15 +1117,96 @@ async def solve_exam_async(
             }
         all_results[q.id] = _audit(all_results[q.id], q.raw_key or "")
     _export_exam(
-        pdf_path,
-        out_root,
-        subject,
-        subject_label,
-        questions,
-        all_results,
-        rag,
+        pdf_path, out_root, job.subject, job.subject_label,
+        questions, all_results, rag,
     )
-    _merge_bank(out_root / subject, subject, subject_label)
+    _merge_bank(out_root / job.subject, job.subject, job.subject_label)
+
+
+async def run_pipeline(
+    jobs: list[ExamJob],
+    *,
+    force: bool,
+    web_model: str,
+    web_gem: str,
+    backend: str,
+) -> tuple[list[str], str]:
+    """Chạy gối đầu 2 luồng.
+
+    Luồng 1 (producer): NotebookLM lần lượt từng file.
+    Luồng 2 (consumer): giải đề từng file ngay khi NotebookLM của file đó xong.
+    Trả về (danh sách lỗi theo file, thông báo dừng sớm nếu có).
+    """
+    _configure_deepseek()
+    notebook_id = common.read_notebook_id()
+    queue: asyncio.Queue[tuple[ExamJob, NotebookResult] | None] = asyncio.Queue()
+    failures: list[str] = []
+    stop: dict[str, str] = {"msg": ""}
+
+    async def producer() -> None:
+        try:
+            for job in jobs:
+                name = job.pdf_path.name
+                print(f"[NotebookLM] ▶ {name}", flush=True)
+                try:
+                    nb = await _stage_notebook(job, force, notebook_id)
+                except NotebookStop as exc:
+                    stop["msg"] = str(exc)
+                    break
+                except Exception as exc:  # noqa: BLE001
+                    failures.append(f"{name} (NotebookLM): {exc}")
+                    print(f"[NotebookLM] ✗ {name}: {exc}", flush=True)
+                    continue
+                print(f"[NotebookLM] ✓ {name} → chuyển sang luồng giải đề", flush=True)
+                await queue.put((job, nb))
+        finally:
+            await queue.put(None)
+
+    async def consumer() -> None:
+        while True:
+            item = await queue.get()
+            if item is None:
+                break
+            job, nb = item
+            try:
+                await _stage_solve(job, nb, web_model, web_gem, force, backend)
+            except Exception as exc:  # noqa: BLE001
+                failures.append(f"{job.pdf_path.name} (giải đề): {exc}")
+                print(f"[Giải đề] ✗ {job.pdf_path.name}: {exc}", flush=True)
+
+    await asyncio.gather(producer(), consumer())
+    return failures, stop["msg"]
+
+
+async def solve_exam_async(
+    pdf_path: Path,
+    out_root: Path,
+    subject: str,
+    subject_label: str,
+    formula_mode: str,
+    web_model: str,
+    web_gem: str,
+    force: bool,
+    yes: bool,
+    backend: str = "auto",
+    ai_review: bool | None = None,
+) -> None:
+    """Giải 1 file (giữ API cũ): NotebookLM rồi giải đề, tuần tự."""
+    questions = preprocess_pdf(
+        pdf_path, DEFAULT_IMG_DIR, ai_review=ai_review, review_force=force
+    )
+    if not questions:
+        raise ValueError(f"Không nhận diện được câu hỏi trong {pdf_path}")
+    job = ExamJob(pdf_path, out_root, subject, subject_label, formula_mode, questions)
+    if not await asyncio.to_thread(_notebook_gate, job, force, yes):
+        raise SystemExit("Đã dừng trước Step 3.")
+    failures, stop = await run_pipeline(
+        [job], force=force, web_model=web_model, web_gem=web_gem, backend=backend
+    )
+    if stop:
+        raise SystemExit(stop)
+    if failures:
+        raise RuntimeError(failures[0])
 
 
 def parse_args() -> argparse.Namespace:
@@ -994,7 +1225,17 @@ def parse_args() -> argparse.Namespace:
         "--backend",
         choices=("auto", "web"),
         default="auto",
-        help="Chọn web để ép Gemini Web; mặc định dùng DeepSeek → Gemini API → Gemini Web.",
+        help="Chọn web để ép Gemini Web; mặc định dùng Gemini API → Gemini Web (DeepSeek chỉ khi DEEPSEEK_giai_de=true).",
+    )
+    parser.add_argument(
+        "--deepseek",
+        action="store_true",
+        help="Bật DeepSeek giải đề (tương đương DEEPSEEK_giai_de=true; mặc định tắt).",
+    )
+    parser.add_argument(
+        "--no-ai-review",
+        action="store_true",
+        help="Tắt bước AI (Gemini Flash) rà soát lỗi ở preprocessor.",
     )
     parser.add_argument(
         "--verbose",
@@ -1008,7 +1249,11 @@ def main() -> None:
     for stream in (sys.stdin, sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
+    _load_dotenv_best_effort()
     args = parse_args()
+    if args.deepseek:
+        os.environ["DEEPSEEK_giai_de"] = "true"
+    _configure_deepseek()
     args.subject = _fix_surrogates(args.subject)
     input_path, in_default = common.resolve_dir(
         "giai_de_input", DEFAULT_INPUT, str(args.input_path) if args.input_path else None
@@ -1054,6 +1299,7 @@ def main() -> None:
         raise SystemExit(f"Không tìm thấy PDF trong: {input_path}")
 
     formula_mode = args.formula_mode
+    jobs: list[ExamJob] = []
     for pdf_path in pdfs:
         if re.search(r"[\ud800-\udfff]", str(pdf_path)):
             print(f"⚠ Tên file/thư mục chứa byte không phải UTF-8: {pdf_path!r}")
@@ -1092,7 +1338,15 @@ def main() -> None:
             subject_label or detect_subject_label(pdf_path, subject),
         )
 
-        questions = preprocess_pdf(pdf_path, DEFAULT_IMG_DIR)
+        questions = preprocess_pdf(
+            pdf_path,
+            DEFAULT_IMG_DIR,
+            ai_review=False if args.no_ai_review else None,
+            review_force=args.force,
+        )
+        if not questions:
+            print(f"⚠ Không nhận diện được câu hỏi trong {pdf_path}, bỏ qua.")
+            continue
         if not formula_mode:
             if args.yes:
                 mode = "off"
@@ -1112,21 +1366,37 @@ def main() -> None:
                 raise SystemExit(1)
             answer = _fix_surrogates(answer)
             if answer not in {"y", "yes", "có", "co"}:
-                print("Đã dừng trước khi gọi API.")
-                raise SystemExit(0)
+                print(f"Bỏ qua {pdf_path.name} (không gọi API).")
+                continue
 
-        asyncio.run(solve_exam_async(
-            pdf_path,
-            out_dir,
-            subject,
-            subject_label,
-            mode,
-            args.web_model,
-            args.web_gem,
-            args.force,
-            args.yes,
-            args.backend,
-        ))
+        job = ExamJob(pdf_path, out_dir, subject, subject_label, mode, questions)
+        if not _notebook_gate(job, args.force, args.yes):
+            continue
+        jobs.append(job)
+
+    if not jobs:
+        print("Không có file nào để chạy.")
+        raise SystemExit(0)
+
+    print(
+        f"\n▶ Chạy {len(jobs)} đề: luồng NotebookLM và luồng giải đề chạy gối đầu nhau.",
+        flush=True,
+    )
+    failures, stop = asyncio.run(run_pipeline(
+        jobs,
+        force=args.force,
+        web_model=args.web_model,
+        web_gem=args.web_gem,
+        backend=args.backend,
+    ))
+    if stop:
+        print(f"⚠ {stop}", flush=True)
+    if failures:
+        print("Các file lỗi:", flush=True)
+        for item in failures:
+            print(f"  - {item}", flush=True)
+    if stop or failures:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
