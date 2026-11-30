@@ -1,9 +1,11 @@
 import asyncio
+import json
 import time
 from pathlib import Path
 
 from src.core import common
 from src.llm import exam_solver
+from src.llm import exam_preprocessor
 from src.llm.exam_preprocessor import (
     QuestionItem,
     _build_reviewed,
@@ -44,6 +46,381 @@ def test_review_chunks_batch_thirty_questions_across_pages():
 
     assert [len(chunk) for chunk in chunks] == [30, 1]
     assert len({q.page_idx for q in chunks[0]}) > 1
+
+
+def test_review_cache_hit_is_logged_and_does_not_require_api_key(
+    tmp_path, monkeypatch, capsys
+):
+    source = tmp_path / "exam.pdf"
+    source.write_bytes(b"pdf source")
+    monkeypatch.setattr(common, "EXAM_CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    calls = []
+
+    def call_review(*args):
+        calls.append(args)
+        return '{"fixes":[]}'
+
+    monkeypatch.setattr(exam_preprocessor, "_call_review_model", call_review)
+    questions = [_question()]
+    first = exam_preprocessor.review_questions_with_ai(
+        questions, None, source
+    )
+
+    monkeypatch.delenv("GEMINI_API_KEY")
+    second = exam_preprocessor.review_questions_with_ai(
+        questions, None, source
+    )
+    output = capsys.readouterr().out
+
+    assert len(calls) == 1
+    assert [q.id for q in first] == [q.id for q in second]
+    assert "MISS" in output and "không có file cache" in output
+    assert "HIT" in output and "key=" in output and "file=" in output
+
+
+def test_review_cache_resumes_successful_chunks_after_a_later_failure(
+    tmp_path, monkeypatch, capsys
+):
+    source = tmp_path / "exam.pdf"
+    source.write_bytes(b"pdf source")
+    monkeypatch.setattr(common, "EXAM_CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    questions = [
+        _question(id=f"Q{i}", q_num=str(i), stem=f"Question {i}")
+        for i in range(31)
+    ]
+    calls = 0
+
+    def fail_second_group(*args):
+        nonlocal calls
+        calls += 1
+        if calls == 2:
+            raise RuntimeError("temporary Gemini failure")
+        return '{"fixes":[]}'
+
+    monkeypatch.setattr(exam_preprocessor, "_call_review_model", fail_second_group)
+    exam_preprocessor.review_questions_with_ai(questions, None, source)
+    assert calls == 2
+
+    resumed_calls = []
+    monkeypatch.setattr(
+        exam_preprocessor,
+        "_call_review_model",
+        lambda *args: resumed_calls.append(args) or '{"fixes":[]}',
+    )
+    result = exam_preprocessor.review_questions_with_ai(questions, None, source)
+    output = capsys.readouterr().out
+
+    assert len(resumed_calls) == 1
+    assert len(result) == len(questions)
+    assert "checkpoint nhóm: 1/2" in output
+    assert "nhóm 1/2 HIT" in output
+    assert "đã lưu cache hoàn chỉnh" in output
+
+
+def test_force_review_failure_preserves_existing_complete_cache(
+    tmp_path, monkeypatch, capsys
+):
+    source = tmp_path / "exam.pdf"
+    source.write_bytes(b"pdf source")
+    monkeypatch.setattr(common, "EXAM_CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    questions = [
+        _question(id=f"Q{i}", q_num=str(i), stem=f"Question {i}")
+        for i in range(31)
+    ]
+    monkeypatch.setattr(
+        exam_preprocessor, "_call_review_model", lambda *args: '{"fixes":[]}'
+    )
+    exam_preprocessor.review_questions_with_ai(questions, None, source)
+    cache_path, _ = exam_preprocessor._review_cache_paths(
+        source, exam_preprocessor._pdf_digest(source)
+    )
+    original_cache = cache_path.read_bytes()
+
+    calls = 0
+
+    def fail_second_group(*args):
+        nonlocal calls
+        calls += 1
+        if calls == 2:
+            raise RuntimeError("temporary Gemini failure")
+        return '{"fixes":[]}'
+
+    monkeypatch.setattr(exam_preprocessor, "_call_review_model", fail_second_group)
+    exam_preprocessor.review_questions_with_ai(
+        questions, None, source, force=True
+    )
+    output = capsys.readouterr().out
+
+    assert calls == 2
+    assert cache_path.read_bytes() == original_cache
+    assert "giữ nguyên file cache chính cũ, không thay thế" in output
+
+
+def test_review_cache_model_change_reports_fingerprint_miss(
+    tmp_path, monkeypatch, capsys
+):
+    source = tmp_path / "exam.pdf"
+    source.write_bytes(b"pdf source")
+    monkeypatch.setattr(common, "EXAM_CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(exam_preprocessor, "_call_review_model", lambda *args: '{"fixes":[]}')
+    questions = [_question()]
+    exam_preprocessor.review_questions_with_ai(questions, None, source)
+
+    monkeypatch.setenv("EXAM_REVIEW_GEMINI_MODEL", "different-model")
+    exam_preprocessor.review_questions_with_ai(questions, None, source)
+    output = capsys.readouterr().out
+
+    assert "MISS" in output
+    assert "model khác (gemini-3.8-flash → different-model)" in output
+
+
+def test_review_fingerprint_ignores_image_path_but_keeps_question_content(
+    monkeypatch,
+):
+    monkeypatch.delenv("EXAM_REVIEW_GEMINI_FALLBACK_MODEL", raising=False)
+    assert exam_preprocessor._review_fallback_model() == ""
+    original = _question(image_path="/first/location/page.png")
+    moved = _question(image_path="/second/location/page.png")
+    changed = _question(
+        image_path="/first/location/page.png",
+        stem="Nội dung câu hỏi đã thay đổi.",
+    )
+
+    original_fingerprint = exam_preprocessor._review_fingerprint(
+        [original], "model", fallback_model="", pdf_hash="pdf-hash"
+    )
+    moved_fingerprint = exam_preprocessor._review_fingerprint(
+        [moved], "model", fallback_model="", pdf_hash="pdf-hash"
+    )
+    changed_fingerprint = exam_preprocessor._review_fingerprint(
+        [changed], "model", fallback_model="", pdf_hash="pdf-hash"
+    )
+
+    assert original_fingerprint == moved_fingerprint
+    assert original_fingerprint != changed_fingerprint
+
+
+def test_review_restores_complete_group_checkpoints_without_api_key(
+    tmp_path, monkeypatch, capsys
+):
+    source = tmp_path / "exam.pdf"
+    source.write_bytes(b"pdf source")
+    monkeypatch.setattr(common, "EXAM_CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    calls = []
+
+    def call_review(*args):
+        calls.append(args)
+        return '{"fixes":[]}'
+
+    monkeypatch.setattr(exam_preprocessor, "_call_review_model", call_review)
+    questions = [_question()]
+    first = exam_preprocessor.review_questions_with_ai(
+        questions, None, source
+    )
+    cache_path, _ = exam_preprocessor._review_cache_paths(
+        source, exam_preprocessor._pdf_digest(source)
+    )
+    cached = json.loads(cache_path.read_text(encoding="utf-8"))
+    cached.pop("questions")
+    cache_path.write_text(
+        json.dumps(cached, ensure_ascii=False), encoding="utf-8"
+    )
+
+    monkeypatch.delenv("GEMINI_API_KEY")
+    monkeypatch.delenv("GEMINI_API_KEYS", raising=False)
+    restored = exam_preprocessor.review_questions_with_ai(
+        questions, None, source
+    )
+    output = capsys.readouterr().out
+
+    assert len(calls) == 1
+    assert [question.id for question in restored] == [
+        question.id for question in first
+    ]
+    assert "khôi phục đủ 1 checkpoint nhóm" in output
+    assert "Bỏ qua" not in output
+
+
+def test_review_hashes_pdf_once_per_cache_run(tmp_path, monkeypatch):
+    source = tmp_path / "exam.pdf"
+    source.write_bytes(b"pdf source")
+    monkeypatch.setattr(common, "EXAM_CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    hash_calls = []
+    real_digest = exam_preprocessor._pdf_digest
+
+    def count_digest(path):
+        hash_calls.append(path)
+        return real_digest(path)
+
+    monkeypatch.setattr(exam_preprocessor, "_pdf_digest", count_digest)
+    monkeypatch.setattr(
+        exam_preprocessor, "_call_review_model", lambda *args: '{"fixes":[]}'
+    )
+
+    exam_preprocessor.review_questions_with_ai(
+        [_question()], None, source
+    )
+
+    assert hash_calls == [source]
+
+
+def test_review_retries_overload_then_uses_configured_fallback(
+    monkeypatch, capsys
+):
+    class OverloadedError(Exception):
+        code = 503
+
+    calls = []
+    waits = []
+
+    def request_review(system, user_text, pngs, model, key):
+        calls.append((model, key))
+        if model == "primary-model":
+            raise OverloadedError("service unavailable")
+        return "fallback response"
+
+    monkeypatch.setattr(
+        exam_preprocessor, "_request_review_model", request_review
+    )
+    monkeypatch.setattr(exam_preprocessor.time, "sleep", waits.append)
+    monkeypatch.setattr(
+        exam_preprocessor.random,
+        "uniform",
+        lambda low, high: (low + high) / 2,
+    )
+    monkeypatch.setenv(
+        "EXAM_REVIEW_GEMINI_FALLBACK_MODEL", "backup-model"
+    )
+
+    response = exam_preprocessor._call_review_model(
+        "system",
+        "user",
+        [],
+        "primary-model",
+        ["test-key"],
+    )
+    output = capsys.readouterr().out
+
+    assert response == "fallback response"
+    assert calls == [("primary-model", "test-key")] * 6 + [
+        ("backup-model", "test-key")
+    ]
+    assert waits == [5, 15, 45, 90, 180]
+    assert "lần thử 1/6" in output
+    assert "mã lỗi=503" in output
+    assert "model=primary-model" in output
+    assert "model dự phòng backup-model" in output
+    assert "model=backup-model" in output
+
+
+def test_review_rotates_key_for_authentication_failure(monkeypatch, capsys):
+    class ForbiddenError(Exception):
+        code = 403
+
+    calls = []
+
+    def request_review(system, user_text, pngs, model, key):
+        calls.append(key)
+        if key == "first-key":
+            raise ForbiddenError("permission denied")
+        return "response"
+
+    monkeypatch.setattr(
+        exam_preprocessor, "_request_review_model", request_review
+    )
+
+    response = exam_preprocessor._call_review_model(
+        "system",
+        "user",
+        [],
+        "primary-model",
+        ["first-key", "second-key"],
+        "",
+    )
+    output = capsys.readouterr().out
+
+    assert response == "response"
+    assert calls == ["first-key", "second-key"]
+    assert "mã lỗi=403" in output
+    assert "chờ 0s, xoay key" in output
+
+
+def test_review_rotates_key_for_explicit_quota_429(monkeypatch, capsys):
+    class QuotaError(Exception):
+        code = 429
+
+    calls = []
+
+    def request_review(system, user_text, pngs, model, key):
+        calls.append(key)
+        if key == "first-key":
+            raise QuotaError("Quota exceeded for this API key")
+        return "response"
+
+    monkeypatch.setattr(
+        exam_preprocessor, "_request_review_model", request_review
+    )
+
+    response = exam_preprocessor._call_review_model(
+        "system",
+        "user",
+        [],
+        "primary-model",
+        ["first-key", "second-key"],
+        "",
+    )
+    output = capsys.readouterr().out
+
+    assert response == "response"
+    assert calls == ["first-key", "second-key"]
+    assert "mã lỗi=429" in output
+    assert "chờ 0s, xoay key" in output
+
+
+def test_review_retries_rate_limit_with_jitter(monkeypatch, capsys):
+    class RateLimitError(Exception):
+        code = 429
+
+    calls = []
+    waits = []
+
+    def request_review(system, user_text, pngs, model, key):
+        calls.append(model)
+        if len(calls) == 1:
+            raise RateLimitError("resource exhausted")
+        return "primary response"
+
+    monkeypatch.setattr(
+        exam_preprocessor, "_request_review_model", request_review
+    )
+    monkeypatch.setattr(exam_preprocessor.time, "sleep", waits.append)
+    monkeypatch.setattr(
+        exam_preprocessor.random,
+        "uniform",
+        lambda low, high: (low + high) / 2,
+    )
+
+    response = exam_preprocessor._call_review_model(
+        "system",
+        "user",
+        [],
+        "primary-model",
+        ["test-key"],
+        "backup-model",
+    )
+    output = capsys.readouterr().out
+
+    assert response == "primary response"
+    assert calls == ["primary-model", "primary-model"]
+    assert waits == [5]
+    assert "mã lỗi=429" in output
+    assert "chờ 5.0s" in output
 
 
 def test_review_split_keeps_ids_question_numbers_and_raw_key():

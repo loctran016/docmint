@@ -9,6 +9,7 @@ from src.llm import exam_solver
 from src.llm.exam_logging import (
     ExamFileLogger,
     activate_logger,
+    log_cache_event,
     log_print,
     restore_logger,
 )
@@ -88,6 +89,26 @@ def test_exam_logger_flushes_live_and_appends_separate_runs(tmp_path, monkeypatc
     assert len(re.findall(r"===== RUN ", saved)) == 2
     assert "Lần chạy kế tiếp" in saved
     assert saved.count("Tổng kết:") == 2
+
+
+def test_cache_events_are_written_to_the_exam_log(tmp_path, monkeypatch):
+    repo = tmp_path / "repo"
+    source = repo / "workspace" / "de-thi" / "exam.pdf"
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b"pdf")
+    monkeypatch.setattr(common, "ROOT_DIR", repo)
+
+    logger = ExamFileLogger(source)
+    token = activate_logger(logger)
+    try:
+        log_cache_event("MISS | key=abc | file=/cache/review.json | lý do: không có file")
+        logger.finish(False)
+    finally:
+        restore_logger(token)
+
+    assert "MISS | key=abc | file=/cache/review.json | lý do: không có file" in (
+        logger.log_path.read_text(encoding="utf-8")
+    )
 
 
 def test_concurrent_cache_writes_keep_each_batch(tmp_path):

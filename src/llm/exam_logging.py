@@ -202,6 +202,10 @@ def log_print(*args, **kwargs) -> None:
     logger.write(sep.join(str(arg) for arg in args) + end)
 
 
+def log_cache_event(message: str) -> None:
+    log_print(f"[Cache] {message}", flush=True)
+
+
 def terminal_prompt(text: str) -> None:
     with _TERMINAL_LOCK:
         stream = sys.__stdout__ or sys.stdout

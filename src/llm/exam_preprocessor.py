@@ -15,6 +15,7 @@ if str(ROOT_DIR) not in sys.path:
 
 import difflib
 import hashlib
+import random
 from collections import Counter
 import json
 import time
@@ -30,8 +31,19 @@ from src.core.pdf_utils import PDFError, open_pdf
 from src.core.quality_check import clean_exam_text
 from src.core.quality_check import normalize_nfc as _normalize_nfc
 from src.core.quality_check import slugify_vi as _slugify_vi
-from src.core.ai_client import extract_clean_json, parse_list
-from src.llm.exam_logging import current_logger, log_print, log_prompt, terminal_prompt
+from src.core.ai_client import (
+    classify_gemini_error,
+    extract_clean_json,
+    parse_list,
+)
+from src.llm.exam_logging import (
+    cache_write_lock,
+    current_logger,
+    log_cache_event,
+    log_print,
+    log_prompt,
+    terminal_prompt,
+)
 
 print = log_print
 
@@ -306,6 +318,7 @@ def parse_questions(
 REVIEW_PROMPT_VERSION = "2026-11-v3"
 REVIEW_DPI = 110
 REVIEW_CHUNK_SIZE = 30
+REVIEW_RETRY_DELAYS = (5.0, 15.0, 45.0, 90.0, 180.0)
 REVIEW_MIN_SIMILARITY = 0.6
 EMPTY_ANSWER_TEXT = "đáp án trống"
 
@@ -425,6 +438,10 @@ def _review_model() -> str:
   return os.getenv("EXAM_REVIEW_GEMINI_MODEL", "").strip() or "gemini-3.8-flash"
 
 
+def _review_fallback_model() -> str:
+  return os.getenv("EXAM_REVIEW_GEMINI_FALLBACK_MODEL", "").strip()
+
+
 def _review_keys() -> list[str]:
   return parse_list(
       os.getenv("GEMINI_API_KEYS", "") + "," + os.getenv("GEMINI_API_KEY", "")
@@ -529,37 +546,153 @@ def _render_pages(doc: Optional[fitz.Document], pages: list[int]) -> list[bytes]
   return out
 
 
-def _call_review_model(
-    system: str, user_text: str, pngs: list[bytes], model: str, keys: list[str]
+def _request_review_model(
+    system: str, user_text: str, pngs: list[bytes], model: str, key: str
 ) -> str:
-  """Gọi Gemini Flash trực tiếp (google-genai), xoay key khi lỗi/quota."""
   from google import genai
   from google.genai import types
 
-  last_exc: Optional[BaseException] = None
-  attempts = max(len(keys), 3)
-  for attempt in range(attempts):
-    key = keys[attempt % len(keys)]
-    try:
-      client = genai.Client(api_key=key)
-      contents: list[Any] = [
-          types.Part.from_bytes(data=b, mime_type="image/png") for b in pngs
-      ]
-      contents.append(user_text)
-      resp = client.models.generate_content(
-          model=model,
-          contents=contents,
-          config=types.GenerateContentConfig(
-              system_instruction=system,
-              response_mime_type="application/json",
-              temperature=0.1,
-          ),
+  client = genai.Client(api_key=key)
+  contents: list[Any] = [
+      types.Part.from_bytes(data=b, mime_type="image/png") for b in pngs
+  ]
+  contents.append(user_text)
+  resp = client.models.generate_content(
+      model=model,
+      contents=contents,
+      config=types.GenerateContentConfig(
+          system_instruction=system,
+          response_mime_type="application/json",
+          temperature=0.1,
+      ),
+  )
+  return resp.text or ""
+
+
+def _gemini_error_code(exc: Exception) -> str:
+  for attr in ("code", "status_code"):
+    value = getattr(exc, attr, None)
+    if value is not None:
+      return str(value)
+  match = re.search(
+      r"\b(?:HTTP\s*)?([45]\d{2})\b", str(exc), re.IGNORECASE
+  )
+  if match:
+    return match.group(1)
+  text = str(exc).upper()
+  if "UNAVAILABLE" in text:
+    return "503"
+  if "INTERNAL" in text or "INTERNAL SERVER ERROR" in text:
+    return "500"
+  return classify_gemini_error(exc)
+
+
+def _is_quota_error(exc: Exception) -> bool:
+  return bool(re.search(
+      r"\bquota\b|daily limit|per[- ]day|quota exceeded",
+      str(exc),
+      re.IGNORECASE,
+  ))
+
+
+def _call_review_model(
+    system: str,
+    user_text: str,
+    pngs: list[bytes],
+    model: str,
+    keys: list[str],
+    fallback_model: Optional[str] = None,
+) -> str:
+  """Retry lỗi máy chủ và chỉ đổi key khi lỗi xác thực hoặc quota."""
+  if not keys:
+    raise ValueError("Chưa cấu hình Gemini API key cho bước rà soát.")
+
+  backup = fallback_model if fallback_model is not None else _review_fallback_model()
+  models = [model]
+  if backup and backup != model:
+    models.append(backup)
+  retries = len(REVIEW_RETRY_DELAYS) + 1
+  last_exc: Optional[Exception] = None
+
+  for model_index, current_model in enumerate(models):
+    key_index = 0
+    rotated_keys: set[int] = set()
+    for attempt in range(1, retries + 1):
+      key = keys[key_index]
+      try:
+        response = _request_review_model(
+            system, user_text, pngs, current_model, key
+        )
+        print(
+            f"[Gemini Flash - Rà soát PDF] lần thử {attempt}/{retries} "
+            f"thành công | mã lỗi=không | chờ 0s | model={current_model}",
+            flush=True,
+        )
+        return response
+      except Exception as exc:  # noqa: BLE001
+        last_exc = exc
+        error_code = _gemini_error_code(exc)
+        key_error = error_code in {"401", "403"} or (
+            error_code == "429" and _is_quota_error(exc)
+        )
+        retry_same_key = error_code in {"429", "500", "503", "504"}
+        if error_code == "429" and not key_error:
+          retry_same_key = True
+        if error_code == "UNAVAILABLE":
+          retry_same_key = True
+
+        if key_error:
+          rotated_keys.add(key_index)
+          next_key = next(
+              (
+                  index for index in range(len(keys))
+                  if index not in rotated_keys
+              ),
+              None,
+          )
+          if next_key is not None and attempt < retries:
+            key_index = next_key
+            print(
+                f"[Gemini Flash - Rà soát PDF] lần thử {attempt}/{retries} "
+                f"thất bại | mã lỗi={error_code} | chờ 0s, xoay key | "
+                f"model={current_model}",
+                flush=True,
+            )
+            continue
+        elif retry_same_key and attempt < retries:
+          delay = random.uniform(
+              REVIEW_RETRY_DELAYS[attempt - 1] * 0.8,
+              REVIEW_RETRY_DELAYS[attempt - 1] * 1.2,
+          )
+          print(
+              f"[Gemini Flash - Rà soát PDF] lần thử {attempt}/{retries} "
+              f"thất bại | mã lỗi={error_code} | chờ {delay:.1f}s | "
+              f"model={current_model}",
+              flush=True,
+          )
+          time.sleep(delay)
+          continue
+
+        print(
+            f"[Gemini Flash - Rà soát PDF] lần thử {attempt}/{retries} "
+          f"thất bại | mã lỗi={error_code} | chờ 0s | "
+          f"{'hết số lần thử/key' if key_error or retry_same_key else 'không retry lỗi này'} | "
+            f"model={current_model}",
+            flush=True,
+        )
+        break
+
+    if model_index + 1 < len(models):
+      print(
+          f"[Gemini Flash - Rà soát PDF] chuyển sang model dự phòng "
+        f"{models[model_index + 1]} sau lần thử {attempt}/{retries} với "
+          f"model={current_model}",
+          flush=True,
       )
-      return resp.text or ""
-    except Exception as exc:  # noqa: BLE001
-      last_exc = exc
-      time.sleep(min(2 * (attempt + 1), 8))
-  raise RuntimeError(f"Gemini review lỗi sau {attempts} lần: {last_exc}")
+
+  raise RuntimeError(
+      f"Gemini review lỗi sau khi thử các model {', '.join(models)}: {last_exc}"
+  ) from last_exc
 
 
 def _parse_review_json(raw: str) -> list[dict[str, Any]]:
@@ -711,10 +844,13 @@ def _snap(q: QuestionItem) -> dict[str, Any]:
           "student_note": q.student_note, "raw_key": q.raw_key}
 
 
-def _review_cache_paths(pdf_path: str | Path) -> tuple[Path, Path]:
+def _review_cache_paths(
+    pdf_path: str | Path, source_hash: Optional[str] = None
+) -> tuple[Path, Path]:
   source = Path(pdf_path)
   file_key = common.make_file_key(source)
-  source_hash = common.file_sha256(source)
+  if source_hash is None:
+    source_hash = common.file_sha256(source)
   review_dir = (
       Path(common.EXAM_CACHE_DIR) / file_key / source_hash / "review"
   )
@@ -726,20 +862,129 @@ def _review_cache_paths(pdf_path: str | Path) -> tuple[Path, Path]:
 
 def _pdf_digest(pdf_path: str | Path) -> str:
   try:
-    return hashlib.sha256(Path(pdf_path).read_bytes()).hexdigest()
+    return common.file_sha256(pdf_path)
   except OSError:
     return ""
 
 
 def _review_fingerprint(
-    questions: list[QuestionItem], model: str, pdf_path: str | Path = ""
+    questions: list[QuestionItem],
+    model: str,
+    pdf_path: str | Path = "",
+    fallback_model: str = "",
+    pdf_hash: Optional[str] = None,
 ) -> str:
+  content_questions = []
+  for question in questions:
+    content = asdict(question)
+    content.pop("image_path", None)
+    content_questions.append(content)
   blob = json.dumps(
-      {"v": REVIEW_PROMPT_VERSION, "model": model, "pdf": _pdf_digest(pdf_path),
-       "q": [asdict(q) for q in questions]},
+      {
+          "v": REVIEW_PROMPT_VERSION,
+          "model": model,
+          "fallback_model": fallback_model or _review_fallback_model(),
+          "pdf": pdf_hash if pdf_hash is not None else _pdf_digest(pdf_path),
+          "q": content_questions,
+      },
       ensure_ascii=False, sort_keys=True,
   )
   return hashlib.sha256(blob.encode("utf-8")).hexdigest()
+
+
+def _load_review_cache(
+    cache_path: Path,
+    source_hash: str,
+    fingerprint: str,
+    chunk_count: int,
+    force: bool,
+) -> tuple[Optional[list[QuestionItem]], dict[int, list[QuestionItem]], str]:
+  if force:
+    return None, {}, "bỏ qua cache do yêu cầu --force"
+  if not cache_path.is_file():
+    return None, {}, "không có file cache"
+  try:
+    cached = json.loads(cache_path.read_text(encoding="utf-8"))
+  except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+    return None, {}, f"không đọc/parse được cache: {type(exc).__name__}: {exc}"
+  if not isinstance(cached, dict):
+    return None, {}, "schema cache không phải object JSON"
+  if cached.get("source_hash") != source_hash:
+    return None, {}, "source_hash khác"
+  if cached.get("fingerprint") != fingerprint:
+    cached_model = cached.get("model")
+    if cached_model and cached_model != _review_model():
+      reason = f"model khác ({cached_model} → {_review_model()})"
+    else:
+      reason = "fingerprint khác (model/prompt/PDF/câu đã parse thay đổi)"
+    return None, {}, reason
+
+  if "questions" in cached:
+    raw_questions = cached["questions"]
+    if isinstance(raw_questions, list) and raw_questions:
+      try:
+        restored = [QuestionItem(**item) for item in raw_questions]
+      except (TypeError, ValueError) as exc:
+        return None, {}, f"schema questions không hợp lệ: {type(exc).__name__}: {exc}"
+      return restored, {}, ""
+    return None, {}, "schema questions không phải list hoặc bị rỗng"
+
+  raw_chunks = cached.get("chunks")
+  if not isinstance(raw_chunks, dict):
+    return None, {}, "cache không có questions hoặc checkpoints nhóm hợp lệ"
+  chunks: dict[int, list[QuestionItem]] = {}
+  invalid: list[str] = []
+  for raw_index, raw_questions in raw_chunks.items():
+    try:
+      index = int(raw_index)
+      if (
+          not 1 <= index <= chunk_count
+          or not isinstance(raw_questions, list)
+          or not raw_questions
+      ):
+        raise ValueError("chỉ số nhóm ngoài phạm vi hoặc dữ liệu không phải list")
+      chunks[index] = [QuestionItem(**item) for item in raw_questions]
+    except (TypeError, ValueError) as exc:
+      invalid.append(f"nhóm {raw_index}: {exc}")
+  reason = ""
+  if invalid:
+    reason = "checkpoint không hợp lệ (" + "; ".join(invalid) + ")"
+  elif len(chunks) != chunk_count:
+    reason = f"checkpoint chưa đủ nhóm ({len(chunks)}/{chunk_count})"
+  else:
+    reason = "đủ checkpoint nhóm nhưng chưa có cache tổng hợp"
+  return None, chunks, reason
+
+
+def _save_review_cache(
+    cache_path: Path,
+    source_hash: str,
+    fingerprint: str,
+    model: str,
+    chunks: dict[int, list[QuestionItem]],
+    questions: Optional[list[QuestionItem]] = None,
+) -> None:
+  payload: dict[str, Any] = {
+      "source_hash": source_hash,
+      "fingerprint": fingerprint,
+      "model": model,
+      "prompt_version": REVIEW_PROMPT_VERSION,
+      "chunks": {
+          str(index): [asdict(q) for q in values]
+          for index, values in sorted(chunks.items())
+      },
+  }
+  if questions is not None:
+    payload["questions"] = [asdict(q) for q in questions]
+
+  cache_path.parent.mkdir(parents=True, exist_ok=True)
+  temp_path = cache_path.with_name(f"{cache_path.name}.tmp")
+  with cache_write_lock(cache_path):
+    temp_path.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    os.replace(temp_path, cache_path)
 
 
 def _write_review_log(
@@ -785,13 +1030,16 @@ def review_questions_with_ai(
     doc: Optional[fitz.Document],
     pdf_path: str | Path,
     force: bool = False,
+    source_hash: Optional[str] = None,
 ) -> list[QuestionItem]:
   """Gửi kết quả parse lên Gemini Flash để rà soát/sửa lỗi; luôn ghi log.
 
   Không bao giờ làm hỏng pipeline: lỗi bất kỳ -> giữ nguyên bản parse gốc.
   """
   try:
-    return _review_questions_impl(questions, doc, pdf_path, force)
+    return _review_questions_impl(
+        questions, doc, pdf_path, force, source_hash
+    )
   except Exception as exc:  # noqa: BLE001
     print(f"[Gemini Flash - Rà soát PDF] ⚠ Bỏ qua do lỗi: {exc}", flush=True)
     return questions
@@ -802,31 +1050,73 @@ def _review_questions_impl(
     doc: Optional[fitz.Document],
     pdf_path: str | Path,
     force: bool,
+    source_hash: Optional[str] = None,
 ) -> list[QuestionItem]:
+  model = _review_model()
+  fallback_model = _review_fallback_model()
+  log_tag = f"[Gemini Flash - Rà soát PDF: {Path(pdf_path).name}]"
+  if source_hash is None:
+    source_hash = _pdf_digest(pdf_path)
+  cache_path, log_path = _review_cache_paths(pdf_path, source_hash)
+  checkpoint_path = (
+      cache_path.with_name(f"{cache_path.stem}.partial{cache_path.suffix}")
+      if force else cache_path
+  )
+  fingerprint = _review_fingerprint(
+      questions, model, pdf_path, fallback_model, source_hash
+  )
+  chunks = _review_chunks(questions)
+  cached_questions, cached_chunks, miss_reason = _load_review_cache(
+      cache_path, source_hash, fingerprint, len(chunks), force
+  )
+  if cached_questions is not None:
+    log_cache_event(
+        f"{log_tag} HIT | key={fingerprint} | file={cache_path} | "
+        f"{len(cached_questions)} câu"
+    )
+    return cached_questions
+
+  log_cache_event(
+      f"{log_tag} MISS | key={fingerprint} | file={cache_path} | "
+      f"lý do: {miss_reason}"
+  )
+  if cached_chunks:
+    log_cache_event(
+        f"{log_tag} checkpoint nhóm: {len(cached_chunks)}/{len(chunks)}; "
+        f"sẽ khôi phục nhóm đã lưu và chỉ gọi lại nhóm còn thiếu."
+    )
+
   keys = _review_keys()
   if not keys:
-    print("[Gemini Flash - Rà soát PDF] Bỏ qua: chưa cấu hình GEMINI_API_KEY(S).", flush=True)
-    return questions
-  model = _review_model()
-  log_tag = f"[Gemini Flash - Rà soát PDF: {Path(pdf_path).name}]"
-  cache_path, log_path = _review_cache_paths(pdf_path)
-  fingerprint = _review_fingerprint(questions, model, pdf_path)
-
-  if not force and cache_path.is_file():
-    try:
-      cached = json.loads(cache_path.read_text(encoding="utf-8"))
-      if (
-          cached.get("source_hash") == _pdf_digest(pdf_path)
-          and cached.get("fingerprint") == fingerprint
-      ):
-        restored = [QuestionItem(**d) for d in cached["questions"]]
-        print(
-            f"{log_tag} Dùng lại kết quả đã lưu ({len(restored)} câu). "
-            f"Log: {log_path}", flush=True,
+    missing_chunks = [
+        index for index in range(1, len(chunks) + 1)
+        if index not in cached_chunks
+    ]
+    result: list[QuestionItem] = []
+    for index, chunk in enumerate(chunks, start=1):
+      result.extend(cached_chunks.get(index, chunk))
+    if missing_chunks:
+      print(
+          "[Gemini Flash - Rà soát PDF] Bỏ qua các nhóm cần gọi "
+          f"{', '.join(map(str, missing_chunks))}: chưa cấu hình "
+          "GEMINI_API_KEY(S); khôi phục checkpoint có sẵn.",
+          flush=True,
+      )
+    elif result:
+      log_cache_event(
+          f"{log_tag} khôi phục đủ {len(chunks)} checkpoint nhóm khi không "
+          "có API key."
+      )
+      try:
+        _save_review_cache(
+            cache_path, source_hash, fingerprint, model, cached_chunks, result
         )
-        return restored
-    except Exception:  # noqa: BLE001
-      pass
+      except (OSError, TypeError, ValueError) as exc:
+        log_cache_event(
+            f"{log_tag} lỗi lưu cache hoàn chỉnh | key={fingerprint} | "
+            f"file={cache_path} | {type(exc).__name__}: {exc}"
+        )
+    return result
 
   nums: list[Optional[int]] = [
       int(q.q_num) if str(q.q_num).isdigit() else None for q in questions
@@ -839,14 +1129,26 @@ def _review_questions_impl(
       for i, q in enumerate(questions)
   }
 
-  chunks = _review_chunks(questions)
-  print(f"{log_tag} {len(questions)} câu / {len(chunks)} nhóm → {model}", flush=True)
+  print(
+      f"{log_tag} {len(questions)} câu / {len(chunks)} nhóm → {model} "
+      f"(dự phòng: {fallback_model})",
+      flush=True,
+  )
   entries: list[dict[str, Any]] = []
   result: list[QuestionItem] = []
   had_error = False
 
   for ci, chunk in enumerate(chunks, start=1):
+    if ci in cached_chunks:
+      result.extend(cached_chunks[ci])
+      log_cache_event(
+          f"{log_tag} nhóm {ci}/{len(chunks)} HIT | key={fingerprint} | "
+          f"file={cache_path}"
+      )
+      continue
+
     ids = {q.id for q in chunk}
+    chunk_result: list[QuestionItem] = []
     pages = sorted({q.page_idx for q in chunk})
     if len(chunk[-1].options) < 4:
       pages = sorted({*pages, chunk[-1].page_idx + 1})
@@ -860,7 +1162,12 @@ def _review_questions_impl(
     )
     try:
       raw = _call_review_model(
-          REVIEW_SYSTEM_PROMPT, user_text, _render_pages(doc, pages), model, keys
+          REVIEW_SYSTEM_PROMPT,
+          user_text,
+          _render_pages(doc, pages),
+          model,
+          keys,
+          fallback_model,
       )
       fixes = _parse_review_json(raw)
     except Exception as exc:  # noqa: BLE001
@@ -869,6 +1176,10 @@ def _review_questions_impl(
                       "reason": str(exc)})
       print(f"  ⚠ {log_tag} {ci}/{len(chunks)} lỗi: {exc}", flush=True)
       result.extend(chunk)
+      log_cache_event(
+          f"{log_tag} nhóm {ci}/{len(chunks)} MISS | key={fingerprint} | "
+          f"file={cache_path} | lý do: lỗi gọi/parse Gemini: {exc}"
+      )
       continue
 
     by_id: dict[str, dict[str, Any]] = {}
@@ -883,20 +1194,20 @@ def _review_questions_impl(
     for q in chunk:
       fix = by_id.get(q.id)
       if fix is None:
-        result.append(q)
+        chunk_result.append(q)
         continue
       changes = [str(c) for c in fix.get("changes", []) if c] if isinstance(fix.get("changes"), list) else []
       flags = [str(f) for f in fix.get("flags", []) if f] if isinstance(fix.get("flags"), list) else []
       if fix.get("items") is None:
         entries.append({"type": "flag", "source_id": q.id, "flags": flags,
                         "changes": changes, "before": _snap(q)})
-        result.append(q)
+        chunk_result.append(q)
         continue
       clean, reason = _validate_review_items(q, fix.get("items"))
       if clean is None:
         entries.append({"type": "rejected", "source_id": q.id, "reason": reason,
                         "changes": changes, "flags": flags, "before": _snap(q)})
-        result.append(q)
+        chunk_result.append(q)
         continue
       new_items = _build_reviewed(q, clean)
       entries.append({
@@ -904,18 +1215,55 @@ def _review_questions_impl(
           "source_id": q.id, "changes": changes, "flags": flags,
           "before": _snap(q), "after": [_snap(x) for x in new_items],
       })
-      result.extend(new_items)
+      chunk_result.extend(new_items)
+    result.extend(chunk_result)
+    cached_chunks[ci] = chunk_result
+    try:
+      _save_review_cache(
+            checkpoint_path, source_hash, fingerprint, model, cached_chunks
+      )
+      log_cache_event(
+          f"{log_tag} đã lưu checkpoint nhóm {ci}/{len(chunks)} | "
+            f"key={fingerprint} | file={checkpoint_path}"
+      )
+    except (OSError, TypeError, ValueError) as exc:
+      log_cache_event(
+          f"{log_tag} lỗi lưu checkpoint nhóm {ci}/{len(chunks)} | "
+          f"key={fingerprint} | file={checkpoint_path} | "
+          f"{type(exc).__name__}: {exc}"
+      )
     print(f"  ✓ {log_tag} {ci}/{len(chunks)} xong", flush=True)
 
-  _write_review_log(log_path, pdf_path, model, entries)
+  try:
+    _write_review_log(log_path, pdf_path, model, entries)
+  except OSError as exc:
+    log_cache_event(
+        f"{log_tag} lỗi ghi log rà soát | file={log_path} | "
+        f"{type(exc).__name__}: {exc}"
+    )
   if not had_error:
-    cache_path.parent.mkdir(parents=True, exist_ok=True)
-    cache_path.write_text(
-      json.dumps({"source_hash": _pdf_digest(pdf_path),
-                  "fingerprint": fingerprint,
-                    "questions": [asdict(q) for q in result]},
-                   ensure_ascii=False, indent=2),
-        encoding="utf-8",
+    try:
+      _save_review_cache(
+          checkpoint_path, source_hash, fingerprint, model, cached_chunks,
+          result
+      )
+      if force:
+        with cache_write_lock(cache_path):
+          os.replace(checkpoint_path, cache_path)
+      log_cache_event(
+          f"{log_tag} đã lưu cache hoàn chỉnh | key={fingerprint} | "
+          f"file={cache_path}"
+      )
+    except (OSError, TypeError, ValueError) as exc:
+      log_cache_event(
+          f"{log_tag} lỗi lưu cache hoàn chỉnh | key={fingerprint} | "
+          f"file={cache_path} | {type(exc).__name__}: {exc}"
+      )
+  elif force:
+    log_cache_event(
+          f"{log_tag} lần --force có nhóm lỗi; giữ nguyên file cache chính cũ, "
+          f"không thay thế | file={cache_path} | "
+          f"checkpoint chưa hoàn chỉnh={checkpoint_path}"
     )
   summary: dict[str, int] = {}
   for e in entries:
@@ -944,13 +1292,21 @@ def preprocess_pdf(
     with open_pdf(pdf_path) as doc:
       lines = _extract_clean_lines(doc)
       questions = parse_questions(lines, doc=doc, img_out_dir=img_out_dir)
+      source_hash = None
       if questions and _review_enabled(ai_review):
+        source_hash = _pdf_digest(pdf_path)
         questions = review_questions_with_ai(
-            questions, doc, pdf_path, force=review_force
+            questions,
+            doc,
+            pdf_path,
+            force=review_force,
+            source_hash=source_hash,
         )
       dup_entries = mark_duplicate_options(questions)
       if dup_entries:
-        _, review_log = _review_cache_paths(pdf_path)
+        if source_hash is None:
+          source_hash = _pdf_digest(pdf_path)
+        _, review_log = _review_cache_paths(pdf_path, source_hash)
         dup_log = review_log.with_name(
             review_log.name.replace("_review_log", "_duplicates_log")
         )
