@@ -67,6 +67,16 @@ from src.llm.exam_logging import (
 
 print = log_print
 
+
+def _print_status(detail: str, status: str) -> None:
+    logger = current_logger()
+    if logger is None:
+        print(detail, flush=True)
+        return
+    logger.write(f"{detail}\n", update_status=False)
+    logger.status(status)
+
+
 DEFAULT_INPUT = common.DE_THI_DIR
 DEFAULT_OUTPUT = common.GIAI_DE_DIR
 DEFAULT_IMG_DIR = common.EXAM_IMG_DIR
@@ -525,10 +535,10 @@ async def _step2_classify(
 
     short = [q for q in short_all if q.id not in group_by_id]
     if short:
-        print(
+        _print_status(
             f"[Phân nhóm lại bằng Notebook] Cần phân loại {len(short)} câu Short "
             f"(tối đa {STEP2_CLASSIFY_BATCH_SIZE} câu mỗi request).",
-            flush=True,
+            f"Phân nhóm Notebook: {len(short)} câu Short",
         )
     async with common.notebooklm_client(chat_timeout=300) as client:
         for start in range(0, len(short), STEP2_CLASSIFY_BATCH_SIZE):
@@ -671,10 +681,10 @@ async def _step3_rag(
         q for q in questions
         if q.bucket in {"short", "long_clinical"} and q.id not in rag_by_id
     ]
-    print(
+    _print_status(
         f"[Trích xuất từ Notebook] Cần truy xuất {len(theory_questions)} câu "
         f"lý thuyết (mỗi request một câu; đã có {done}/{theory_count}).",
-        flush=True,
+        f"Trích xuất Notebook: {len(theory_questions)} câu",
     )
     async with common.notebooklm_client(chat_timeout=300) as client:
         for q in theory_questions:
@@ -720,10 +730,10 @@ async def _step3_rag(
             )
             _backup_notebook_cache(notebook_cache_path)
             done = sum(1 for q_id in theory_ids if q_id in rag_by_id)
-            print(
+            _print_status(
                 f"  ✓ [Trích xuất từ Notebook {done}/{theory_count}] "
                 f"{q.id} đã lưu.",
-                flush=True,
+                f"✓ Trích xuất {done}/{theory_count} ({q.id})",
             )
     return rag_by_id
 

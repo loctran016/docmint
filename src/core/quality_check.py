@@ -11,13 +11,18 @@ Chỉ trả kết quả để in ra log; không tự sửa file và không gọi
 """
 from __future__ import annotations
 
+import hashlib
+import json
 import re
 import statistics
+import time
 import unicodedata
+from datetime import datetime
 from pathlib import Path
-from typing import Any, Literal
+from typing import Any, Callable, Literal
 
 SENTINEL = "<<TRANG_TRONG>>"
+QC_VERSION = 1
 
 WATERMARK_RE = re.compile(
     r"\s*BIÊN\s+SOẠN\s+BỞI\s+.*?NGHIÊM\s+CẤM\s+CHIA\s+SẺ[^\n]*",
@@ -301,7 +306,9 @@ def _clean(text: str) -> str:
     return text
 
 
-def _check_part(part: str, initial: bool, vocab: set[str], spell) -> str | None:
+def _check_part(part: str, initial: bool, vocab: set[str], spell,
+                correction_cache: dict[str, str | None] | None = None,
+                correction_limit: int = 300) -> str | None:
     """Trả về mô tả nếu từ đáng ngờ, None nếu ổn."""
     if len(part) < 3:
         return None
@@ -330,16 +337,25 @@ def _check_part(part: str, initial: bool, vocab: set[str], spell) -> str | None:
     if has_vn_mark:
         return low[:40]  # có dấu nhưng không thành âm tiết hợp lệ: sai dấu hoặc dính ký tự
     if spell is not None and len(low) <= 24:
-        try:
-            fix = spell.correction(low)
-        except Exception:  # noqa: BLE001
+        cache = correction_cache if correction_cache is not None else {}
+        if low in cache:
+            fix = cache[low]
+        elif len(cache) < correction_limit:
+            try:
+                fix = spell.correction(low)
+            except Exception:  # noqa: BLE001
+                fix = None
+            cache[low] = fix
+        else:
             fix = None
         if fix and fix != low:
             return f"{low[:40]}→{fix}"
     return low[:40]
 
 
-def spell_page(text: str, vocab: set[str], use_spell: bool = True) -> list[str]:
+def spell_page(text: str, vocab: set[str], use_spell: bool = True,
+               correction_cache: dict[str, str | None] | None = None,
+               part_cache: dict[tuple[str, bool], str | None] | None = None) -> list[str]:
     spell = _spell() if use_spell else None
     text = _clean(text)
     found: list[str] = []
@@ -364,7 +380,13 @@ def spell_page(text: str, vocab: set[str], use_spell: bool = True) -> list[str]:
             else:
                 parts = [tok]
             for part in parts:
-                why = _check_part(part, initial, vocab, spell)
+                key = (part, initial)
+                if part_cache is not None and key in part_cache:
+                    why = part_cache[key]
+                else:
+                    why = _check_part(part, initial, vocab, spell, correction_cache)
+                    if part_cache is not None:
+                        part_cache[key] = why
                 if why and why not in seen:
                     seen.add(why)
                     found.append(why)
@@ -392,26 +414,140 @@ def _has_repeat(text: str, n: int = 3) -> bool:
     return False
 
 
-def analyze(pages: dict[int, str], vocab: set[str] | None = None, max_unclear: int = 3,
-            spell: bool = True) -> dict:
+def settings_key(max_unclear: int, spell: bool, vocab_path: Path | str | None) -> str:
+    """Hash các thiết lập ảnh hưởng đến kết quả kiểm tra."""
+    vocab_bytes = b""
+    if vocab_path:
+        try:
+            vocab_bytes = Path(vocab_path).read_bytes()
+        except FileNotFoundError:
+            pass
+    settings = {
+        "max_unclear": max_unclear,
+        "spell": bool(spell),
+        "vocab_sha256": hashlib.sha256(vocab_bytes).hexdigest(),
+        "qc_version": QC_VERSION,
+    }
+    return hashlib.sha256(
+        json.dumps(settings, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    ).hexdigest()
+
+
+def analyze_incremental(
+    pages: dict[int, str],
+    cache: dict[str, Any] | None = None,
+    vocab: set[str] | None = None,
+    max_unclear: int = 3,
+    spell: bool = True,
+    vocab_path: Path | str | None = None,
+    force_recheck: bool = False,
+    progress_callback: Callable[[int, int], None] | None = None,
+) -> tuple[dict, dict[str, Any]]:
+    """Kiểm tra trang mới/thay đổi và trả kết quả cùng cache được cập nhật."""
     vocab = vocab or set()
-    real = {n: t.strip() for n, t in pages.items() if t.strip() and t.strip() != SENTINEL}
-    lengths = [len(t) for t in real.values()]
+    real = {
+        n: t.strip()
+        for n, t in pages.items()
+        if t.strip() and t.strip() != SENTINEL
+    }
+    settings = settings_key(max_unclear, spell, vocab_path)
+    if not isinstance(cache, dict) or cache.get("version") != 1 or cache.get("settings_key") != settings:
+        cached_pages: dict[str, Any] = {}
+    else:
+        cached_pages = cache.get("pages", {})
+        if not isinstance(cached_pages, dict):
+            cached_pages = {}
+
+    updated_pages: dict[str, Any] = {}
+    new_pages: list[tuple[int, str, str]] = []
+    for n, text in real.items():
+        page_hash = hashlib.sha1(pages[n].encode("utf-8")).hexdigest()
+        old = cached_pages.get(str(n))
+        if (not force_recheck and isinstance(old, dict)
+                and old.get("hash") == page_hash
+                and isinstance(old.get("len"), int)
+                and isinstance(old.get("repeat"), bool)
+                and isinstance(old.get("unclear"), bool)
+                and isinstance(old.get("spell"), list)
+                and isinstance(old.get("checked_at"), str)):
+            updated_pages[str(n)] = old
+        else:
+            new_pages.append((n, text, page_hash))
+
+    checked = len(real)
+    new_checked = len(new_pages)
+    cached_count = checked - new_checked
+    spellchecker = _spell() if spell and new_pages else None
+    spell_available = not spell or spellchecker is not None
+    if spell and not new_pages:
+        spell_available = _spell_cache.get("en", SpellChecker) is not None
+    correction_cache: dict[str, str | None] = {}
+    part_cache: dict[tuple[str, bool], str | None] = {}
+    started = time.monotonic()
+    last_progress = started
+    for index, (n, text, page_hash) in enumerate(new_pages, 1):
+        found = (
+            spell_page(
+                text,
+                vocab,
+                use_spell=True,
+                correction_cache=correction_cache,
+                part_cache=part_cache,
+            )
+            if spell
+            else []
+        )
+        updated_pages[str(n)] = {
+            "hash": page_hash,
+            "len": len(text),
+            "repeat": _has_repeat(text),
+            "unclear": text.count("[không rõ") >= max_unclear,
+            "spell": found,
+            "checked_at": datetime.now().astimezone().isoformat(timespec="seconds"),
+        }
+        now = time.monotonic()
+        if (progress_callback is not None and new_checked > 1
+                and now - last_progress >= 10):
+            progress_callback(index, new_checked)
+            last_progress = now
+
+    # Shortness is relative to the whole book, so it is intentionally not cached.
+    lengths = [record["len"] for record in updated_pages.values()]
     median = statistics.median(lengths) if lengths else 0
     short_cut = max(60, 0.15 * median) if median >= 300 else 0
-    res: dict = {"checked": len(real), "short": [], "repeat": [], "unclear": [], "spell": {},
-                 "spell_available": (not spell) or (_spell() is not None)}
+    res: dict = {
+        "checked": checked,
+        "new_checked": new_checked,
+        "cached": cached_count,
+        "short": [],
+        "repeat": [],
+        "unclear": [],
+        "spell": {},
+        "spell_available": spell_available,
+    }
     for n in sorted(real):
-        t = real[n]
-        if short_cut and len(t) < short_cut:
+        record = updated_pages[str(n)]
+        if short_cut and record["len"] < short_cut:
             res["short"].append(n)
-        if _has_repeat(t):
+        if record["repeat"]:
             res["repeat"].append(n)
-        if t.count("[không rõ") >= max_unclear:
+        if record["unclear"]:
             res["unclear"].append(n)
-        bad = spell_page(t, vocab, use_spell=spell)
-        if bad:
-            res["spell"][str(n)] = bad
+        if record["spell"]:
+            res["spell"][str(n)] = record["spell"]
+    updated_cache = {"version": 1, "settings_key": settings, "pages": updated_pages}
+    return res, updated_cache
+
+
+def analyze(pages: dict[int, str], vocab: set[str] | None = None, max_unclear: int = 3,
+            spell: bool = True) -> dict:
+    """Phân tích toàn bộ trang (API cũ, giữ nguyên cấu trúc báo cáo)."""
+    res, _ = analyze_incremental(
+        pages,
+        vocab=vocab,
+        max_unclear=max_unclear,
+        spell=spell,
+    )
     return res
 
 

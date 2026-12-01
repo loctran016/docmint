@@ -1027,7 +1027,7 @@ def handle_pending_feature(title):
 
 def run_benh_an_sv():
     clear()
-    print(f"{B}== Phân tích bệnh án sinh viên =={R}\n")
+    print(f"{B}== Xử lý bệnh án bệnh viện =={R}\n")
     raw_case = ask("  Đường dẫn file bệnh án (.pdf/.txt/.md; có thể dán/kéo thả): ")
     if not raw_case:
         print("  Đã hủy, chưa chọn file bệnh án.")
@@ -1063,7 +1063,7 @@ def run_benh_an_sv():
     case_out = out_dir / case_path.stem
     log_path = case_out / "benh_an_sv.log"
     args = [
-        "-m", "src.llm.benh_an_sv", str(case_path), "--out", str(out_dir),
+        "-m", "src.llm.benh_an_bv", str(case_path), "--out", str(out_dir),
         "--effort", effort, "--log", str(log_path),
     ]
     if symptoms_input:
@@ -1179,7 +1179,7 @@ def main_menu():
             "14|Tạo bộ câu hỏi theo chủ đề",
             "15|Giải đề y khoa — 5 bước (NotebookLM + LLM)",
             "16|Tạo Anki, Flashcard",
-            "17|Phân tích bệnh án sinh viên",
+            "17|Xử lý bệnh án bệnh viện",
             "18|Đang chờ update",
             "MID",
             "CTR:── ĐỒNG BỘ & TIỆN ÍCH ──",

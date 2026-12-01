@@ -1,11 +1,13 @@
 import asyncio
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
+import os
 import re
 from pathlib import Path
 
 from src.core import common
 from src.llm import exam_solver
+from src.llm import exam_logging
 from src.llm.exam_logging import (
     ExamFileLogger,
     activate_logger,
@@ -78,9 +80,10 @@ def test_exam_logger_flushes_live_and_appends_separate_runs(tmp_path, monkeypatc
         restore_logger(token)
     output = capsys.readouterr().out
 
-    assert f"===== workspace/de-thi/de1/cau1.pdf =====" in output
+    assert "===== de1/cau1.pdf =====" in output
     assert "Tổng kết: thành công" in output
     assert str(logger.log_path) in output
+    assert f"| {source.resolve()} =====" in logger.log_path.read_text(encoding="utf-8")
 
     second = ExamFileLogger(source)
     second.write("Lần chạy kế tiếp\n")
@@ -89,6 +92,73 @@ def test_exam_logger_flushes_live_and_appends_separate_runs(tmp_path, monkeypatc
     assert len(re.findall(r"===== RUN ", saved)) == 2
     assert "Lần chạy kế tiếp" in saved
     assert saved.count("Tổng kết:") == 2
+
+
+def test_status_is_truncated_by_terminal_display_width(tmp_path, monkeypatch, capsys):
+    repo = tmp_path / "repo"
+    source = repo / "workspace" / "Dinh dưỡng" / "Y22-70.pdf"
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b"pdf")
+    monkeypatch.setattr(common, "ROOT_DIR", repo)
+    monkeypatch.setattr(
+        exam_logging.shutil,
+        "get_terminal_size",
+        lambda fallback: os.terminal_size((40, 20)),
+    )
+
+    logger = ExamFileLogger(source)
+    logger.status("3/49 e\u0301漢 mô tả rất dài")
+    logger.finish(True)
+
+    output = capsys.readouterr().out
+    status_line = next(line for line in output.splitlines() if "3/49" in line)
+    assert status_line.startswith("[Dinh dưỡng/Y22-70.pdf] 3/49 e\u0301漢")
+    assert status_line.endswith("…")
+    assert exam_logging._terminal_width("e\u0301漢") == 3
+    assert exam_logging._terminal_width(status_line) <= 39
+
+
+def test_non_tty_statuses_use_distinct_lines_and_skip_duplicates(
+    tmp_path, monkeypatch, capsys
+):
+    repo = tmp_path / "repo"
+    source = repo / "workspace" / "de1" / "cau1.pdf"
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b"pdf")
+    monkeypatch.setattr(common, "ROOT_DIR", repo)
+
+    logger = ExamFileLogger(source)
+    logger.status("đang đọc")
+    logger.status("đang đọc")
+    logger.status("đã xong")
+    logger.finish(True)
+
+    output = capsys.readouterr().out
+    assert "\r" not in output
+    assert output.count("[de1/cau1.pdf] đang đọc") == 1
+    assert output.count("[de1/cau1.pdf] đã xong") == 1
+
+
+def test_short_status_keeps_full_detail_in_exam_log(tmp_path, monkeypatch, capsys):
+    repo = tmp_path / "repo"
+    source = repo / "workspace" / "de1" / "cau1.pdf"
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b"pdf")
+    monkeypatch.setattr(common, "ROOT_DIR", repo)
+
+    logger = ExamFileLogger(source)
+    token = activate_logger(logger)
+    try:
+        exam_solver._print_status("Chi tiết đầy đủ để ghi log", "Trạng thái ngắn")
+        logger.finish(True)
+    finally:
+        restore_logger(token)
+
+    output = capsys.readouterr().out
+    saved = logger.log_path.read_text(encoding="utf-8")
+    assert "[de1/cau1.pdf] Trạng thái ngắn" in output
+    assert "Chi tiết đầy đủ để ghi log" in saved
+    assert "Trạng thái ngắn" not in saved
 
 
 def test_cache_events_are_written_to_the_exam_log(tmp_path, monkeypatch):
@@ -172,7 +242,7 @@ def test_parallel_pipeline_keeps_same_named_source_logs_separate(
     assert len(logs) == 3
     assert len({path.name for path in logs}) == 3
     for folder, filename in (("de1", "cau1.pdf"), ("de2", "cau1.pdf"), ("de3", "cau2.pdf")):
-        header = f"===== workspace/de-thi/{folder}/{filename} ====="
+        header = f"===== {folder}/{filename} ====="
         assert output.count(header) == 1
         block = output.split(header, 1)[1].split("Tổng kết:", 1)[0]
         assert f"MARKER {folder}" in block

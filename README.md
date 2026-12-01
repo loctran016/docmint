@@ -75,7 +75,7 @@ Yêu cầu xác thực:
 13. [Nguồn giáo viên: transcript, slide, giảng theo nguồn (mục [16])](#13-nguồn-giáo-viên-menu-mục-16)
 14. [Giảng bài / câu hỏi tự động trên GitHub Actions](#14-giảng-bài--câu-hỏi-tự-động-trên-github-actions)
 15. [Biên tập văn phong (menu mục [13])](#15-biên-tập-văn-phong-menu-mục-13)
-16. [Phân tích bệnh án sinh viên (menu mục [17])](#16-phân-tích-bệnh-án-sinh-viên-menu-mục-17)
+16. [Xử lý bệnh án bệnh viện (menu mục [17])](#16-xử-lý-bệnh-án-bệnh-viện-menu-mục-17)
 
 ---
 
@@ -127,7 +127,7 @@ bash menu.sh
 │ [8] Tạo Mindmap                                                │
 │ [9] Tạo Infographic                                            │
 │ [10] Tạo Video                                                 │
-│ [17] Phân tích bệnh án sinh viên                               │
+│ [17] Xử lý bệnh án bệnh viện                                   │
 │                        ────────────────                        │
 │ [11] Obsidian: đồng bộ vào vault                               │
 │ [12] Đặt ID notebook                                           │
@@ -715,7 +715,7 @@ Chạy: menu `[13]` hoặc `uv run src/menus/menu_bien_tap.py`.
 
 **Backend web (tuỳ chọn, `--backend web`):** dùng thư viện không chính thức `gemini-webapi` với cookie tài khoản Google để tận dụng gói Pro. Chạy bằng `uv run --with gemini-webapi bien_tap.py --backend web` (cần Python 3.11 trở lên), đặt `GEMINI_SECURE_1PSID` và `GEMINI_SECURE_1PSIDTS` trong `.env`. Mỗi lần gọi dùng `temporary=True` nên không làm rác lịch sử chat; `--gem "tên"` để dùng Gem. Chạy tuần tự, nghỉ 15 đến 25 giây giữa các lần. Chỉ nên chạy trên máy cá nhân, không đưa cookie lên GitHub Actions; thư viện này không do Google hỗ trợ nên có thể hỏng khi giao diện web đổi, và việc dùng nó có rủi ro với tài khoản. Phần này mình viết theo README của thư viện, chưa chạy thật.
 
-## 16. Phân tích bệnh án sinh viên (menu mục [17])
+## 16. Xử lý bệnh án bệnh viện (menu mục [17])
 
 Chọn file bệnh án `.pdf`, `.txt` hoặc `.md`; nhập các lý do nhập viện/triệu chứng cách nhau bằng dấu phẩy, hoặc để trống để pipeline tự nhận diện. Chọn mức suy luận `high`/`max` (mặc định `max`) và thư mục kết quả (mặc định `workspace/ket_qua/benh_an_sv/`). Kết quả được lưu trong thư mục con mang tên file bệnh án; mở `04_gui_claude.md` để dán sang Claude kiểm tra chéo.
 

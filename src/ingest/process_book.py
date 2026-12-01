@@ -60,6 +60,7 @@ Cách dùng (thường chạy qua menu -> [15]):
     uv run process_book.py "đường/dẫn/thư_mục"   # hoặc 1 file PDF; chấp nhận cả C:\\...
     uv run process_book.py --test                # thử 3 trang đầu của sách đầu tiên, in ra màn hình, không lưu
     uv run process_book.py --test --pages 12     # thử riêng trang 12
+    uv run process_book.py --test --pages 1      # thử trang 1, lưu ảnh đã xử lý trong output_md/.debug/
     uv run process_book.py --split               # chia mỗi sách thành nhiều file theo chương (H1)
     uv run process_book.py --list-models         # xem model nào dùng được với key của bạn
     uv run process_book.py --pages-per-req 3     # gộp 3 trang mỗi request (1, 2 hoặc 3)
@@ -160,6 +161,9 @@ DEFAULT_PAID_MAX_PAGES = 300  # trần số trang được phép dùng key trả
 DEFAULT_RETRY_WAIT = 120.0  # giây chờ giữa các vòng thử lại trang chưa xong (nhân với số vòng, tối đa 600)
 DEFAULT_PAID_DELAY = 1.0   # giây nghỉ giữa hai request khi dùng key trả phí (không bị giới hạn 5-15 RPM)
 DARK_MEAN = 150            # độ sáng trung bình (0-255) dưới mức này coi là trang chụp thiếu sáng
+DEFAULT_WM_WHITE = 190
+DEFAULT_WATERMARK_PATTERNS = ("Y THƯ QUÁN", "TÀI LIỆU ÔN THI NỘI TRÚ",
+                              "TÀI LIỆU ÔN THI NỘI TRÚ - SAU ĐẠI HỌC")
 
 SENTINEL = "<<TRANG_TRONG>>"
 TEMPERATURES = [0.1, 0.3, 0.5]  # lần đầu 0.1; chỉ tăng nếu Gemini trả về rỗng
@@ -283,18 +287,23 @@ def find_pdfs(target: Path, book_filter: str | None) -> list[Path]:
 # ----------------------------------------------------------------------------
 # Ảnh trang: render -> xám -> tăng tương phản -> JPEG (một trang một lần)
 # ----------------------------------------------------------------------------
-def enhance_image(img, contrast: float, autocontrast: bool, dark: bool):
+def enhance_image(img, contrast: float, autocontrast: bool, dark: bool,
+                  wm_white: int = DEFAULT_WM_WHITE):
     """Tăng tương phản. Trang quá tối (ảnh chụp thiếu sáng) được kéo giãn mạnh hơn."""
     if autocontrast or dark:
         img = ImageOps.autocontrast(img, cutoff=2 if dark else 1)
     factor = max(contrast or 1.0, 1.3) if dark else contrast
     if factor and abs(factor - 1.0) > 1e-6:
         img = ImageEnhance.Contrast(img).enhance(factor)
+    if wm_white and not dark:
+        img = img.point([255 if value >= wm_white else round(value * 255 / wm_white)
+                         for value in range(256)])
     return img
 
 
 def render_page(doc, index0: int, dpi: int, contrast: float, autocontrast: bool,
-                dark_threshold: float = DARK_MEAN) -> tuple[bytes, bool]:
+                dark_threshold: float = DARK_MEAN, wm_white: int = DEFAULT_WM_WHITE,
+                debug_path: Path | None = None) -> tuple[bytes, bool]:
     """Trả về (ảnh JPEG, trang_tối). Trang tối = độ sáng trung bình < dark_threshold (0 = không bao giờ)."""
     page = doc.load_page(index0)
     zoom = dpi / 72.0
@@ -304,11 +313,66 @@ def render_page(doc, index0: int, dpi: int, contrast: float, autocontrast: bool,
     img = Image.frombytes("L", (pix.width, pix.height), pix.samples)
     del pix, page
     dark = bool(dark_threshold) and ImageStat.Stat(img).mean[0] < dark_threshold
-    img = enhance_image(img, contrast, autocontrast, dark)
+    img = enhance_image(img, contrast, autocontrast, dark, wm_white)
     buf = io.BytesIO()
     img.save(buf, format="JPEG", quality=90, optimize=True)
+    if debug_path is not None:
+        debug_path.parent.mkdir(parents=True, exist_ok=True)
+        debug_path.write_bytes(buf.getvalue())
     img.close()
     return buf.getvalue(), dark
+
+
+def _watermark_normalize(text: str) -> str:
+    decomposed = unicodedata.normalize("NFD", nfc(text))
+    return "".join(char for char in decomposed if unicodedata.category(char) != "Mn")
+
+
+def load_watermark_patterns(path: Path | None = None) -> list[str]:
+    """Nạp regex watermark; dùng danh sách mặc định nếu file cấu hình chưa tồn tại."""
+    path = path or common.CONFIG_DIR / "watermark_patterns.txt"
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except FileNotFoundError:
+        return list(DEFAULT_WATERMARK_PATTERNS)
+    except OSError as e:
+        raise OSError(f"Không đọc được danh sách watermark {path}: {e}") from e
+    patterns = []
+    for line_number, raw_line in enumerate(lines, start=1):
+        pattern = raw_line.strip()
+        if not pattern or raw_line.lstrip().startswith("#"):
+            continue
+        try:
+            re.compile(_watermark_normalize(pattern), re.IGNORECASE)
+        except re.error as e:
+            raise ValueError(f"Regex watermark không hợp lệ ở dòng {line_number}: {e}") from e
+        patterns.append(pattern)
+    return patterns
+
+
+def strip_watermark_lines(text: str, patterns: list[str] | tuple[str, ...]) -> str:
+    """Xóa dòng chỉ gồm watermark, giữ các dòng văn bản sách có nhắc đến cùng cụm từ."""
+    compiled = [re.compile(_watermark_normalize(pattern), re.IGNORECASE) for pattern in patterns]
+    kept: list[str] = []
+    for line in text.splitlines(keepends=True):
+        content = line.rstrip("\r\n")
+        normalized = _watermark_normalize(content)
+        matched = False
+        for pattern in compiled:
+            full_match = pattern.fullmatch(normalized.strip())
+            near_match = pattern.search(normalized)
+            if full_match:
+                matched = True
+                break
+            if near_match:
+                alphanumeric = [char for char in normalized if char.isalnum()]
+                match_count = sum(char.isalnum() for char in near_match.group())
+                if alphanumeric and match_count / len(alphanumeric) >= 0.85 and len(alphanumeric) - match_count <= 4:
+                    matched = True
+                    break
+        if not matched:
+            kept.append(line)
+    return "".join(kept)
 
 
 def perturb_jpeg(data: bytes) -> bytes:
@@ -972,7 +1036,8 @@ def _run_group(profile: str, grp: list[int], imgs: dict[int, bytes], tr: Transcr
 
 
 def transcribe_pages(doc, nums: list[int], args, tr: Transcriber,
-                     out: dict[int, tuple[str | None, str, str]]) -> None:
+                     out: dict[int, tuple[str | None, str, str]],
+                     debug_dir: Path | None = None) -> None:
     """Render các trang rồi chép theo nhóm: trang tối (ưu tiên model mạnh) trước, trang sáng (Flash-Lite 500 RPD) sau.
     Kết quả (văn bản, ghi chú, model đã chép) điền dần vào `out` (nếu bị ngắt giữa chừng thì phần đã xong vẫn được lưu)."""
     imgs: dict[int, bytes] = {}
@@ -980,8 +1045,13 @@ def transcribe_pages(doc, nums: list[int], args, tr: Transcriber,
     try:
         for n in nums:
             try:
-                imgs[n], darks[n] = render_page(doc, n - 1, args.dpi, args.contrast, not args.no_autocontrast,
-                                                args.dark_threshold)
+                debug_path = debug_dir / f"p{n:05d}.jpg" if debug_dir is not None else None
+                imgs[n], darks[n] = render_page(
+                    doc, n - 1, args.dpi, args.contrast, not args.no_autocontrast,
+                    args.dark_threshold, args.wm_white, debug_path,
+                )
+                if debug_path is not None:
+                    log(f"  Ảnh debug trang {n}: {debug_path}")
             except Exception as e:  # noqa: BLE001  (vd. lỗi render một trang)
                 out[n] = (None, f"lỗi render: {one_line(str(e))}", "fail:render")
         good = [n for n in nums if n in imgs]
@@ -1087,30 +1157,115 @@ def merge_book(name: str, work: Path, total: int, out_dir: Path,
 # Xử lý một cuốn sách
 # ----------------------------------------------------------------------------
 def run_quality(work: Path, total: int, sources: dict, src_path: Path, args, brief: bool = False) -> None:
-    """Kiểm tra chất lượng offline các trang đã có; in cảnh báo và lưu vào sources.json (mục _warnings)."""
+    """Kiểm tra chất lượng tăng dần, lưu cache/báo cáo và cập nhật sources.json."""
     pages: dict[int, str] = {}
     for n in range(1, total + 1):
         f = work / f"p{n:05d}.md"
         if f.exists():
             try:
                 pages[n] = f.read_text(encoding="utf-8")
-            except OSError:
-                pass
-    if not pages:
-        return
+            except OSError as e:
+                log(f"  (không đọc được trang {n} để kiểm tra chất lượng: {one_line(str(e))})")
+    cache_path = work / "quality.json"
     try:
-        res = quality_check.analyze(pages, vocab=args.vocab_set, max_unclear=args.max_unclear,
-                                    spell=not args.no_spell)
+        cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    except (OSError, UnicodeError, json.JSONDecodeError) as e:
+        log(f"  (không đọc được cache chất lượng; sẽ kiểm tra lại: {one_line(str(e))})")
+        cache = {}
+    rechecked = getattr(args, "_quality_rechecked", set())
+    work_key = str(work.resolve())
+    force_recheck = bool(getattr(args, "recheck_quality", False)) and work_key not in rechecked
+
+    def report_progress(done: int, count: int) -> None:
+        log(f"  Tiến độ kiểm tra chất lượng: {done}/{count} trang mới")
+
+    try:
+        vocab_path = getattr(args, "vocab", None)
+        vocab = quality_check.load_vocab(vocab_path) if vocab_path else getattr(args, "vocab_set", set())
+        res, cache = quality_check.analyze_incremental(
+            pages,
+            cache=cache,
+            vocab=vocab,
+            max_unclear=args.max_unclear,
+            spell=not args.no_spell,
+            vocab_path=vocab_path,
+            force_recheck=force_recheck,
+            progress_callback=report_progress,
+        )
     except Exception as e:  # noqa: BLE001
         log(f"  (bỏ qua kiểm tra chất lượng: {one_line(str(e))})")
         return
+    if force_recheck:
+        rechecked.add(work_key)
+        args._quality_rechecked = rechecked
+
+    log(f"  Kiểm tra chất lượng: mới {res['new_checked']} trang, bỏ qua "
+        f"{res['cached']} trang đã kiểm tra trước đó")
     for line in quality_check.format_report(res, brief=brief):
         log(line)
     sources["_warnings"] = {k: res[k] for k in ("checked", "short", "repeat", "unclear", "spell")}
     try:
+        atomic_write(cache_path, json.dumps(cache, ensure_ascii=False, indent=2))
+    except OSError as e:
+        log(f"  (không lưu được cache chất lượng: {one_line(str(e))})")
+
+    report_path = work / "quality_report.md"
+    reviewed: dict[str, str] = {}
+    try:
+        old_report = report_path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        old_report = ""
+    except (OSError, UnicodeError) as e:
+        log(f"  (không đọc được báo cáo chất lượng cũ: {one_line(str(e))})")
+        old_report = ""
+    for line in old_report.splitlines():
+        match = re.match(r"- \[([ xX])\] Trang (\d+) .*?<!-- hash:([0-9a-f]{40}) -->\s*$", line)
+        if match and match.group(1).lower() == "x":
+            reviewed[match.group(2)] = match.group(3)
+
+    issue_sets = {
+        "short": set(res["short"]),
+        "repeat": set(res["repeat"]),
+        "unclear": set(res["unclear"]),
+    }
+    report_lines = [
+        "# Báo cáo kiểm tra chất lượng",
+        "",
+        "Đánh dấu `[x]` sau khi đã rà soát trang tương ứng.",
+        "",
+    ]
+    for page_num in sorted(cache.get("pages", {}), key=int):
+        record = cache["pages"][page_num]
+        n = int(page_num)
+        parts = []
+        if n in issue_sets["short"]:
+            parts.append("trang ngắn")
+        if record.get("spell"):
+            terms = ", ".join(f'"{term}"' for term in record["spell"])
+            parts.append(f"chính tả: {terms}")
+        if n in issue_sets["repeat"]:
+            parts.append("lặp dòng")
+        if n in issue_sets["unclear"]:
+            parts.append("nhiều [không rõ]")
+        if not parts:
+            continue
+        is_reviewed = reviewed.get(page_num) == record["hash"]
+        checkbox = "x" if is_reviewed else " "
+        report_lines.append(
+            f"- [{checkbox}] Trang {n} — {' | '.join(parts)} "
+            f"<!-- hash:{record['hash']} -->"
+        )
+    if len(report_lines) == 4:
+        report_lines.append("Không có trang cần rà soát.")
+    try:
+        atomic_write(report_path, "\n".join(report_lines) + "\n")
+        log(f"  Báo cáo rà soát chất lượng: {report_path}")
+    except OSError as e:
+        log(f"  (không lưu được báo cáo chất lượng: {one_line(str(e))})")
+    try:
         atomic_write(src_path, json.dumps(sources, ensure_ascii=False))
-    except OSError:
-        pass
+    except OSError as e:
+        log(f"  (không lưu được cảnh báo chất lượng vào sources.json: {one_line(str(e))})")
 
 
 def process_book(pdf: Path, args, out_dir: Path, transcriber: Transcriber | None) -> dict:
@@ -1222,7 +1377,8 @@ def process_book(pdf: Path, args, out_dir: Path, transcriber: Transcriber | None
                                 transcriber.sleep(wait)
                         st["prev"] = time.monotonic()
                         t0 = st["prev"]
-                        transcribe_pages(doc, batch, args, transcriber, out)
+                        transcribe_pages(doc, batch, args, transcriber, out,
+                                         out_dir / ".debug" if args.test else None)
                     except QuotaExhausted:
                         stop = "quota"
                     except RuntimeLimit:
@@ -1244,6 +1400,9 @@ def process_book(pdf: Path, args, out_dir: Path, transcriber: Transcriber | None
                             failed_now[n] = kind
                             log(f"  ✘ trang {n:>4}/{total} thất bại ({kind or 'không rõ'}): {note}")
                             continue
+                        text = strip_watermark_lines(
+                            text, getattr(args, "watermark_patterns", DEFAULT_WATERMARK_PATTERNS)
+                        )
                         failed_now.pop(n, None)
                         if args.test:
                             log(f"\n----- TRANG {n} ({transcriber.last_label}, {dt:.0f}s/trang) -----\n{text}\n")
@@ -1374,8 +1533,12 @@ def parse_args() -> argparse.Namespace:
                     help=f"giây nghỉ giữa hai request khi dùng key trả phí (mặc định {DEFAULT_PAID_DELAY:g})")
     ap.add_argument("--dark-threshold", type=float, default=DARK_MEAN,
                     help=f"độ sáng trung bình (0-255) dưới mức này thì tăng tương phản mạnh hơn (mặc định {DARK_MEAN}, 0 = tắt)")
+    ap.add_argument("--wm-white", type=int, choices=range(256), default=DEFAULT_WM_WHITE,
+                    help=f"đẩy điểm trắng để xóa watermark trên trang sáng (mặc định {DEFAULT_WM_WHITE}, 0 = tắt)")
     ap.add_argument("--no-quality", action="store_true",
                     help="tắt bước kiểm tra chất lượng offline sau khi gộp file")
+    ap.add_argument("--recheck-quality", action="store_true",
+                    help="bỏ qua cache và kiểm tra lại toàn bộ trang")
     ap.add_argument("--no-spell", action="store_true", help="chỉ kiểm tra cấu trúc, bỏ kiểm tra chính tả")
     ap.add_argument("--max-unclear", type=int, default=3,
                     help="trang có từ ngần này thẻ [không rõ] trở lên thì cảnh báo (mặc định 3)")
@@ -1416,7 +1579,7 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--force", action="store_true", help="làm lại từ đầu, xóa tiến độ cũ của sách")
     ap.add_argument("--merge-only", action="store_true", help="chỉ gộp lại từ các trang đã có, không gọi API")
     ap.add_argument("--test", action="store_true",
-                    help="thử sách đầu tiên (mặc định 3 trang đầu), in ra màn hình, không lưu gì")
+                    help="thử sách đầu tiên (mặc định 3 trang đầu), in ra màn hình và lưu ảnh đã xử lý trong output/.debug/")
     ap.add_argument("--list-models", action="store_true", help="liệt kê model dùng được với key rồi thoát")
     return ap.parse_args()
 
@@ -1425,6 +1588,7 @@ def main() -> int:
     start = time.monotonic()
     common.load_project_env()
     args = parse_args()
+    args.watermark_patterns = load_watermark_patterns()
     deadline = start + args.max_runtime if args.max_runtime and args.max_runtime > 0 else None
 
     if args.list_models:
@@ -1492,7 +1656,7 @@ def main() -> int:
         f" | nghỉ {args.delay:g}s/request | tối đa {args.timeout:g}s/lần gọi | chuyển cặp sau {args.switch_after} lỗi"
         f" | {args.dpi} DPI{runtime} | kết quả: {out_dir}")
     if args.test:
-        log("Chế độ thử: không lưu tiến độ, không ghi file kết quả.")
+        log("Chế độ thử: không lưu tiến độ hoặc Markdown; ảnh sau xử lý được lưu trong output/.debug/.")
 
     results = []
     try:

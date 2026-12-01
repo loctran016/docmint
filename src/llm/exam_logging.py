@@ -2,10 +2,12 @@ from __future__ import annotations
 
 import builtins
 import contextvars
+import shutil
 import sys
 import threading
 import time
 import traceback
+import unicodedata
 from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
@@ -72,19 +74,50 @@ def _draw_statuses() -> None:
     sys.stdout.flush()
 
 
+def _terminal_width(text: str) -> int:
+    width = 0
+    for char in text:
+        if unicodedata.category(char).startswith("M"):
+            continue
+        width += 2 if unicodedata.east_asian_width(char) in {"F", "W"} else 1
+    return width
+
+
+def _truncate_status(status: str, width: int) -> str:
+    if _terminal_width(status) <= width:
+        return status
+    if width <= 0:
+        return ""
+    result = []
+    used = 0
+    for char in status:
+        char_width = (
+            0
+            if unicodedata.category(char).startswith("M")
+            else 2 if unicodedata.east_asian_width(char) in {"F", "W"} else 1
+        )
+        if used + char_width > width - 1:
+            break
+        result.append(char)
+        used += char_width
+    return "".join(result) + "…"
+
+
 def _update_status(key: str, display: str, message: str) -> None:
     text = " ".join(message.split())
     if not text:
         return
-    status = f"[{display}] đang xử lý: {text}"
-    if len(status) > 140:
-        status = status[:137] + "..."
+    width = max(1, shutil.get_terminal_size((100, 20)).columns - 1)
+    status = _truncate_status(f"[{display}] {text}", width)
     with _TERMINAL_LOCK:
+        previous = _STATUS_LINES.get(key)
+        if not sys.stdout.isatty() and previous == status:
+            return
         _STATUS_LINES[key] = status
         if sys.stdout.isatty():
             _draw_statuses()
         else:
-            sys.stdout.write(f"\r{status}")
+            sys.stdout.write(f"{status}\n")
             sys.stdout.flush()
 
 
@@ -127,10 +160,8 @@ class ExamFileLogger:
 
     @staticmethod
     def _display_path(path: Path) -> str:
-        try:
-            return path.relative_to(common.ROOT_DIR.resolve()).as_posix()
-        except ValueError:
-            return path.as_posix()
+        parent = path.parent.name
+        return f"{parent}/{path.name}" if parent else path.name
 
     def _write(self, text: str) -> None:
         with self._lock:
