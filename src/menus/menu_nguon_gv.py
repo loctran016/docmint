@@ -34,6 +34,7 @@ if str(ROOT_DIR) not in sys.path:
 
 import menu as m
 from src.core import common
+from src.core.prompts import render_prompt
 
 
 def has_key():
@@ -327,6 +328,30 @@ def do_artifacts():
     m.pause()
 
 
+def do_anki():
+    m.clear()
+    print(f"{m.B}== Tạo ANKI MP/GPB/CDHA từ Slide =={m.R}")
+    print("  1. Xuất slide PowerPoint ra PDF, giữ nguyên font tiếng Việt.")
+    print(
+        "  2. Mở Gemini hoặc Claude, tạo Gem/chat mới; dán prompt dưới đây vào Instructions hoặc đầu chat."
+    )
+    print(
+        '  3. Đính kèm PDF cùng prompt và gửi: "Tạo thẻ cho file này". '
+        "Bộ dài thì chia 20-30 trang mỗi lần."
+    )
+    print(
+        "  4. Copy khối TSV vào file .txt; trong Anki chọn File → Import, "
+        "chọn Tab và bật cho phép HTML."
+    )
+    print(
+        "  5. Gắn ảnh bằng Image Occlusion trong Anki; duyệt kỹ các thẻ gắn [suy luận]."
+    )
+    print("\n  === BẮT ĐẦU PROMPT ===\n")
+    print(render_prompt("anki_skill"))
+    print("\n  === KẾT THÚC PROMPT ===")
+    m.pause()
+
+
 # ------------------------------------------------------------------ menu
 def main_menu():
     while True:
@@ -336,22 +361,23 @@ def main_menu():
             [
                 f"INFO:Notebook: {m.id_short()} | Gemini key: {m.yn(has_key())}",
                 "MID",
-                "1|Transcript từ video YouTube (phụ đề / Whisper)",
+                "1|Transcript từ video YouTube (Whisper)",
                 "2|Slide (.pptx/.pdf) → Markdown (Gemini)",
                 "3|Tải nguồn .md lên notebook (gắn tag [SGK]/[GV]/[SLIDE])",
                 "SEP",
-                "4|Giảng bài hàng loạt theo nguồn",
-                "5|Hỏi một bài (sách / giảng viên / cả hai)",
-                "6|Kiểm tra note của tôi so với nguồn",
-                "7|Quiz / flashcards / mindmap / infographic",
+                "4|Tạo ANKI MP/GPB/CDHA từ Slide",
+                "5|Giảng bài hàng loạt theo nguồn",
+                "6|Hỏi một bài (sách / giảng viên / cả hai)",
+                "7|Kiểm tra note của tôi so với nguồn",
+                "8|Quiz / flashcards / mindmap / infographic",
                 "SEP",
-                "8|Đặt GEMINI_API_KEY",
-                "9|Mở thư mục kết quả",
+                "9|Đặt GEMINI_API_KEY",
+                "10|Mở thư mục kết quả",
                 "SEP",
                 "0|Quay lại",
             ],
         )
-        ch = m.ask("  Nhập lựa chọn của bạn [0-9] : ").lower()
+        ch = m.ask("  Nhập lựa chọn của bạn [0-10] : ").lower()
         if ch == "1":
             do_transcript()
         elif ch == "2":
@@ -359,14 +385,16 @@ def main_menu():
         elif ch == "3":
             do_upload()
         elif ch == "4":
-            do_batch()
+            do_anki()
         elif ch == "5":
-            do_ask()
+            do_batch()
         elif ch == "6":
-            do_check_note()
+            do_ask()
         elif ch == "7":
-            do_artifacts()
+            do_check_note()
         elif ch == "8":
+            do_artifacts()
+        elif ch == "9":
             if hasattr(m, "md_set_key"):
                 m.md_set_key()
             else:
@@ -374,7 +402,7 @@ def main_menu():
                     "  menu.py của bạn chưa có mục đặt key; tạo file .env với dòng GEMINI_API_KEY=..."
                 )
                 m.pause()
-        elif ch == "9":
+        elif ch == "10":
             m.open_folder(m.out_root())
         elif ch in ("0", "q"):
             return

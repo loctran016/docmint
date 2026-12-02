@@ -33,7 +33,7 @@ Mặt trước phải có số trang để mình tự ghép ảnh vào (mình d�
 
 OUTPUT
 Chỉ trả về bảng TSV (ngăn cách bằng ký tự Tab), trong một khối code, dòng đầu là tiêu đề:
-Front<Tab>Back<Tab>Tags<Tab>Trang<Tab>Ghi chú (dùng ký tự Tab thật, không viết chữ "<Tab>")
+Front Back Tags Trang Ghi chú
 
 - Front/Back: dùng <br> để xuống dòng, không dùng markdown.
 - Tags: dạng Chủ_đề::Hệ_cơ_quan::Chẩn_đoán, không dấu cách (dùng _).
