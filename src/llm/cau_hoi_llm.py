@@ -813,6 +813,7 @@ def _outline_from_notebooklm(chu_de: str) -> list[str]:
 
 
 def run_from_topic() -> int:
+    asyncio.run(common.log_active_notebook())
     chu_de = unicodedata.normalize("NFC", _ask("Vui lòng nhập chủ đề mới"))
     if not chu_de:
         print("✖ Chưa nhập chủ đề.")

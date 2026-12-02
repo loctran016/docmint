@@ -49,7 +49,7 @@ def run_bt(*extra):
     if not m.need_uv():
         return
     if S()["bt_backend"] == "api" and not m.has_key():
-        print(f"  {m.RD}Chưa có GEMINI_API_KEYS.{m.R} Đặt ở menu chính [15] rồi mục [7], hoặc chọn backend web ở mục [6] bên dưới.")
+        print(f"  {m.RD}Chưa có GEMINI_API_KEYS.{m.R} Đặt ở menu chính [5] rồi mục [7], hoặc chọn backend web ở mục [6] bên dưới.")
         return
     flags = ["--backend", S()["bt_backend"], "--thinking", S()["bt_thinking"]]
     if S()["bt_model"]:

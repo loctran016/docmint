@@ -159,6 +159,7 @@ def apply_toc(txt, target=None):
 async def main():
     args = parse_args()
     nb_id = common.read_notebook_id(args.notebook_id)
+    await common.log_active_notebook(nb_id)
     default_out = common.get_out_root() / "muc_luc"
     if args.out_root:
         out_dir, out_default = common.get_out_root(args.out_root) / "muc_luc", False

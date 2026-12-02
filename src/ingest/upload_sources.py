@@ -113,6 +113,7 @@ async def main():
     args = parse_args()
     tag = PREFIXES[args.prefix]
     notebook = resolve_notebook(args.notebook)
+    await common.log_active_notebook(notebook)
 
     files = collect(args.inputs, tag)
     if not files:

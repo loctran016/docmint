@@ -89,7 +89,7 @@ def do_transcript():
         out = m.ask("  Thư mục kết quả [transcript_out]: ") or "transcript_out"
         title = m.ask("  Tiêu đề (Enter = tên file): ")
         if not m.has_groq_key():
-            print(f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [15].")
+            print(f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15].")
             m.pause()
             return
         args = ["--audio", audio, "--lang", lang, "--out", out]
@@ -110,7 +110,7 @@ def do_transcript():
     if yes("Dùng phụ đề YouTube (yt-dlp) thay cho Groq?"):
         extra += ["--backend", "subs"]
     elif not m.has_groq_key():
-        print(f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [15] rồi mục [15].")
+        print(f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15].")
         m.pause()
         return
     else:

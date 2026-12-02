@@ -238,6 +238,7 @@ async def main():
         return
 
     nb_id = common.read_notebook_id(args.notebook_id)
+    await common.log_active_notebook(nb_id)
     list_path, items = common.resolve_list(spec["feature_files"], args.file)
     print(f"Danh sách đang dùng: {list_path} ({len(items)} bài)")
 

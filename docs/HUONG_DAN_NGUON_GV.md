@@ -77,11 +77,11 @@ Notebook: dùng `notebook_id.txt` của toolkit (menu chính mục Đặt ID not
 
 ### Menu chính
 
-Đã gắn sẵn mục **[16]** trong `menu.py` (bản đã có mục [15]). Cũng có thể chạy riêng: `uv run menu_nguon_gv.py`.
+Đã gắn sẵn mục **[6]** trong `menu.py` (bản đã có mục [5]). Cũng có thể chạy riêng: `uv run menu_nguon_gv.py`.
 
 ### `.gitignore`
 
-Thêm các dòng sau (hoặc dùng menu `[15]` → `[12]`, rồi bổ sung):
+Thêm các dòng sau (hoặc dùng menu `[5]` → `[12]`, rồi bổ sung):
 
 ```
 .env
@@ -142,7 +142,7 @@ uv run output/generate_artifacts.py mindmap "Sinh lý gan" --source giaovien
 Kết quả trong `ket_qua/artifacts_nguon/<loại>/`. Script tải đúng artifact vừa tạo (theo `artifact_id`). Hạn mức tạo nội dung tuỳ gói tài khoản.
 
 **Menu phụ:** `uv run menu_nguon_gv.py` gom các bước A đến E (hỏi từng thông tin, có chế độ `--dry-run`/`--test`).
-Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn hoặc video/playlist YouTube; vì vậy không cần tự gõ lệnh `get_medical_transcript.py --audio ...`. Có thể mở menu bằng `menu.sh`, `menu.cmd`, hoặc chọn mục `[16]` trong `menu.py`.
+Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn hoặc video/playlist YouTube; vì vậy không cần tự gõ lệnh `get_medical_transcript.py --audio ...`. Có thể mở menu bằng `menu.sh`, `menu.cmd`, hoặc chọn mục `[6]` trong `menu.py`.
 
 ## 6. GitHub Actions
 
@@ -169,7 +169,7 @@ Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn 
 |---|---|
 | `Không có nguồn READY nào có tiền tố [...]` | Tên nguồn chưa đúng quy ước hoặc nguồn chưa xử lý xong. Xem danh sách nguồn trong NotebookLM, dùng `upload_sources.py` để tải lại với `--prefix`. |
 | Giảng `giaovien` báo không tìm thấy nguồn [GV]/[SLIDE] khớp | Tên nguồn không chứa tên bài. Đổi tên nguồn, hoặc thêm `match=chuỗi` vào dòng bài, hoặc `--match`. |
-| `Chưa có ID notebook` | Ghi ID vào `notebook_id.txt` (menu chính [12]) hoặc dùng `-n`. |
+| `Chưa có ID notebook` | Ghi ID vào `notebook_id.txt` (menu chính [18]) hoặc dùng `-n`. |
 | Slide: `Thiếu LibreOffice` | `sudo apt install libreoffice-impress`. |
 | Slide: `Không còn model nào dùng được` | Sửa `GEMINI_MODEL` theo `--list-models`, hoặc đợi quota ngày reset (checkpoint đã lưu, chạy lại là tiếp tục). |
 | Transcript: `Không thấy yt-dlp` | Chạy bằng `uv run ...` (tự cài) hoặc `pip install yt-dlp`. |
@@ -177,6 +177,6 @@ Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn 
 | Actions: giảng bài báo phiên đăng nhập hết hạn | Cập nhật secret `NOTEBOOKLM_AUTH_JSON`. |
 | `generate_*` lỗi / hết hạn mức | Hạn mức tạo nội dung tuỳ gói tài khoản. Chạy lại sau. |
 | Câu trả lời lẫn nội dung bài trước | Hỏi nối vào cuộc trò chuyện cũ. Dùng `--new`/`--new-each` (xoá lịch sử chat, không khôi phục được). |
-| `menu_nguon_gv.py` báo thiếu hàm trong `menu` | `menu.py` của bạn là bản cũ; dùng bản có mục [15] (đã có `has_key`, `md_set_key`). |
+| `menu_nguon_gv.py` báo thiếu hàm trong `menu` | `menu.py` của bạn là bản cũ; dùng bản có mục [5] (đã có `has_key`, `md_set_key`). |
 
 Khi báo lỗi, gửi: tên bước đang làm (ví dụ "C. upload slide"), dòng lệnh đã chạy, và **nguyên văn** thông báo lỗi (cả traceback).

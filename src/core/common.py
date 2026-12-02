@@ -487,7 +487,7 @@ def announce_default_dirs(items) -> None:
     label = "/".join(dict.fromkeys(labels))
     print(
         f"ℹ Đang sử dụng directory cho {label} mặc định ({paths}). "
-        f"Nếu muốn, hãy sửa giá trị {keys} trong file config/dir.txt hoặc chọn mục 23 để sửa."
+        f"Nếu muốn, hãy sửa giá trị {keys} trong file config/dir.txt hoặc chọn mục 21 để sửa."
     )
 
 
@@ -512,7 +512,7 @@ def _clean_id(value):
 def read_notebook_id(cli_value=None):
     if cli_value:
         return _clean_id(cli_value)
-    env = os.environ.get("NOTEBOOK_ID")
+    env = os.environ.get("NOTEBOOK_ID") or os.environ.get("NOTEBOOKLM_NOTEBOOK")
     if env:
         return _clean_id(env)
     for f in (CONFIG_DIR / NOTEBOOK_ID_FILE.name, ROOT_DIR / NOTEBOOK_ID_FILE.name):
@@ -525,6 +525,44 @@ def read_notebook_id(cli_value=None):
         "Chưa có ID notebook. Hãy ghi ID (hoặc URL notebook) vào file notebook_id.txt,\n"
         "hoặc truyền trực tiếp trên dòng lệnh."
     )
+
+
+_NOTEBOOK_NAME_CACHE: dict[str, str | None] = {}
+
+
+async def _fetch_notebook_name(notebook_id: str) -> str:
+    if notebook_id not in _NOTEBOOK_NAME_CACHE:
+        try:
+            async with notebooklm_client() as client:
+                notebook = await client.notebooks.get(notebook_id)
+            _NOTEBOOK_NAME_CACHE[notebook_id] = getattr(notebook, "title", None)
+        except (Exception, SystemExit):  # lỗi auth/API không được làm sập menu hoặc luồng gọi
+            _NOTEBOOK_NAME_CACHE[notebook_id] = None
+    return _NOTEBOOK_NAME_CACHE[notebook_id] or "(không xác định)"
+
+
+def get_notebook_name(notebook_id=None) -> str:
+    """Lấy tên notebook một lần mỗi ID trong phiên; trả nhãn dự phòng nếu không lấy được."""
+    try:
+        notebook_id = read_notebook_id(notebook_id)
+    except (Exception, SystemExit):
+        return "(chưa chọn)"
+    try:
+        asyncio.get_running_loop()
+    except RuntimeError:
+        return asyncio.run(_fetch_notebook_name(notebook_id))
+    return _NOTEBOOK_NAME_CACHE.get(notebook_id) or "(không xác định)"
+
+
+async def log_active_notebook(notebook_id=None) -> None:
+    """Ghi notebook đang chọn; lỗi tra cứu tên không cản luồng xử lý."""
+    try:
+        active_id = read_notebook_id(notebook_id)
+    except (Exception, SystemExit):
+        print("Notebook: (chưa chọn) (ID: (chưa chọn))")
+        return
+    name = await _fetch_notebook_name(active_id)
+    print(f"Notebook: {name} (ID: {active_id})")
 
 
 @asynccontextmanager

@@ -142,6 +142,7 @@ def parse_args():
 async def main():
     args = parse_args()
     nb = resolve_notebook(args.notebook)
+    await common.log_active_notebook(nb)
     default_out = common.get_out_root() / "artifacts_nguon" / args.kind
     if args.out_root:
         out_dir, out_default = common.get_out_root(args.out_root) / "artifacts_nguon" / args.kind, False

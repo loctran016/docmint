@@ -71,11 +71,11 @@ Yêu cầu xác thực:
 9. [Obsidian: đồng bộ vào vault](#9-obsidian-đồng-bộ-vào-vault)
 10. [Debug: lỗi thường gặp](#10-debug-lỗi-thường-gặp)
 11. [Phụ lục: lệnh chạy từng script](#11-phụ-lục-lệnh-chạy-từng-script)
-12. [PDF → Markdown bằng Gemini (mục [15])](#12-pdf--markdown-bằng-gemini-menu-mục-15)
-13. [Nguồn giáo viên: transcript, slide, giảng theo nguồn (mục [16])](#13-nguồn-giáo-viên-menu-mục-16)
+12. [PDF → Markdown bằng Gemini (mục [5])](#12-pdf--markdown-bằng-gemini-menu-mục-5)
+13. [Nguồn giáo viên: transcript, slide, giảng theo nguồn (mục [6])](#13-nguồn-giáo-viên-menu-mục-6)
 14. [Giảng bài / câu hỏi tự động trên GitHub Actions](#14-giảng-bài--câu-hỏi-tự-động-trên-github-actions)
 15. [Biên tập văn phong (menu mục [13])](#15-biên-tập-văn-phong-menu-mục-13)
-16. [Xử lý bệnh án bệnh viện (menu mục [17])](#16-xử-lý-bệnh-án-bệnh-viện-menu-mục-17)
+16. [Xử lý bệnh án bệnh viện (menu mục [16])](#16-xử-lý-bệnh-án-bệnh-viện-menu-mục-16)
 
 ---
 
@@ -112,35 +112,40 @@ bash menu.sh
 │                   Ubuntu 24.04 LTS (WSL)                       │
 ├────────────────────────────────────────────────────────────────┤
 │  Notebook ID: 623ed002… | Obsidian: TẮT                        │
+│  Notebook: Sinh lý học                                          │
 │  uv: có | OCR: có | đăng nhập: có | Gemini: có                 │
 ├────────────────────────────────────────────────────────────────┤
 │ [1] Hướng dẫn (README.md)                                      │
 │ [2] Cài & set-up notebooklm-py                                 │
 │ [3] Cài & set-up OCR                                           │
 │ [4] OCR PDFs (cả thư mục)                                      │
-│ [15] PDF → Markdown bằng Gemini (process_book.py)              │
-│ [16] Nguồn giáo viên: transcript, slide, giảng theo nguồn      │
+│ [5] PDF → Markdown bằng Gemini (process_book.py)               │
+│ [6] Nguồn giáo viên: transcript, slide, giảng theo nguồn       │
 │                        ────────────────                        │
-│ [5] Kiểm tra sách: đọc mục lục Chương/Bài                      │
-│ [6] Giảng bài NotebookLM                                       │
-│ [7] Tạo câu hỏi NotebookLM                                     │
-│ [8] Tạo Mindmap                                                │
-│ [9] Tạo Infographic                                            │
-│ [10] Tạo Video                                                 │
-│ [17] Xử lý bệnh án bệnh viện                                   │
+│ [7] Kiểm tra sách: đọc mục lục Chương/Bài                      │
+│ [8] Giảng bài NotebookLM                                       │
+│ [9] Tạo câu hỏi NotebookLM                                     │
+│ [10] Tạo Mindmap                                               │
+│ [11] Tạo Infographic                                           │
+│ [12] Tạo Video                                                 │
+│ [13] Biên tập văn phong                                        │
+│ [14] Tạo bộ câu hỏi theo chủ đề                                │
+│ [15] Giải đề y khoa — 5 bước                                   │
+│ [16] Xử lý bệnh án bệnh viện                                   │
 │                        ────────────────                        │
-│ [11] Obsidian: đồng bộ vào vault                               │
-│ [12] Đặt ID notebook                                           │
-│ [13] Kiểm tra trạng thái                                       │
-│ [14] Mở thư mục                                                │
+│ [17] Obsidian: đồng bộ vào vault                               │
+│ [18] Đặt ID notebook                                           │
+│ [19] Kiểm tra trạng thái                                       │
+│ [20] Mở thư mục                                                │
+│ [21] Sửa thư mục Input/Output                                  │
 │                        ────────────────                        │
 │ [0] Thoát                                                      │
 └────────────────────────────────────────────────────────────────┘
 ```
 
-**Thứ tự dùng lần đầu:** `[2]` → `[3]` → `[12]` → `[4]` (PDF đã OCR chỉ để đọc cho rõ) → `[15]` (PDF → Markdown bằng Gemini, **đây là nguồn tải lên NotebookLM**) → `[5]` → `[6]`…`[10]`.
+**Thứ tự dùng lần đầu:** `[2]` → `[3]` → `[18]` → `[4]` (PDF đã OCR chỉ để đọc cho rõ) → `[5]` (PDF → Markdown bằng Gemini, **đây là nguồn tải lên NotebookLM**) → `[7]` → `[8]`…`[12]`.
 
-Muốn thêm transcript bài giảng của giáo viên và slide làm nguồn, rồi giảng theo từng loại nguồn: dùng `[16]` (xem mục 13).
+Muốn thêm transcript bài giảng của giáo viên và slide làm nguồn, rồi giảng theo từng loại nguồn: dùng `[6]` (xem mục 13).
 
 Menu nhớ các công tắc bạn chọn (file ẩn `.menu_settings.json`). Ctrl+C dừng tác vụ đang chạy nhưng không thoát menu.
 
@@ -155,7 +160,7 @@ notebooklm-toolkit/
 ├── 1_setup_notebooklm.py          cài notebooklm-py, đăng nhập Google
 ├── 2_setup_ocr.py                 cài OCR
 ├── 3_ocr_pdfs.py                  OCR cả thư mục PDF
-├── process_book.py                PDF scan → Markdown bằng Gemini (menu [15])
+├── process_book.py                PDF scan → Markdown bằng Gemini (menu [5])
 ├── 4_giang_bai.py                 giảng bài
 ├── 5_tao_cau_hoi.py               tạo câu hỏi
 ├── 6_muc_luc.py                   đọc mục lục sách
@@ -163,7 +168,7 @@ notebooklm-toolkit/
 ├── 8_kiem_tra_pdf.py              kiểm tra lớp chữ của PDF
 ├── 9_cap_nhat_obsidian.py         cập nhật note mục lục Obsidian
 ├── common.py                      hàm dùng chung (đừng xóa)
-├── menu_nguon_gv.py               menu phụ nguồn giáo viên (menu [16])
+├── menu_nguon_gv.py               menu phụ nguồn giáo viên (menu [6])
 ├── input/                         chuẩn bị nguồn: transcripts/, slides/, upload_sources.py
 ├── output/                        khai thác nguồn: ask_notebook.py, giang_hang_loat.py, generate_artifacts.py, prompts.py
 ├── .github/workflows/             transcribe.yml (Whisper), giang_bai.yml (giảng 1 bài từ iPhone), notebooklm_batch.yml (giảng bài / câu hỏi hàng loạt)
@@ -219,7 +224,7 @@ Liên hệ thực tế 1: Dinh dưỡng lâm sàng | tóm gọn, không cần gi
 Bài 2. Carbohydrate, lipid, protid | giảng kỹ phần chuyển hóa
 ```
 
-Không cần gõ tay: mục [5] của menu tự đọc mục lục từ NotebookLM và ghi vào đúng định dạng này (mục 5).
+Không cần gõ tay: mục [7] của menu tự đọc mục lục từ NotebookLM và ghi vào đúng định dạng này (mục 5).
 
 ---
 
@@ -236,7 +241,7 @@ Script làm: (WSL/Linux) cài `curl` và `libatomic1` bằng apt → cài Chromi
 - WSL: khi hỏi mật khẩu `sudo`, gõ mật khẩu Ubuntu (không hiện ký tự khi gõ).
 - Cửa sổ Chromium hiện ra: đăng nhập Google, vào tới trang NotebookLM, rồi quay lại terminal làm theo hướng dẫn (thường là nhấn Enter).
 
-**Lấy ID notebook:** menu `[12]` có mục liệt kê notebook (`notebooklm list`) và mục dán ID hoặc cả URL. ID là đoạn cuối URL `https://notebooklm.google.com/notebook/<ID>`. Cũng có thể sửa tay file `notebook_id.txt`.
+**Lấy ID notebook:** menu `[18]` có mục liệt kê notebook (`notebooklm list`) và mục dán ID hoặc cả URL. ID là đoạn cuối URL `https://notebooklm.google.com/notebook/<ID>`. Cũng có thể sửa tay file `notebook_id.txt`.
 
 ---
 
@@ -287,13 +292,13 @@ uv run 3_ocr_pdfs.py --langs vie --jobs 1         # chỉ tiếng Việt, giảm
 - Sách dày có thể mất từ vài phút đến vài chục phút.
 - Trong menu, chọn thư mục rỗng thì menu mở sẵn `input_pdfs/` trong Explorer để bạn chép PDF vào.
 
-**Sau khi OCR xong:** xóa source cũ trên NotebookLM, tải các file `- OCR.pdf` lên, chờ xử lý xong, rồi dùng mục [5] để kiểm tra NotebookLM đã đọc được sách chưa. Tôi chưa kiểm chứng giới hạn dung lượng/số từ mỗi source hiện nay; nếu NotebookLM từ chối file quá lớn thì tách sách theo chương rồi tải từng phần lên.
+**Sau khi OCR xong:** xóa source cũ trên NotebookLM, tải các file `- OCR.pdf` lên, chờ xử lý xong, rồi dùng mục [7] để kiểm tra NotebookLM đã đọc được sách chưa. Tôi chưa kiểm chứng giới hạn dung lượng/số từ mỗi source hiện nay; nếu NotebookLM từ chối file quá lớn thì tách sách theo chương rồi tải từng phần lên.
 
 ---
 
 ## 5. Kiểm tra sách: đọc mục lục
 
-Menu `[5]`. Có hai việc: nhờ NotebookLM đọc mục lục, và kiểm tra lớp chữ của PDF ngay trên máy.
+Menu `[7]`. Có hai việc: nhờ NotebookLM đọc mục lục, và kiểm tra lớp chữ của PDF ngay trên máy.
 
 ### 5.1. Đọc mục lục từ NotebookLM
 
@@ -334,7 +339,7 @@ In tổng số trang, số trang **không có chữ** (kèm khoảng trang, ví 
 
 ## 6. Giảng bài
 
-Menu `[6]`, hoặc:
+Menu `[8]`, hoặc:
 
 ```bash
 uv run 4_giang_bai.py --test          # thử bài đầu tiên, in ra màn hình, không lưu
@@ -366,7 +371,7 @@ Chạy lại sau khi bị ngắt: script nhớ bài nào đã xong (file ẩn `.
 
 ## 7. Tạo câu hỏi
 
-Menu `[7]`, hoặc:
+Menu `[9]`, hoặc:
 
 ```bash
 uv run 5_tao_cau_hoi.py --test            # thử bài đầu tiên
@@ -387,7 +392,7 @@ Danh sách: `cau_hoi.txt`, nếu chưa có bài thì `giao_trinh.txt`. Tùy ch�
 
 ## 8. Mindmap, Infographic, Video
 
-Menu `[8]`, `[9]`, `[10]`, hoặc:
+Menu `[10]`, `[11]`, `[12]`, hoặc:
 
 ```bash
 uv run 7_tao_media.py mindmap
@@ -414,7 +419,7 @@ Cả ba prompt đều yêu cầu tiếng Việt và chỉ dùng nội dung của
 
 ## 9. Obsidian: đồng bộ vào vault
 
-Menu `[11]`. Bật chế độ Obsidian (hoặc thêm `--obsidian` khi chạy script) để **mọi thứ biến thành một mạng lưới liên kết** thay vì các file rời:
+Menu `[17]`. Bật chế độ Obsidian (hoặc thêm `--obsidian` khi chạy script) để **mọi thứ biến thành một mạng lưới liên kết** thay vì các file rời:
 
 | Tính năng | Chi tiết |
 |---|---|
@@ -424,7 +429,7 @@ Menu `[11]`. Bật chế độ Obsidian (hoặc thêm `--obsidian` khi chạy sc
 | **Liên kết ngược** | Cuối mỗi note: `Liên kết: [[Sách]] · [[Sách#Chương]]`. |
 | **Note mục lục (hub)** | File `<Tên sách>.md` liệt kê Chương > Bài, mỗi bài kèm link tới bài giảng, đề, Quiz, mindmap, infographic, video đã tạo. Trong Graph view, các note quây quanh sách. Cập nhật tự động sau mỗi lần chạy, hoặc chạy `uv run 9_cap_nhat_obsidian.py`. |
 
-Menu `[11]` cho: bật/tắt chế độ, đặt thư mục đầu ra (kéo thả đường dẫn Windows cũng được), đặt tên note sách, cập nhật note mục lục, mở thư mục đầu ra.
+Menu `[17]` cho: bật/tắt chế độ, đặt thư mục đầu ra (kéo thả đường dẫn Windows cũng được), đặt tên note sách, cập nhật note mục lục, mở thư mục đầu ra.
 
 **Cần biết:**
 - Link trích dẫn trỏ về **note sách**, không phải đúng đoạn trang đó. NotebookLM chỉ cho số trích dẫn, và tôi không có cách xác định chính xác trang tương ứng. Đồ thị vẫn nối đúng quan hệ "note này dựa trên sách này".
@@ -455,7 +460,7 @@ Menu `[11]` cho: bật/tắt chế độ, đặt thư mục đầu ra (kéo th�
 | Triệu chứng | Cách xử lý |
 |---|---|
 | "Tesseract thiếu gói ngôn ngữ: vie" | Chạy lại bước cài OCR. WSL: `sudo apt-get install -y tesseract-ocr-vie`. Windows: kiểm tra thư mục `tessdata/` có `vie.traineddata` và `eng.traineddata` (tải tay từ kho `tesseract-ocr/tessdata_fast` nếu cần). |
-| "Chưa cài Ghostscript" (Windows) | Cài tay bản 64-bit từ ghostscript.com (winget có thể không cài được bản mới), rồi chạy `[13] Kiểm tra trạng thái`. |
+| "Chưa cài Ghostscript" (Windows) | Cài tay bản 64-bit từ ghostscript.com (winget có thể không cài được bản mới), rồi chạy `[19] Kiểm tra trạng thái`. |
 | Windows: winget cài Tesseract xong mà script vẫn báo chưa có | Đóng và mở lại menu. Script tìm trong `Program Files\Tesseract-OCR` và `%LOCALAPPDATA%`; nếu bạn cài ở chỗ khác, thêm thư mục đó vào PATH. |
 | Lỗi lạ dù đã cài đủ (Windows) | Tài liệu OCRmyPDF: dùng bản 64-bit của cả Python, Tesseract, Ghostscript, đừng trộn 32-bit với 64-bit. |
 | Máy treo hoặc hết RAM khi OCR sách dày | `uv run 3_ocr_pdfs.py --jobs 1`. |
@@ -467,8 +472,8 @@ Menu `[11]` cho: bật/tắt chế độ, đặt thư mục đầu ra (kéo th�
 | Triệu chứng | Nguyên nhân và cách xử lý |
 |---|---|
 | Script chạy mà **không in gì**, hoặc `SyntaxError ... cd ~/...` | File `.py` bị rỗng hoặc lẫn lệnh terminal khi tạo thủ công bằng `cat > ... << EOF`. Dùng đúng file trong zip. Kiểm tra: `wc -l 4_giang_bai.py` (phải vài trăm dòng, không phải 0). |
-| `Chưa có ID notebook` | Dán ID vào `notebook_id.txt` (không để dấu `#` ở đầu dòng ID) hoặc dùng menu `[12]`. |
-| `Chưa có bài nào để làm` | Cả file riêng lẫn `giao_trinh.txt` chỉ có chú thích. Điền ít nhất một bài, hoặc dùng `[5]` để đọc mục lục. |
+| `Chưa có ID notebook` | Dán ID vào `notebook_id.txt` (không để dấu `#` ở đầu dòng ID) hoặc dùng menu `[18]`. |
+| `Chưa có bài nào để làm` | Cả file riêng lẫn `giao_trinh.txt` chỉ có chú thích. Điền ít nhất một bài, hoặc dùng `[7]` để đọc mục lục. |
 | NotebookLM trả lời **"Không tìm thấy bài này trong nguồn"**, hoặc nói nguồn chỉ có một số trang (ví dụ chỉ trang 154 đến 202) | PDF là bản scan chưa có lớp chữ, hoặc tên bài không khớp sách. Xem "Khi NotebookLM không thấy các trang đầu" bên dưới. |
 | Bài giảng "trông hợp lý" nhưng không đúng sườn sách | NotebookLM không thấy bài đó nên ghép từ bài khác. Prompt đã bắt nó từ chối thay vì ghép nên lỗi này thường hiện ra thành "không tìm thấy"; nếu vẫn gặp, so tiêu đề với mục lục sách. |
 | `Lỗi (lần 1/3): ...` rồi tự thử lại | Có thể do mạng, phiên đăng nhập hết hạn hoặc giới hạn tốc độ. Đợi rồi chạy lại. Lỗi xác thực: `uv tool run --from "notebooklm-py[browser]" notebooklm login`. |
@@ -479,13 +484,13 @@ Menu `[11]` cho: bật/tắt chế độ, đặt thư mục đầu ra (kéo th�
 | `DeprecationWarning: Awaiting NotebookLMClient.from_storage(...)` | Bản script cũ. Bản trong bộ này đã dùng cú pháp mới. |
 | Số trích dẫn `[1]`, `[2, 3]` dính trong file | Dùng `--strip-cite` (hoặc chế độ Obsidian để biến thành wikilink). Xóa sau bằng regex: `\s?\[\d+(?:\s*[,\-–]\s*\d+)*\]`. |
 | Bài sau bị lẫn nội dung bài trước | Mỗi prompt đã có câu "bỏ qua các câu hỏi trước". Nếu vẫn lẫn, xóa lịch sử chat của notebook trên web rồi chạy lại với `--force`. |
-| Cảnh báo "note của bạn (không có dấu hiệu tự động), không ghi đè" | Đã có note trùng tên note sách. Đổi tên note sách ở menu `[11]` hoặc đổi tên note cũ. |
+| Cảnh báo "note của bạn (không có dấu hiệu tự động), không ghi đè" | Đã có note trùng tên note sách. Đổi tên note sách ở menu `[17]` hoặc đổi tên note cũ. |
 
 #### Khi NotebookLM không thấy các trang đầu sách
 
 Xem trước (preview) của nguồn hiển thị **hình ảnh** trang, nên bạn thấy chữ rõ không có nghĩa NotebookLM đã trích được chữ.
 
-1. Menu `[5]` → `[4]` (hoặc `uv run 8_kiem_tra_pdf.py sach.pdf`) cho biết bao nhiêu trang không có chữ.
+1. Menu `[7]` → `[4]` (hoặc `uv run 8_kiem_tra_pdf.py sach.pdf`) cho biết bao nhiêu trang không có chữ.
 2. Nếu nhiều trang không có chữ: OCR (mục 4), rồi **xóa source cũ và tải bản OCR lên**.
 3. Nếu bản OCR đủ chữ mà NotebookLM vẫn thiếu trang: file có thể quá lớn. Tách sách theo chương, tải từng phần lên cùng một notebook.
 
@@ -496,7 +501,7 @@ Xem trước (preview) của nguồn hiển thị **hình ảnh** trang, nên b�
 | Khung menu lệch hoặc ký tự `┌ ─ │` hiện lạ | Font terminal không có ký tự vẽ khung. Dùng Windows Terminal với font Cascadia Mono, Consolas hoặc Nerd Font. |
 | "Sửa danh sách" báo không thấy trình soạn thảo | WSL: `sudo apt-get install -y nano` hoặc đặt `EDITOR=vim`. Windows mở Notepad; sửa xong **lưu và đóng**, rồi nhấn Enter trong menu. |
 | Mở thư mục mà Explorer không hiện | WSL: kiểm tra `explorer.exe .` chạy được. Windows: kiểm tra đường dẫn thư mục đầu ra có tồn tại. |
-| Menu hiện `OCR: chưa` dù đã cài | Vào `[13] Kiểm tra trạng thái` để làm mới (nó kiểm tra Tesseract, Ghostscript, tiếng Việt). |
+| Menu hiện `OCR: chưa` dù đã cài | Vào `[19] Kiểm tra trạng thái` để làm mới (nó kiểm tra Tesseract, Ghostscript, tiếng Việt). |
 | Muốn xóa các công tắc đã nhớ | Xóa file ẩn `.menu_settings.json`. |
 
 ---
@@ -531,7 +536,7 @@ uv run 7_tao_media.py mindmap --obsidian
 
 ---
 
-## 12. PDF → Markdown bằng Gemini (menu mục [15])
+## 12. PDF → Markdown bằng Gemini (menu mục [5])
 
 `process_book.py` đọc PDF scan từng trang bằng Gemini (qua Google AI Studio) và chép lại thành Markdown: đoạn văn, tiêu đề `#`/`##`/`###` theo cấp bậc của sách, bảng, sơ đồ thành danh sách lồng nhau (mũi tên thành `-->`), số liệu giữ nguyên, chữ không đọc được ghi `[không rõ]`. Kết quả là văn bản sạch để tải lên NotebookLM làm nguồn, thay cho PDF scan.
 
@@ -539,11 +544,11 @@ uv run 7_tao_media.py mindmap --obsidian
 
 ### Dùng lần đầu
 
-1. Menu `[15]` → `[7]`: dán `GEMINI_API_KEY` (tạo miễn phí tại https://aistudio.google.com/apikey). Khi dán không hiện ký tự. Key được ghi vào file `.env` và `.env` tự được thêm vào `.gitignore`.
-2. `[15]` → `[9]`: liệt kê model dùng được với key của bạn. Nếu tên model mặc định bị báo không tồn tại, dùng `[8]` để đặt tên đúng.
-3. `[15]` → `[12]`: thêm `.env` và các thư mục dữ liệu (`input_pdfs/`, `output_ocr/`, `output_md/`, `ket_qua/`...) vào `.gitignore` nếu repo của bạn công khai. Đó là nội dung sách có bản quyền, không nên đưa lên GitHub.
-4. `[15]` → `[1]`: chạy thử. Nhập số trang có bảng hoặc sơ đồ (ví dụ `12`) để soát chất lượng. Kết quả in ra màn hình, không lưu gì.
-5. `[15]` → `[2]`: chạy toàn bộ.
+1. Menu `[5]` → `[7]`: dán `GEMINI_API_KEY` (tạo miễn phí tại https://aistudio.google.com/apikey). Khi dán không hiện ký tự. Key được ghi vào file `.env` và `.env` tự được thêm vào `.gitignore`.
+2. `[5]` → `[9]`: liệt kê model dùng được với key của bạn. Nếu tên model mặc định bị báo không tồn tại, dùng `[8]` để đặt tên đúng.
+3. `[5]` → `[12]`: thêm `.env` và các thư mục dữ liệu (`input_pdfs/`, `output_ocr/`, `output_md/`, `ket_qua/`...) vào `.gitignore` nếu repo của bạn công khai. Đó là nội dung sách có bản quyền, không nên đưa lên GitHub.
+4. `[5]` → `[1]`: chạy thử. Nhập số trang có bảng hoặc sơ đồ (ví dụ `12`) để soát chất lượng. Kết quả in ra màn hình, không lưu gì.
+5. `[5]` → `[2]`: chạy toàn bộ.
 
 Chạy trực tiếp không qua menu:
 
@@ -564,7 +569,7 @@ uv run process_book.py --pages 1-20,25 --book "dinh duong"
 - Nếu Gemini trả về rỗng thì thử lại với nhiệt độ cao dần; vẫn rỗng thì trang đó được đánh dấu lỗi, không ghi file và **tự làm lại ở lần chạy sau**.
 - Cuối mỗi sách, script liệt kê: trang còn thiếu (`CHƯA ĐỦ`), trang lỗi, và các trang có `[không rõ]` nên soát với sách giấy.
 
-### Các công tắc trong menu `[15]`
+### Các công tắc trong menu `[5]`
 
 | Mục | Tác dụng |
 |---|---|
@@ -583,14 +588,14 @@ PDF đầu vào có thể là bản gốc trong `input_pdfs/` hoặc bản đã 
 
 - Tải các file `.md` lên NotebookLM làm nguồn thay cho PDF scan. Vì đã là văn bản thật, bạn không còn gặp tình huống NotebookLM chỉ thấy một phần trang.
 - Với `--split`, mỗi chương là một file riêng: tải từng file thành một source để NotebookLM tập trung đúng phạm vi (mục tiêu "mỗi bài một prompt"). Chỉ tải lên khi sách không còn dòng `CHƯA ĐỦ`; file gộp khi còn thiếu trang là **bản chưa hoàn chỉnh**.
-- Mục lục (`[5]` ở menu chính) và các chức năng giảng bài, câu hỏi... dùng như cũ sau khi bạn đã tải nguồn lên.
+- Mục lục (`[7]` ở menu chính) và các chức năng giảng bài, câu hỏi... dùng như cũ sau khi bạn đã tải nguồn lên.
 
 ### Debug
 
 | Triệu chứng | Cách xử lý |
 |---|---|
-| `Chưa có GEMINI_API_KEY` | Menu `[15]` → `[7]`, hoặc tạo file `.env` cùng thư mục với một dòng `GEMINI_API_KEY=khóa_của_bạn`. |
-| Lỗi 404 / "model not found" | Tên model đã đổi hoặc bị ngừng. `[15]` → `[9]` để xem tên hiện có, `[8]` để đặt. Script bỏ qua model không tồn tại và dùng model kế tiếp trong danh sách (nếu bạn đặt nhiều model). |
+| `Chưa có GEMINI_API_KEY` | Menu `[5]` → `[7]`, hoặc tạo file `.env` cùng thư mục với một dòng `GEMINI_API_KEY=khóa_của_bạn`. |
+| Lỗi 404 / "model not found" | Tên model đã đổi hoặc bị ngừng. `[5]` → `[9]` để xem tên hiện có, `[8]` để đặt. Script bỏ qua model không tồn tại và dùng model kế tiếp trong danh sách (nếu bạn đặt nhiều model). |
 | Lỗi 401/403, "API key not valid" | Key sai hoặc bị thu hồi. Tạo key mới và đặt lại ở `[7]`. |
 | "hết quota (thường là quota ngày)" rồi dừng | Bình thường với gói miễn phí. Tiến độ đã lưu, chạy lại sau khi quota reset, hoặc thêm model dự phòng ở `[8]`. |
 | Lặp lại "giới hạn theo phút (429)" | Tăng khoảng nghỉ: `REQUEST_DELAY=10` trong `.env` hoặc `--delay 10`. |
@@ -610,26 +615,26 @@ PDF đầu vào có thể là bản gốc trong `input_pdfs/` hoặc bản đã 
 - **Model mặc định:** `gemini-3.8-flash`, `gemini-3.6-flash`, `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`, `gemini-3-flash-preview` (báo 404 thì tự thử `gemini-3-flash`), `gemma-4-31b-it` (nếu API không nhận system prompt thì script gộp vào lời nhắn). Đã bỏ `gemini-2.5-*` vì không còn cho tài khoản mới. Kết nối dùng API `v1` cho model ổn định; `v1beta` chỉ cho model preview, Gemma, `gemini-3-flash` và `gemini-2.5-flash-lite`. Thời gian chờ mỗi lần gọi mặc định 180 giây. Đổi bằng `GEMINI_MODEL` hoặc `--model`; xem tên model hiện có bằng `--list-models`.
 - **Chọn model theo độ sáng trang:** trang sáng (đa số) chỉ dùng Flash-Lite: lỗi quá tải thì xoay giữa các model và key Flash-Lite (hoặc chờ), chỉ đổi sang model mạnh khi mọi Flash-Lite của mọi key đã khóa cứng; trang chụp tối (độ sáng trung bình dưới `--dark-threshold`, mặc định 150) ưu tiên `gemini-3.8-flash`, `gemini-3.6-flash`, rồi mới tới model khác. Hai nhóm dùng chung trạng thái quota của từng cặp (key, model).
 - **Flash-Lite** chạy mỗi request 1 trang (`--lite-pages`), các model Flash lớn gộp `--pages-per-req` trang. Script giữ đúng giới hạn request/phút của từng model (Flash 5, Flash-Lite 15).
-- **Key trả phí (chốt chặn cuối):** đặt `GEMINI_PAID_API_KEY` trong `.env` rồi chạy với `--allow-paid` (hoặc bật mục `[13]` trong menu `[15]`). Chỉ dùng khi mọi cặp key miễn phí đã khóa cứng vì hết quota ngày; mỗi lần chạy tối đa `--paid-max-pages` trang (mặc định 300, có thể vượt vài trang vì gộp batch); model mặc định `gemini-3.1-flash-lite`, đổi bằng `--paid-model`. Cuối phiên script in số trang, số request và số token đã dùng trên key trả phí. Mặc định TẮT.
+- **Key trả phí (chốt chặn cuối):** đặt `GEMINI_PAID_API_KEY` trong `.env` rồi chạy với `--allow-paid` (hoặc bật mục `[13]` trong menu `[5]`). Chỉ dùng khi mọi cặp key miễn phí đã khóa cứng vì hết quota ngày; mỗi lần chạy tối đa `--paid-max-pages` trang (mặc định 300, có thể vượt vài trang vì gộp batch); model mặc định `gemini-3.1-flash-lite`, đổi bằng `--paid-model`. Cuối phiên script in số trang, số request và số token đã dùng trên key trả phí. Mặc định TẮT.
 - **Ghi nguồn từng trang:** file `output_md/.pages/<sách>/sources.json` ghi model đã chép từng trang; cuối mỗi sách log in tổng hợp theo model. Khi quota model tốt hơn hồi lại, `--redo-models gemini-3.1-flash-lite` làm lại riêng các trang do model đó chép.
 - **Trang chụp thiếu sáng:** tự đo độ sáng từng trang; trang tối được tăng tương phản mạnh hơn (`--dark-threshold`, đặt 0 để tắt). Ảnh gửi đi dùng `media_resolution` cao; model nào từ chối tham số này thì tự bỏ.
-- **RECITATION (Gemini từ chối chép):** một luồng chung cho mọi model và key. (1) Nhóm nhiều trang dính thì tách thành 1 trang/request. (2) Chạy **một lần** nhánh fallback trên Gemini: ảnh biến đổi nhẹ (xoay -0,4 độ, crop 2px, xoay 0,8 độ) và prompt yêu cầu chèn `[§]` sau mỗi 4 đến 5 từ để phá chuỗi trùng khớp; sau khi nhận, script xóa `[§]` và chuẩn hóa khoảng trắng. (3) Vẫn bị từ chối và có `GROQ_API_KEYS`: gửi ảnh gốc sang Groq Vision (mặc định `qwen/qwen3.8-27b`, đổi bằng `GROQ_MODELS`) với prompt chép nguyên văn. Nguồn trang ghi là `groq/...`, các trang đó nằm trong `_recitation_groq_fallback` của `sources.json` và được liệt kê cuối mỗi sách và cuối phiên chạy để bạn lướt kiểm tra lại dấu tiếng Việt. (4) Không có Groq hoặc Groq cũng không chép được: trang được báo "chưa chép được" và để lại cho lần chạy sau. Đặt key Groq bằng mục `[15]` trong menu `[15]` hoặc dòng `GROQ_API_KEYS=` trong `.env`; `--no-groq` để tắt, `GROQ_MODELS` để đổi model.
+- **RECITATION (Gemini từ chối chép):** một luồng chung cho mọi model và key. (1) Nhóm nhiều trang dính thì tách thành 1 trang/request. (2) Chạy **một lần** nhánh fallback trên Gemini: ảnh biến đổi nhẹ (xoay -0,4 độ, crop 2px, xoay 0,8 độ) và prompt yêu cầu chèn `[§]` sau mỗi 4 đến 5 từ để phá chuỗi trùng khớp; sau khi nhận, script xóa `[§]` và chuẩn hóa khoảng trắng. (3) Vẫn bị từ chối và có `GROQ_API_KEYS`: gửi ảnh gốc sang Groq Vision (mặc định `qwen/qwen3.8-27b`, đổi bằng `GROQ_MODELS`) với prompt chép nguyên văn. Nguồn trang ghi là `groq/...`, các trang đó nằm trong `_recitation_groq_fallback` của `sources.json` và được liệt kê cuối mỗi sách và cuối phiên chạy để bạn lướt kiểm tra lại dấu tiếng Việt. (4) Không có Groq hoặc Groq cũng không chép được: trang được báo "chưa chép được" và để lại cho lần chạy sau. Đặt key Groq bằng mục `[15]` trong menu `[5]` hoặc dòng `GROQ_API_KEYS=` trong `.env`; `--no-groq` để tắt, `GROQ_MODELS` để đổi model.
 - **Thử lại nhiều vòng:** trang chưa xong vì lỗi tạm thời, quá tải hoặc phản hồi rỗng được làm lại nhiều vòng (`--retry-wait`, mặc định chờ 120 giây nhân số vòng, tối đa 600) cho tới khi xong, hết quota ngày, hoặc chạm `--max-runtime`. Không có `--max-runtime` thì tối đa 5 vòng (`--retry-rounds`). Trang bị RECITATION không thử lại trong vòng này.
 - **Kiểm tra chất lượng offline (không dùng AI):** sau khi gộp file, và khi script nghỉ chờ quota từ 2 phút trở lên (chỉ khi có trang mới), script quét các trang đã xong và in cảnh báo ra log, đồng thời lưu vào mục `_warnings` của `sources.json`. Không tự sửa file, không gọi API. Gồm: trang ngắn bất thường, lặp dòng liên tiếp từ 3 lần, trang có từ 3 thẻ `[không rõ]` (`--max-unclear`), và chính tả: tiếng Việt kiểm tra từng âm tiết theo quy tắc ngữ âm (bắt lỗi mất dấu như `hoc` thay `học`, `tiêt` thay `tiết`, dấu sai, ký tự dính), tiếng Anh dùng từ điển `pyspellchecker`, thuật ngữ y khoa lấy từ `medical_terms.txt` (thêm từ bạn thấy bị báo nhầm). Tên riêng viết hoa giữa câu, từ viết tắt in hoa và từ có đuôi y khoa phổ biến (`-itis`, `-osis`...) được bỏ qua. Tắt bằng `--no-quality` hoặc `--no-spell`; `--merge-only` chạy lại riêng bước này mà không gọi API. Chưa tích hợp LanguageTool và Harper.
 - **Prompt:** thêm quy tắc nối chữ cái phóng to đầu đoạn (drop cap), đọc xuyên vệt dạ quang, bỏ chữ ngược hằn từ mặt sau, bỏ watermark scan, số trang đứng riêng và nét bút ở lề.
 
 ---
 
-## 13. Nguồn giáo viên (menu mục [16])
+## 13. Nguồn giáo viên (menu mục [6])
 
 Gói này thêm transcript bài giảng (video), slide, tải nguồn lên notebook theo quy ước tên `[SGK]` / `[GV]` / `[SLIDE]`, rồi giảng bài / kiểm tra note **chỉ dựa trên nguồn đã chọn**. Hướng dẫn đầy đủ, thứ tự chạy thử và bảng debug nằm trong **`README_nguon_gv.md`**.
 
-Mở bằng menu chính `[16]`, hoặc chạy riêng `uv run menu_nguon_gv.py`. Các script chạy **từ thư mục gốc toolkit**, ví dụ `uv run output/ask_notebook.py ca_hai "Sinh lý gan"`.
+Mở bằng menu chính `[6]`, hoặc chạy riêng `uv run menu_nguon_gv.py`. Các script chạy **từ thư mục gốc toolkit**, ví dụ `uv run output/ask_notebook.py ca_hai "Sinh lý gan"`.
 
-Luồng gợi ý cho mỗi môn (mỗi môn một notebook, đổi ID ở `[12]`):
+Luồng gợi ý cho mỗi môn (mỗi môn một notebook, đổi ID ở `[18]`):
 
 0. Transcript video: `uv run input/transcripts/get_medical_transcript.py --url ...` dùng Groq Whisper rồi Gemini làm sạch (cần `GROQ_API_KEYS`, ffmpeg; chi tiết ở `README_nguon_gv.md`).
-1. `[15]` chuyển sách sang Markdown → `[16]` tải lên với tiền tố `[SGK]` (`upload_sources.py --prefix SGK output_md/`).
+1. `[5]` chuyển sách sang Markdown → mục tải nguồn trong menu giáo viên với tiền tố `[SGK]` (`upload_sources.py --prefix SGK output_md/`).
 2. Transcript video giáo viên → tải lên với tiền tố `[GV]`.
 3. Slide → Markdown chỉ chữ (`*.notebooklm.md`) → tải lên với tiền tố `[SLIDE]`.
 4. Giảng bài ba chế độ: `sach`, `giaovien`, `ca_hai`; thêm `kiemtra_note` để soát note của bạn.
@@ -641,7 +646,7 @@ Luồng gợi ý cho mỗi môn (mỗi môn một notebook, đổi ID ở `[12]`
 
 ## 14. Giảng bài / câu hỏi tự động trên GitHub Actions
 
-Workflow `.github/workflows/notebooklm_batch.yml` làm giống menu `[6]` đến `[10]`: đọc danh sách bài, nhờ NotebookLM làm từng bài, lưu thành file. **Mọi chức năng đều đọc `giang_bai.txt`**, mỗi lần chạy chỉ làm một chức năng. **Không commit gì vào repo**, nên thư mục của bạn không bị đụng tới.
+Workflow `.github/workflows/notebooklm_batch.yml` làm giống menu `[8]` đến `[12]`: đọc danh sách bài, nhờ NotebookLM làm từng bài, lưu thành file. **Mọi chức năng đều đọc `giang_bai.txt`**, mỗi lần chạy chỉ làm một chức năng. **Không commit gì vào repo**, nên thư mục của bạn không bị đụng tới.
 
 | Thứ | Nằm ở đâu |
 |---|---|
@@ -654,7 +659,7 @@ Phần mô tả của mỗi release liệt kê giống phần "TỔNG KẾT" khi
 
 | Menu | Ô trong workflow |
 |---|---|
-| `[6]` Giảng bài / `[7]` Câu hỏi / `[8]` Mindmap / `[9]` Infographic / `[10]` Video | `feature` = `giang` / `hoi` / `mindmap` / `infographic` / `video` |
+| `[8]` Giảng bài / `[9]` Câu hỏi / `[10]` Mindmap / `[11]` Infographic / `[12]` Video | `feature` = `giang` / `hoi` / `mindmap` / `infographic` / `video` |
 | 1. Chạy thử bài đầu tiên | `mode` = `test` (kết quả hiện ở trang tóm tắt, không lưu, không tạo release) |
 | 2. Chạy toàn bộ danh sách | `mode` = `run` |
 | Nhập danh sách bài | `lessons` (xem bên dưới) |
@@ -688,7 +693,7 @@ Workflow **ghi đè `giang_bai.txt`** trên máy chạy bằng danh sách này (
 - Secret `NOTEBOOKLM_AUTH_JSON` cho phép truy cập tài khoản NotebookLM đó. Chỉ cho người bạn tin quyền ghi vào repo.
 - Release của repo public ai cũng tải được, nên nếu bài giảng sinh từ sách có bản quyền thì dùng repo private.
 - Release `giang-...`, `hoi-...` tích dần theo từng lần chạy, bạn xoá bớt tay khi muốn. Đừng xoá `giang-progress`.
-- OCR và PDF → Markdown vẫn chạy trên máy bạn (menu `[3]`, `[4]`, `[15]`), không còn workflow OCR trên GitHub.
+- OCR và PDF → Markdown vẫn chạy trên máy bạn (menu `[3]`, `[4]`, `[5]`), không còn workflow OCR trên GitHub.
 
 ---
 
@@ -715,7 +720,7 @@ Chạy: menu `[13]` hoặc `uv run src/menus/menu_bien_tap.py`.
 
 **Backend web (tuỳ chọn, `--backend web`):** dùng thư viện không chính thức `gemini-webapi` với cookie tài khoản Google để tận dụng gói Pro. Chạy bằng `uv run --with gemini-webapi bien_tap.py --backend web` (cần Python 3.11 trở lên), đặt `GEMINI_SECURE_1PSID` và `GEMINI_SECURE_1PSIDTS` trong `.env`. Mỗi lần gọi dùng `temporary=True` nên không làm rác lịch sử chat; `--gem "tên"` để dùng Gem. Chạy tuần tự, nghỉ 15 đến 25 giây giữa các lần. Chỉ nên chạy trên máy cá nhân, không đưa cookie lên GitHub Actions; thư viện này không do Google hỗ trợ nên có thể hỏng khi giao diện web đổi, và việc dùng nó có rủi ro với tài khoản. Phần này mình viết theo README của thư viện, chưa chạy thật.
 
-## 16. Xử lý bệnh án bệnh viện (menu mục [17])
+## 16. Xử lý bệnh án bệnh viện (menu mục [16])
 
 Chọn file bệnh án `.pdf`, `.txt` hoặc `.md`; nhập các lý do nhập viện/triệu chứng cách nhau bằng dấu phẩy, hoặc để trống để pipeline tự nhận diện. Chọn mức suy luận `high`/`max` (mặc định `max`) và thư mục kết quả (mặc định `workspace/ket_qua/benh_an_sv/`). Kết quả được lưu trong thư mục con mang tên file bệnh án; mở `04_gui_claude.md` để dán sang Claude kiểm tra chéo.
 

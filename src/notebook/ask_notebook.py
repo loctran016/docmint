@@ -155,6 +155,7 @@ async def ask_sources(client, notebook, prompt, source_ids, retries=3):
 
 async def run(args):
     notebook = resolve_notebook(args.notebook)
+    await common.log_active_notebook(notebook)
     note = Path(args.note).read_text(encoding="utf-8") if args.note else None
     prompt = build_prompt(args.mode, args.lesson, note, structured=not args.plain)
 

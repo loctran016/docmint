@@ -64,6 +64,7 @@ def parse_args():
 async def main():
     args = parse_args()
     nb = resolve_notebook(args.notebook_id)
+    await common.log_active_notebook(nb)
     list_path, items = common.resolve_list([common.GIANG_BAI_FILE.name], args.file)
     print(f"Danh sách đang dùng: {list_path} ({len(items)} bài) | chế độ: {MODE_LABEL[args.mode]}")
 

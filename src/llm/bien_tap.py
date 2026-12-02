@@ -4,7 +4,7 @@
 # dependencies = ["google-genai", "python-dotenv"]
 # ///
 """
-Lớp biên tập văn phong (menu [17]): viết lại bài giảng thô từ NotebookLM thành văn phong sách giáo khoa,
+Lớp biên tập văn phong (menu [13]): viết lại bài giảng thô từ NotebookLM thành văn phong sách giáo khoa,
 tách biệt khỏi bước hút dữ liệu của NotebookLM.
 
     ket_qua/giang_bai/*.md  (thô)  --copy-->  ket_qua/raw/   (bản thô, không bao giờ bị ghi đè)

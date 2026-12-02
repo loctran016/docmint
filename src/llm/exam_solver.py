@@ -1725,6 +1725,7 @@ async def _main_async() -> None:
     if not pdfs:
         raise SystemExit(1)
 
+    await common.log_active_notebook()
     formula_mode = args.formula_mode
     processed_count = 0
     failures: list[str] = []

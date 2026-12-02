@@ -240,7 +240,7 @@ def need_uv():
 
 def need_id():
     if not get_id():
-        print(f"  {RD}Chưa có ID notebook.{R} Hãy chọn [20] ở menu chính để đặt ID trước.")
+        print(f"  {RD}Chưa có ID notebook.{R} Hãy chọn [18] ở menu chính để đặt ID trước.")
         return False
     return True
 
@@ -340,7 +340,7 @@ def setup_nlm():
     print(f"{B}== Cài & set-up notebooklm-py =={R}")
     exec_uv("src/ingest/setup_notebooklm.py")
     if not get_id():
-        print("\n  Bước tiếp theo: chọn [20] ở menu chính để đặt ID notebook.")
+        print("\n  Bước tiếp theo: chọn [18] ở menu chính để đặt ID notebook.")
     pause()
 
 
@@ -389,7 +389,7 @@ def do_ocr():
     pause()
 
 
-# ------------------------------------------------------------------ 15. PDF -> Markdown bằng Gemini
+# ------------------------------------------------------------------ 5. PDF -> Markdown bằng Gemini
 ENV_FILE = common.TOOLKIT_DIR / ".env"
 KEY_NAMES = ("GEMINI_API_KEYS", "GEMINI_API_KEY", "GOOGLE_API_KEY")
 GITIGNORE_PATTERNS = [".env", ".menu_settings.json", "workspace/", "tessdata/", ".cache/",
@@ -709,7 +709,7 @@ def md_menu():
             return
 
 
-# ------------------------------------------------------------------ 5. kiểm tra sách
+# ------------------------------------------------------------------ 7. kiểm tra sách
 def book_menu():
     while True:
         clear()
@@ -755,7 +755,7 @@ def book_menu():
             return
 
 
-# ------------------------------------------------------------------ 6-10. các chức năng tạo nội dung
+# ------------------------------------------------------------------ 8-12. các chức năng tạo nội dung
 FEATURES = {
     "giang": dict(title="GIẢNG BÀI", cmd=["src/notebook/giang_bai.py"], files=[common.GIANG_BAI_FILE.name], out="giang_bai"),
     "hoi": dict(title="TẠO CÂU HỎI", cmd=["src/notebook/tao_cau_hoi.py"], files=[common.CAU_HOI_FILE.name, "cauhoi.txt"], out="cau_hoi"),
@@ -856,7 +856,7 @@ def feature_menu(kind):
             return
 
 
-# ------------------------------------------------------------------ 11. Obsidian
+# ------------------------------------------------------------------ 17. Obsidian
 def obsidian_menu():
     while True:
         clear()
@@ -900,12 +900,14 @@ def obsidian_menu():
             return
 
 
-# ------------------------------------------------------------------ 12. ID notebook
+# ------------------------------------------------------------------ 18. ID notebook
 def set_id():
     while True:
         clear()
         draw_menu("ĐẶT ID NOTEBOOK", [
-            f"INFO:ID hiện tại: {id_short()}", "MID",
+            f"INFO:ID hiện tại: {id_short()}",
+            f"INFO:Notebook: {common.get_notebook_name()}",
+            "MID",
             "1|Liệt kê notebook của tôi (để xem ID)",
             "2|Nhập ID hoặc URL notebook",
             "SEP", "0|Quay lại menu chính"])
@@ -923,7 +925,7 @@ def set_id():
             return
 
 
-# ------------------------------------------------------------------ 13. trạng thái
+# ------------------------------------------------------------------ 19. trạng thái
 def status():
     clear()
     print(f"{B}== Kiểm tra trạng thái =={R}\n")
@@ -943,7 +945,7 @@ def status():
     print(f" {ok if 'vie' in langs else bad} Gói tiếng Việt cho Tesseract: {'có' if 'vie' in langs else 'chưa có  → chọn [3]'}")
     _ocr_cache["ready"] = bool(tess and gs and "vie" in langs)
 
-    print(f" {ok} ID notebook: {get_id()}" if get_id() else f" {bad} chưa có ID notebook  → chọn [20]")
+    print(f" {ok} ID notebook: {get_id()}" if get_id() else f" {bad} chưa có ID notebook  → chọn [18]")
     print(f" {ok} GEMINI_API_KEY đã được đặt" if has_key()
           else f" {bad} chưa có GEMINI_API_KEY  → chọn [5] rồi đặt key trong menu")
 
@@ -968,7 +970,7 @@ def status():
     pause()
 
 
-# ------------------------------------------------------------------ 14. mở thư mục
+# ------------------------------------------------------------------ 20. mở thư mục
 def open_menu():
     while True:
         targets = {"1": common.TOOLKIT_DIR, "2": common.DEFAULT_INPUT_PDFS, "3": common.DEFAULT_OUTPUT_OCR, "4": out_root(),
@@ -988,7 +990,7 @@ def open_menu():
             return
 
 
-# ------------------------------------------------------------------ 23. thư mục input/output
+# ------------------------------------------------------------------ 21. thư mục input/output
 def dir_specs():
     root = out_root()
     return [
@@ -1086,13 +1088,6 @@ def dir_menu():
 
 
 # ------------------------------------------------------------------ menu chính
-def handle_pending_feature(title):
-    clear()
-    print(f"{B}== {title} =={R}\n")
-    print("  Tính năng đang phát triển / chờ cấu hình backend LLM (DeepSeek).")
-    pause()
-
-
 def run_benh_an_sv():
     clear()
     print(f"{B}== Xử lý bệnh án bệnh viện =={R}\n")
@@ -1215,14 +1210,12 @@ def main_menu():
         "13": lambda: exec_uv("src/menus/menu_bien_tap.py"),
         "14": lambda: exec_uv("src/llm/cau_hoi_llm.py"),
         "15": run_exam_solver,
-        "16": lambda: handle_pending_feature("Tạo Anki, Flashcard"),
-        "17": run_benh_an_sv,
-        "18": lambda: handle_pending_feature("Đang chờ update"),
-        "19": obsidian_menu,
-        "20": set_id,
-        "21": status,
-        "22": open_menu,
-        "23": dir_menu,
+        "16": run_benh_an_sv,
+        "17": obsidian_menu,
+        "18": set_id,
+        "19": status,
+        "20": open_menu,
+        "21": dir_menu,
     }
     while True:
         clear()
@@ -1230,6 +1223,7 @@ def main_menu():
         draw_menu("BỘ CÔNG CỤ NOTEBOOKLM", [
             f"CTR:{pretty}", "MID",
             f"INFO:Notebook ID: {id_short()} | Obsidian: {onoff(S['obs'])}",
+            f"INFO:Notebook: {common.get_notebook_name()}",
             f"INFO:uv: {yn(UV)} | OCR: {yn(ocr_ready())} | đăng nhập: {yn(has_login)} | Gemini: {yn(has_key())}",
             "MID",
             "CTR:── CÀI ĐẶT & NHẬP LIỆU ──",
@@ -1252,19 +1246,17 @@ def main_menu():
             "CTR:── Gemini Notebook + LLM ──",
             "14|Tạo bộ câu hỏi theo chủ đề",
             "15|Giải đề y khoa — 5 bước (NotebookLM + LLM)",
-            "16|Tạo Anki, Flashcard",
-            "17|Xử lý bệnh án bệnh viện",
-            "18|Đang chờ update",
+            "16|Xử lý bệnh án bệnh viện",
             "MID",
             "CTR:── ĐỒNG BỘ & TIỆN ÍCH ──",
-            "19|Obsidian: đồng bộ vào vault",
-            "20|Đặt ID notebook",
-            "21|Kiểm tra trạng thái",
-            "22|Mở thư mục",
-            "23|Sửa thư mục Input/Output",
+            "17|Obsidian: đồng bộ vào vault",
+            "18|Đặt ID notebook",
+            "19|Kiểm tra trạng thái",
+            "20|Mở thư mục",
+            "21|Sửa thư mục Input/Output",
             "SEP",
             "0|Thoát"])
-        ch = ask("  Nhập lựa chọn của bạn [0-23] : ").lower()
+        ch = ask("  Nhập lựa chọn của bạn [0-21] : ").lower()
         if ch in ("0", "q"):
             print()
             return
