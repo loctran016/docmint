@@ -338,7 +338,7 @@ def main_menu():
                 "MID",
                 "1|Transcript từ video YouTube (phụ đề / Whisper)",
                 "2|Slide (.pptx/.pdf) → Markdown (Gemini)",
-                "3|Tải nguồn .md lên notebook ([SGK]/[GV]/[SLIDE])",
+                "3|Tải nguồn .md lên notebook (gắn tag [SGK]/[GV]/[SLIDE])",
                 "SEP",
                 "4|Giảng bài hàng loạt theo nguồn",
                 "5|Hỏi một bài (sách / giảng viên / cả hai)",
