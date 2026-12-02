@@ -1,14 +1,22 @@
 import sys
 from pathlib import Path as _Path
+
 from src.core.prompts import render_prompt
+
 _DOCMINT_REPO_BOOTSTRAP = True
-_DOCMINT_ROOT = next((d for d in (_Path(__file__).resolve(), *_Path(__file__).resolve().parents)
-                      if (d / ".git").exists()), _Path.cwd())
+_DOCMINT_ROOT = next(
+    (
+        d
+        for d in (_Path(__file__).resolve(), *_Path(__file__).resolve().parents)
+        if (d / ".git").exists()
+    ),
+    _Path.cwd(),
+)
 if str(_DOCMINT_ROOT) not in sys.path:
     sys.path.insert(0, str(_DOCMINT_ROOT))
 """Prompt tách riêng để chỉnh lời lẽ mà không đụng logic.
 
-Quy ước tiền tố nguồn: [SGK] sách, [GV] transcript giáo viên, [SLIDE] slide.
+Quy ước tiền tố nguồn: [SGK] sách, [GV] transcript giảng viên, [SLIDE] slide.
 """
 
 COMMON = render_prompt("notebook_common")

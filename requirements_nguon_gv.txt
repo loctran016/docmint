@@ -1,4 +1,4 @@
-# Thư viện Python cho gói "nguồn giáo viên" (nếu dùng pip thay cho `uv run`).
+# Thư viện Python cho gói "nguồn giảng viên" (nếu dùng pip thay cho `uv run`).
 # Mỗi script đã khai báo thư viện ngay đầu file nên `uv run đường/dẫn/script.py` tự cài, không cần file này.
 pymupdf
 pillow

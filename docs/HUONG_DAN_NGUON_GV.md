@@ -1,4 +1,4 @@
-# Gói "Nguồn giáo viên": transcript, slide, tải nguồn, giảng theo nguồn
+# Gói "Nguồn giảng viên": transcript, slide, tải nguồn, giảng theo nguồn
 
 Gói này đã được ghép vào toolkit (bổ sung, không ghi đè file nào của toolkit). Mục tiêu: mỗi môn học là một notebook NotebookLM riêng, nạp ba loại nguồn, rồi giảng bài / kiểm tra note **chỉ dựa trên nguồn đã chọn**.
 
@@ -9,24 +9,25 @@ Gói này đã được ghép vào toolkit (bổ sung, không ghi đè file nào
 ```
 INPUT (chuẩn bị nguồn)                              OUTPUT (khai thác từ notebook)
 ────────────────────────────────────────            ───────────────────────────────────
-[SGK]   Sách → Markdown (process_book.py, đã có)    Giảng bài: sách / giáo viên / cả hai
+[SGK]   Sách → Markdown (process_book.py, đã có)    Giảng bài: sách / giảng viên / cả hai
 [GV]    Video bài giảng → transcript .md            Kiểm tra note của bạn
 [SLIDE] Slide (.pptx/.pdf) → .md có mô tả sơ đồ     Quiz, flashcards, mindmap, infographic
 Tài liệu ngoài (y văn, Ninja Nerd...): tự học, không tự động hoá
 ```
 
 Vì sao như vậy:
+
 - NotebookLM đọc chữ tốt, đọc sơ đồ kém, nên mọi nguồn đều thành **Markdown thuần chữ**. Ảnh slide chỉ để bạn đọc trong Obsidian.
-- **Quy ước tên nguồn là chìa khoá** nối input với output. Bước tải đặt tên có tiền tố; bước giảng chọn nguồn **thật sự** bằng `source_ids` theo tiền tố, nên "chỉ sách" hay "chỉ giáo viên" bị giới hạn ở tầng nguồn chứ không chỉ nhờ prompt.
+- **Quy ước tên nguồn là chìa khoá** nối input với output. Bước tải đặt tên có tiền tố; bước giảng chọn nguồn **thật sự** bằng `source_ids` theo tiền tố, nên "chỉ sách" hay "chỉ giảng viên" bị giới hạn ở tầng nguồn chứ không chỉ nhờ prompt.
 - Transcript có 2 tầng: tầng 1 lấy phụ đề YouTube ngay trên máy (nhẹ, nhanh); tầng 2 chạy Whisper trên GitHub Actions, chỉ khi video không có phụ đề (máy không có GPU).
 
 ## 2. Quy ước tên nguồn (bắt buộc nhất quán)
 
-| Tiền tố | Nội dung | Ví dụ |
-|---|---|---|
-| `[SGK]` | Sách giáo khoa Markdown | `[SGK] Sinh lý học - Tiêu hoá` |
-| `[GV]` | Transcript bài giảng | `[GV] Sinh lý gan` |
-| `[SLIDE]` | Slide bản `*.notebooklm.md` | `[SLIDE] Sinh lý gan` |
+| Tiền tố   | Nội dung                    | Ví dụ                          |
+| --------- | --------------------------- | ------------------------------ |
+| `[SGK]`   | Sách giáo khoa Markdown     | `[SGK] Sinh lý học - Tiêu hoá` |
+| `[GV]`    | Transcript bài giảng        | `[GV] Sinh lý gan`             |
+| `[SLIDE]` | Slide bản `*.notebooklm.md` | `[SLIDE] Sinh lý gan`          |
 
 `[GV]` và `[SLIDE]` được ghép với bài theo **tên**: nguồn `[GV] Sinh lý gan` khớp bài "Bài 5. Sinh lý gan" (so sánh không dấu, bỏ phần "Bài N."). Tên nguồn nên chứa tên bài. Muốn chỉ định tay, thêm `match=chuỗi` vào dòng của bài trong danh sách.
 
@@ -99,6 +100,7 @@ giang_out/
 uv run input/transcripts/get_medical_transcript.py --url "https://youtu.be/..." --lang vi
 uv run input/transcripts/get_medical_transcript.py --url "https://www.youtube.com/playlist?list=..." --slides slide.notebooklm.md
 ```
+
 Luồng: yt-dlp tải audio → ffmpeg nén mono 16kHz 48kbps và cắt đoạn ~15 phút → Groq (`whisper-large-v3`, bị giới hạn thì `whisper-large-v3-turbo`, xoay `GROQ_API_KEYS`) → cache thô `.cache/transcripts/raw/{video_id}.json` → Gemini sửa thuật ngữ, dấu câu, chia đề mục, giữ nguyên nội dung → `transcripts/<tên video>.md`. Cache thô có rồi thì bỏ qua STT; từng đoạn audio cũng được cache nên chạy dở có thể chạy lại tiếp. Cờ: `--upgrade-stt` (chép lại), `--no-clean` (chỉ bản thô), `--force`, `--slides`, `--cookies`/`--browser` (video Unlisted hoặc YouTube chặn). Link video có `&list=...` vẫn chỉ tải video đó. Cách cũ vẫn dùng được: `--backend subs` (phụ đề yt-dlp) và `--backend actions` (cũng là cờ `--whisper` cũ).
 
 **B. Slide**
@@ -106,6 +108,7 @@ Luồng: yt-dlp tải audio → ffmpeg nén mono 16kHz 48kbps và cắt đoạn 
 ```bash
 uv run input/slides/slides_to_md.py "Sinh ly gan.pptx"        # hoặc .pdf
 ```
+
 Ra `slides_out/<tên>/<tên>.md` (có ảnh, cho Obsidian) và `<tên>.notebooklm.md` (chỉ chữ, để tải lên NotebookLM). Bị ngắt thì chạy lại sẽ làm tiếp. Hãy thử trước với file nhỏ vài slide.
 
 **C. Tải nguồn lên (xem trước bằng --dry-run)**
@@ -117,6 +120,7 @@ uv run input/upload_sources.py --prefix SLIDE slides_out/            # chỉ l�
 uv run input/upload_sources.py --prefix SGK output_md/               # sách đã chuyển bằng process_book.py
 uv run input/upload_sources.py --prefix SLIDE --merge-as "Sinh lý gan" slides_out/Gan1 slides_out/Gan2
 ```
+
 Nguồn trùng tên được bỏ qua. Script đọc hạn mức nguồn từ tài khoản và cảnh báo khi sắp đầy (không ghi cứng con số).
 
 **D. Giảng bài**
@@ -128,6 +132,7 @@ uv run output/ask_notebook.py kiemtra_note "Sinh lý gan" --note note.txt
 uv run output/giang_hang_loat.py ca_hai --test                      # hàng loạt: thử bài đầu
 uv run output/giang_hang_loat.py ca_hai --obsidian --book "Sinh lý"
 ```
+
 - Danh sách bài: `giang_bai.txt`, nếu trống thì `giao_trinh.txt` (định dạng của toolkit).
 - Chế độ: `sach` (chỉ [SGK]), `giaovien` ([GV] + [SLIDE]), `ca_hai`, `kiemtra_note`.
 - Hỏi mà không truyền `conversation_id` thì **nối** vào cuộc trò chuyện hiện tại. `--new` (một bài) / `--new-each` (hàng loạt) **xoá lịch sử chat, không khôi phục được**; mặc định tắt.
@@ -139,6 +144,7 @@ uv run output/giang_hang_loat.py ca_hai --obsidian --book "Sinh lý"
 uv run output/generate_artifacts.py quiz "Sinh lý gan" --source ca_hai --quantity more --difficulty medium
 uv run output/generate_artifacts.py mindmap "Sinh lý gan" --source giaovien
 ```
+
 Kết quả trong `ket_qua/artifacts_nguon/<loại>/`. Script tải đúng artifact vừa tạo (theo `artifact_id`). Hạn mức tạo nội dung tuỳ gói tài khoản.
 
 **Menu phụ:** `uv run menu_nguon_gv.py` gom các bước A đến E (hỏi từng thông tin, có chế độ `--dry-run`/`--test`).
@@ -165,18 +171,18 @@ Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn 
 
 ## 8. Debug
 
-| Triệu chứng | Cách xử lý |
-|---|---|
-| `Không có nguồn READY nào có tiền tố [...]` | Tên nguồn chưa đúng quy ước hoặc nguồn chưa xử lý xong. Xem danh sách nguồn trong NotebookLM, dùng `upload_sources.py` để tải lại với `--prefix`. |
-| Giảng `giaovien` báo không tìm thấy nguồn [GV]/[SLIDE] khớp | Tên nguồn không chứa tên bài. Đổi tên nguồn, hoặc thêm `match=chuỗi` vào dòng bài, hoặc `--match`. |
-| `Chưa có ID notebook` | Ghi ID vào `notebook_id.txt` (menu chính [18]) hoặc dùng `-n`. |
-| Slide: `Thiếu LibreOffice` | `sudo apt install libreoffice-impress`. |
-| Slide: `Không còn model nào dùng được` | Sửa `GEMINI_MODEL` theo `--list-models`, hoặc đợi quota ngày reset (checkpoint đã lưu, chạy lại là tiếp tục). |
-| Transcript: `Không thấy yt-dlp` | Chạy bằng `uv run ...` (tự cài) hoặc `pip install yt-dlp`. |
-| Transcript: không kích hoạt được workflow | Workflow chưa được đẩy lên repo, chưa `gh auth login`, hoặc đang đứng sai thư mục repo. |
-| Actions: giảng bài báo phiên đăng nhập hết hạn | Cập nhật secret `NOTEBOOKLM_AUTH_JSON`. |
-| `generate_*` lỗi / hết hạn mức | Hạn mức tạo nội dung tuỳ gói tài khoản. Chạy lại sau. |
-| Câu trả lời lẫn nội dung bài trước | Hỏi nối vào cuộc trò chuyện cũ. Dùng `--new`/`--new-each` (xoá lịch sử chat, không khôi phục được). |
-| `menu_nguon_gv.py` báo thiếu hàm trong `menu` | `menu.py` của bạn là bản cũ; dùng bản có mục [5] (đã có `has_key`, `md_set_key`). |
+| Triệu chứng                                                 | Cách xử lý                                                                                                                                        |
+| ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Không có nguồn READY nào có tiền tố [...]`                 | Tên nguồn chưa đúng quy ước hoặc nguồn chưa xử lý xong. Xem danh sách nguồn trong NotebookLM, dùng `upload_sources.py` để tải lại với `--prefix`. |
+| Giảng `giaovien` báo không tìm thấy nguồn [GV]/[SLIDE] khớp | Tên nguồn không chứa tên bài. Đổi tên nguồn, hoặc thêm `match=chuỗi` vào dòng bài, hoặc `--match`.                                                |
+| `Chưa có ID notebook`                                       | Ghi ID vào `notebook_id.txt` (menu chính [18]) hoặc dùng `-n`.                                                                                    |
+| Slide: `Thiếu LibreOffice`                                  | `sudo apt install libreoffice-impress`.                                                                                                           |
+| Slide: `Không còn model nào dùng được`                      | Sửa `GEMINI_MODEL` theo `--list-models`, hoặc đợi quota ngày reset (checkpoint đã lưu, chạy lại là tiếp tục).                                     |
+| Transcript: `Không thấy yt-dlp`                             | Chạy bằng `uv run ...` (tự cài) hoặc `pip install yt-dlp`.                                                                                        |
+| Transcript: không kích hoạt được workflow                   | Workflow chưa được đẩy lên repo, chưa `gh auth login`, hoặc đang đứng sai thư mục repo.                                                           |
+| Actions: giảng bài báo phiên đăng nhập hết hạn              | Cập nhật secret `NOTEBOOKLM_AUTH_JSON`.                                                                                                           |
+| `generate_*` lỗi / hết hạn mức                              | Hạn mức tạo nội dung tuỳ gói tài khoản. Chạy lại sau.                                                                                             |
+| Câu trả lời lẫn nội dung bài trước                          | Hỏi nối vào cuộc trò chuyện cũ. Dùng `--new`/`--new-each` (xoá lịch sử chat, không khôi phục được).                                               |
+| `menu_nguon_gv.py` báo thiếu hàm trong `menu`               | `menu.py` của bạn là bản cũ; dùng bản có mục [5] (đã có `has_key`, `md_set_key`).                                                                 |
 
 Khi báo lỗi, gửi: tên bước đang làm (ví dụ "C. upload slide"), dòng lệnh đã chạy, và **nguyên văn** thông báo lỗi (cả traceback).

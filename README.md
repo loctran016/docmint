@@ -15,7 +15,7 @@ src/core/     đường dẫn, LLM router, NotebookLM client dùng chung
 src/ingest/   OCR, PDF, slide, upload nguồn
 src/notebook/ notebooklm-py: hỏi, giảng bài, câu hỏi, media
 src/llm/      giải đề và biên tập
-src/menus/    menu nguồn giáo viên và biên tập
+src/menus/    menu nguồn giảng viên và biên tập
 src/sync/     đồng bộ Obsidian
 workspace/    dữ liệu đầu vào/đầu ra
 ```
@@ -72,7 +72,7 @@ Yêu cầu xác thực:
 10. [Debug: lỗi thường gặp](#10-debug-lỗi-thường-gặp)
 11. [Phụ lục: lệnh chạy từng script](#11-phụ-lục-lệnh-chạy-từng-script)
 12. [PDF → Markdown bằng Gemini (mục [5])](#12-pdf--markdown-bằng-gemini-menu-mục-5)
-13. [Nguồn giáo viên: transcript, slide, giảng theo nguồn (mục [6])](#13-nguồn-giáo-viên-menu-mục-6)
+13. [Xử lý Slide, Video Bài giảng Giảng viên (mục [6])](#13-nguồn-giáo-viên-menu-mục-6)
 14. [Giảng bài / câu hỏi tự động trên GitHub Actions](#14-giảng-bài--câu-hỏi-tự-động-trên-github-actions)
 15. [Biên tập văn phong (menu mục [13])](#15-biên-tập-văn-phong-menu-mục-13)
 16. [Xử lý bệnh án bệnh viện (menu mục [16])](#16-xử-lý-bệnh-án-bệnh-viện-menu-mục-16)
@@ -120,7 +120,7 @@ bash menu.sh
 │ [3] Cài & set-up OCR                                           │
 │ [4] OCR PDFs (cả thư mục)                                      │
 │ [5] PDF → Markdown bằng Gemini (process_book.py)               │
-│ [6] Nguồn giáo viên: transcript, slide, giảng theo nguồn       │
+│ [6] Xử lý Slide, Video Bài giảng Giảng viên       │
 │                        ────────────────                        │
 │ [7] Kiểm tra sách: đọc mục lục Chương/Bài                      │
 │ [8] Giảng bài NotebookLM                                       │
@@ -145,7 +145,7 @@ bash menu.sh
 
 **Thứ tự dùng lần đầu:** `[2]` → `[3]` → `[18]` → `[4]` (PDF đã OCR chỉ để đọc cho rõ) → `[5]` (PDF → Markdown bằng Gemini, **đây là nguồn tải lên NotebookLM**) → `[7]` → `[8]`…`[12]`.
 
-Muốn thêm transcript bài giảng của giáo viên và slide làm nguồn, rồi giảng theo từng loại nguồn: dùng `[6]` (xem mục 13).
+Muốn thêm transcript bài giảng của giảng viên và slide làm nguồn, rồi giảng theo từng loại nguồn: dùng `[6]` (xem mục 13).
 
 Menu nhớ các công tắc bạn chọn (file ẩn `.menu_settings.json`). Ctrl+C dừng tác vụ đang chạy nhưng không thoát menu.
 
@@ -168,7 +168,7 @@ notebooklm-toolkit/
 ├── 8_kiem_tra_pdf.py              kiểm tra lớp chữ của PDF
 ├── 9_cap_nhat_obsidian.py         cập nhật note mục lục Obsidian
 ├── common.py                      hàm dùng chung (đừng xóa)
-├── menu_nguon_gv.py               menu phụ nguồn giáo viên (menu [6])
+├── menu_nguon_gv.py               menu phụ nguồn giảng viên (menu [6])
 ├── input/                         chuẩn bị nguồn: transcripts/, slides/, upload_sources.py
 ├── output/                        khai thác nguồn: ask_notebook.py, giang_hang_loat.py, generate_artifacts.py, prompts.py
 ├── .github/workflows/             transcribe.yml (Whisper), giang_bai.yml (giảng 1 bài từ iPhone), notebooklm_batch.yml (giảng bài / câu hỏi hàng loạt)
@@ -189,13 +189,13 @@ notebooklm-toolkit/
 
 Mỗi chức năng **nhìn vào file riêng của nó trước**. Nếu file đó chưa có bài nào (chỉ có chú thích), nó dùng `giao_trinh.txt`.
 
-| Chức năng | File riêng (đọc trước) | Rồi mới đến |
-|---|---|---|
-| Giảng bài | `giang_bai.txt` | `giao_trinh.txt` |
-| Câu hỏi | `cau_hoi.txt` (hoặc tên cũ `cauhoi.txt`) | `giao_trinh.txt` |
-| Mindmap | `mindmaps.txt` | `giao_trinh.txt` |
-| Infographic | `infographics.txt` | `giao_trinh.txt` |
-| Video | `videos.txt` | `giao_trinh.txt` |
+| Chức năng   | File riêng (đọc trước)                   | Rồi mới đến      |
+| ----------- | ---------------------------------------- | ---------------- |
+| Giảng bài   | `giang_bai.txt`                          | `giao_trinh.txt` |
+| Câu hỏi     | `cau_hoi.txt` (hoặc tên cũ `cauhoi.txt`) | `giao_trinh.txt` |
+| Mindmap     | `mindmaps.txt`                           | `giao_trinh.txt` |
+| Infographic | `infographics.txt`                       | `giao_trinh.txt` |
+| Video       | `videos.txt`                             | `giao_trinh.txt` |
 
 Ví dụ: muốn làm video chỉ cho 3 bài thì ghi 3 bài đó vào `videos.txt`; các chức năng khác vẫn dùng toàn bộ `giao_trinh.txt`. (`giao_trinh.txt` thay cho `bai.txt` cũ. Nếu bạn còn `bai.txt`, đổi tên thành `giao_trinh.txt`; script vẫn đọc được tên cũ.)
 
@@ -257,12 +257,12 @@ Script chạy `apt-get install ocrmypdf tesseract-ocr tesseract-ocr-vie tesserac
 
 Theo tài liệu của OCRmyPDF, **OCR chạy được trực tiếp trên Windows**, cần ba thành phần 64-bit: Python, Tesseract, Ghostscript. Tài liệu cũng nói OCRmyPDF tự tìm Tesseract và Ghostscript trong Registry và thư mục Program Files. Script cài đặt làm như sau:
 
-| Thành phần | Cách cài | Ghi chú |
-|---|---|---|
-| Python | **không cần cài riêng** | `uv` tự tải. OCRmyPDF được `uv` kéo về khi chạy OCR. |
-| Tesseract | `winget install -e --id UB-Mannheim.TesseractOCR` | Windows có thể hỏi quyền quản trị (UAC), chọn Yes. Nếu không có winget, thử Chocolatey. |
-| Ghostscript | `winget install -e --id ArtifexSoftware.GhostScript` | Bản mới của Ghostscript **không còn hỗ trợ cài tự động**. Nếu lệnh lỗi, tải bản 64-bit từ trang chính thức ghostscript.com và cài tay, rồi chạy lại bước này. |
-| Tiếng Việt | script tải `vie.traineddata` và `eng.traineddata` về thư mục `tessdata/` của toolkit | Nguồn: kho `tesseract-ocr/tessdata_fast` trên GitHub. OCR sẽ tự dùng thư mục này (đặt `TESSDATA_PREFIX`). Nếu tải lỗi, tải tay hai file đó rồi chép vào `tessdata/`. |
+| Thành phần  | Cách cài                                                                             | Ghi chú                                                                                                                                                              |
+| ----------- | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Python      | **không cần cài riêng**                                                              | `uv` tự tải. OCRmyPDF được `uv` kéo về khi chạy OCR.                                                                                                                 |
+| Tesseract   | `winget install -e --id UB-Mannheim.TesseractOCR`                                    | Windows có thể hỏi quyền quản trị (UAC), chọn Yes. Nếu không có winget, thử Chocolatey.                                                                              |
+| Ghostscript | `winget install -e --id ArtifexSoftware.GhostScript`                                 | Bản mới của Ghostscript **không còn hỗ trợ cài tự động**. Nếu lệnh lỗi, tải bản 64-bit từ trang chính thức ghostscript.com và cài tay, rồi chạy lại bước này.        |
+| Tiếng Việt  | script tải `vie.traineddata` và `eng.traineddata` về thư mục `tessdata/` của toolkit | Nguồn: kho `tesseract-ocr/tessdata_fast` trên GitHub. OCR sẽ tự dùng thư mục này (đặt `TESSDATA_PREFIX`). Nếu tải lỗi, tải tay hai file đó rồi chép vào `tessdata/`. |
 
 Cuối bước cài, script in đường dẫn Tesseract, Ghostscript và danh sách ngôn ngữ để bạn kiểm tra.
 
@@ -321,6 +321,7 @@ NotebookLM đọc mục lục và trả về **Chương/Phần → Bài** (kèm 
 và lưu `ket_qua/muc_luc/muc_luc.txt` (dán thẳng vào `giao_trinh.txt`, chương dạng `## ...`) cùng `muc_luc.md` (bản dễ đọc, có số trang).
 
 **Cách dùng để kiểm tra PDF:**
+
 - Nếu mục lục đọc ra đúng và đủ: NotebookLM đọc được trang mục lục.
 - Dòng "Kiểm tra nguồn" là NotebookLM **tự báo** khoảng trang nó thấy. Đây chỉ là tham khảo, không phải bằng chứng chắc chắn. Trước đây chính câu báo này đã lộ ra việc nguồn chỉ có trang 154 đến 202.
 - Nếu không đọc được mục lục, script in câu trả lời gốc và gợi ý OCR lại.
@@ -354,16 +355,16 @@ Nếu NotebookLM trả lời **"Không tìm thấy bài này trong nguồn"**, s
 
 **Tùy chọn chung cho 4, 5 và 7** (menu có công tắc tương ứng):
 
-| Tùy chọn | Tác dụng |
-|---|---|
-| `--test` | chỉ làm một bài (giảng bài, câu hỏi: in ra không lưu; mindmap/infographic/video: vẫn lưu) |
-| `--only 1,3-5` | chỉ làm các bài theo số thứ tự trong danh sách |
-| `--force` | làm lại cả bài đã có file |
-| `--strip-cite` | xóa số trích dẫn `[1]`, `[2, 3]` khỏi file |
-| `--frontmatter` | thêm YAML (title, tags, created) đầu file |
-| `--obsidian` | chế độ Obsidian đầy đủ (mục 9) |
-| `--out-root THƯ_MỤC` | đổi thư mục đầu ra gốc |
-| `--delay 3,6` | nghỉ ngẫu nhiên giữa các bài (giây) |
+| Tùy chọn             | Tác dụng                                                                                  |
+| -------------------- | ----------------------------------------------------------------------------------------- |
+| `--test`             | chỉ làm một bài (giảng bài, câu hỏi: in ra không lưu; mindmap/infographic/video: vẫn lưu) |
+| `--only 1,3-5`       | chỉ làm các bài theo số thứ tự trong danh sách                                            |
+| `--force`            | làm lại cả bài đã có file                                                                 |
+| `--strip-cite`       | xóa số trích dẫn `[1]`, `[2, 3]` khỏi file                                                |
+| `--frontmatter`      | thêm YAML (title, tags, created) đầu file                                                 |
+| `--obsidian`         | chế độ Obsidian đầy đủ (mục 9)                                                            |
+| `--out-root THƯ_MỤC` | đổi thư mục đầu ra gốc                                                                    |
+| `--delay 3,6`        | nghỉ ngẫu nhiên giữa các bài (giây)                                                       |
 
 Chạy lại sau khi bị ngắt: script nhớ bài nào đã xong (file ẩn `.state.json` trong thư mục đầu ra) nên chỉ làm tiếp các bài còn lại.
 
@@ -402,11 +403,11 @@ uv run 7_tao_media.py mindmap --mm-kind note-backed
 uv run 7_tao_media.py video --api-info        # xem tham số thật của các hàm trong thư viện
 ```
 
-| Loại | Danh sách đọc trước | Kết quả | Prompt |
-|---|---|---|---|
-| Mindmap | `mindmaps.txt` | `.json` (+ `.md` dàn ý nếu đọc được cấu trúc) | sơ đồ tư duy về {BÀI}, nhánh chính theo mục của bài |
-| Infographic | `infographics.txt` | `.png` | infographic về {BÀI}, ý chính theo thứ tự mục, số liệu, bảng so sánh |
-| Video | `videos.txt` | `.mp4` | video bài giảng về {BÀI}: mở đầu, các mục chính kèm ví dụ, tóm tắt |
+| Loại        | Danh sách đọc trước | Kết quả                                       | Prompt                                                               |
+| ----------- | ------------------- | --------------------------------------------- | -------------------------------------------------------------------- |
+| Mindmap     | `mindmaps.txt`      | `.json` (+ `.md` dàn ý nếu đọc được cấu trúc) | sơ đồ tư duy về {BÀI}, nhánh chính theo mục của bài                  |
+| Infographic | `infographics.txt`  | `.png`                                        | infographic về {BÀI}, ý chính theo thứ tự mục, số liệu, bảng so sánh |
+| Video       | `videos.txt`        | `.mp4`                                        | video bài giảng về {BÀI}: mở đầu, các mục chính kèm ví dụ, tóm tắt   |
 
 Cả ba prompt đều yêu cầu tiếng Việt và chỉ dùng nội dung của bài đó. Muốn đổi lời lẽ prompt, sửa phần `KINDS` ở đầu `7_tao_media.py`.
 
@@ -421,17 +422,18 @@ Cả ba prompt đều yêu cầu tiếng Việt và chỉ dùng nội dung của
 
 Menu `[17]`. Bật chế độ Obsidian (hoặc thêm `--obsidian` khi chạy script) để **mọi thứ biến thành một mạng lưới liên kết** thay vì các file rời:
 
-| Tính năng | Chi tiết |
-|---|---|
-| **Đầu ra thẳng vào vault** | Đặt thư mục đầu ra (`--out-root`) là một thư mục trong vault, ví dụ `~/vault/Dinh duong` hoặc `C:\Users\ten\Vault\Dinh duong`. Mọi file (bài giảng, đề, mindmap, infographic, video) rơi thẳng vào vault, không cần chép. |
-| **Frontmatter** | `title`, `tags`, `created`, và các thuộc tính liên kết: `nguon: "[[Sách]]"`, `chuong: "[[Sách#CHƯƠNG...]]"`, `bai`, `loai`. |
-| **Trích dẫn thành wikilink** | `[1, 2]` → `([[Tên sách\|1, 2]])`, trỏ về note sách. Trong bảng Markdown, dấu `\|` được tự thoát để không vỡ bảng. `--strip-cite` vẫn xóa hẳn trích dẫn nếu bạn muốn. |
-| **Liên kết ngược** | Cuối mỗi note: `Liên kết: [[Sách]] · [[Sách#Chương]]`. |
-| **Note mục lục (hub)** | File `<Tên sách>.md` liệt kê Chương > Bài, mỗi bài kèm link tới bài giảng, đề, Quiz, mindmap, infographic, video đã tạo. Trong Graph view, các note quây quanh sách. Cập nhật tự động sau mỗi lần chạy, hoặc chạy `uv run 9_cap_nhat_obsidian.py`. |
+| Tính năng                    | Chi tiết                                                                                                                                                                                                                                           |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Đầu ra thẳng vào vault**   | Đặt thư mục đầu ra (`--out-root`) là một thư mục trong vault, ví dụ `~/vault/Dinh duong` hoặc `C:\Users\ten\Vault\Dinh duong`. Mọi file (bài giảng, đề, mindmap, infographic, video) rơi thẳng vào vault, không cần chép.                          |
+| **Frontmatter**              | `title`, `tags`, `created`, và các thuộc tính liên kết: `nguon: "[[Sách]]"`, `chuong: "[[Sách#CHƯƠNG...]]"`, `bai`, `loai`.                                                                                                                        |
+| **Trích dẫn thành wikilink** | `[1, 2]` → `([[Tên sách\|1, 2]])`, trỏ về note sách. Trong bảng Markdown, dấu `\|` được tự thoát để không vỡ bảng. `--strip-cite` vẫn xóa hẳn trích dẫn nếu bạn muốn.                                                                              |
+| **Liên kết ngược**           | Cuối mỗi note: `Liên kết: [[Sách]] · [[Sách#Chương]]`.                                                                                                                                                                                             |
+| **Note mục lục (hub)**       | File `<Tên sách>.md` liệt kê Chương > Bài, mỗi bài kèm link tới bài giảng, đề, Quiz, mindmap, infographic, video đã tạo. Trong Graph view, các note quây quanh sách. Cập nhật tự động sau mỗi lần chạy, hoặc chạy `uv run 9_cap_nhat_obsidian.py`. |
 
 Menu `[17]` cho: bật/tắt chế độ, đặt thư mục đầu ra (kéo thả đường dẫn Windows cũng được), đặt tên note sách, cập nhật note mục lục, mở thư mục đầu ra.
 
 **Cần biết:**
+
 - Link trích dẫn trỏ về **note sách**, không phải đúng đoạn trang đó. NotebookLM chỉ cho số trích dẫn, và tôi không có cách xác định chính xác trang tương ứng. Đồ thị vẫn nối đúng quan hệ "note này dựa trên sách này".
 - Note mục lục có dấu hiệu tự động trong file; nếu bạn đã có note trùng tên mà không có dấu hiệu đó, script **không ghi đè** mà báo để bạn đổi tên note sách.
 - File ẩn `.state.json` trong thư mục đầu ra dùng để nhớ tiến độ; Obsidian bỏ qua file ẩn. Xóa file đó (hoặc dùng `--force`) nếu muốn làm lại tất cả.
@@ -444,47 +446,47 @@ Menu `[17]` cho: bật/tắt chế độ, đặt thư mục đầu ra (kéo th�
 
 ### Cài đặt
 
-| Triệu chứng | Nguyên nhân và cách xử lý |
-|---|---|
-| WSL: `sudo: 3 incorrect password attempts`, `apt` không chạy | Mật khẩu `sudo` là mật khẩu **Ubuntu** bạn đặt lúc cài WSL, không nhất thiết trùng Windows; gõ không hiện ký tự. Quên mật khẩu: trong PowerShell chạy `wsl -u root`, rồi `passwd TEN_USER_UBUNTU`, đặt mật khẩu mới, `exit`. |
-| WSL: `error while loading shared libraries: libatomic.so.1` | Thiếu thư viện hệ thống (thường do bước apt bị lỗi). `sudo apt-get install -y libatomic1` rồi chạy lại bước cài. |
-| `uv: command not found` ngay sau khi cài | WSL/Linux: `source $HOME/.local/bin/env` hoặc mở lại terminal. Windows: đóng rồi mở lại cửa sổ (PATH chỉ cập nhật ở cửa sổ mới). |
-| Windows: `winget` không có | Cập nhật "App Installer" từ Microsoft Store, hoặc cài uv bằng PowerShell theo hướng dẫn trên trang của uv. |
-| `TypeError: onExit is not a function` khi cài Chromium trên Linux | README của thư viện chỉ tới mục Linux trong `docs/troubleshooting.md` của repo `teng-lin/notebooklm-py`. |
-| Không mở được cửa sổ trình duyệt khi `login` (WSL) | Cần WSLg (Windows 11) và `echo $DISPLAY` phải in giá trị như `:0`. Nếu không có, xem ngay dưới. |
+| Triệu chứng                                                       | Nguyên nhân và cách xử lý                                                                                                                                                                                                    |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| WSL: `sudo: 3 incorrect password attempts`, `apt` không chạy      | Mật khẩu `sudo` là mật khẩu **Ubuntu** bạn đặt lúc cài WSL, không nhất thiết trùng Windows; gõ không hiện ký tự. Quên mật khẩu: trong PowerShell chạy `wsl -u root`, rồi `passwd TEN_USER_UBUNTU`, đặt mật khẩu mới, `exit`. |
+| WSL: `error while loading shared libraries: libatomic.so.1`       | Thiếu thư viện hệ thống (thường do bước apt bị lỗi). `sudo apt-get install -y libatomic1` rồi chạy lại bước cài.                                                                                                             |
+| `uv: command not found` ngay sau khi cài                          | WSL/Linux: `source $HOME/.local/bin/env` hoặc mở lại terminal. Windows: đóng rồi mở lại cửa sổ (PATH chỉ cập nhật ở cửa sổ mới).                                                                                             |
+| Windows: `winget` không có                                        | Cập nhật "App Installer" từ Microsoft Store, hoặc cài uv bằng PowerShell theo hướng dẫn trên trang của uv.                                                                                                                   |
+| `TypeError: onExit is not a function` khi cài Chromium trên Linux | README của thư viện chỉ tới mục Linux trong `docs/troubleshooting.md` của repo `teng-lin/notebooklm-py`.                                                                                                                     |
+| Không mở được cửa sổ trình duyệt khi `login` (WSL)                | Cần WSLg (Windows 11) và `echo $DISPLAY` phải in giá trị như `:0`. Nếu không có, xem ngay dưới.                                                                                                                              |
 
 **Không mở được trình duyệt trong WSL:** cách này dựa trên việc thư viện lưu phiên đăng nhập trong thư mục `.notebooklm` ở home, điều tôi chưa kiểm chứng. Đăng nhập trên Windows (mục 0, bản Windows), rồi trong WSL chép: `cp -r /mnt/c/Users/TEN_WINDOWS/.notebooklm ~/` và kiểm tra: `uv tool run --from "notebooklm-py[browser]" notebooklm auth check --test --json`. Thư viện còn có cách đăng nhập khác (nhập cookie từ trình duyệt đã đăng nhập, master token), xem phần Authentication trong tài liệu của nó.
 
 ### OCR
 
-| Triệu chứng | Cách xử lý |
-|---|---|
-| "Tesseract thiếu gói ngôn ngữ: vie" | Chạy lại bước cài OCR. WSL: `sudo apt-get install -y tesseract-ocr-vie`. Windows: kiểm tra thư mục `tessdata/` có `vie.traineddata` và `eng.traineddata` (tải tay từ kho `tesseract-ocr/tessdata_fast` nếu cần). |
-| "Chưa cài Ghostscript" (Windows) | Cài tay bản 64-bit từ ghostscript.com (winget có thể không cài được bản mới), rồi chạy `[19] Kiểm tra trạng thái`. |
-| Windows: winget cài Tesseract xong mà script vẫn báo chưa có | Đóng và mở lại menu. Script tìm trong `Program Files\Tesseract-OCR` và `%LOCALAPPDATA%`; nếu bạn cài ở chỗ khác, thêm thư mục đó vào PATH. |
-| Lỗi lạ dù đã cài đủ (Windows) | Tài liệu OCRmyPDF: dùng bản 64-bit của cả Python, Tesseract, Ghostscript, đừng trộn 32-bit với 64-bit. |
-| Máy treo hoặc hết RAM khi OCR sách dày | `uv run 3_ocr_pdfs.py --jobs 1`. |
-| `[lỗi] không OCR được` một file | File hỏng, bị mã hóa hoặc có mật khẩu. Mở bằng trình đọc PDF, lưu lại thành bản mới rồi OCR lại. |
-| Chữ sau OCR sai dấu | Ảnh scan kém. Kiểm tra vài trang (`uv run 8_kiem_tra_pdf.py`, mở PDF và bôi đen chữ). |
+| Triệu chứng                                                  | Cách xử lý                                                                                                                                                                                                       |
+| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| "Tesseract thiếu gói ngôn ngữ: vie"                          | Chạy lại bước cài OCR. WSL: `sudo apt-get install -y tesseract-ocr-vie`. Windows: kiểm tra thư mục `tessdata/` có `vie.traineddata` và `eng.traineddata` (tải tay từ kho `tesseract-ocr/tessdata_fast` nếu cần). |
+| "Chưa cài Ghostscript" (Windows)                             | Cài tay bản 64-bit từ ghostscript.com (winget có thể không cài được bản mới), rồi chạy `[19] Kiểm tra trạng thái`.                                                                                               |
+| Windows: winget cài Tesseract xong mà script vẫn báo chưa có | Đóng và mở lại menu. Script tìm trong `Program Files\Tesseract-OCR` và `%LOCALAPPDATA%`; nếu bạn cài ở chỗ khác, thêm thư mục đó vào PATH.                                                                       |
+| Lỗi lạ dù đã cài đủ (Windows)                                | Tài liệu OCRmyPDF: dùng bản 64-bit của cả Python, Tesseract, Ghostscript, đừng trộn 32-bit với 64-bit.                                                                                                           |
+| Máy treo hoặc hết RAM khi OCR sách dày                       | `uv run 3_ocr_pdfs.py --jobs 1`.                                                                                                                                                                                 |
+| `[lỗi] không OCR được` một file                              | File hỏng, bị mã hóa hoặc có mật khẩu. Mở bằng trình đọc PDF, lưu lại thành bản mới rồi OCR lại.                                                                                                                 |
+| Chữ sau OCR sai dấu                                          | Ảnh scan kém. Kiểm tra vài trang (`uv run 8_kiem_tra_pdf.py`, mở PDF và bôi đen chữ).                                                                                                                            |
 
 ### Chạy script
 
-| Triệu chứng | Nguyên nhân và cách xử lý |
-|---|---|
-| Script chạy mà **không in gì**, hoặc `SyntaxError ... cd ~/...` | File `.py` bị rỗng hoặc lẫn lệnh terminal khi tạo thủ công bằng `cat > ... << EOF`. Dùng đúng file trong zip. Kiểm tra: `wc -l 4_giang_bai.py` (phải vài trăm dòng, không phải 0). |
-| `Chưa có ID notebook` | Dán ID vào `notebook_id.txt` (không để dấu `#` ở đầu dòng ID) hoặc dùng menu `[18]`. |
-| `Chưa có bài nào để làm` | Cả file riêng lẫn `giao_trinh.txt` chỉ có chú thích. Điền ít nhất một bài, hoặc dùng `[7]` để đọc mục lục. |
-| NotebookLM trả lời **"Không tìm thấy bài này trong nguồn"**, hoặc nói nguồn chỉ có một số trang (ví dụ chỉ trang 154 đến 202) | PDF là bản scan chưa có lớp chữ, hoặc tên bài không khớp sách. Xem "Khi NotebookLM không thấy các trang đầu" bên dưới. |
-| Bài giảng "trông hợp lý" nhưng không đúng sườn sách | NotebookLM không thấy bài đó nên ghép từ bài khác. Prompt đã bắt nó từ chối thay vì ghép nên lỗi này thường hiện ra thành "không tìm thấy"; nếu vẫn gặp, so tiêu đề với mục lục sách. |
-| `Lỗi (lần 1/3): ...` rồi tự thử lại | Có thể do mạng, phiên đăng nhập hết hạn hoặc giới hạn tốc độ. Đợi rồi chạy lại. Lỗi xác thực: `uv tool run --from "notebooklm-py[browser]" notebooklm login`. |
-| Hết thời gian chờ (timeout) | Câu trả lời hoặc video quá lâu. Tăng `TIMEOUT` ở đầu file `.py` (hoặc `timeout` trong `KINDS` của `7_tao_media.py`). |
-| `Thư viện bản này không có hàm tạo/tải cho 'video'` | Tên hàm khác dự đoán. Script in danh sách hàm `generate_*`/`download_*` thật; cập nhật thư viện (`uv cache clean notebooklm-py`) hoặc báo cho tôi danh sách đó. |
-| `Cảnh báo: hàm không có tham số 'style'` | Tên tham số khác. Chạy `--api-info`, dùng đúng tên. |
-| "Dừng vì 2 lỗi liên tiếp" khi tạo video/infographic | Thường là hết hạn mức tạo nội dung hoặc đăng nhập hết hạn. Chạy lại sau. |
-| `DeprecationWarning: Awaiting NotebookLMClient.from_storage(...)` | Bản script cũ. Bản trong bộ này đã dùng cú pháp mới. |
-| Số trích dẫn `[1]`, `[2, 3]` dính trong file | Dùng `--strip-cite` (hoặc chế độ Obsidian để biến thành wikilink). Xóa sau bằng regex: `\s?\[\d+(?:\s*[,\-–]\s*\d+)*\]`. |
-| Bài sau bị lẫn nội dung bài trước | Mỗi prompt đã có câu "bỏ qua các câu hỏi trước". Nếu vẫn lẫn, xóa lịch sử chat của notebook trên web rồi chạy lại với `--force`. |
-| Cảnh báo "note của bạn (không có dấu hiệu tự động), không ghi đè" | Đã có note trùng tên note sách. Đổi tên note sách ở menu `[17]` hoặc đổi tên note cũ. |
+| Triệu chứng                                                                                                                   | Nguyên nhân và cách xử lý                                                                                                                                                             |
+| ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Script chạy mà **không in gì**, hoặc `SyntaxError ... cd ~/...`                                                               | File `.py` bị rỗng hoặc lẫn lệnh terminal khi tạo thủ công bằng `cat > ... << EOF`. Dùng đúng file trong zip. Kiểm tra: `wc -l 4_giang_bai.py` (phải vài trăm dòng, không phải 0).    |
+| `Chưa có ID notebook`                                                                                                         | Dán ID vào `notebook_id.txt` (không để dấu `#` ở đầu dòng ID) hoặc dùng menu `[18]`.                                                                                                  |
+| `Chưa có bài nào để làm`                                                                                                      | Cả file riêng lẫn `giao_trinh.txt` chỉ có chú thích. Điền ít nhất một bài, hoặc dùng `[7]` để đọc mục lục.                                                                            |
+| NotebookLM trả lời **"Không tìm thấy bài này trong nguồn"**, hoặc nói nguồn chỉ có một số trang (ví dụ chỉ trang 154 đến 202) | PDF là bản scan chưa có lớp chữ, hoặc tên bài không khớp sách. Xem "Khi NotebookLM không thấy các trang đầu" bên dưới.                                                                |
+| Bài giảng "trông hợp lý" nhưng không đúng sườn sách                                                                           | NotebookLM không thấy bài đó nên ghép từ bài khác. Prompt đã bắt nó từ chối thay vì ghép nên lỗi này thường hiện ra thành "không tìm thấy"; nếu vẫn gặp, so tiêu đề với mục lục sách. |
+| `Lỗi (lần 1/3): ...` rồi tự thử lại                                                                                           | Có thể do mạng, phiên đăng nhập hết hạn hoặc giới hạn tốc độ. Đợi rồi chạy lại. Lỗi xác thực: `uv tool run --from "notebooklm-py[browser]" notebooklm login`.                         |
+| Hết thời gian chờ (timeout)                                                                                                   | Câu trả lời hoặc video quá lâu. Tăng `TIMEOUT` ở đầu file `.py` (hoặc `timeout` trong `KINDS` của `7_tao_media.py`).                                                                  |
+| `Thư viện bản này không có hàm tạo/tải cho 'video'`                                                                           | Tên hàm khác dự đoán. Script in danh sách hàm `generate_*`/`download_*` thật; cập nhật thư viện (`uv cache clean notebooklm-py`) hoặc báo cho tôi danh sách đó.                       |
+| `Cảnh báo: hàm không có tham số 'style'`                                                                                      | Tên tham số khác. Chạy `--api-info`, dùng đúng tên.                                                                                                                                   |
+| "Dừng vì 2 lỗi liên tiếp" khi tạo video/infographic                                                                           | Thường là hết hạn mức tạo nội dung hoặc đăng nhập hết hạn. Chạy lại sau.                                                                                                              |
+| `DeprecationWarning: Awaiting NotebookLMClient.from_storage(...)`                                                             | Bản script cũ. Bản trong bộ này đã dùng cú pháp mới.                                                                                                                                  |
+| Số trích dẫn `[1]`, `[2, 3]` dính trong file                                                                                  | Dùng `--strip-cite` (hoặc chế độ Obsidian để biến thành wikilink). Xóa sau bằng regex: `\s?\[\d+(?:\s*[,\-–]\s*\d+)*\]`.                                                              |
+| Bài sau bị lẫn nội dung bài trước                                                                                             | Mỗi prompt đã có câu "bỏ qua các câu hỏi trước". Nếu vẫn lẫn, xóa lịch sử chat của notebook trên web rồi chạy lại với `--force`.                                                      |
+| Cảnh báo "note của bạn (không có dấu hiệu tự động), không ghi đè"                                                             | Đã có note trùng tên note sách. Đổi tên note sách ở menu `[17]` hoặc đổi tên note cũ.                                                                                                 |
 
 #### Khi NotebookLM không thấy các trang đầu sách
 
@@ -496,13 +498,13 @@ Xem trước (preview) của nguồn hiển thị **hình ảnh** trang, nên b�
 
 ### Menu
 
-| Triệu chứng | Cách xử lý |
-|---|---|
-| Khung menu lệch hoặc ký tự `┌ ─ │` hiện lạ | Font terminal không có ký tự vẽ khung. Dùng Windows Terminal với font Cascadia Mono, Consolas hoặc Nerd Font. |
+| Triệu chứng                                    | Cách xử lý                                                                                                                          |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Khung menu lệch hoặc ký tự `┌ ─ │` hiện lạ     | Font terminal không có ký tự vẽ khung. Dùng Windows Terminal với font Cascadia Mono, Consolas hoặc Nerd Font.                       |
 | "Sửa danh sách" báo không thấy trình soạn thảo | WSL: `sudo apt-get install -y nano` hoặc đặt `EDITOR=vim`. Windows mở Notepad; sửa xong **lưu và đóng**, rồi nhấn Enter trong menu. |
-| Mở thư mục mà Explorer không hiện | WSL: kiểm tra `explorer.exe .` chạy được. Windows: kiểm tra đường dẫn thư mục đầu ra có tồn tại. |
-| Menu hiện `OCR: chưa` dù đã cài | Vào `[19] Kiểm tra trạng thái` để làm mới (nó kiểm tra Tesseract, Ghostscript, tiếng Việt). |
-| Muốn xóa các công tắc đã nhớ | Xóa file ẩn `.menu_settings.json`. |
+| Mở thư mục mà Explorer không hiện              | WSL: kiểm tra `explorer.exe .` chạy được. Windows: kiểm tra đường dẫn thư mục đầu ra có tồn tại.                                    |
+| Menu hiện `OCR: chưa` dù đã cài                | Vào `[19] Kiểm tra trạng thái` để làm mới (nó kiểm tra Tesseract, Ghostscript, tiếng Việt).                                         |
+| Muốn xóa các công tắc đã nhớ                   | Xóa file ẩn `.menu_settings.json`.                                                                                                  |
 
 ---
 
@@ -571,16 +573,16 @@ uv run process_book.py --pages 1-20,25 --book "dinh duong"
 
 ### Các công tắc trong menu `[5]`
 
-| Mục | Tác dụng |
-|---|---|
-| `[1]` | Chạy thử vài trang, không lưu gì |
-| `[2]` | Chuyển toàn bộ PDF |
-| `[3]` | Chọn sách theo tên và/hoặc khoảng trang (`1-20,25`) |
-| `[4]` | Làm lại từ đầu, bỏ tiến độ cũ (`--force`) |
-| `[5]` | Chỉ gộp lại từ các trang đã có, không gọi API (`--merge-only`, không cần key) |
-| `[6]` | Chia file theo chương (`--split`) |
-| `[8]` | Đặt model; có thể ghi nhiều model cách nhau dấu phẩy, ví dụ `gemini-3.8-flash,gemini-3.6-flash` |
-| `[10]`, `[11]` | Mở / đặt thư mục đầu ra (có thể là thư mục trong vault Obsidian) |
+| Mục            | Tác dụng                                                                                        |
+| -------------- | ----------------------------------------------------------------------------------------------- |
+| `[1]`          | Chạy thử vài trang, không lưu gì                                                                |
+| `[2]`          | Chuyển toàn bộ PDF                                                                              |
+| `[3]`          | Chọn sách theo tên và/hoặc khoảng trang (`1-20,25`)                                             |
+| `[4]`          | Làm lại từ đầu, bỏ tiến độ cũ (`--force`)                                                       |
+| `[5]`          | Chỉ gộp lại từ các trang đã có, không gọi API (`--merge-only`, không cần key)                   |
+| `[6]`          | Chia file theo chương (`--split`)                                                               |
+| `[8]`          | Đặt model; có thể ghi nhiều model cách nhau dấu phẩy, ví dụ `gemini-3.8-flash,gemini-3.6-flash` |
+| `[10]`, `[11]` | Mở / đặt thư mục đầu ra (có thể là thư mục trong vault Obsidian)                                |
 
 PDF đầu vào có thể là bản gốc trong `input_pdfs/` hoặc bản đã làm sạch trong `output_ocr/`. Tên file kiểu `... - OCR.pdf` được tự bỏ hậu tố khi đặt tên sách.
 
@@ -592,23 +594,22 @@ PDF đầu vào có thể là bản gốc trong `input_pdfs/` hoặc bản đã 
 
 ### Debug
 
-| Triệu chứng | Cách xử lý |
-|---|---|
-| `Chưa có GEMINI_API_KEY` | Menu `[5]` → `[7]`, hoặc tạo file `.env` cùng thư mục với một dòng `GEMINI_API_KEY=khóa_của_bạn`. |
-| Lỗi 404 / "model not found" | Tên model đã đổi hoặc bị ngừng. `[5]` → `[9]` để xem tên hiện có, `[8]` để đặt. Script bỏ qua model không tồn tại và dùng model kế tiếp trong danh sách (nếu bạn đặt nhiều model). |
-| Lỗi 401/403, "API key not valid" | Key sai hoặc bị thu hồi. Tạo key mới và đặt lại ở `[7]`. |
-| "hết quota (thường là quota ngày)" rồi dừng | Bình thường với gói miễn phí. Tiến độ đã lưu, chạy lại sau khi quota reset, hoặc thêm model dự phòng ở `[8]`. |
-| Lặp lại "giới hạn theo phút (429)" | Tăng khoảng nghỉ: `REQUEST_DELAY=10` trong `.env` hoặc `--delay 10`. |
-| Trang trả về rỗng nhiều lần | Có thể bị chặn nội dung. Thử `--no-autocontrast` hoặc giảm `--dpi`, và nhìn dòng lý do in ra bên cạnh. |
-| Cảnh báo "PDF này khác với lần chạy trước" | File PDF đã bị thay đổi so với lần trước. Dùng `[4]` (`--force`) để làm lại từ đầu. |
-| Chữ sai dấu hoặc số liệu nghi ngờ | Đối chiếu các trang liệt kê trong "nên soát" với sách giấy. Gemini **có thể chép sai hoặc tự sửa nhầm**, nhất là bảng và số liệu; đừng dùng kết quả cho nội dung y khoa mà không soát. |
-| Đường dẫn Windows `C:\...` không nhận | Cần bản `process_book.py` đã vá hàm đổi đường dẫn (trên Windows giữ nguyên đường dẫn, trên WSL mới đổi sang `/mnt/c/...`). |
+| Triệu chứng                                 | Cách xử lý                                                                                                                                                                             |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Chưa có GEMINI_API_KEY`                    | Menu `[5]` → `[7]`, hoặc tạo file `.env` cùng thư mục với một dòng `GEMINI_API_KEY=khóa_của_bạn`.                                                                                      |
+| Lỗi 404 / "model not found"                 | Tên model đã đổi hoặc bị ngừng. `[5]` → `[9]` để xem tên hiện có, `[8]` để đặt. Script bỏ qua model không tồn tại và dùng model kế tiếp trong danh sách (nếu bạn đặt nhiều model).     |
+| Lỗi 401/403, "API key not valid"            | Key sai hoặc bị thu hồi. Tạo key mới và đặt lại ở `[7]`.                                                                                                                               |
+| "hết quota (thường là quota ngày)" rồi dừng | Bình thường với gói miễn phí. Tiến độ đã lưu, chạy lại sau khi quota reset, hoặc thêm model dự phòng ở `[8]`.                                                                          |
+| Lặp lại "giới hạn theo phút (429)"          | Tăng khoảng nghỉ: `REQUEST_DELAY=10` trong `.env` hoặc `--delay 10`.                                                                                                                   |
+| Trang trả về rỗng nhiều lần                 | Có thể bị chặn nội dung. Thử `--no-autocontrast` hoặc giảm `--dpi`, và nhìn dòng lý do in ra bên cạnh.                                                                                 |
+| Cảnh báo "PDF này khác với lần chạy trước"  | File PDF đã bị thay đổi so với lần trước. Dùng `[4]` (`--force`) để làm lại từ đầu.                                                                                                    |
+| Chữ sai dấu hoặc số liệu nghi ngờ           | Đối chiếu các trang liệt kê trong "nên soát" với sách giấy. Gemini **có thể chép sai hoặc tự sửa nhầm**, nhất là bảng và số liệu; đừng dùng kết quả cho nội dung y khoa mà không soát. |
+| Đường dẫn Windows `C:\...` không nhận       | Cần bản `process_book.py` đã vá hàm đổi đường dẫn (trên Windows giữ nguyên đường dẫn, trên WSL mới đổi sang `/mnt/c/...`).                                                             |
 
 ### Cần biết thêm
 
 - Ảnh các trang sách được gửi tới dịch vụ của Google. Hãy tự đọc điều khoản của gói API bạn dùng (gói miễn phí và gói trả phí có thể khác nhau về việc dữ liệu có được dùng để cải thiện sản phẩm hay không); tôi chưa kiểm chứng điều khoản hiện hành.
 - Thời gian: mặc định nghỉ 6 giây giữa hai trang, nên sách 700 trang mất khoảng 70 phút trở lên. Quota ngày của gói miễn phí có thể không đủ cho cả cuốn trong một ngày; tiến độ được lưu nên làm tiếp ngày hôm sau.
-
 
 ### Model, Flash-Lite, key trả phí và trang tối (cập nhật)
 
@@ -625,7 +626,7 @@ PDF đầu vào có thể là bản gốc trong `input_pdfs/` hoặc bản đã 
 
 ---
 
-## 13. Nguồn giáo viên (menu mục [6])
+## 13. Nguồn giảng viên (menu mục [6])
 
 Gói này thêm transcript bài giảng (video), slide, tải nguồn lên notebook theo quy ước tên `[SGK]` / `[GV]` / `[SLIDE]`, rồi giảng bài / kiểm tra note **chỉ dựa trên nguồn đã chọn**. Hướng dẫn đầy đủ, thứ tự chạy thử và bảng debug nằm trong **`README_nguon_gv.md`**.
 
@@ -634,13 +635,12 @@ Mở bằng menu chính `[6]`, hoặc chạy riêng `uv run menu_nguon_gv.py`. C
 Luồng gợi ý cho mỗi môn (mỗi môn một notebook, đổi ID ở `[18]`):
 
 0. Transcript video: `uv run input/transcripts/get_medical_transcript.py --url ...` dùng Groq Whisper rồi Gemini làm sạch (cần `GROQ_API_KEYS`, ffmpeg; chi tiết ở `README_nguon_gv.md`).
-1. `[5]` chuyển sách sang Markdown → mục tải nguồn trong menu giáo viên với tiền tố `[SGK]` (`upload_sources.py --prefix SGK output_md/`).
-2. Transcript video giáo viên → tải lên với tiền tố `[GV]`.
+1. `[5]` chuyển sách sang Markdown → mục tải nguồn trong menu giảng viên với tiền tố `[SGK]` (`upload_sources.py --prefix SGK output_md/`).
+2. Transcript video giảng viên → tải lên với tiền tố `[GV]`.
 3. Slide → Markdown chỉ chữ (`*.notebooklm.md`) → tải lên với tiền tố `[SLIDE]`.
 4. Giảng bài ba chế độ: `sach`, `giaovien`, `ca_hai`; thêm `kiemtra_note` để soát note của bạn.
 
 > **Chưa kiểm chứng:** gói này chưa được chạy thật (cần key Gemini, tài khoản NotebookLM, GitHub Actions). Chạy thử từng bước, rồi báo lỗi kèm nguyên văn thông báo.
-
 
 ---
 
@@ -648,27 +648,27 @@ Luồng gợi ý cho mỗi môn (mỗi môn một notebook, đổi ID ở `[18]`
 
 Workflow `.github/workflows/notebooklm_batch.yml` làm giống menu `[8]` đến `[12]`: đọc danh sách bài, nhờ NotebookLM làm từng bài, lưu thành file. **Mọi chức năng đều đọc `giang_bai.txt`**, mỗi lần chạy chỉ làm một chức năng. **Không commit gì vào repo**, nên thư mục của bạn không bị đụng tới.
 
-| Thứ | Nằm ở đâu |
-|---|---|
-| **Kết quả mới** (file `.md`, log, tóm tắt) | **Một Release mới mỗi lần chạy**, tag `giang-YYYYMMDD-HHMM`, `hoi-...`, `mindmap-...` |
-| Tiến độ (bài đã làm, để lần sau bỏ qua) | Release `giang-progress`, mỗi chức năng và notebook một file `progress-...tar.gz` bị ghi đè mỗi lần |
+| Thứ                                        | Nằm ở đâu                                                                                           |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| **Kết quả mới** (file `.md`, log, tóm tắt) | **Một Release mới mỗi lần chạy**, tag `giang-YYYYMMDD-HHMM`, `hoi-...`, `mindmap-...`               |
+| Tiến độ (bài đã làm, để lần sau bỏ qua)    | Release `giang-progress`, mỗi chức năng và notebook một file `progress-...tar.gz` bị ghi đè mỗi lần |
 
 Phần mô tả của mỗi release liệt kê giống phần "TỔNG KẾT" khi chạy trên máy: danh sách đang dùng, số bài xong / bỏ qua / không tìm thấy / lỗi, các file mới và dung lượng, bài NotebookLM báo không tìm thấy trong nguồn. File đính kèm: `nlm_output.zip` (chỉ các file mới của lần chạy đó) và `run_log.txt` (log đầy đủ).
 
-**Đối chiếu với menu** (Actions → *NotebookLM hàng loạt* → *Run workflow*):
+**Đối chiếu với menu** (Actions → _NotebookLM hàng loạt_ → _Run workflow_):
 
-| Menu | Ô trong workflow |
-|---|---|
-| `[8]` Giảng bài / `[9]` Câu hỏi / `[10]` Mindmap / `[11]` Infographic / `[12]` Video | `feature` = `giang` / `hoi` / `mindmap` / `infographic` / `video` |
-| 1. Chạy thử bài đầu tiên | `mode` = `test` (kết quả hiện ở trang tóm tắt, không lưu, không tạo release) |
-| 2. Chạy toàn bộ danh sách | `mode` = `run` |
-| Nhập danh sách bài | `lessons` (xem bên dưới) |
-| 3. Chạy một số bài | `only` (số thứ tự trong danh sách, ví dụ `1,3-5`) |
-| 4. Làm lại toàn bộ | `mode` = `force` |
-| 7. Xóa số trích dẫn `[1]` | `strip_cite` |
-| 8. Thêm frontmatter | `frontmatter` |
-| Câu hỏi: chế độ, định dạng Quiz | `quiz_mode`, `quiz_format` |
-| Mindmap: loại | `mm_kind` |
+| Menu                                                                                 | Ô trong workflow                                                             |
+| ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| `[8]` Giảng bài / `[9]` Câu hỏi / `[10]` Mindmap / `[11]` Infographic / `[12]` Video | `feature` = `giang` / `hoi` / `mindmap` / `infographic` / `video`            |
+| 1. Chạy thử bài đầu tiên                                                             | `mode` = `test` (kết quả hiện ở trang tóm tắt, không lưu, không tạo release) |
+| 2. Chạy toàn bộ danh sách                                                            | `mode` = `run`                                                               |
+| Nhập danh sách bài                                                                   | `lessons` (xem bên dưới)                                                     |
+| 3. Chạy một số bài                                                                   | `only` (số thứ tự trong danh sách, ví dụ `1,3-5`)                            |
+| 4. Làm lại toàn bộ                                                                   | `mode` = `force`                                                             |
+| 7. Xóa số trích dẫn `[1]`                                                            | `strip_cite`                                                                 |
+| 8. Thêm frontmatter                                                                  | `frontmatter`                                                                |
+| Câu hỏi: chế độ, định dạng Quiz                                                      | `quiz_mode`, `quiz_format`                                                   |
+| Mindmap: loại                                                                        | `mm_kind`                                                                    |
 
 Ngoài ra có `notebook_id` (ghi đè notebook mặc định) và `resume` (bỏ chọn thì làm lại từ đầu thay vì bỏ qua bài đã xong). Chế độ Obsidian không có trên CI vì không có vault. Mindmap, infographic, video không lưu tiến độ; muốn chạy lại thì dùng `only`.
 
@@ -681,15 +681,17 @@ Giảng một bài lẻ từ điện thoại theo nguồn `[SGK]`/`[GV]`/`[SLIDE
 Workflow **ghi đè `giang_bai.txt`** trên máy chạy bằng danh sách này (không commit, file trong repo của bạn không đổi) và in danh sách đã đánh số ở đầu log. Ô `only` dùng số thứ tự này. Để trống ô `lessons` thì dùng `giang_bai.txt` trong repo. Chưa có bài nào thì workflow dừng ngay với thông báo rõ ràng.
 
 **Thiết lập (một lần)**
+
 1. **Repo public hoặc private**, đẩy toàn bộ toolkit lên.
 2. **Secret `NOTEBOOKLM_AUTH_JSON`:** nội dung file `storage_state.json` của NotebookLM sau khi đăng nhập (thường nằm trong `~/.notebooklm/`). Ví dụ trên WSL: `gh secret set NOTEBOOKLM_AUTH_JSON < ~/.notebooklm/storage_state.json`. Cookie hết hạn khoảng 1 đến 2 tuần một lần, lúc đó đăng nhập lại trên máy và cập nhật secret. Nên dùng tài khoản Google riêng cho việc này.
-3. **ID notebook:** điền vào ô `notebook_id` mỗi lần chạy, hoặc đặt một lần: *Settings* → *Secrets and variables* → *Actions* → *Variables* → `NOTEBOOKLM_NOTEBOOK` (hoặc secret cùng tên).
-4. **Quyền ghi:** *Settings* → *Actions* → *General* → *Workflow permissions* → **Read and write permissions** (để tạo được Release).
-5. *Actions* → *NotebookLM hàng loạt* → *Run workflow*. Lần đầu nên chọn `mode` = `test`.
+3. **ID notebook:** điền vào ô `notebook_id` mỗi lần chạy, hoặc đặt một lần: _Settings_ → _Secrets and variables_ → _Actions_ → _Variables_ → `NOTEBOOKLM_NOTEBOOK` (hoặc secret cùng tên).
+4. **Quyền ghi:** _Settings_ → _Actions_ → _General_ → _Workflow permissions_ → **Read and write permissions** (để tạo được Release).
+5. _Actions_ → _NotebookLM hàng loạt_ → _Run workflow_. Lần đầu nên chọn `mode` = `test`.
 
-**Lấy kết quả:** tab *Releases*, mở release mới nhất (ví dụ `giang-20261117-1530`), tải `nlm_output.zip`.
+**Lấy kết quả:** tab _Releases_, mở release mới nhất (ví dụ `giang-20261117-1530`), tải `nlm_output.zip`.
 
 **Lưu ý**
+
 - Secret `NOTEBOOKLM_AUTH_JSON` cho phép truy cập tài khoản NotebookLM đó. Chỉ cho người bạn tin quyền ghi vào repo.
 - Release của repo public ai cũng tải được, nên nếu bài giảng sinh từ sách có bản quyền thì dùng repo private.
 - Release `giang-...`, `hoi-...` tích dần theo từng lần chạy, bạn xoá bớt tay khi muốn. Đừng xoá `giang-progress`.
@@ -709,6 +711,7 @@ ket_qua/giang_bai/*.md   (thô, KHÔNG bị sửa)  ->  ket_qua/raw/       bản
 Chạy: menu `[13]` hoặc `uv run src/menus/menu_bien_tap.py`.
 
 **Cách để không sót ý**
+
 - Cắt theo từng mục `## `, rồi cắt tiếp thành phần khoảng 700 từ (`--max-words`); mỗi lần gọi chỉ biên tập một phần. Bảng, khối mã, `[[wikilink]]` được giữ nguyên.
 - **Kiểm tra số liệu:** mọi con số trong bản thô phải còn trong bản viết lại (bỏ qua số thứ tự gạch đầu dòng và số trích dẫn `[1]`). Thiếu thì thử lại một lần kèm danh sách số bị rơi; vẫn thiếu thì **giữ bản thô của phần đó** và ghi vào báo cáo.
 - Prompt cố định qua `system_instruction`: file khung văn phong `bien_tap_style.md` (bạn sửa cho khớp bài mẫu của mình) cộng quy tắc cấm tóm tắt luôn được thêm ở cuối.

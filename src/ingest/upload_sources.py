@@ -1,8 +1,15 @@
 import sys
 from pathlib import Path as _Path
+
 _DOCMINT_REPO_BOOTSTRAP = True
-_DOCMINT_ROOT = next((d for d in (_Path(__file__).resolve(), *_Path(__file__).resolve().parents)
-                      if (d / ".git").exists()), _Path.cwd())
+_DOCMINT_ROOT = next(
+    (
+        d
+        for d in (_Path(__file__).resolve(), *_Path(__file__).resolve().parents)
+        if (d / ".git").exists()
+    ),
+    _Path.cwd(),
+)
 if str(_DOCMINT_ROOT) not in sys.path:
     sys.path.insert(0, str(_DOCMINT_ROOT))
 #!/usr/bin/env python3
@@ -15,7 +22,7 @@ Tải các file .md lên notebook NotebookLM, đặt tên nguồn theo quy ướ
 chọn nguồn được theo tiền tố:
 
     [SGK]    sách giáo khoa Markdown            ví dụ: [SGK] Sinh lý học - Tiêu hoá
-    [GV]     transcript bài giảng của giáo viên ví dụ: [GV] Sinh lý gan
+    [GV]     transcript bài giảng của giảng viên ví dụ: [GV] Sinh lý gan
     [SLIDE]  slide bản *.notebooklm.md          ví dụ: [SLIDE] Sinh lý gan
 
 Dùng (từ thư mục gốc repo):
@@ -39,9 +46,9 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.core import common  # của toolkit (đọc ID notebook, đổi đường dẫn Windows)
-
 from notebooklm import NotebookLMClient
+
+from src.core import common  # của toolkit (đọc ID notebook, đổi đường dẫn Windows)
 
 PREFIXES = {"SGK": "[SGK]", "GV": "[GV]", "SLIDE": "[SLIDE]"}
 NLM_SUFFIX = ".notebooklm.md"
@@ -68,7 +75,7 @@ def wanted(path, tag, explicit):
         return True
     is_nlm = path.name.lower().endswith(NLM_SUFFIX)
     if tag == "[SLIDE]":
-        return is_nlm            # chỉ bản thuần chữ; bản .md có ảnh chỉ để đọc trong Obsidian
+        return is_nlm  # chỉ bản thuần chữ; bản .md có ảnh chỉ để đọc trong Obsidian
     return not is_nlm
 
 
@@ -81,7 +88,7 @@ def collect(inputs, tag):
         elif p.is_dir():
             for f in sorted(p.rglob("*.md")):
                 rel = f.relative_to(p)
-                if any(part.startswith(".") for part in rel.parts):   # .cache, .pages...
+                if any(part.startswith(".") for part in rel.parts):  # .cache, .pages...
                     continue
                 if wanted(f, tag, explicit=False):
                     files.append(f)
@@ -97,15 +104,29 @@ def collect(inputs, tag):
 
 
 def parse_args():
-    ap = argparse.ArgumentParser(description="Tải nguồn .md lên NotebookLM với tên có tiền tố")
+    ap = argparse.ArgumentParser(
+        description="Tải nguồn .md lên NotebookLM với tên có tiền tố"
+    )
     ap.add_argument("inputs", nargs="+", help="file .md hoặc thư mục chứa .md")
-    ap.add_argument("--prefix", required=True, choices=list(PREFIXES), help="loại nguồn")
+    ap.add_argument(
+        "--prefix", required=True, choices=list(PREFIXES), help="loại nguồn"
+    )
     ap.add_argument("-n", "--notebook", help="ID hoặc URL notebook")
-    ap.add_argument("--merge-as", metavar="TÊN",
-                    help="gộp tất cả file đầu vào thành MỘT nguồn tên '[PREFIX] TÊN' (vd gộp nhiều slide cùng bài)")
-    ap.add_argument("--dry-run", action="store_true", help="chỉ in kế hoạch, không tải lên")
+    ap.add_argument(
+        "--merge-as",
+        metavar="TÊN",
+        help="gộp tất cả file đầu vào thành MỘT nguồn tên '[PREFIX] TÊN' (vd gộp nhiều slide cùng bài)",
+    )
+    ap.add_argument(
+        "--dry-run", action="store_true", help="chỉ in kế hoạch, không tải lên"
+    )
     ap.add_argument("--no-wait", action="store_true", help="không chờ nguồn xử lý xong")
-    ap.add_argument("--wait-timeout", type=float, default=300, help="giây chờ mỗi nguồn xử lý (mặc định 300)")
+    ap.add_argument(
+        "--wait-timeout",
+        type=float,
+        default=300,
+        help="giây chờ mỗi nguồn xử lý (mặc định 300)",
+    )
     return ap.parse_args()
 
 
@@ -117,8 +138,10 @@ async def main():
 
     files = collect(args.inputs, tag)
     if not files:
-        sys.exit("Không có file .md phù hợp để tải lên "
-                 f"(với [SLIDE] chỉ lấy file *{NLM_SUFFIX} khi quét thư mục).")
+        sys.exit(
+            "Không có file .md phù hợp để tải lên "
+            f"(với [SLIDE] chỉ lấy file *{NLM_SUFFIX} khi quét thư mục)."
+        )
 
     # Danh sách việc cần làm: (đường dẫn thật, tên nguồn)
     jobs = []
@@ -152,17 +175,25 @@ async def main():
                 print(f"  (không đọc được hạn mức nguồn: {type(e).__name__})")
             if limit:
                 room = limit - len(existing)
-                print(f"Notebook đang có {len(existing)}/{limit} nguồn, còn chỗ cho {max(room, 0)}.")
+                print(
+                    f"Notebook đang có {len(existing)}/{limit} nguồn, còn chỗ cho {max(room, 0)}."
+                )
                 if room < len(todo):
-                    print(f"CẢNH BÁO: cần {len(todo)} chỗ nhưng chỉ còn {max(room, 0)}. "
-                          "Chỉ tải phần vừa đủ; hãy gộp bớt (--merge-as) hoặc dùng notebook khác.")
+                    print(
+                        f"CẢNH BÁO: cần {len(todo)} chỗ nhưng chỉ còn {max(room, 0)}. "
+                        "Chỉ tải phần vừa đủ; hãy gộp bớt (--merge-as) hoặc dùng notebook khác."
+                    )
                     todo = todo[: max(room, 0)]
 
             print(f"\nKế hoạch: tải {len(todo)} nguồn.")
             for p, t in todo:
                 print(f"  + {t}   <- {p.name}")
             if args.dry_run or not todo:
-                print("(dry-run hoặc không có gì để tải)" if args.dry_run else "Không có nguồn mới.")
+                print(
+                    "(dry-run hoặc không có gì để tải)"
+                    if args.dry_run
+                    else "Không có nguồn mới."
+                )
                 return
 
             uploaded, failed = [], []
@@ -179,16 +210,21 @@ async def main():
                     if state is not None:
                         print(f"    trạng thái ghi: {state}")
                     if sid:
-                        print(f"    có thể đã tạo dòng nguồn id={sid}; kiểm tra trước khi tải lại.")
+                        print(
+                            f"    có thể đã tạo dòng nguồn id={sid}; kiểm tra trước khi tải lại."
+                        )
 
             if uploaded and not args.no_wait:
                 print("\nChờ NotebookLM xử lý các nguồn...")
                 try:
                     await client.sources.wait_for_sources(
-                        notebook, [s.id for s in uploaded], timeout=args.wait_timeout)
+                        notebook, [s.id for s in uploaded], timeout=args.wait_timeout
+                    )
                     print("Tất cả nguồn đã sẵn sàng.")
                 except Exception as e:  # noqa: BLE001
-                    print(f"Chưa xác nhận được trạng thái sẵn sàng: {type(e).__name__}: {e}")
+                    print(
+                        f"Chưa xác nhận được trạng thái sẵn sàng: {type(e).__name__}: {e}"
+                    )
                     print("Kiểm tra lại trong NotebookLM, hoặc chạy lại lệnh này.")
 
             print(f"\nXong: {len(uploaded)} nguồn mới, {len(failed)} lỗi.")

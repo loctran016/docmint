@@ -4,13 +4,20 @@
 # ///
 import sys
 from pathlib import Path as _Path
+
 _DOCMINT_REPO_BOOTSTRAP = True
-_DOCMINT_ROOT = next((d for d in (_Path(__file__).resolve(), *_Path(__file__).resolve().parents)
-                      if (d / ".git").exists()), _Path.cwd())
+_DOCMINT_ROOT = next(
+    (
+        d
+        for d in (_Path(__file__).resolve(), *_Path(__file__).resolve().parents)
+        if (d / ".git").exists()
+    ),
+    _Path.cwd(),
+)
 if str(_DOCMINT_ROOT) not in sys.path:
     sys.path.insert(0, str(_DOCMINT_ROOT))
 """
-Menu phụ: nguồn giáo viên (transcript, slide), tải nguồn lên notebook, giảng/kiểm tra theo nguồn.
+Menu phụ: nguồn giảng viên (transcript, slide), tải nguồn lên notebook, giảng/kiểm tra theo nguồn.
 
     uv run menu_nguon_gv.py
 
@@ -28,6 +35,7 @@ if str(ROOT_DIR) not in sys.path:
 import menu as m
 from src.core import common
 
+
 def has_key():
     """Có GEMINI_API_KEY chưa (menu.py cũ chưa có hàm này thì coi như chưa)."""
     return bool(m.has_key()) if hasattr(m, "has_key") else False
@@ -43,11 +51,14 @@ def choose(title, options):
 
 
 def pick_mode():
-    return choose("Nguồn dùng để giảng:", {
-        "1": ("Chỉ sách [SGK]", "sach"),
-        "2": ("Chỉ giáo viên [GV] + [SLIDE]", "giaovien"),
-        "3": ("Cả hai (sách + giáo viên)", "ca_hai"),
-    })
+    return choose(
+        "Nguồn dùng để giảng:",
+        {
+            "1": ("Chỉ sách [SGK]", "sach"),
+            "2": ("Chỉ giảng viên [GV] + [SLIDE]", "giaovien"),
+            "3": ("Cả hai (sách + giảng viên)", "ca_hai"),
+        },
+    )
 
 
 def yes(prompt, default=False):
@@ -57,7 +68,9 @@ def yes(prompt, default=False):
 
 def need_key():
     if not has_key():
-        print(f"  {m.RD}Chưa có GEMINI_API_KEY.{m.R} Chọn [8] trong menu này để đặt key.")
+        print(
+            f"  {m.RD}Chưa có GEMINI_API_KEY.{m.R} Chọn [8] trong menu này để đặt key."
+        )
         return False
     return True
 
@@ -68,10 +81,13 @@ def do_transcript():
     print(f"{m.B}== Transcript audio / video =={m.R}")
     print("  Chép bằng Groq Whisper, rồi Gemini làm sạch thuật ngữ y khoa.")
     print("  Cần GROQ_API_KEYS (và ffmpeg).\n")
-    source = choose("Nguồn audio:", {
-        "1": ("File audio đã tải sẵn (.m4a / .mp3)", "audio"),
-        "2": ("Video hoặc playlist YouTube", "youtube"),
-    })
+    source = choose(
+        "Nguồn audio:",
+        {
+            "1": ("File audio đã tải sẵn (.m4a / .mp3)", "audio"),
+            "2": ("Video hoặc playlist YouTube", "youtube"),
+        },
+    )
     if not source:
         return
     if source == "audio":
@@ -89,7 +105,9 @@ def do_transcript():
         out = m.ask("  Thư mục kết quả [transcript_out]: ") or "transcript_out"
         title = m.ask("  Tiêu đề (Enter = tên file): ")
         if not m.has_groq_key():
-            print(f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15].")
+            print(
+                f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15]."
+            )
             m.pause()
             return
         args = ["--audio", audio, "--lang", lang, "--out", out]
@@ -110,7 +128,9 @@ def do_transcript():
     if yes("Dùng phụ đề YouTube (yt-dlp) thay cho Groq?"):
         extra += ["--backend", "subs"]
     elif not m.has_groq_key():
-        print(f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15].")
+        print(
+            f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15]."
+        )
         m.pause()
         return
     else:
@@ -128,7 +148,14 @@ def do_transcript():
             extra += ["--slides", str(slide_paths[0])]
         if yes("Chép lại audio, bỏ cache cũ?"):
             extra.append("--upgrade-stt")
-    m.exec_uv("src/ingest/transcripts/get_medical_transcript.py", "--url", url, "--lang", lang, *extra)
+    m.exec_uv(
+        "src/ingest/transcripts/get_medical_transcript.py",
+        "--url",
+        url,
+        "--lang",
+        lang,
+        *extra,
+    )
     m.pause()
 
 
@@ -147,7 +174,9 @@ def do_slides():
     )
     if not paths:
         return
-    m.exec_uv("src/ingest/slides_to_md.py", str(paths[0]), "-o", str(common.SLIDES_OUT_DIR))
+    m.exec_uv(
+        "src/ingest/slides_to_md.py", str(paths[0]), "-o", str(common.SLIDES_OUT_DIR)
+    )
     m.pause()
 
 
@@ -157,16 +186,21 @@ def do_upload():
     if not m.need_uv() or not m.need_id():
         m.pause()
         return
-    prefix = choose("Loại nguồn (quyết định tiền tố tên):", {
-        "1": ("Sách giáo khoa  -> [SGK]", "SGK"),
-        "2": ("Transcript giáo viên -> [GV]", "GV"),
-        "3": ("Slide (*.notebooklm.md) -> [SLIDE]", "SLIDE"),
-    })
+    prefix = choose(
+        "Loại nguồn (quyết định tiền tố tên):",
+        {
+            "1": ("Sách giáo khoa  -> [SGK]", "SGK"),
+            "2": ("Transcript giảng viên -> [GV]", "GV"),
+            "3": ("Slide (*.notebooklm.md) -> [SLIDE]", "SLIDE"),
+        },
+    )
     if not prefix:
         return
-    hints = {"SGK": str(common.OUTPUT_MD_DIR),
-             "GV": str(common.TRANSCRIPTS_DIR),
-             "SLIDE": str(common.SLIDES_OUT_DIR)}
+    hints = {
+        "SGK": str(common.OUTPUT_MD_DIR),
+        "GV": str(common.TRANSCRIPTS_DIR),
+        "SLIDE": str(common.SLIDES_OUT_DIR),
+    }
     paths = common.prompt_dropped_paths(
         "  Chọn file hoặc thư mục Markdown:",
         "any",
@@ -197,7 +231,9 @@ def do_batch():
     mode = pick_mode()
     if not mode:
         return
-    print(f"  Danh sách bài: {m.pick_list(common.GIANG_BAI_FILE.name)} (sửa ở mục Giảng bài của menu chính)")
+    print(
+        f"  Danh sách bài: {m.pick_list(common.GIANG_BAI_FILE.name)} (sửa ở mục Giảng bài của menu chính)"
+    )
     extra = []
     if yes("Chạy thử 1 bài đầu tiên (--test)?", default=True):
         extra.append("--test")
@@ -246,8 +282,20 @@ def do_check_note():
     if not paths:
         return
     note = paths[0]
-    out = m.out_root() / "hoi_nguon" / f"{common.safe_filename(lesson)} (kiem tra note).md"
-    m.exec_uv("src/notebook/ask_notebook.py", "kiemtra_note", lesson, "--note", note, "-o", str(out))
+    out = (
+        m.out_root()
+        / "hoi_nguon"
+        / f"{common.safe_filename(lesson)} (kiem tra note).md"
+    )
+    m.exec_uv(
+        "src/notebook/ask_notebook.py",
+        "kiemtra_note",
+        lesson,
+        "--note",
+        note,
+        "-o",
+        str(out),
+    )
     print(f"\n  File: {out}")
     m.pause()
 
@@ -258,10 +306,15 @@ def do_artifacts():
     if not m.need_uv() or not m.need_id():
         m.pause()
         return
-    kind = choose("Loại cần tạo:", {
-        "1": ("Quiz", "quiz"), "2": ("Flashcards", "flashcards"),
-        "3": ("Mindmap", "mindmap"), "4": ("Infographic", "infographic"),
-    })
+    kind = choose(
+        "Loại cần tạo:",
+        {
+            "1": ("Quiz", "quiz"),
+            "2": ("Flashcards", "flashcards"),
+            "3": ("Mindmap", "mindmap"),
+            "4": ("Infographic", "infographic"),
+        },
+    )
     if not kind:
         return
     lesson = m.ask("  Tên bài (Enter để hủy): ")
@@ -278,22 +331,26 @@ def do_artifacts():
 def main_menu():
     while True:
         m.clear()
-        m.draw_menu("NGUỒN GIÁO VIÊN & GIẢNG THEO NGUỒN", [
-            f"INFO:Notebook: {m.id_short()} | Gemini key: {m.yn(has_key())}",
-            "MID",
-            "1|Transcript từ video YouTube (phụ đề / Whisper)",
-            "2|Slide (.pptx/.pdf) → Markdown (Gemini)",
-            "3|Tải nguồn .md lên notebook ([SGK]/[GV]/[SLIDE])",
-            "SEP",
-            "4|Giảng bài hàng loạt theo nguồn",
-            "5|Hỏi một bài (sách / giáo viên / cả hai)",
-            "6|Kiểm tra note của tôi so với nguồn",
-            "7|Quiz / flashcards / mindmap / infographic",
-            "SEP",
-            "8|Đặt GEMINI_API_KEY",
-            "9|Mở thư mục kết quả",
-            "SEP",
-            "0|Quay lại"])
+        m.draw_menu(
+            "SLIDE, VIDEO BÀI GIẢNG GIẢNG VIÊN",
+            [
+                f"INFO:Notebook: {m.id_short()} | Gemini key: {m.yn(has_key())}",
+                "MID",
+                "1|Transcript từ video YouTube (phụ đề / Whisper)",
+                "2|Slide (.pptx/.pdf) → Markdown (Gemini)",
+                "3|Tải nguồn .md lên notebook ([SGK]/[GV]/[SLIDE])",
+                "SEP",
+                "4|Giảng bài hàng loạt theo nguồn",
+                "5|Hỏi một bài (sách / giảng viên / cả hai)",
+                "6|Kiểm tra note của tôi so với nguồn",
+                "7|Quiz / flashcards / mindmap / infographic",
+                "SEP",
+                "8|Đặt GEMINI_API_KEY",
+                "9|Mở thư mục kết quả",
+                "SEP",
+                "0|Quay lại",
+            ],
+        )
         ch = m.ask("  Nhập lựa chọn của bạn [0-9] : ").lower()
         if ch == "1":
             do_transcript()
@@ -313,7 +370,9 @@ def main_menu():
             if hasattr(m, "md_set_key"):
                 m.md_set_key()
             else:
-                print("  menu.py của bạn chưa có mục đặt key; tạo file .env với dòng GEMINI_API_KEY=...")
+                print(
+                    "  menu.py của bạn chưa có mục đặt key; tạo file .env với dòng GEMINI_API_KEY=..."
+                )
                 m.pause()
         elif ch == "9":
             m.open_folder(m.out_root())
