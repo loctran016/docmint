@@ -75,9 +75,16 @@ def do_transcript():
     if not source:
         return
     if source == "audio":
-        audio = m.ask("  Đường dẫn file audio (Enter để hủy): ")
-        if not audio:
+        audio_paths = common.prompt_dropped_paths(
+            "  Chọn file audio (.m4a / .mp3):",
+            "file",
+            [".m4a", ".mp3"],
+            False,
+            "hủy",
+        )
+        if not audio_paths:
             return
+        audio = str(audio_paths[0])
         lang = m.ask("  Ngôn ngữ (vi / en) [vi]: ") or "vi"
         out = m.ask("  Thư mục kết quả [transcript_out]: ") or "transcript_out"
         title = m.ask("  Tiêu đề (Enter = tên file): ")
@@ -107,9 +114,18 @@ def do_transcript():
         m.pause()
         return
     else:
-        slides = m.ask("  File slide Markdown để đối chiếu thuật ngữ (Enter để bỏ qua): ")
-        if slides:
-            extra += ["--slides", slides]
+        slide_paths = common.prompt_dropped_paths(
+            "  Chọn file slide Markdown để đối chiếu thuật ngữ:",
+            "file",
+            [".md"],
+            False,
+            "bỏ qua",
+        )
+        if slide_paths == []:
+            m.pause()
+            return
+        if slide_paths:
+            extra += ["--slides", str(slide_paths[0])]
         if yes("Chép lại audio, bỏ cache cũ?"):
             extra.append("--upgrade-stt")
     m.exec_uv("src/ingest/transcripts/get_medical_transcript.py", "--url", url, "--lang", lang, *extra)
@@ -122,11 +138,16 @@ def do_slides():
     if not need_key():
         m.pause()
         return
-    print("  Nhập đường dẫn file slide (.pptx / .ppt / .pdf); dạng C:\\... cũng được.")
-    p = m.ask("  Đường dẫn (Enter để hủy): ")
-    if not p:
+    paths = common.prompt_dropped_paths(
+        "  Chọn file slide (.pptx / .ppt / .pdf):",
+        "file",
+        [".pptx", ".ppt", ".pdf"],
+        False,
+        "hủy",
+    )
+    if not paths:
         return
-    m.exec_uv("src/ingest/slides_to_md.py", p, "-o", str(common.SLIDES_OUT_DIR))
+    m.exec_uv("src/ingest/slides_to_md.py", str(paths[0]), "-o", str(common.SLIDES_OUT_DIR))
     m.pause()
 
 
@@ -146,7 +167,16 @@ def do_upload():
     hints = {"SGK": str(common.OUTPUT_MD_DIR),
              "GV": str(common.TRANSCRIPTS_DIR),
              "SLIDE": str(common.SLIDES_OUT_DIR)}
-    p = m.ask(f"  File hoặc thư mục .md (Enter = {hints[prefix]}): ") or hints[prefix]
+    paths = common.prompt_dropped_paths(
+        "  Chọn file hoặc thư mục Markdown:",
+        "any",
+        [".md"],
+        False,
+        hints[prefix],
+    )
+    if paths == []:
+        return
+    p = str(paths[0]) if paths else hints[prefix]
     args = ["src/ingest/upload_sources.py", "--prefix", prefix, p]
     merge = m.ask("  Gộp tất cả thành MỘT nguồn tên (Enter = không gộp): ")
     if merge:
@@ -206,10 +236,16 @@ def do_check_note():
     lesson = m.ask("  Tên bài (Enter để hủy): ")
     if not lesson:
         return
-    note = m.ask("  Đường dẫn file note (.txt/.md): ")
-    if not note:
+    paths = common.prompt_dropped_paths(
+        "  Chọn file note (.txt/.md):",
+        "file",
+        [".txt", ".md"],
+        False,
+        "hủy",
+    )
+    if not paths:
         return
-    note = common.to_wsl_path(note)
+    note = paths[0]
     out = m.out_root() / "hoi_nguon" / f"{common.safe_filename(lesson)} (kiem tra note).md"
     m.exec_uv("src/notebook/ask_notebook.py", "kiemtra_note", lesson, "--note", note, "-o", str(out))
     print(f"\n  File: {out}")

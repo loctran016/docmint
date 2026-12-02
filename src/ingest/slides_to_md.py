@@ -206,44 +206,7 @@ def build_outputs(out_dir, stem, src_name, total, img_style):
     (out_dir / f"{stem}.notebooklm.md").write_text("".join(nlm), encoding="utf-8")
 
 
-def main():
-    try:
-        env_delay = float(os.environ.get("REQUEST_DELAY", 4.0))
-    except ValueError:
-        env_delay = 4.0
-
-    ap = argparse.ArgumentParser()
-    ap.add_argument("file", nargs="?", help="File slide .pptx / .ppt / .pdf")
-    ap.add_argument("-o", "--out",
-                    help="Thư mục xuất (mặc định: workspace/slides_out)")
-    ap.add_argument("--delay", type=float, default=env_delay,
-                    help="Giây nghỉ giữa 2 slide (mặc định 4, hoặc biến REQUEST_DELAY)")
-    ap.add_argument("--model", default=os.environ.get("GEMINI_MODEL", DEFAULT_MODEL),
-                    help="Tên model, có thể nhiều model cách nhau dấu phẩy")
-    ap.add_argument(
-        "--img-style",
-        choices=["empty", "wiki"],
-        default="empty",
-        help="empty: ![ten.webp]()  |  wiki: ![[ten.webp]]",
-    )
-    args = ap.parse_args()
-
-    api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
-               or (os.environ.get("GEMINI_API_KEYS") or "").split(",")[0].strip())
-    if not api_key:
-        sys.exit("Chưa đặt GEMINI_API_KEY (ghi vào file .env hoặc đặt biến môi trường).")
-    models = [m.strip() for m in args.model.split(",") if m.strip()]
-    describer = Describer(genai.Client(api_key=api_key), models)
-
-    src, in_default = common.resolve_dir("slides_to_md_input", common.SLIDES_OUT_DIR, args.file)
-    out_base, out_default = common.resolve_dir("slides_to_md_output", common.SLIDES_OUT_DIR, args.out)
-    common.announce_default_dirs([
-        ("slides_to_md_input", in_default),
-        ("slides_to_md_output", out_default),
-    ])
-    if not src.exists():
-        sys.exit(f"Không thấy file: {src}")
-
+def _convert_slide(src: Path, out_base: Path, describer: Describer, args) -> None:
     stem = src.stem
     slug = re.sub(r"\s+", "_", stem)
     out_dir = out_base / stem
@@ -312,6 +275,68 @@ def main():
     print(f"\nXong! Thư mục: {out_dir}")
     print(f"  - {stem}.md            (cho Obsidian, có ảnh)")
     print(f"  - {stem}.notebooklm.md (cho NotebookLM, chỉ có chữ)")
+
+
+def main():
+    try:
+        env_delay = float(os.environ.get("REQUEST_DELAY", 4.0))
+    except ValueError:
+        env_delay = 4.0
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("file", nargs="*", help="Một hoặc nhiều file slide hoặc thư mục chứa slide")
+    ap.add_argument("-o", "--out",
+                    help="Thư mục xuất (mặc định: workspace/slides_out)")
+    ap.add_argument("--delay", type=float, default=env_delay,
+                    help="Giây nghỉ giữa 2 slide (mặc định 4, hoặc biến REQUEST_DELAY)")
+    ap.add_argument("--model", default=os.environ.get("GEMINI_MODEL", DEFAULT_MODEL),
+                    help="Tên model, có thể nhiều model cách nhau dấu phẩy")
+    ap.add_argument(
+        "--img-style",
+        choices=["empty", "wiki"],
+        default="empty",
+        help="empty: ![ten.webp]()  |  wiki: ![[ten.webp]]",
+    )
+    args = ap.parse_args()
+
+    api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+               or (os.environ.get("GEMINI_API_KEYS") or "").split(",")[0].strip())
+    if not api_key:
+        sys.exit("Chưa đặt GEMINI_API_KEY (ghi vào file .env hoặc đặt biến môi trường).")
+    models = [m.strip() for m in args.model.split(",") if m.strip()]
+    describer = Describer(genai.Client(api_key=api_key), models)
+
+    input_paths, in_default = common.resolve_inputs(
+        "slides_to_md_input", common.SLIDES_OUT_DIR, args.file
+    )
+    out_base, out_default = common.resolve_dir("slides_to_md_output", common.SLIDES_OUT_DIR, args.out)
+    common.announce_default_dirs([
+        ("slides_to_md_input", in_default, ", ".join(map(str, input_paths))),
+        ("slides_to_md_output", out_default),
+    ])
+    slides = []
+    seen = set()
+    supported = {".pptx", ".ppt", ".pdf"}
+    for path in input_paths:
+        if path.is_file():
+            candidates = [path] if path.suffix.lower() in supported else []
+        elif path.is_dir():
+            candidates = sorted(
+                (item for item in path.iterdir()
+                 if item.is_file() and item.suffix.lower() in supported),
+                key=lambda item: str(item).lower(),
+            )
+        else:
+            candidates = []
+        for slide in candidates:
+            identity = os.path.normcase(os.path.abspath(slide))
+            if identity not in seen:
+                seen.add(identity)
+                slides.append(slide)
+    if not slides:
+        sys.exit(f"Không thấy file slide (.pptx, .ppt, .pdf) trong: {', '.join(map(str, input_paths))}")
+    for slide in slides:
+        _convert_slide(slide, out_base, describer, args)
 
 
 if __name__ == "__main__":

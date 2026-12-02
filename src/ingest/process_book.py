@@ -57,7 +57,8 @@ Giới hạn thời gian: --max-runtime 20400 (giây) dừng êm, gộp file r�
 
 Cách dùng (thường chạy qua menu -> [15]):
     uv run process_book.py                       # mọi PDF trong input_pdfs/
-    uv run process_book.py "đường/dẫn/thư_mục"   # hoặc 1 file PDF; chấp nhận cả C:\\...
+    uv run process_book.py "đường/dẫn/thư_mục"   # hoặc một hay nhiều file/thư mục PDF; chấp nhận cả C:\\...
+    uv run process_book.py "C:\\...\\a.pdf" "C:\\...\\b.pdf"  # có thể kéo thả nhiều file cùng lúc
     uv run process_book.py --test                # thử 3 trang đầu của sách đầu tiên, in ra màn hình, không lưu
     uv run process_book.py --test --pages 12     # thử riêng trang 12
     uv run process_book.py --test --pages 1      # thử trang 1, lưu ảnh đã xử lý trong output_md/.debug/
@@ -268,16 +269,26 @@ def parse_pages(spec: str, total: int) -> list[int]:
     return sorted(out)
 
 
-def find_pdfs(target: Path, book_filter: str | None) -> list[Path]:
-    if target.is_file():
-        pdfs = [target] if target.suffix.lower() == ".pdf" else []
-    elif target.is_dir():
-        pdfs = sorted(
-            (p for p in target.iterdir() if p.is_file() and p.suffix.lower() == ".pdf"),
-            key=natural_key,
-        )
-    else:
-        pdfs = []
+def find_pdfs(target: Path | list[Path] | tuple[Path, ...], book_filter: str | None) -> list[Path]:
+    targets = [target] if isinstance(target, Path) else list(target)
+    pdfs: list[Path] = []
+    seen: set[str] = set()
+    for item in targets:
+        if item.is_file():
+            candidates = [item] if item.suffix.lower() == ".pdf" else []
+        elif item.is_dir():
+            candidates = (
+                p for p in item.iterdir()
+                if p.is_file() and p.suffix.lower() == ".pdf"
+            )
+        else:
+            candidates = []
+        for path in candidates:
+            identity = os.path.normcase(os.path.abspath(path))
+            if identity not in seen:
+                seen.add(identity)
+                pdfs.append(path)
+    pdfs.sort(key=lambda path: (natural_key(path), os.path.normcase(str(path))))
     if book_filter:
         key = nfc(book_filter).lower()
         pdfs = [p for p in pdfs if key in nfc(p.name).lower()]
@@ -1512,7 +1523,11 @@ def parse_args() -> argparse.Namespace:
     env_delay = env_float("REQUEST_DELAY", DEFAULT_DELAY)
     env_timeout = env_float("REQUEST_TIMEOUT", DEFAULT_TIMEOUT)
     ap = argparse.ArgumentParser(description="PDF scan -> Markdown bằng Gemini (checkpoint theo trang).")
-    ap.add_argument("input", nargs="?", help="thư mục chứa PDF hoặc 1 file PDF (mặc định: input_pdfs/)")
+    ap.add_argument(
+        "input",
+        nargs="*",
+        help="một hoặc nhiều thư mục chứa PDF hoặc file PDF (mặc định: input_pdfs/)",
+    )
     ap.add_argument("--out", help="thư mục kết quả (mặc định: output_md/)")
     ap.add_argument("--book", help="chỉ xử lý sách có tên file chứa chuỗi này")
     ap.add_argument("--pages", help="chỉ xử lý các trang này, ví dụ 1-20,25")
@@ -1601,15 +1616,15 @@ def main() -> int:
                 log("  " + name.replace("models/", ""))
         return 0
 
-    target, in_default = common.resolve_dir("process_book_input", DEFAULT_IN, args.input)
+    targets, in_default = common.resolve_inputs("process_book_input", DEFAULT_IN, args.input)
     out_dir, out_default = common.resolve_dir("process_book_output", DEFAULT_OUT, args.out)
     common.announce_default_dirs([
-        ("process_book_input", in_default, target),
+        ("process_book_input", in_default, ", ".join(map(str, targets))),
         ("process_book_output", out_default, out_dir),
     ])
-    pdfs = find_pdfs(target, args.book)
+    pdfs = find_pdfs(targets, args.book)
     if not pdfs:
-        log(f"Không thấy file PDF nào ở: {target}"
+        log(f"Không thấy file PDF nào ở: {', '.join(map(str, targets))}"
             + (f" (lọc theo '{args.book}')" if args.book else ""))
         return 2
     if args.test:

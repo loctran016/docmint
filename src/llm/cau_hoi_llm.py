@@ -163,7 +163,7 @@ def _fix_surrogates(text: str) -> str:
 
 def norm(text: str) -> str:
     text = unicodedata.normalize("NFC", text)
-    text = re.sub(r"[*_`#>]", "", text)
+    text = re.sub(r"[*_`#>|]", "", text)
     return re.sub(r"\s+", " ", text).strip().lower()
 
 
@@ -173,6 +173,15 @@ def _s(value: object) -> str:
 
 def _hash(*parts: object) -> str:
     return hashlib.md5("|".join(str(p) for p in parts).encode("utf-8")).hexdigest()[:8]
+
+
+PROMPT_SIG = _hash(render_prompt(
+    "cau_hoi_bai_giang",
+    so_cau=0,
+    tieu_de_bai="",
+    da_co="",
+    noi_dung="",
+))
 
 
 def read_lesson(path: Path) -> tuple[str, str]:
@@ -421,15 +430,18 @@ def _generate_for_chunk(
         except (OSError, json.JSONDecodeError):
             pass
 
-    best_valid: list[dict] = []
-    best_rejects: list[str] = []
-    best_raw: list[dict] = []
+    collected_valid: list[dict] = []
+    collected_raw: list[dict] = []
+    all_rejects: list[str] = []
     for attempt in range(1, MAX_RETRY + 1):
+        need = n - len(collected_valid)
+        if need <= 0:
+            break
         prompt = render_prompt(
             "cau_hoi_bai_giang",
-            so_cau=n,
+            so_cau=need,
             tieu_de_bai=title,
-            da_co=_da_co_text(accepted),
+            da_co=_da_co_text(accepted + collected_valid),
             noi_dung=chunk["text"],
         )
         try:
@@ -440,17 +452,23 @@ def _generate_for_chunk(
             print(f"    ! lần {attempt}: {exc}")
             time.sleep(RETRY_SLEEP * attempt)
             continue
-        valid, rejects = _validate_all(raw_items, chunk["text"], accepted_norm, n)
-        if len(valid) > len(best_valid):
-            best_valid, best_rejects, best_raw = valid, rejects, raw_items
-        if len(valid) >= max(1, math.ceil(n * 0.7)):
+        collected_raw.extend(raw_items)
+        valid, rejects = _validate_all(
+            raw_items,
+            chunk["text"],
+            accepted_norm + [item["norm_stem"] for item in collected_valid],
+            need,
+        )
+        collected_valid.extend(valid)
+        all_rejects.extend(rejects)
+        if len(collected_valid) >= max(1, math.ceil(n * 0.7)):
             break
         time.sleep(CALL_SLEEP)
 
-    if best_raw:
+    if collected_raw:
         cache_file.parent.mkdir(parents=True, exist_ok=True)
-        cache_file.write_text(json.dumps(best_raw, ensure_ascii=False, indent=2), encoding="utf-8")
-    return best_valid, best_rejects, False
+        cache_file.write_text(json.dumps(collected_raw, ensure_ascii=False, indent=2), encoding="utf-8")
+    return collected_valid, all_rejects, False
 
 
 # ───────────────────────── Dựng JSON đầu ra ─────────────────────────
@@ -623,7 +641,7 @@ def generate_lesson(
     accepted: list[dict] = []
     audit_chunks: list[dict] = []
     for i, (chunk, n) in enumerate(zip(chunks, counts), 1):
-        cache_file = CACHE_ROOT / exam_id / f"chunk_{i:02d}_{_hash(n, chunk['text'])}.json"
+        cache_file = CACHE_ROOT / exam_id / f"chunk_{i:02d}_{_hash(n, chunk['text'], PROMPT_SIG)}.json"
         valid, rejects, cached = _generate_for_chunk(chunk, n, title, accepted, cache_file)
         for v in valid:
             v["heading"] = chunk["heading"]

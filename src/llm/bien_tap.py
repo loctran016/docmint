@@ -382,7 +382,7 @@ def make_groq(log=print):
 def parse_args(argv=None):
     root = common.get_out_root()
     ap = argparse.ArgumentParser(description="Biên tập văn phong bài giảng thô từ NotebookLM")
-    ap.add_argument("--in", dest="inp", help="file hoặc thư mục .md thô")
+    ap.add_argument("--in", dest="inp", nargs="*", help="một hoặc nhiều file hoặc thư mục .md thô")
     ap.add_argument("--raw-dir", default=str(Path(root) / "raw"), help="nơi giữ bản thô (không bị ghi đè)")
     ap.add_argument("--out", help="thư mục kết quả")
     ap.add_argument("--style", default=str(common.CONFIG_DIR / common.BIEN_TAP_STYLE_FILE.name),
@@ -403,20 +403,35 @@ def parse_args(argv=None):
 def main(argv=None) -> int:
     common.load_project_env()
     args = parse_args(argv)
-    src, in_default = common.resolve_dir(
+    sources, in_default = common.resolve_inputs(
         "bien_tap_input", Path(common.get_out_root()) / "giang_bai", args.inp
     )
     out_dir, out_default = common.resolve_dir(
         "bien_tap_output", Path(common.get_out_root()) / "polished", args.out
     )
     common.announce_default_dirs([
-        ("bien_tap_input", in_default),
+        ("bien_tap_input", in_default, ", ".join(map(str, sources))),
         ("bien_tap_output", out_default),
     ])
-    files = [src] if src.is_file() else sorted(src.glob("*.md")) if src.is_dir() else []
+    files = []
+    seen = set()
+    for src in sources:
+        if src.is_file():
+            candidates = [src] if src.suffix.lower() == ".md" else []
+        elif src.is_dir():
+            candidates = sorted(src.glob("*.md"))
+        else:
+            candidates = []
+        for path in candidates:
+            identity = os.path.normcase(os.path.abspath(path))
+            if identity not in seen:
+                seen.add(identity)
+                files.append(path)
+    files.sort(key=lambda path: str(path).lower())
     files = [f for f in files if args.match.lower() in f.name.lower() and not f.name.startswith("_")]
     if not files:
-        print(f"Không thấy file .md nào ở {src}" + (f" (lọc '{args.match}')" if args.match else ""))
+        print(f"Không thấy file .md nào ở {', '.join(map(str, sources))}"
+              + (f" (lọc '{args.match}')" if args.match else ""))
         return 2
     if args.test:
         files = files[:1]

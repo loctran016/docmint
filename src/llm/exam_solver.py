@@ -1634,7 +1634,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Giải đề y khoa theo pipeline 5 bước và xuất JSON Isolde."
     )
-    parser.add_argument("--in", dest="input_path", type=Path)
+    parser.add_argument("--in", dest="input_path", nargs="*")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--subject", default="")
     parser.add_argument("--formula-mode", choices=("calc_only", "all", "off"), default="")
@@ -1676,29 +1676,37 @@ async def _main_async() -> None:
         os.environ["DEEPSEEK_giai_de"] = "true"
     _configure_deepseek()
     args.subject = _fix_surrogates(args.subject)
-    input_path, in_default = common.resolve_dir(
-        "giai_de_input", DEFAULT_INPUT, str(args.input_path) if args.input_path else None
+    input_paths, in_default = common.resolve_inputs(
+        "giai_de_input", DEFAULT_INPUT, args.input_path
     )
     out_dir, out_default = common.resolve_dir(
         "giai_de_output", DEFAULT_OUTPUT, str(args.out) if args.out else None
     )
     common.announce_default_dirs([
-        ("giai_de_input", in_default, input_path),
+        ("giai_de_input", in_default, ", ".join(map(str, input_paths))),
         ("giai_de_output", out_default, out_dir),
     ])
     supported = (".pdf", ".md", ".txt", ".docx")
-    if input_path.is_file():
-        found = [input_path] if input_path.suffix.lower() in supported else []
-    else:
-        found = sorted(
-            (
-                p for p in input_path.rglob("*")
-                if p.is_file() and p.suffix.lower() in supported
-            ),
-            key=lambda p: str(p).lower(),
-        )
+    found = []
+    seen = set()
+    for input_path in input_paths:
+        if input_path.is_file():
+            candidates = [input_path] if input_path.suffix.lower() in supported else []
+        elif input_path.is_dir():
+            candidates = (
+                path for path in input_path.rglob("*")
+                if path.is_file() and path.suffix.lower() in supported
+            )
+        else:
+            candidates = []
+        for path in candidates:
+            identity = os.path.normcase(os.path.abspath(path))
+            if identity not in seen:
+                seen.add(identity)
+                found.append(path)
+    found.sort(key=lambda path: str(path).lower())
     if not found:
-        print(f"Chưa có file đề thi (.pdf, .md, .txt, .docx) trong: {input_path.resolve()}")
+        print(f"Chưa có file đề thi (.pdf, .md, .txt, .docx) trong: {', '.join(map(str, input_paths))}")
         print(f"Hãy bỏ file đề thi vào thư mục: {DEFAULT_INPUT.resolve()}")
         legacy_dir = ROOT_DIR / "de_thi"
         if legacy_dir.is_dir():
@@ -1716,8 +1724,6 @@ async def _main_async() -> None:
         print(f"Hãy đặt/copy đề thi dạng PDF vào: {DEFAULT_INPUT.resolve()}")
     if not pdfs:
         raise SystemExit(1)
-    if not pdfs:
-        raise SystemExit(f"Không tìm thấy PDF trong: {input_path}")
 
     formula_mode = args.formula_mode
     processed_count = 0

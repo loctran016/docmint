@@ -278,6 +278,16 @@ def main(argv=None):
     common.load_project_env()
     out_dir, out_default = common.resolve_dir("build_transcript_output", common.TRANSCRIPTS_DIR, args.out)
     common.announce_default_dirs([("build_transcript_output", out_default)])
+    slides_path = None
+    if args.slides:
+        slide_paths = common.parse_dropped_paths(f'"{args.slides}"')
+        valid, rejected = common.validate_paths(slide_paths, kind="file", exts=[".md"])
+        if rejected:
+            for path, reason in rejected:
+                print(f"Đường dẫn bị loại: {path}: {reason}")
+        if len(valid) != 1:
+            raise SystemExit("Cần đúng một file slide Markdown hợp lệ cho --slides.")
+        slides_path = valid[0]
     raw = load_raw(args.video_id)
     if raw is None:
         print(f"Không thấy cache thô cho {args.video_id}. Chạy get_medical_transcript.py trước.")
@@ -285,7 +295,7 @@ def main(argv=None):
     cleaner = None if args.no_clean else make_cleaner()
     if cleaner is None and not args.no_clean:
         print("Chưa có GEMINI_API_KEYS/GEMINI_API_KEY: xuất bản thô.")
-    body, notes = clean_raw(raw, cleaner, load_slides(args.slides))
+    body, notes = clean_raw(raw, cleaner, load_slides(slides_path))
     path = write_clean_markdown(out_dir, raw, body, notes, cleaner is not None)
     print(f"Đã tạo {path}")
     return 0

@@ -360,18 +360,30 @@ def do_ocr():
               "Hãy chọn [3] ở menu chính trước.")
         pause()
         return
-    print("  Nhập thư mục chứa các file PDF:")
-    print("   - Enter để dùng thư mục input_pdfs/ trong toolkit")
-    print("   - hoặc dán/kéo thả đường dẫn thư mục (dạng C:\\... của Windows cũng được)\n")
-    d = ask("  Thư mục: ") or str(common.DEFAULT_INPUT_PDFS)
-    if d == common.INPUT_PDFS_DIR.name:
-        d = str(common.DEFAULT_INPUT_PDFS)
-        common.DEFAULT_INPUT_PDFS.mkdir(exist_ok=True)
-        if not any(p.suffix.lower() == ".pdf" for p in common.DEFAULT_INPUT_PDFS.iterdir()):
+    paths = common.prompt_dropped_paths(
+        "  Chọn thư mục chứa các file PDF:",
+        "any",
+        [".pdf"],
+        False,
+        common.DEFAULT_INPUT_PDFS,
+    )
+    if paths == []:
+        pause()
+        return
+    d = paths[0] if paths else common.DEFAULT_INPUT_PDFS
+    if d.is_file():
+        parent = d.parent
+        print(f"  Đã thả file; OCR nhận thư mục nên sẽ dùng thư mục cha: {parent}")
+        if not ask("  Dùng thư mục này? [y/N] ").lower().startswith("y"):
+            pause()
+            return
+        d = parent
+    if d == common.DEFAULT_INPUT_PDFS and d.is_dir():
+        if not any(p.suffix.lower() == ".pdf" for p in d.iterdir()):
             print("\n  input_pdfs/ đang trống. Mình mở thư mục này, hãy chép các file PDF vào rồi quay lại.")
-            open_folder(common.DEFAULT_INPUT_PDFS)
+            open_folder(d)
             ask("  Nhấn Enter khi đã chép xong... ")
-    exec_uv("src/ingest/ocr_pdfs.py", d)
+    exec_uv("src/ingest/ocr_pdfs.py", str(d))
     if ask("\n  Mở thư mục output_ocr? [y/N] ").lower().startswith("y"):
         open_folder(common.DEFAULT_OUTPUT_OCR)
     pause()
@@ -456,23 +468,24 @@ def run_md(*extra):
         flags += ["--model", S["md_model"]]
     if S["md_out"]:
         flags += ["--out", S["md_out"]]
-    return exec_uv("src/ingest/process_book.py", *flags, *(x for x in extra if x))
+    inputs = []
+    for value in extra:
+        if isinstance(value, (list, tuple)):
+            inputs.extend(str(item) for item in value if item)
+        elif value:
+            inputs.append(str(value))
+    return exec_uv("src/ingest/process_book.py", *flags, *inputs)
 
 
 def md_ask_input():
-    print("  Nhập thư mục (hoặc 1 file) PDF cần chuyển sang Markdown:")
-    print("   - Enter để dùng thư mục input_pdfs/ trong toolkit")
-    print("   - hoặc dán/kéo thả đường dẫn (dạng C:\\... của Windows cũng được)")
-    print("   - có thể trỏ vào output_ocr/ nếu muốn dùng bản đã OCR\n")
-    p = ask("  Đường dẫn: ")
-    if p == common.INPUT_PDFS_DIR.name:
-        d = common.DEFAULT_INPUT_PDFS
-        d.mkdir(exist_ok=True)
-        if not any(x.suffix.lower() == ".pdf" for x in d.iterdir()):
-            print("\n  input_pdfs/ đang trống. Mình mở thư mục này, hãy chép các file PDF vào rồi quay lại.")
-            open_folder(d)
-            ask("  Nhấn Enter khi đã chép xong... ")
-    return p
+    paths = common.prompt_dropped_paths(
+        "  Chọn thư mục (hoặc một/nhiều file) PDF cần chuyển sang Markdown:",
+        "any",
+        [".pdf"],
+        True,
+        common.DEFAULT_INPUT_PDFS,
+    )
+    return None if paths is None else paths
 
 
 def md_set_key():
@@ -620,17 +633,26 @@ def md_menu():
         if ch == "1":
             clear()
             p = md_ask_input()
+            if p == []:
+                pause()
+                continue
             tp = ask("  Trang để thử (Enter = 3 trang đầu, ví dụ 12 hoặc 10-12): ")
             run_md(p, "--test", *(["--pages", tp] if tp else []))
             pause()
         elif ch == "2":
             clear()
             p = md_ask_input()
+            if p == []:
+                pause()
+                continue
             run_md(p)
             pause()
         elif ch == "3":
             clear()
             p = md_ask_input()
+            if p == []:
+                pause()
+                continue
             bk = ask("  Tên sách (một phần tên file, Enter = tất cả): ")
             pg = ask("  Khoảng trang (ví dụ 1-20,25; Enter = tất cả): ")
             extra = []
@@ -643,12 +665,18 @@ def md_menu():
         elif ch == "4":
             clear()
             p = md_ask_input()
+            if p == []:
+                pause()
+                continue
             if ask("  Xóa tiến độ cũ và làm lại TẤT CẢ trang? [y/N] ").lower().startswith("y"):
                 run_md(p, "--force")
                 pause()
         elif ch == "5":
             clear()
             p = md_ask_input()
+            if p == []:
+                pause()
+                continue
             run_md(p, "--merge-only")
             pause()
         elif ch == "6":
@@ -709,8 +737,17 @@ def book_menu():
             view_text(out_root() / "muc_luc" / "muc_luc.md")
         elif ch == "4":
             print("  Nhập đường dẫn file PDF hoặc thư mục (Enter = tự tìm trong output_ocr/ rồi input_pdfs/)")
-            p = ask("  Đường dẫn: ")
-            exec_uv("src/ingest/check_pdf.py", *([p] if p else []))
+            paths = common.prompt_dropped_paths(
+                "  Chọn một hoặc nhiều file PDF hoặc thư mục:",
+                "any",
+                [".pdf"],
+                True,
+                "tự tìm trong output_ocr/ rồi input_pdfs/",
+            )
+            if paths == []:
+                pause()
+                continue
+            exec_uv("src/ingest/check_pdf.py", *(str(path) for path in paths or []))
             pause()
         elif ch == "5":
             edit_file(common.CONFIG_DIR / common.GIAO_TRINH_FILE.name)
@@ -977,7 +1014,7 @@ def dir_menu():
         values = common.read_dir_config()
         draw_menu("SỬA THƯ MỤC INPUT/OUTPUT", [
             "INFO:Enter để dùng thư mục mặc định; đường dẫn tương đối tính từ toolkit",
-            "INFO:Có thể dán/kéo thả đường dẫn Windows dạng C:\\...",
+            "INFO:Có thể kéo thả nhiều file; dán đường dẫn Windows dạng C:\\... cũng được",
             "MID",
             *[f"{i}|{label}" for i, (_, label, _) in enumerate(specs, 1)],
             "SEP", "0|Quay lại menu chính",
@@ -994,6 +1031,37 @@ def dir_menu():
             key = f"{key_base}_{field}"
             current = values.get(key, "")
             print(f"  {field.upper()}: {current or '(mặc định)'}")
+            rules = {
+                "ocr_pdfs_input": ("any", [".pdf"], False),
+                "process_book_input": ("any", [".pdf"], True),
+                "giai_de_input": ("any", [".pdf", ".md", ".txt", ".docx"], True),
+                "bien_tap_input": ("any", [".md"], True),
+                "slides_to_md_input": ("any", [".pptx", ".ppt", ".pdf"], True),
+            }
+            if key in rules:
+                kind, exts, allow_multiple = rules[key]
+                paths = common.prompt_dropped_paths(
+                    f"  Nhập input {field}:",
+                    kind,
+                    exts,
+                    allow_multiple,
+                    default,
+                )
+                if paths is None:
+                    common.write_dir_config(key, "")
+                    print(f"  Đã lưu: {key}=(mặc định)")
+                    continue
+                if not paths:
+                    continue
+                if key == "ocr_pdfs_input" and paths[0].is_file():
+                    parent = paths[0].parent
+                    print(f"  Đã thả file; lệnh OCR chỉ nhận thư mục nên sẽ dùng thư mục cha: {parent}")
+                    if not ask("  Dùng thư mục này? [y/N] ").lower().startswith("y"):
+                        continue
+                    paths = [parent]
+                common.write_dir_config(key, "|".join(str(path) for path in paths))
+                print(f"  Đã lưu: {key}={' | '.join(map(str, paths))}")
+                continue
             print(f"  Nhập thư mục {field} (Enter = {default}):")
             raw = ask("  Đường dẫn: ")
             if not raw:
@@ -1028,11 +1096,17 @@ def handle_pending_feature(title):
 def run_benh_an_sv():
     clear()
     print(f"{B}== Xử lý bệnh án bệnh viện =={R}\n")
-    raw_case = ask("  Đường dẫn file bệnh án (.pdf/.txt/.md; có thể dán/kéo thả): ")
-    if not raw_case:
+    paths = common.prompt_dropped_paths(
+        "  Chọn file bệnh án (.pdf/.txt/.md):",
+        "file",
+        [".pdf", ".txt", ".md"],
+        False,
+        "hủy",
+    )
+    if not paths:
         print("  Đã hủy, chưa chọn file bệnh án.")
         return
-    case_path = common.to_wsl_path(raw_case)
+    case_path = paths[0]
     if not case_path.is_absolute():
         case_path = common.ROOT_DIR / case_path
     if not case_path.is_file():

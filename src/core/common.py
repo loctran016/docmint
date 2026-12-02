@@ -13,9 +13,15 @@ import hashlib
 import unicodedata
 from datetime import date
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+try:
+    import readline  # noqa: F401
+except ImportError:
+    readline = None
 
 # In tiếng Việt an toàn kể cả khi Windows chuyển hướng đầu ra
-for _stream in (sys.stdout, sys.stderr):
+for _stream in (sys.stdin, sys.stdout, sys.stderr):
     try:
         _stream.reconfigure(encoding="utf-8", errors="replace")
     except Exception:  # noqa: BLE001
@@ -171,6 +177,14 @@ CITE_RE = re.compile(r"\s?\[(\d+(?:\s*[,\-–]\s*\d+)*)\]")
 def to_wsl_path(raw) -> Path:
     """Bỏ dấu nháy và đổi đường dẫn Windows sang dạng dùng được trên WSL/Linux."""
     p = str(raw).strip().strip('"').strip("'")
+    if p.lower().startswith("file://"):
+        parsed = urlsplit(p)
+        p = unquote(parsed.path)
+        if re.match(r"^/[A-Za-z]:[\\/]", p):
+            p = p[1:]
+    unc = re.match(r"^\\\\wsl(?:\.localhost|\$)\\[^\\]+\\(.*)$", p, flags=re.IGNORECASE)
+    if unc:
+        p = "/" + unc.group(1).replace("\\", "/")
     if not IS_WIN and re.match(r"^[A-Za-z]:[\\/]", p):
         try:
             converted = subprocess.run(
@@ -181,6 +195,177 @@ def to_wsl_path(raw) -> Path:
             drive, rest = p[0].lower(), p[2:].replace("\\", "/")
             return Path(f"/mnt/{drive}/{rest.lstrip('/')}")
     return Path(os.path.expanduser(p))
+
+
+def _fix_surrogates(text: str) -> str:
+    if not re.search(r"[\ud800-\udfff]", text):
+        return text
+    try:
+        return text.encode("utf-8", "surrogateescape").decode("utf-8")
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return re.sub(r"[\ud800-\udfff]", "", text)
+
+
+def parse_dropped_paths(raw: str) -> list[Path]:
+    """Tách một hoặc nhiều đường dẫn được dán/kéo thả rồi đổi về Path hiện tại."""
+    text = unicodedata.normalize("NFC", str(raw or "").strip())
+    if not text:
+        return []
+
+    values: list[str] = []
+    remainder = text
+
+    def add_quoted(match: re.Match[str]) -> str:
+        values.append(match.group(2))
+        return " "
+
+    remainder = re.sub(r"""(["'])(.*?)\1""", add_quoted, remainder, flags=re.DOTALL)
+    remainder = re.sub(
+        r"file://[^\s\"']+",
+        lambda match: values.append(match.group(0)) or " ",
+        remainder,
+        flags=re.IGNORECASE,
+    )
+
+    windows_starts = list(re.finditer(r"(?<!\S)[A-Za-z]:[\\/]", remainder))
+    for index, match in enumerate(windows_starts):
+        end = windows_starts[index + 1].start() if index + 1 < len(windows_starts) else len(remainder)
+        candidate = remainder[match.start():end].strip().strip("\"'")
+        if candidate:
+            values.append(candidate)
+
+    if windows_starts:
+        remainder = re.sub(r"(?<!\S)[A-Za-z]:[\\/].*", " ", remainder, flags=re.DOTALL)
+
+    for token in re.findall(r"(?:\\.|[^\s])+", remainder):
+        token = token.replace("\\ ", " ").strip().strip("\"'")
+        if token:
+            values.append(token)
+
+    paths: list[Path] = []
+    seen: set[str] = set()
+    for value in values:
+        value = unicodedata.normalize("NFC", value.strip())
+        if not value:
+            continue
+        if value.lower().startswith("file://"):
+            parsed = urlsplit(value)
+            value = unquote(parsed.path)
+            if re.match(r"^/[A-Za-z]:[\\/]", value):
+                value = value[1:]
+        unc = re.match(
+            r"^\\\\wsl(?:\.localhost|\$)\\[^\\]+\\(.*)$",
+            value,
+            flags=re.IGNORECASE,
+        )
+        if unc:
+            value = "/" + unc.group(1).replace("\\", "/")
+        else:
+            value = value.replace("\\ ", " ")
+        path = to_wsl_path(value)
+        identity = os.path.normcase(os.path.normpath(str(path)))
+        if identity not in seen:
+            seen.add(identity)
+            paths.append(path)
+    return paths
+
+
+def _unicode_path_match(path: Path) -> Path:
+    """Resolve NFC/NFD name differences against existing directory entries."""
+    current = Path(path.anchor) if path.is_absolute() else Path()
+    parts = path.parts[1:] if path.is_absolute() else path.parts
+    for part in parts:
+        candidate = current / part
+        if candidate.exists():
+            current = candidate
+            continue
+        if current.is_dir():
+            wanted = unicodedata.normalize("NFC", part)
+            match = next(
+                (child for child in current.iterdir()
+                 if unicodedata.normalize("NFC", child.name) == wanted),
+                None,
+            )
+            if match is not None:
+                current = match
+                continue
+        current = candidate
+    return current
+
+
+def validate_paths(
+    paths: list[Path],
+    kind: str = "file",
+    exts: list[str] | tuple[str, ...] | set[str] | None = None,
+) -> tuple[list[Path], list[tuple[str, str]]]:
+    """Kiểm tra tồn tại, loại đường dẫn và phần mở rộng, không ném lỗi với input sai."""
+    if kind not in {"file", "dir", "any"}:
+        raise ValueError("kind phải là 'file', 'dir' hoặc 'any'")
+    allowed_exts = {ext.lower() if ext.startswith(".") else f".{ext.lower()}" for ext in exts or ()}
+    valid: list[Path] = []
+    rejected: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    for original in paths:
+        path = _unicode_path_match(Path(original))
+        if not path.exists():
+            rejected.append((str(original), "Đường dẫn không tồn tại"))
+            continue
+        if kind == "file" and not path.is_file():
+            rejected.append((str(original), "Đường dẫn không phải file"))
+            continue
+        if kind == "dir" and not path.is_dir():
+            rejected.append((str(original), "Đường dẫn không phải thư mục"))
+            continue
+        if kind == "any" and not (path.is_file() or path.is_dir()):
+            rejected.append((str(original), "Đường dẫn không phải file hoặc thư mục"))
+            continue
+        if path.is_file() and allowed_exts and path.suffix.lower() not in allowed_exts:
+            rejected.append((str(original), f"Sai đuôi file (chỉ nhận {', '.join(sorted(allowed_exts))})"))
+            continue
+        identity = os.path.normcase(os.path.normpath(str(path)))
+        if identity not in seen:
+            seen.add(identity)
+            valid.append(path)
+    return valid, rejected
+
+
+def prompt_dropped_paths(
+    title: str,
+    kind: str,
+    exts: list[str] | tuple[str, ...] | set[str] | None,
+    allow_multiple: bool,
+    default_hint: str | Path,
+) -> list[Path] | None:
+    """Nhận, xác thực và hiển thị các đường dẫn người dùng kéo thả hoặc dán."""
+    print(title)
+    print("Kéo thả file (hoặc nhiều file) từ Explorer vào đây, hoặc dán đường dẫn (dạng C:\\... cũng được):")
+    print(f"- Enter để dùng mặc định: {default_hint}")
+    try:
+        raw = input("Đường dẫn: ")
+    except (EOFError, KeyboardInterrupt):
+        print()
+        return None
+    raw = unicodedata.normalize("NFC", _fix_surrogates(str(raw or "").strip()))
+    if not raw:
+        return None
+
+    paths = parse_dropped_paths(raw)
+    valid, rejected = validate_paths(paths, kind=kind, exts=exts)
+    if not allow_multiple and len(valid) > 1:
+        rejected.extend((str(path), "Chỉ nhận một đường dẫn") for path in valid[1:])
+        valid = valid[:1]
+    if valid:
+        print("Đường dẫn hợp lệ:")
+        for path in valid:
+            print(f"  - {path}")
+    if rejected:
+        print("Đường dẫn bị loại:")
+        for path, reason in rejected:
+            print(f"  - {path}: {reason}")
+        answer = _fix_surrogates(input("Tiếp tục với phần hợp lệ? [y/N] "))
+        if unicodedata.normalize("NFC", answer).strip().lower() not in {"y", "yes", "c", "co"}:
+            return []
+    return valid
 
 
 DIR_CONFIG_FILE = CONFIG_DIR / "dir.txt"
@@ -235,12 +420,58 @@ def write_dir_config(key: str, value: str) -> None:
 def resolve_dir(key: str, default: Path, cli_value: str | None = None) -> tuple[Path, bool]:
     """Ưu tiên CLI, sau đó dir.txt, cuối cùng là thư mục mặc định."""
     raw = cli_value if cli_value is not None else read_dir_config().get(key, "")
+    raw = next((value.strip() for value in raw.split("|") if value.strip()), "")
     if raw:
         path = to_wsl_path(raw)
         if not path.is_absolute():
             path = ROOT_DIR / path
         return path, False
     return Path(default), True
+
+
+def resolve_inputs(
+    key: str,
+    default: Path | list[Path] | tuple[Path, ...],
+    cli_values: str | Path | list[str | Path] | tuple[str | Path, ...] | None,
+) -> tuple[list[Path], bool]:
+    """Ưu tiên danh sách CLI, sau đó danh sách phân tách bằng | trong dir.txt, cuối cùng mặc định."""
+    if cli_values is not None and cli_values != []:
+        if isinstance(cli_values, (str, Path)):
+            parsed_values = parse_dropped_paths(f'"{cli_values}"')
+        else:
+            values = [str(value) for value in cli_values]
+            if values and all(
+                re.match(r"^(?:[A-Za-z]:[\\/]|/|~|file://|\\\\wsl(?:\.localhost|\$)\\)",
+                         value, flags=re.IGNORECASE)
+                for value in values
+            ):
+                parsed_values = [
+                    path
+                    for value in values
+                    for path in parse_dropped_paths(f'"{value}"')
+                ]
+            else:
+                parsed_values = parse_dropped_paths(" ".join(values))
+        is_default = False
+    else:
+        configured = read_dir_config().get(key, "")
+        if configured:
+            parsed_values = [to_wsl_path(raw.strip().strip("\"'")) for raw in configured.split("|") if raw.strip()]
+            is_default = False
+        else:
+            parsed_values = list(default) if isinstance(default, (list, tuple)) else [default]
+            is_default = True
+    paths: list[Path] = []
+    seen: set[str] = set()
+    for path in parsed_values:
+        path = Path(path)
+        if not path.is_absolute():
+            path = ROOT_DIR / path
+        identity = os.path.normcase(os.path.normpath(str(path)))
+        if identity not in seen:
+            seen.add(identity)
+            paths.append(path)
+    return paths, is_default
 
 
 def announce_default_dirs(items) -> None:
