@@ -1,0 +1,558 @@
+# Báo cáo kiểm tra chất lượng
+
+Đánh dấu `[x]` sau khi đã rà soát trang tương ứng.
+
+- [ ] Trang 1 — trang ngắn <!-- hash:fc045bd43db2fc2162608becbae4f191f9f8a6e2 -->
+- [ ] Trang 5 — chính tả: "calci→cali", "phospho→phosphor" <!-- hash:d9b3061b0f04f6a0a404945ef17db8bd9915b836 -->
+- [ ] Trang 8 — chính tả: "lympho→lymph", "hormon→hormone", "oxy→ox", "hematocrit" <!-- hash:fe2cfa57a66ee53ac1e52144127314a636ab4a96 -->
+- [ ] Trang 9 — chính tả: "hormon→hormone", "phospho→phosphor" <!-- hash:724ad81f23d9d33a15e8fd45e6a078611cd7f74a -->
+- [ ] Trang 10 — chính tả: "natri→nature", "clorua→cloud" <!-- hash:64f693111535a613d0bb928945bcc306300025ca -->
+- [ ] Trang 11 — chính tả: "triglycerid→triglyceride", "hormon→hormone", "ceruloplasmin", "transferrin→transferring", "lympho→lymph", "urê", "creatin→creating", "creatinin→creatinine", "nitơ", "diglycerid", "chylomicron" <!-- hash:949dc25426e3f68a704b583a32d5158e73e035df -->
+- [ ] Trang 12 — chính tả: "triglycerid→triglyceride", "desisity→density", "lipo→lips", "caroten→carotene", "ceton→seton", "hormon→hormone" <!-- hash:d62896aad92902a0f5a5917ae9493fa5e19b1601 -->
+- [ ] Trang 13 — chính tả: "calci→cali", "protid→parotid", "oxy→ox", "hematocrit" <!-- hash:c34b783c706690437e78d93369782d79ae7c4e30 -->
+- [ ] Trang 14 — chính tả: "caroten→carotene", "chylomicron", "ceton→seton", "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier", "koeppen→koppel" <!-- hash:14f40c5bbce3e69d58d1b7c0aa7bae38ea08d90b -->
+- [ ] Trang 16 — chính tả: "clo→lo", "folic→frolic", "glycolipid", "sialic→salic" <!-- hash:c5f059e01ac69c9dc4666c49a447fd8cd2bb2cd9 -->
+- [ ] Trang 17 — chính tả: "phosphatidyl", "ethanolamin", "cholin→colin", "sphingomyelin", "glycolipid", "calmodulin", "phosphat→phosphate", "anhydraz→anhedral", "cacbonic→carbonic", "anhydrase→anhydrite", "hematocrit", "oxy→ox", "erythropoietin→erythropoiesis", "hormon→hormone", "testosteron→testosterone" <!-- hash:c637468f195d852104f4a848c2de53f105afc85f -->
+- [ ] Trang 18 — chính tả: "protoporphyrin", "microgam→microgram", "succinyl→succinct", "glycin→glycine", "pyrol→parol", "pyrrole→parole", "pyridoxin→pyridoxine", "polypeptid→polypeptide" <!-- hash:103a6262ca6f5866a6b98d9c25b62a0020051c21 -->
+- [ ] Trang 19 — chính tả: "oxy→ox", "polypeptid→polypeptide", "oxyhemoglobin" <!-- hash:b9b839034d980d7f111b882ffc6d31ef7d3de7f3 -->
+- [ ] Trang 20 — chính tả: "oxy→ox", "oxyhemoglobin", "oxyt→out", "cyanhydric→cyanohydrin", "diphospho", "glycerate→glycerite", "dioxid→dioxide", "carbaminohemoglobin", "carbamin→carabin", "anhydrase→anhydrite", "dioxit→dioxin" <!-- hash:e207340a37816ddac3bc97969022be8d1809250a -->
+- [ ] Trang 21 — chính tả: "oxid→oxide", "cacbon→carbon", "monoxid→monoxide", "carboxyhemoglobin", "oxy→ox", "polypeptit→polypeptide", "reticulo→reticule", "endothelial→endothelia", "transferrin→transferring", "bilirubin", "glycuronic", "urobilinogen", "vecdo→echo", "biliverdin", "siderophillin", "stercobilinogen", "stercobilin", "urobilin" <!-- hash:e15382ec987d2430ff87bc49277c5826d34f8e3f -->
+- [ ] Trang 22 — chính tả: "stercobilin", "urobilin", "bilirubin", "glucuromic", "lympho→lymph", "peroxydase→peroxidase", "imidazol→imidazole", "histidin→histidine" <!-- hash:bbcdece55c3b781962c9dfe850156f6ec9a6fdfc -->
+- [ ] Trang 23 — chính tả: "proerythroblasts", "folic→frolic", "ribonucleotit", "ribonucleotide", "deoxyribonucleotit", "deoxyribonucleo", "megaloblast", "macrophyte→microphyte", "oxy→ox", "mucopolysaccharide", "mucopolypeptid" <!-- hash:4645a72b5dc445cdefba401173c565483d4f40f2 -->
+- [ ] Trang 24 — chính tả: "folic→frolic", "monoglutamate", "cytochromes→cytochrome", "apotransferrin", "transferrin→transferring", "apoferritin" <!-- hash:a213790fa31babba08fb13b6956766ac52ab5196 -->
+- [ ] Trang 25 — chính tả: "hemosiderin", "transferrin→transferring", "hypochromic→hypochromia", "anenmia→anemia", "erythropoietin→erythropoiesis", "oxy→ox", "buon→burn", "cholin→colin", "thymidin→thymosin", "citrat→citrate" <!-- hash:80b39e862c023568f62d8ba77e8571840dd11ed9 -->
+- [ ] Trang 26 — chính tả: "oxy→ox", "femtolit", "picogam→pictogram", "hematocrit" <!-- hash:66ffc29251f55e9862bdee61008ada160c1f81eb -->
+- [ ] Trang 27 — chính tả: "hematocrit", "folic→frolic", "benzen→benzene", "bilirubin", "oxy→ox", "erythropoietin→erythropoiesis" <!-- hash:8cb02cfb862d60e9a120c38adfc5e2a0e4e9548a -->
+- [ ] Trang 28 — chính tả: "hematocrit", "lympho→lymph", "glycolipid", "sialic→salic", "oxy→ox" <!-- hash:8f4b1632a4471ff32620fa581302f06e397513ee -->
+- [ ] Trang 29 — chính tả: "erythropoietin→erythropoiesis", "folic→frolic", "transferrin→transferring", "apoferritin", "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier", "koeppen→koppel" <!-- hash:03dc9cd9ae85ae3a7ecb6a8310273641eb007feb -->
+- [ ] Trang 30 — chính tả: "lympho→lymph", "hormon→hormone" <!-- hash:e129a4fff7381720837568885c7c342d086b8b7a -->
+- [ ] Trang 31 — chính tả: "lympho→lymph", "asen→amen", "arneth→garnet" <!-- hash:2a0efdd0b25b5bde3f9fe4a708565440ceaa2304 -->
+- [ ] Trang 32 — chính tả: "polysacarit", "lysosome→lysozyme", "phagocytin→phagocytic", "peroxyt→proxy", "oxyt→out" <!-- hash:abe9e1866422f210cfc834bf74c0de012f29201a -->
+- [ ] Trang 33 — chính tả: "amíp", "plasminogen", "histamin→histamine", "bradykinin" <!-- hash:be8b476ece0a8ecf05b3566ef22dd8a711ced382 -->
+- [ ] Trang 34 — chính tả: "histamin→histamine", "bradykinin", "lysosome→lysozyme", "lympho→lymph", "silic→silica" <!-- hash:59e269541d01bd84f0f15dd8bf297f1d1f39695b -->
+- [ ] Trang 35 — chính tả: "lympho→lymph", "hormon→hormone", "plasmoblast" <!-- hash:99957acfe2b73d97cfc59c5827a9427dd2410627 -->
+- [ ] Trang 36 — chính tả: "lympho→lymph", "vắcxin" <!-- hash:4e314fab30218c8f74483a8d4695c5be56ffa539 -->
+- [ ] Trang 37 — chính tả: "masto→mast", "baz→bad", "histamin→histamine", "lympho→lymph", "peptid→peptic", "lymphokin→lymphoid" <!-- hash:14701e123fade487cab6ace8622e9870df160b29 -->
+- [ ] Trang 38 — chính tả: "lympho→lymph", "lysosom→lissom", "polypeptit→polypeptide" <!-- hash:04e9134898093822460e45774e2b251d6a3d8b44 -->
+- [ ] Trang 39 — chính tả: "lympho→lymph", "plasminogen" <!-- hash:87e4ba0b1148be7f7694db3b014e1512ed52eb17 -->
+- [ ] Trang 40 — chính tả: "lympho→lymph", "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier", "koeppen→koppel" <!-- hash:37ec5fb80ed79afbfb1115099df998df8a495c91 -->
+- [ ] Trang 41 — chính tả: "lysosome→lysozyme", "thrombosthenin", "thrombopoietin" <!-- hash:d21b244a68b6f405e8e94fef78b72f899ebe7810 -->
+- [ ] Trang 43 — chính tả: "thromboxanes", "endolethin", "peptid→peptic", "adenozin→adenosine", "diphosphate→phosphate", "thromboxane", "saignement" <!-- hash:10821c854dfa9a714e065f100f2cb191595dc4d3 -->
+- [ ] Trang 44 — chính tả: "procoagulant", "proaccelerin", "oxalat→oxalate", "amiăng" <!-- hash:8d8fad0d6fa541c408137667af55ba1683cbb6f4 -->
+- [ ] Trang 45 — chính tả: "prothrombinase→prothrombins" <!-- hash:464b6757143167cb833b2f33a70b5ebc03a7931b -->
+- [ ] Trang 46 — chính tả: "fibrinopeptit", "oxy→ox", "lipit→limit" <!-- hash:03224f42896113dcbdfa7e31f58ba0fe55f5ec0f -->
+- [ ] Trang 47 — chính tả: "xhh→shh", "prothrombinaz→prothrombins" <!-- hash:71090049d2783d37ccf60170277482c9c5ac323a -->
+- [ ] Trang 48 — chính tả: "retractozym", "calci→cali", "plasminogen", "urokinaz", "streptokinaz→streptokinase", "enzym→enzyme", "lysosom→lissom", "antithrombin" <!-- hash:817a48316c6b2379e16a7ab1754c93859cf39990 -->
+- [ ] Trang 49 — chính tả: "vivo→vive", "vitro→nitro", "prothrombinase→prothrombins", "antithrombin", "heparinaz→heparin", "protamin→protamine", "antithromboplastin", "natri→nature", "citrat→citrate", "amoni→among", "oxalat→oxalate", "calci→cali", "dicoumarin→coumarin", "gammacaproic", "sulfat→sulfate" <!-- hash:4fc8831bfd7ff07fa95b9b594b0c32fe58e6454a -->
+- [ ] Trang 50 — chính tả: "plasminogen" <!-- hash:d519a31b195e2e55ebf5ba15849079a914867677 -->
+- [ ] Trang 51 — chính tả: "prothrombinase→prothrombins", "antithrombin", "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier", "koeppen→koppel" <!-- hash:98515ca484625ff55af57affc77c72a5593ad713 -->
+- [ ] Trang 52 — chính tả: "mucopolysacarit" <!-- hash:37d70cb8d3b277e43463d817173dc9bb77d9f015 -->
+- [ ] Trang 54 — chính tả: "virút", "vắcxin" <!-- hash:5f4565dbeb41cd5e1632bd5b1855d5595d85f396 -->
+- [ ] Trang 55 — chính tả: "fetalis→details", "iso→is" <!-- hash:52d6dd88d8aee094121dd7406b1f33ca94602c3b -->
+- [ ] Trang 57 — chính tả: "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier", "koeppen→koppel" <!-- hash:305fd5da387e4fdbba40f7599b882c2cc5245389 -->
+- [ ] Trang 58 — chính tả: "oxy→ox" <!-- hash:6ffb2635d0cce640b9c18ca0cb119d48db191d15 -->
+- [ ] Trang 60 — chính tả: "oxy→ox", "sarcomere", "calci→cali", "sarcoplasmic" <!-- hash:e1ff3f2f152343e5aa0a615d77814729a005efd5 -->
+- [ ] Trang 61 — chính tả: "sarcomere" <!-- hash:d03257ed658c8f467bb948112044a0870c96fbcf -->
+- [ ] Trang 62 — chính tả: "milimet→millet" <!-- hash:780dbcbc0ae3b9f83db5b42c13be6b39be65cea7 -->
+- [ ] Trang 64 — chính tả: "tetrodotoxin", "catecholamin", "diltiazem" <!-- hash:98ae5e3caa81ae1b349f731c0f4cf39b6a5ddb3d -->
+- [ ] Trang 66 — chính tả: "oxy→ox" <!-- hash:327e83a6554cbd10d15e3eb208b2332e115c3b13 -->
+- [ ] Trang 69 — chính tả: "afterdepolarisation" <!-- hash:3982274a56ffacfdb94942357bd574e1426bcd92 -->
+- [ ] Trang 70 — chính tả: "afterdepolarisation", "delayedafterdepolarisation", "calci→cali", "catecholamine", "adrenergic" <!-- hash:2a5eb3813ecbdeb0b41fd104383cc2c88a3f570d -->
+- [ ] Trang 71 — chính tả: "acetylstrophantidin", "miligiây" <!-- hash:490a989142166f589ec5028e0f04cabe489dbfc3 -->
+- [ ] Trang 72 — chính tả: "vecto→vector", "precordial→primordial", "einthoven→eindhoven" <!-- hash:15f3241d6b4569ecb7bde7e6b06c1696d2695a27 -->
+- [ ] Trang 74 — chính tả: "vectơ" <!-- hash:ef5bd59f78015c1c95e3e6728415965b49504853 -->
+- [ ] Trang 77 — chính tả: "mosby→mosey", "guyton→button", "elsevier→levier" <!-- hash:9ddd4c0586436460224de0539c10e7b70fac7f39 -->
+- [ ] Trang 80 — chính tả: "diasstole→diastole" <!-- hash:d29a64575bf00d38aa79d7a534888505dec89d20 -->
+- [ ] Trang 83 — chính tả: "gol→got" <!-- hash:e197b09d3c2d3c6b3d0bbdc52b531fe820e20bb9 -->
+- [ ] Trang 84 — chính tả: "fibres→fires", "calci→cali", "sarcoplasmic", "myofibrils" <!-- hash:64c3a337dd5fa3c7891f3e7f3d996fec75f78229 -->
+- [ ] Trang 85 — chính tả: "calci→cali", "phosphoryl→phosphorus", "troponin→tropeolin", "tropomyosin", "catecholamin" <!-- hash:dd5128d1006c5871e0f55e4520025392329209ec -->
+- [ ] Trang 86 — chính tả: "phosphoryl→phosphorus", "troponin→tropeolin", "tropomyosin" <!-- hash:03efda7fac1604dc4f5b5db531605465d8251557 -->
+- [ ] Trang 88 — chính tả: "histamin→histamine", "oxy→ox" <!-- hash:d204e914265851f8999af6a6635a4ef86119c697 -->
+- [ ] Trang 89 — chính tả: "thermodilution" <!-- hash:2d0e9b76533ab4fc67d06bf72c9e0ec7de64afec -->
+- [ ] Trang 91 — chính tả: "oxy→ox", "mosby→mosey", "guyton→button", "elsevier→levier" <!-- hash:842d59c49c98ca8ed18eb88d9705d4322c52a88e -->
+- [ ] Trang 93 — chính tả: "norepinephrin→norepinephrine" <!-- hash:63e26893426a55e023e5879b770e03a1ae30519a -->
+- [ ] Trang 94 — chính tả: "oxy→ox" <!-- hash:d8b251e875d2f5453dc558569a6e653a84f3e2de -->
+- [ ] Trang 95 — chính tả: "hormon→hormone", "oxy→ox" <!-- hash:8a2cb57b025bbc3b7204d8a84aa6dbee1bcc47bb -->
+- [ ] Trang 96 — chính tả: "brachiocephalic→brachycephalic" <!-- hash:75a48d60e57ae94a057e941cb6320d9ecd1bfcb6 -->
+- [ ] Trang 98 — chính tả: "norepinephrin→norepinephrine", "catecholamin", "adenyl→deny", "cyclaz→cycle", "phosphoryl→phosphorus", "acetycholin→acetylcholine", "muscarinic→muscarine", "acetylcholin→acetylcholine" <!-- hash:c73e3e958405700ccfce37b308487a4c04a73702 -->
+- [ ] Trang 99 — chính tả: "hormon→hormone", "catecholamin", "oxy→ox" <!-- hash:2cfc6847ceb064d2114d1631929218dec79aecde -->
+- [ ] Trang 100 — chính tả: "calci→cali", "oxy→ox" <!-- hash:8fb2365b6c148fea7e7a57c5cdcbf6fbcf486276 -->
+- [ ] Trang 101 — chính tả: "mosby→mosey", "guyton→button", "elsevier→levier" <!-- hash:c2bc4ab16b376d60c37b2b847cebda2d57583caa -->
+- [ ] Trang 102 — chính tả: "hormon→hormone" <!-- hash:b649bf9241ab0bf850ec7ed8914a24cefe212a17 -->
+- [ ] Trang 105 — chính tả: "hematocrit", "hct→hit", "metarteioles" <!-- hash:24e857511627d3a677a838f6eb6f9615e25c06d9 -->
+- [ ] Trang 108 — chính tả: "trongmạch" <!-- hash:ac78d56cfd749a91d9135125779198d4730098f0 -->
+- [ ] Trang 109 — chính tả: "incisura→incisure" <!-- hash:212e623a6481ae754ef5cd49dd3a6a6291d686bb -->
+- [ ] Trang 113 — chính tả: "oxy→ox" <!-- hash:ddaf22da3f076f7b427d6109f903869768d7c784 -->
+- [ ] Trang 114 — chính tả: "pinocytic" <!-- hash:5f8ace21b5632cfcec4d1300ab640daf012a9764 -->
+- [ ] Trang 115 — chính tả: "oxy→ox", "proteoglycan" <!-- hash:8eabace8ecc04ca3877c170d3ee066a24ae186db -->
+- [ ] Trang 120 — chính tả: "lympho→lymph" <!-- hash:29bfbac7210cad8816e61a5fc87d11b687d40ab2 -->
+- [ ] Trang 121 — chính tả: "hormon→hormone", "lympho→lymph" <!-- hash:6a2c16fa86f32a8c2f9a42497fca7d3ddb4a4cf9 -->
+- [ ] Trang 123 — chính tả: "mosby→mosey", "guyton→button", "elsevier→levier" <!-- hash:83d59f41935db8d4c1353c513dbc6f6f843d4f20 -->
+- [ ] Trang 124 — chính tả: "endothelin→endothelia", "polypeptit→polypeptide", "oxy→ox", "phosphat→phosphate", "adenosin→adenosine", "prostaglandin" <!-- hash:9375646b474371684d7c7b11fd06b3fcb2639c98 -->
+- [ ] Trang 125 — chính tả: "tractus→tracts" <!-- hash:74ee75a8e4168c1eaea9b58ba92fa431a7afe71f -->
+- [ ] Trang 127 — chính tả: "oxy→ox", "cathecolamin", "hormon→hormone", "acetylcholin→acetylcholine", "bradykinin" <!-- hash:1dd11b78b3cf44615c35d7c98db7ac72c0a066c7 -->
+- [ ] Trang 128 — chính tả: "bradykinin", "lysylbradykinin", "natriuretic", "peptid→peptic", "norepinephrin→norepinephrine", "acetylcholin→acetylcholine", "hormon→hormone", "angiotensin", "oxy→ox" <!-- hash:83367367f57ae2f9c3ef2f81c8790b79f0dcd39c -->
+- [ ] Trang 129 — chính tả: "catecholamin", "norepinephrin→norepinephrine" <!-- hash:bca519910edb46a526594114a63bdf36a7386550 -->
+- [ ] Trang 130 — chính tả: "angiotensin", "angiotensinogen" <!-- hash:4e323e530b087b39505f2498003b6312a8d97b10 -->
+- [ ] Trang 131 — chính tả: "angiotensin", "vasopressin", "hormon→hormone", "antidiuretic", "vaso→vast", "pressin→pressing", "bradykinin", "peptid→peptic", "prostaglandin" <!-- hash:9f6d756f36713b3ee10160c35d7d8403530808ae -->
+- [ ] Trang 132 — chính tả: "endothelin→endothelia", "prostaglandin", "mosby→mosey", "guyton→button", "elsevier→levier" <!-- hash:e6346950b52d51b438db1e77492a96f229db8411 -->
+- [ ] Trang 133 — chính tả: "oxy→ox", "cacbonic→carbonic" <!-- hash:74b0133f2bcb7a3f1dbf79fd9eaad02d3a92f4ae -->
+- [ ] Trang 135 — chính tả: "mililít", "transpulmonary", "bos→boy" <!-- hash:d9417b8bbac5da7a7a3374f47058478adb5cb1d5 -->
+- [ ] Trang 136 — chính tả: "norepinephrin→norepinephrine", "acetylcholin→acetylcholine", "cholinergic", "histamin→histamine", "leukotriene" <!-- hash:4e05a8340545aa8a0ccc5d21529a167ec9f5876f -->
+- [ ] Trang 137 — chính tả: "vasoactive", "silic→silica", "lysosom→lissom" <!-- hash:a84fb0349c7f07722b8b3ffbf2ea61b134d1717f -->
+- [ ] Trang 138 — chính tả: "lympho→lymph" <!-- hash:fd99a2d362733905e0583b8f808dfb06d9cf2363 -->
+- [ ] Trang 140 — chính tả: "dipalmytol", "phosphatidylcholin", "apoprotein→lipoprotein", "calci→cali" <!-- hash:d545d8a01142651b7acacb7a27a77bed60126895 -->
+- [ ] Trang 142 — chính tả: "oxy→ox" <!-- hash:169830384456285d9351fb6ef9c76b9043333b80 -->
+- [ ] Trang 148 — chính tả: "acetylcholin→acetylcholine" <!-- hash:0261d667f16c28957798981ca080398e689a9ac2 -->
+- [ ] Trang 149 — chính tả: "heli→help" <!-- hash:9d710e1acf83390ca280dcf2807a26d85a529681 -->
+- [ ] Trang 150 — chính tả: "oxy→ox" <!-- hash:632e95e3bf7e135c09ceba8d04d6d621a234267f -->
+- [ ] Trang 151 — chính tả: "ambiant→ambient" <!-- hash:7ee67cbfa5512d670d5567acab6b304f269bcaff -->
+- [ ] Trang 152 — chính tả: "ganong→along", "elsevier→levier", "rhoades→rhodes", "tortora→tortola", "derrickson→derricks" <!-- hash:8392472ab6983af63256dbc39f5f5e28f128e952 -->
+- [ ] Trang 153 — chính tả: "oxy→ox", "cacbonic→carbonic" <!-- hash:baf4b0e2cd0305b050fc00fc79abd4515b0610d9 -->
+- [ ] Trang 154 — chính tả: "oxy→ox" <!-- hash:e9209e597b44f09bf0e9ba2b9e82e72c68644966 -->
+- [ ] Trang 155 — chính tả: "oxy→ox" <!-- hash:e1443437aee5e188abf7c0e6eaeb3a910ada062c -->
+- [ ] Trang 159 — chính tả: "oxy→ox", "ganong→along", "elsevier→levier", "rhoades→rhodes", "tortora→tortola", "derrickson→derricks" <!-- hash:3b1a1a7d9f3ed79ebcde8496963729a90e7bdbc7 -->
+- [ ] Trang 160 — chính tả: "oxy→ox", "angiotensin", "bradykinin" <!-- hash:6fd73706d1d3a01f6a53671b716d639ba93d963f -->
+- [ ] Trang 161 — chính tả: "histamin→histamine", "vasopressin", "oxy→ox", "leukotriens" <!-- hash:6b45e0fac7d4578cd7552a9058a959a6dcb51e3e -->
+- [ ] Trang 162 — chính tả: "oxy→ox" <!-- hash:6ceb0ff5ad5e6bef4518bffec2af7a8da720f7f3 -->
+- [ ] Trang 163 — chính tả: "antithrombin", "oxy→ox" <!-- hash:1424b026f42799a246e7d8752af5553e564f6867 -->
+- [ ] Trang 164 — chính tả: "histamin→histamine", "throboxane", "leukotriene", "prostacyclin", "isoproterenol", "oxy→ox" <!-- hash:e9b76eecb578b24252962ee9d1289c29ad36b348 -->
+- [ ] Trang 165 — chính tả: "oxy→ox" | lặp dòng <!-- hash:dc00a6c74fd9c25db6642e532377f2975808a546 -->
+- [ ] Trang 166 — chính tả: "oxy→ox" <!-- hash:36aadaccce8e34a765eb7151f83fa2c3cdc29d2e -->
+- [ ] Trang 167 — chính tả: "oxid→oxide", "oxy→ox", "natri→nature" <!-- hash:081d5ee16bdf851eb3a31990c00ebd49d357a1d9 -->
+- [ ] Trang 168 — chính tả: "oxy→ox" <!-- hash:42ae727fc9ef3f39b8c5407488018f4d51f302df -->
+- [ ] Trang 169 — chính tả: "oxy→ox" <!-- hash:b0063a5e7c158a44c56cccdcea99b20ddc80ad9a -->
+- [ ] Trang 170 — chính tả: "oxy→ox" <!-- hash:12c7ba2aac3bb024621ca1ba63c2f33bdaed07d8 -->
+- [ ] Trang 171 — chính tả: "oxy→ox", "azygos→azygous", "rhoades→rhodes" <!-- hash:1873f5adfefedf48d1a3220393610ff84ae5175b -->
+- [ ] Trang 172 — chính tả: "oxy→ox", "cacbonic→carbonic" <!-- hash:cbd89676ef97b66c63ea6e02f29ec26cfdb04e61 -->
+- [ ] Trang 173 — chính tả: "oxy→ox", "oxyhemoglobin" <!-- hash:49468bebe2b91e280e6ec311cff77430a20efb08 -->
+- [ ] Trang 174 — chính tả: "oxy→ox", "oxýt", "oxyhemoglobin" <!-- hash:607ac48f7957889c3127dd8992f28015022af699 -->
+- [ ] Trang 175 — chính tả: "oxy→ox", "diphosphoglycérate", "phosphat→phosphate", "carboxyhemoglobin" <!-- hash:4910bdafa0dfb0bfcb6c50a65838cf9524adb11f -->
+- [ ] Trang 176 — chính tả: "oxy→ox", "dyshemoglobin", "carboxyhemoglobin", "cacbon→carbon", "monoxit→monoxide", "oxýt", "oxyhemoglobin", "nitrit→nitric", "benzocain→benzocaine", "nitrobenzen→nitrobenzene", "bleu→blue", "sulfhemoglobin", "sulf→self", "oxygene→oxygen" <!-- hash:b72289e11c71fb1ca4e386e7d53905118a8e2d6c -->
+- [ ] Trang 177 — chính tả: "oxy→ox", "dyshemoglobin", "oxýt" <!-- hash:4abe2cec57ecc3b570ea0b98fdbf64e2a9dac7d5 -->
+- [ ] Trang 178 — chính tả: "oxy→ox", "dyshemoglobin" <!-- hash:8220e28506ace1c988b37111790491d2abf71371 -->
+- [ ] Trang 179 — chính tả: "cacbamin", "anhydrase→anhydrite", "cacbaminohemoglobin", "oxy→ox", "khuyếch", "bicacbonat→bicarbonate" <!-- hash:a19f015fd410397270359e93e91e53c1542f289d -->
+- [ ] Trang 180 — chính tả: "anhydrase→anhydrite", "oxy→ox", "ubiquitin→ubiquity", "erythropoietin→erythropoiesis" <!-- hash:9724fcab24350e2204b2c72f958d4a7a3a04fdd3 -->
+- [ ] Trang 181 — chính tả: "oxy→ox", "oxyhemoglobin" <!-- hash:723bb0607b5329d308f427a9d68ec9281d8d8fb7 -->
+- [ ] Trang 182 — chính tả: "anhydrase→anhydrite", "dioxid→dioxide", "oxy→ox", "chlorit→chloric", "bicarbonat→bicarbonate", "carbamin→carabin", "cacbonic→carbonic", "ganong→along", "elsevier→levier", "rhoades→rhodes", "tortora→tortola", "derrickson→derricks" <!-- hash:33c3d4f269cea80893756feb4db7e03a34943c98 -->
+- [ ] Trang 184 — chính tả: "prebotzinger" <!-- hash:25c7217d1eaee54d678a369198554d14a2a630f8 -->
+- [ ] Trang 185 — chính tả: "xináp", "dopamin→dopamine", "oxy→ox", "cyanit→cyanic" <!-- hash:77516671956268b3f726f2cdb9d4131e5335150e -->
+- [ ] Trang 187 — chính tả: "anhydrase→anhydrite", "oxy→ox", "barbituric→barbiturism" <!-- hash:98819bfe9294931ccb52997ace42f2847ff2b7a7 -->
+- [ ] Trang 188 — chính tả: "calci→cali" <!-- hash:417d6613bddeb69e8bb9f0663786dbf465b57f68 -->
+- [ ] Trang 190 — chính tả: "juxtacapillary", "prostaglandin", "oxy→ox", "histamin→histamine", "kallikrein", "kallidin→kalinin", "prostaglandins", "bradykinin", "adenin→adenine", "nucleotit→nucleotide", "norepinephrin→norepinephrine", "angiotensin" <!-- hash:61795e95839dfd7bb69a19c284646c248a2dff39 -->
+- [ ] Trang 191 — chính tả: "oxy→ox", "bicarbonat→bicarbonate", "dioxid→dioxide" <!-- hash:bae7086b7379024d4d5b36474360d5745e0bbcb9 -->
+- [ ] Trang 192 — chính tả: "oxy→ox", "ganong→along", "elsevier→levier", "rhoades→rhodes", "tortora→tortola", "derrickson→derricks" <!-- hash:7b7beede7e4f0bbfe0176dc9a0e7952eadd34c5d -->
+- [ ] Trang 193 — chính tả: "angiotensin", "calci→cali" <!-- hash:75b048fdf4f15501a8590352895ecfdf1f831f68 -->
+- [ ] Trang 194 — chính tả: "hormon→hormone", "erythropoietin→erythropoiesis", "calcitriol" <!-- hash:d8603b773031ce1cf912e898b59d5b537369a96e -->
+- [ ] Trang 196 — chính tả: "juxtamedullary", "juxta→junta", "glomerular→glomeruli", "densa→dense", "mesangial", "angiotensinogen", "angiotensin", "interlobar→interloper" <!-- hash:08af8e026a39fbfebe1efca24fc1953d88a3f393 -->
+- [ ] Trang 197 — chính tả: "peritubular", "osmolality→molality", "sulphate→sulfate", "ure→are", "nito→into" <!-- hash:c09825ce6edcc41aed2510d8410f8bb742d1cd1e -->
+- [ ] Trang 198 — chính tả: "hormon→hormone", "peptid→peptic", "ure→are", "erythropoietine", "calcitriol", "arachidonic", "prostaglandin", "thromboxane", "kalli→kali", "krein→rein", "glomerular→glomeruli", "ultrafiltration" <!-- hash:e0315dc59a46752f5bd2604bf4f7b6c98fde34cc -->
+- [ ] Trang 199 — chính tả: "cystatin→nystatin", "glomerular→glomeruli", "detrusor→detrusion", "trigone→trigon" <!-- hash:3773ae4eb9e3be1c726dbf0c290aa987bea8058a -->
+- [ ] Trang 200 — chính tả: "muscarinic→muscarine", "acetylcholin→acetylcholine" <!-- hash:c310914fc0e6f825c3c7c2c765d89211ddf96b73 -->
+- [ ] Trang 202 — chính tả: "muscarinics" <!-- hash:f99ec5eb8c53fe303ef1d2813cc01127500b4890 -->
+- [ ] Trang 203 — chính tả: "trigone→trigon", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:00bc32718b5bb09a75ee9e3e1250e6c8c314c5f7 -->
+- [ ] Trang 204 — chính tả: "ure→are", "ultrafiltration", "glomerular→glomeruli", "glycocalyx", "sialoprotein", "proteoglycan" <!-- hash:f5432656f948694756a20649840b26007c7776cb -->
+- [ ] Trang 205 — chính tả: "glomerular→glomeruli", "laminin→laminar", "nidogen→nitrogen", "entactin→enacting", "proteoglycan", "nephrin→nephron" <!-- hash:3782598fc152509df37442c8376b2a7ba1bc7286 -->
+- [ ] Trang 206 — chính tả: "potein→protein", "mesenchymal→mesenchyme" <!-- hash:299325e48358080522cb887f9a4e0bc2240d1406 -->
+- [ ] Trang 207 — chính tả: "integrin→integrity", "nephrin→nephron", "phosphoryl→phosphorus", "glomerular→glomeruli" <!-- hash:5f9394b433bfae81ff8364fb6b89da51ac725abd -->
+- [ ] Trang 208 — chính tả: "nephrin→nephron", "glomerular→glomeruli", "nephrotic→nephritic", "protid→parotid" <!-- hash:9b869cd36b6f97f2d00e9599cf69c4ec2cfbd27b -->
+- [ ] Trang 209 — chính tả: "nucleosome→nucleoside", "sialic→salic", "sialoprotein", "heparan→heparin", "glycocalyx", "urê" <!-- hash:a410bd26fa9c32eac0b2cb2b8b68c39b6b99623c -->
+- [ ] Trang 210 — chính tả: "oxy→ox", "ultrafiltration", "glomerular→glomeruli" <!-- hash:4ebe644f74548305c1bbbdd43d82ae1ab5332022 -->
+- [ ] Trang 211 — chính tả: "hormon→hormone" <!-- hash:6eb5ee2b9d20451c373bbdd2c6e5b64b44e5896d -->
+- [ ] Trang 212 — chính tả: "ure→are" <!-- hash:41011cf945edda81a99d97a87ee913239a743a5d -->
+- [ ] Trang 213 — chính tả: "ure→are" <!-- hash:ca7206e7453b5c116c9b3c98989165d2202ef2bc -->
+- [ ] Trang 214 — chính tả: "autoregulation", "tubuloglomerular", "triphosphate", "diphosphate→phosphate", "monophosphate", "angiotensin" <!-- hash:4333ea83129a6e641f730b636ab3385f98285f73 -->
+- [ ] Trang 215 — chính tả: "cytoskeleton" <!-- hash:4b35270b0c3f536c700de8d4b89727f3bfcd2f6b -->
+- [ ] Trang 216 — chính tả: "angiotensin", "endothelin→endothelia", "thromboxane", "vasopressin", "natriuretic", "peptid→peptic", "dopamin→dopamine", "histamin→histamine", "prostaglandin", "ure→are", "microvilli", "acetoacetat" <!-- hash:63fc537a726f3bea371111778e9e374a83338aa1 -->
+- [ ] Trang 217 — chính tả: "cotransporters→transporters" | lặp dòng <!-- hash:e7feba4e4a850dd77b1495a5e542eaed4996b529 -->
+- [ ] Trang 218 — chính tả: "cotransporters→transporters", "gliflozins", "tmax→tax" <!-- hash:a4a9af53a8a4aafaa7099f56aa28ea83bbdb6278 -->
+- [ ] Trang 219 — chính tả: "lysosom→lissom", "enzym→enzyme", "anhydrase→anhydrite", "ure→are", "mannitol→manitou", "aquaporin" <!-- hash:3d85a0f8e9ebb4e3142352352c5b44981f7510d8 -->
+- [ ] Trang 220 — chính tả: "ure→are" <!-- hash:c98a8297c3e86feabdb92b45f9f520ecdafc83ea -->
+- [ ] Trang 221 — chính tả: "ure→are", "furosemid" <!-- hash:59da68096f9a92c0172b0d127be24f1ea18c42b7 -->
+- [ ] Trang 222 — chính tả: "ure→are" <!-- hash:49427a63bfc0c34240729327673ab931d491f6de -->
+- [ ] Trang 224 — chính tả: "ure→are", "aquaporin", "hormon→hormone", "thiazide→thiazine", "symporter→supporter" <!-- hash:a3b28d2cd61ed58e71bba0f8c7bbbcec43398412 -->
+- [ ] Trang 225 — chính tả: "hormon→hormone", "angiotensin", "natriuretic", "peptid→peptic" <!-- hash:d36be424a6864210393c6b1e664525da1140ac0a -->
+- [ ] Trang 226 — chính tả: "aquaporin", "hormon→hormone", "adenyl→deny", "cyclase→cycle", "ure→are" <!-- hash:7ac8efa565b00adef57b171e4250bc4c41af9d2c -->
+- [ ] Trang 227 — chính tả: "insipidus→insidious", "hormon→hormone", "ure→are", "nephrin→nephron" <!-- hash:56481348e7d76a3f5608f9dfa48d7e55fcc88fd2 -->
+- [ ] Trang 228 — chính tả: "angiotensin", "prostaglandin", "ure→are", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:1c544171d485eb95b0d2b823d9393d6f522c6b57 -->
+- [ ] Trang 230 — chính tả: "glomerular→glomeruli" <!-- hash:5f5eb8c6135e68d8ab43bf15ad43a9b9a9c85716 -->
+- [ ] Trang 232 — chính tả: "ure→are", "cystatin→nystatin" <!-- hash:163b39d735ae34d6d2da8f9871c85fe52e414f26 -->
+- [ ] Trang 234 — chính tả: "cystatin→nystatin", "turbidimetric", "nephelometric", "creatinin→creatinine" <!-- hash:8051d4ea1800013a242035e4ff5e156b76ee76e0 -->
+- [ ] Trang 235 — chính tả: "creatinin→creatinine", "cystatin→nystatin", "hippuran", "diethylene→ethylene", "triaminepentaacetic" <!-- hash:fec3922f0d39421cb465b934ff34d05d9f83b0a5 -->
+- [ ] Trang 236 — chính tả: "creatinin→creatinine", "albumine→albumin" <!-- hash:a85bc043b53efb3dc230443afe7225d160cbb5e1 -->
+- [ ] Trang 237 — chính tả: "aminohippurate" <!-- hash:8a4751300b47b9a8687d946ba7ad28149f214b52 -->
+- [ ] Trang 238 — chính tả: "hematocrit" <!-- hash:eef8ac81f59f831a1a937c503e0a78e67b869b53 -->
+- [ ] Trang 239 — chính tả: "mellitus" <!-- hash:19b3f49135031c4ae3cb2d6aaa7d3db725b2b04b -->
+- [ ] Trang 240 — chính tả: "cystatin→nystatin", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:77aacf18be6ef1d1bd2e1ef65888899331d41a32 -->
+- [ ] Trang 241 — chính tả: "calcitriol", "angiotensin", "erythropoietin→erythropoiesis", "calci→cali", "angiotensinogen", "hormon→hormone", "postrema→kostroma" <!-- hash:287b91ff33d8965ea90cbc6b467ad9d6a537d601 -->
+- [ ] Trang 242 — chính tả: "ure→are", "angiotensin", "angiotensinogen", "erythropoietin→erythropoiesis" <!-- hash:57a475111c62e3aa66673cfd8956b4f54ee4d689 -->
+- [ ] Trang 243 — chính tả: "erythropoietine", "erythropoietin→erythropoiesis", "hormon→hormone", "oxy→ox", "erythroid", "proerythroblasts", "testosteron→testosterone", "glucocorticoid", "catecholamine", "apoptotic", "dihydroxycholecalciferol", "calcitriol", "dehydrocholesterol", "hydroxylase", "hydroxycholecalciferol" <!-- hash:feeb8c2578420102ce376ec760faabfcb0165eec -->
+- [ ] Trang 244 — chính tả: "hormon→hormone", "calcitriol", "hydroxyvitamin", "dihydroxyvitamin", "calci→cali", "hydroxylase" <!-- hash:2ce325b9c94d6a11d0504e8ebe1cebbb4e843456 -->
+- [ ] Trang 245 — chính tả: "hormon→hormone" <!-- hash:f2ea8211a8145f39b354682546f80a52ce18944b -->
+- [ ] Trang 247 — chính tả: "ure→are", "manitol", "hormon→hormone", "aquaporin", "angiotensin" <!-- hash:7f1a9703edfed7019d7f64f8715b3dbf7e153121 -->
+- [ ] Trang 248 — chính tả: "natriuretic", "hormon→hormone", "angiotensin" <!-- hash:7f85da2f820d299f9885f2f56f7936e26918a970 -->
+- [ ] Trang 249 — chính tả: "manitol", "hormon→hormone", "catecholamin" <!-- hash:0fd5ca55c95ebdfb6acbe36b00dd91d00143118f -->
+- [ ] Trang 250 — chính tả: "hormon→hormone", "catecholamine", "adrenergic", "phosphoryl→phosphorus", "phosphatidylinositol", "phosphoinositide" <!-- hash:8449d0f723512edde99f91544fcc500105d31978 -->
+- [ ] Trang 251 — chính tả: "oxy→ox", "natri→nature", "cotransporter", "monocarboxylate" <!-- hash:8d4223973eed2236c77a89c7a90084dc0d5c6ba9 -->
+- [ ] Trang 252 — chính tả: "amphotericin", "aminoglycosid", "corticoid" <!-- hash:b34e118735a7b7c55a4b44f4b06a8bdcfcb40f61 -->
+- [ ] Trang 253 — chính tả: "oxy→ox", "triglycerid→triglyceride", "pyruvic", "aceton", "sulfua", "clo→lo" <!-- hash:590ae8ac078adaa802323d35970c7ace80b439e5 -->
+- [ ] Trang 254 — chính tả: "proteinate", "hemoglobinate", "bicarbonat→bicarbonate", "carboxyl", "oxyhemoglobinate" <!-- hash:7feede0a07e21645d61ad48dc55cce5a888994a3 -->
+- [ ] Trang 255 — chính tả: "enzym→enzyme", "anhydrase→anhydrite", "mmol", "bicarbonat→bicarbonate" <!-- hash:f4d5aee7d870a4f52760901c040c163f60f9140f -->
+- [ ] Trang 256 — chính tả: "anhydrase→anhydrite", "cotransporter", "acetazolamide" <!-- hash:00cede962e1bbfb4fbf93608a376643344a88d7e -->
+- [ ] Trang 257 — chính tả: "bicacbonat→bicarbonate", "urate", "ammoni", "amoni→among", "glutamin", "glutaminase" <!-- hash:4dc124f00b97e09e677340bf2614b882b117d064 -->
+- [ ] Trang 258 — chính tả: "morphin", "oxy→ox" <!-- hash:e03cebeed3e1e5030646700fdee7a51bf673ebab -->
+- [ ] Trang 259 — chính tả: "mmol", "oxy→ox", "ceton→seton", "acetazolamid", "hormon→hormone", "mineralocorticoid" <!-- hash:efee1b32a0c43943a9796d742b1851afe29ec4c1 -->
+- [ ] Trang 260 — chính tả: "ure→are", "hormon→hormone", "angiotensin", "endothelin→endothelia", "angiotensinogen", "aldosteron", "acetylcholin→acetylcholine", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:a479c721c85e3dec62b0f012520bca57f0e78455 -->
+- [ ] Trang 261 — chính tả: "hormon→hormone", "cacbohydrat" <!-- hash:7f8484544549fed12cca84303678df250d1ab8bf -->
+- [ ] Trang 263 — chính tả: "lympho→lymph" <!-- hash:225357921cb09f3d7c4a31f90da9767755e6fe96 -->
+- [ ] Trang 264 — chính tả: "hormon→hormone", "calci→cali", "cholecystokinin" <!-- hash:7dcbc92290a2dcd156ab54b75f9e2d115e08c581 -->
+- [ ] Trang 265 — chính tả: "hormon→hormone" <!-- hash:36e020e7fae79c34ada1f803fc218a00c2cd1e4c -->
+- [ ] Trang 266 — chính tả: "cacbohydrat", "polypeptid→polypeptide", "tripeptid", "dipeptid", "monoglyceride", "oxy→ox" <!-- hash:e57f097a4350ceda8e0551d7e01a9542d7597123 -->
+- [ ] Trang 268 — chính tả: "cholecystokinin", "oxy→ox" <!-- hash:1d155b3b2ca71fa1ecd4a77ee61f3c01e30cf3a9 -->
+- [ ] Trang 269 — chính tả: "histamin→histamine", "somatostatin", "cholecystokinin", "motilin", "hormon→hormone" <!-- hash:64113bca672dc5513ef3b26e62155e95553293c4 -->
+- [ ] Trang 270 — chính tả: "cholecystokinin", "somatostatin" <!-- hash:5f0e0f238779033c02f199942ff1c96e0bac0d6c -->
+- [ ] Trang 271 — chính tả: "mosby→mosey", "boulpaep", "guyton→button", "elsevier→levier", "ganong→along", "harcourt" <!-- hash:e2717c8d2d7fcf66fb7247e369abf438d1109c05 -->
+- [ ] Trang 274 — chính tả: "cholinergic", "adrenergic", "hormon→hormone", "progesteron" <!-- hash:27fa038e884877eb8fe50893a515cfa0be422b77 -->
+- [ ] Trang 276 — chính tả: "lysozym", "thiocyanat", "fluo", "enzym→enzyme", "cholinergic", "adrenergic", "bradykinin" <!-- hash:a87d7892f1809273b75c00a100ca83fa9d844e31 -->
+- [ ] Trang 277 — chính tả: "peptid→peptic", "polypeptid→polypeptide" <!-- hash:4716688c65be182af789ac40b7a1a0423402ae5e -->
+- [ ] Trang 278 — chính tả: "hormon→hormone", "cholecystokinin", "mosby→mosey", "boulpaep", "guyton→button", "elsevier→levier", "ganong→along", "harcourt" <!-- hash:39a302374ca76f404152c540ca6a7ccd0296bc4d -->
+- [ ] Trang 279 — chính tả: "somatostatin" <!-- hash:6986c5b7c121f2caebce6803cc80a6ddaaeb8331 -->
+- [ ] Trang 280 — chính tả: "hormon→hormone", "motilin" <!-- hash:08cddeb355b5f269ca0ab57f91a6dea97d6f5e4c -->
+- [ ] Trang 281 — chính tả: "morphin", "apomorphin", "sunfat", "hormon→hormone" <!-- hash:02dbd3763adee8437d5bcbe7ef054794875d04be -->
+- [ ] Trang 282 — chính tả: "hormon→hormone", "cholecystokinin", "peptid→peptic" <!-- hash:c58a70a0ea37f1fb7ba912192196991b9d49374a -->
+- [ ] Trang 283 — chính tả: "hormon→hormone", "gelatinase", "acíd", "histamin→histamine", "mmol", "clo→lo" <!-- hash:a5e8b50f70e016dccd4d1417bc7bc59cff2171a7 -->
+- [ ] Trang 284 — chính tả: "anhydrase→anhydrite", "hormon→hormone", "acetylcholin→acetylcholine", "peptid→peptic", "histamin→histamine", "somatostatin", "enterochromaffin" <!-- hash:204d1467cbb4834ff9e42e13bdb8a28c6c5c5a94 -->
+- [ ] Trang 285 — chính tả: "somatostatin", "acetylcholin→acetylcholine" <!-- hash:9d49f6fdff07c6bb09db64437b831d623a2c83b9 -->
+- [ ] Trang 287 — chính tả: "polypeptid→polypeptide", "pepton", "monoglycerid", "gelatinase", "proteoglycan", "mucopolysaccarid", "histamin→histamine", "mililít", "carbohydrat" <!-- hash:4bfc22edb93f24b42639bd82e7374fba86c68e75 -->
+- [ ] Trang 288 — chính tả: "triglycerid→triglyceride", "pepton", "cholecystokinin", "acetylcholin→acetylcholine", "histamin→histamine", "carbohydrat", "bicarbonat→bicarbonate" <!-- hash:8edcc0010fb68709d6d7f6fe0633e1e104e70ad5 -->
+- [ ] Trang 289 — chính tả: "acetylcholin→acetylcholine", "trypsinogen", "histamin→histamine", "somatostatin", "mosby→mosey", "guyton→button", "elsevier→levier", "ganong→along", "boulpaep" <!-- hash:93f52f7124adbf4ad7b5eb737603ba103a75782c -->
+- [ ] Trang 290 — chính tả: "calci→cali" <!-- hash:6abb074e86e6d3301cabf5decbab33a358c5b7cb -->
+- [ ] Trang 292 — chính tả: "hormon→hormone", "cholecystokinin", "motilin", "noradrenergic" <!-- hash:87640e7a2838384652a17e1ae986fd37f04a9440 -->
+- [ ] Trang 293 — chính tả: "cacbohydrat", "cacbohydrate", "carboxy", "polypeptidase", "polypeptid→polypeptide", "trypsinogen", "chymotrypsinogen", "procarboxy", "polypeptidse", "enterokinase", "procarboxypolypeptidase", "antitrypsin", "triglycerid→triglyceride", "monoglycerid", "phospholipase", "bicacbonat→bicarbonate", "cholecystokinin" <!-- hash:37700e7944a1c19293ce69e33259c92a5c7d7a98 -->
+- [ ] Trang 294 — chính tả: "acetylcholin→acetylcholine", "bicacbonat→bicarbonate", "cholecystokinin", "prosecretin" <!-- hash:ed97baaed8f0fb51173dfb4e4070f4f3745bbbc5 -->
+- [ ] Trang 295 — chính tả: "cholecystokinin", "peptid→peptic", "bilirubin" <!-- hash:fa81a07cb4b3cd1a7978ef350ab0b06eb2fa21aa -->
+- [ ] Trang 296 — chính tả: "cholecystokinin" <!-- hash:2011e75e9ec85824bad65a20c2c56a46fd39d495 -->
+- [ ] Trang 297 — chính tả: "cholecystokinin", "natri→nature" <!-- hash:cdf12a2ed33801090770c6a9cea5e16494ed1d00 -->
+- [ ] Trang 298 — chính tả: "peptid→peptic", "saccarase", "saccarose", "cholecystokinin", "cacbohydrate", "calo", "carbohydrat", "dextrinase", "bảobiểu" <!-- hash:1836c5a4f660c5949ca0132642fb4f8ba1cc57d9 -->
+- [ ] Trang 299 — chính tả: "carbohydrat", "monosacaride", "cacbohydrate", "peptid→peptic", "carboxyl", "hormon→hormone" <!-- hash:8153dd63c66d8a8561b6ee5245cfbf9d209fe6b5 -->
+- [ ] Trang 300 — chính tả: "calo", "pepton", "polypeptid→polypeptide", "carboxypolypeptidase", "oligopeptid", "tripeptid", "dipeptid", "enteropeptidase", "trypsinogen", "proteoses", "proelastase" <!-- hash:b814d3fb5cc8f1ff91d9e04b0b7caebb07003837 -->
+- [ ] Trang 301 — chính tả: "dipeptid", "tripeptid", "peptid→peptic", "glycin→glycine", "dipeptids", "tripeptids", "elastase", "dipeptides", "dipeptidases", "etc", "symport", "triglycerid→triglyceride", "linoleic", "linolenic", "arachidonic" <!-- hash:65b5066b66718fc0e536d21ebfda7d1992daa34c -->
+- [ ] Trang 302 — chính tả: "monoglycerid", "phospholipase", "monoglyceride", "emusification", "triacylglycerols", "mixen", "monoacylglycerols" <!-- hash:f02fe86f4ed3fff22b9fc11c8900e273acef9f28 -->
+- [ ] Trang 303 — chính tả: "monoglyceride", "phospholipidd", "apoprotein→lipoprotein", "chylomicron", "bêta" <!-- hash:4933c4daea7b919941669d482b64d43fe719e291 -->
+- [ ] Trang 304 — chính tả: "monoglycerid", "bicarbonat→bicarbonate", "anhydrase→anhydrite" <!-- hash:b391af972a279ccd5fb86fc55d59e7c36d3296ff -->
+- [ ] Trang 305 — chính tả: "dehydrocholesterol", "hydroxycholecalciferol", "dihydroxycholecalciferol", "oxy→ox", "cofactor", "natri→nature" <!-- hash:490250825ed8ebde2c30d9b07178ca8a66e2e627 -->
+- [ ] Trang 306 — chính tả: "calci→cali", "hormon→hormone", "dihydroxyvitamin", "oxygenase" <!-- hash:b53fe184bbe4f7fa705a8df78b02da1fbb2d53e4 -->
+- [ ] Trang 307 — chính tả: "oxygenase", "apoferritin", "transferrin→transferring" <!-- hash:d497e98829c19d4f60ee26239c2052dd64a2cb1e -->
+- [ ] Trang 308 — chính tả: "magie", "lactaz", "glucid", "monosaccharid", "cholecystokinin", "bicarbonat→bicarbonate" <!-- hash:eb4230b2fb05aaa17e46e7dcdfd9e2e92c7828e2 -->
+- [ ] Trang 309 — chính tả: "bicarbonat→bicarbonate", "hormon→hormone", "carbohydrat", "monosaccharit", "enterokinase", "triglycerid→triglyceride", "chylomicron" <!-- hash:44a31470d9c9ce1d94f6858979c31dd6eabbc507 -->
+- [ ] Trang 310 — chính tả: "mosby→mosey", "guyton→button", "elsevier→levier", "ganong→along" <!-- hash:ed1d44942a4e992224425ff2597ba6c39634502f -->
+- [ ] Trang 313 — chính tả: "lactaz", "coli", "folic→frolic", "urobilin", "stercobilin", "mercaptan" <!-- hash:b9a9ce0ec8758eae0a93ce5a4ba5b3a96048dc41 -->
+- [ ] Trang 314 — chính tả: "oligosaccharit", "stercobilin", "mosby→mosey", "guyton→button", "elsevier→levier", "ganong→along", "boulpaep" <!-- hash:773bc1831eb1f7affdb361cf32a8b5fa37cd19f0 -->
+- [ ] Trang 315 — chính tả: "bilirubin" <!-- hash:01179db68c4d4ad25cedad5418dd8952b04e8128 -->
+- [ ] Trang 316 — chính tả: "perisunosiod", "parenchymal", "endothelial→endothelia", "perisinusoidal", "basolateral", "desmosome", "microvilli", "monooxygenase" <!-- hash:206c1fdcf27ad8c08cdf06dfa6eb4e50868720fc -->
+- [ ] Trang 317 — chính tả: "endothelial→endothelia", "chylomicron", "lysosome→lysozyme", "pti", "perisinusoidal", "retinoid", "proteoglycan", "fibronectin", "lipopolysaccharides" <!-- hash:24ab3f1b077e6a5fdd4cf06a50cb4683a423d182 -->
+- [ ] Trang 318 — chính tả: "pseudoreceptor", "activin", "oxy→ox", "ascite" <!-- hash:bab2abef4b708556bcc6f3be208e0127ede33acd -->
+- [ ] Trang 319 — chính tả: "methylguanosine", "intron", "ribosom", "polypeptid→polypeptide", "peptid→peptic", "glycosyl", "phosphoryl→phosphorus", "transferrin→transferring", "glycolprotein", "orosomucoid", "lympho→lymph", "mitogen", "fetoprotein" <!-- hash:8e3e13af8b37125f5a19fbb2117aa5b1fdfcff9c -->
+- [ ] Trang 320 — chính tả: "antichymotrypsin", "antitrypsin", "ceruloplasmin", "hemo", "haptoglobin", "transferrin→transferring", "tavoloni", "retinoid", "farnesoid", "androstane", "peroxisome", "hormon→hormone", "bilirubin", "glucuronic", "fibrate", "heterodimer", "homodimer", "aspartat", "aminotransferase", "alanin", "alkalin" <!-- hash:8da66f113e52858b77f4dd282a1179a18e36dff7 -->
+- [ ] Trang 321 — chính tả: "aminotransferase", "transaminase", "glutamic", "pyruvic", "oxaloacetic", "aspartic", "keto", "ketoglutamic", "isoenzyme", "glutamyl", "transpeptidase" <!-- hash:971320ac0b84f88ff67d514bfdb166d17f45be1d -->
+- [ ] Trang 322 — chính tả: "hormon→hormone", "pyruvate", "monocarboxylate", "trasporter", "cotransport", "glucokinase" <!-- hash:f35beb26408c498da7b135a4cd8558d0886b19ec -->
+- [ ] Trang 323 — chính tả: "hexokinase", "glucokinase", "hormon→hormone", "synthase", "phosphoryl→phosphorus" <!-- hash:545869d9cc82b99729bfbc6714d8b04b8eda4cfa -->
+- [ ] Trang 324 — chính tả: "uridine", "diphosphate→phosphate", "synthase", "phosphoryl→phosphorus", "hormon→hormone", "phosphory", "nicotinamid", "dinucleotid", "phosphat→phosphate", "nucleotid", "pyruvate", "tricarboxylic", "phosphofructokinase", "aldolase" <!-- hash:5c500405193482e5076f4813d8846d7b0465e782 -->
+- [ ] Trang 325 — chính tả: "triose", "dihydroxy", "glyceraldehyde", "phosphoenolpyruvate", "pyruvate", "tricarboxylic", "hexokinase", "phosphohexose", "isomerase", "phosphore", "fructokinase", "biphosphate", "biphosphatase", "aldolase", "phosphoglycerate", "mutase", "enolase", "carboxykinase" <!-- hash:f47ddf40d17f244baa4a7a55472c4d0b4096d8e9 -->
+- [ ] Trang 326 — chính tả: "pyruvate", "bisphosphate", "bisphosphatase", "phosphoenolpyruvate", "carboxykinase", "ase", "phosphofructokinase" <!-- hash:8500bf376da68b4e9cbd15583c542b87e036eb95 -->
+- [ ] Trang 327 — chính tả: "phosphoenolpyruvate", "pyruvate", "carboxykinase", "diphosphate→phosphate", "oxaloacetate", "hormon→hormone", "catecholamine", "galactokinase", "glc", "pyrophosph", "epimerase", "uridylyltransferase", "phosphoglucomutase", "phosphoryl→phosphorus", "uridine" <!-- hash:73157190294c40056594989f238781c30441389a -->
+- [ ] Trang 328 — chính tả: "aldolase", "phosphoryl→phosphorus", "fructokinase", "triose", "dihydroxyl", "glyceraldehyde", "pyruvate", "diphosphate→phosphate", "catecholamine" <!-- hash:ba94f1cc310d76a8c3af9cb35133dce12cecf36e -->
+- [ ] Trang 329 — chính tả: "oxy→ox", "acetoacetic", "hormon→hormone", "cetone", "peroxisome", "prostaglandin", "leukotriene", "octanoyl", "fibrate", "cacbohydrate", "chylomicron", "triglycerid→triglyceride", "ceton→seton" <!-- hash:53f589d69732bd5111afd1b98ba0da4becd93ee8 -->
+- [ ] Trang 330 — chính tả: "chylomicron", "ceton→seton", "oxy→ox", "acetoacetate", "hydroxybutyrate", "ketoacid", "hydroxybutyric", "aminoacids", "glutamic", "glutamin", "ketoglutamate" <!-- hash:d31e95d6a9e8cc6fc742cbc751ca1234af2ec804 -->
+- [ ] Trang 331 — chính tả: "ure→are", "glutamin", "keto", "urê", "transferrin→transferring", "haptoglobin", "hemopexin", "nito→into", "phosphat→phosphate", "carbamyl", "omithin", "citrullin", "arginosuccinic", "arginin" <!-- hash:fceb076f7f92050d373b43acfcc6e77569b4ce72 -->
+- [ ] Trang 332 — chính tả: "ure→are", "ketoacid", "chylomicron", "retinyl", "hydroxycholecalciferol", "dihydroxycholecalciferol", "calcitriol", "oxy→ox", "transferin", "transferrin→transferring", "haptoglobin" <!-- hash:6d710a03141eff4943f6a673f50504d790b85c2e -->
+- [ ] Trang 333 — chính tả: "hemopexin", "homoglobin", "haptoglobin", "transferrin→transferring", "oxygenase" <!-- hash:6e65bf3e49a2d62d9d6ee2b422df171ea031714f -->
+- [ ] Trang 334 — chính tả: "bilirubin", "ferroprotoporphyrin", "hemoprotein", "biliverdin", "oxygenase", "unconjugated", "uridine", "diphosphate→phosphate", "glucuronyl", "glucuronic", "monoglucuronic", "diglucuronic", "glucuronidase", "urobilinogen", "urobilin", "oxy→ox", "stercobilin", "bili" <!-- hash:dd65e2b94e6a6d7c8dd3e457877214f8175e3699 -->
+- [ ] Trang 335 — chính tả: "bilirubin", "glucuronyl", "najar", "bili", "cholecystokinin", "cholic", "chenodeoxycholic", "glycin→glycine", "taurin", "deoxycholic", "lithocholic" <!-- hash:5497b37c6ef28bbb09fba33c3ab3cbbcbde1ad7c -->
+- [ ] Trang 336 — chính tả: "mixen", "cholic", "hormon→hormone", "sulfonamid", "oxy→ox" <!-- hash:e767f891b2ea8e36ea12c0d306869abaefc66e4c -->
+- [ ] Trang 337 — chính tả: "hormon→hormone", "triiodothyronine", "hydroxycholecalciferol", "aminoacid", "cholecystokinin", "calci→cali" <!-- hash:703c49970795900efd44c7a8a2c945d86f2c5f39 -->
+- [ ] Trang 338 — chính tả: "biliverdin", "urobilin", "bilirubin", "stercobilin", "ure→are", "mosby→mosey", "guyton→button", "elsevier→levier", "ganong→along" <!-- hash:b358f0da47d6225277f14cb3b690db9610362a25 -->
+- [ ] Trang 339 — chính tả: "hormon→hormone", "calci→cali", "phospho→phosphor" <!-- hash:f670e6ef3a87b273fbf9e7127b09e19feb26fcc6 -->
+- [ ] Trang 340 — chính tả: "hormon→hormone", "calcitonin", "calci→cali", "parathormone", "catecholamin", "dopamin→dopamine" <!-- hash:dddeef1b12d8e56132a5b4873d995af71bbf13f8 -->
+- [ ] Trang 341 — chính tả: "hormon→hormone", "glucocorticoid", "mineralocorticoid", "parathormone", "calcitonin", "calcitriol", "dihydroxycholecalciferol", "calci→cali", "phospho→phosphor", "vasopressin", "aquaporin" <!-- hash:569fb97eb1c39804222b9d207ea17d7ed2447e00 -->
+- [ ] Trang 342 — chính tả: "hormon→hormone", "peptid→peptic", "calcitriol" <!-- hash:baa3e5d6582afeaa8d00b5c0575352bcb2e92480 -->
+- [ ] Trang 343 — chính tả: "ribosom", "peptid→peptic", "hormon→hormone", "preprohormon", "prohormon", "oxy→ox", "thyroglobulin", "prealbumin", "immunosorbent", "radioimmunoassay", "tauric", "glucuronic", "lysosome→lysozyme" <!-- hash:086c6d568e579f35617cb0a5c3bd49737909e82a -->
+- [ ] Trang 344 — chính tả: "hormon→hormone", "phosphatidylinositol", "adenyl→deny", "cyclase→cycle", "phospholipase" <!-- hash:2fc22b78dbaa68c4b4731c3693cc77600f476045 -->
+- [ ] Trang 345 — chính tả: "phosphatidylinositol", "bisphosphate", "trisphosphate", "diacylglycerol", "hormon→hormone", "phosphoryl→phosphorus" <!-- hash:3ef157d6379be6b6b10cd1c023970070690d1d07 -->
+- [ ] Trang 346 — chính tả: "hormon→hormone", "lysosome→lysozyme", "endocytic" <!-- hash:e2bbe3e627e2d650a67786c78b1c334ea1930bf0 -->
+- [ ] Trang 347 — chính tả: "hormon→hormone", "phosphoryl→phosphorus", "peptid→peptic", "szego" <!-- hash:2df747ca66b1d0a5109ec97cff908d4b4ef6155a -->
+- [ ] Trang 348 — chính tả: "hormon→hormone", "vasopressin" <!-- hash:4604dbf5e6fac66587ab236bb9b9a5cc1dedb2c8 -->
+- [ ] Trang 349 — chính tả: "hormon→hormone", "luteinizing", "somatostatin" <!-- hash:d0d45828a56e67863c87c534e23e73bacb02c678 -->
+- [ ] Trang 350 — chính tả: "hormon→hormone", "corticotropin" <!-- hash:32f13ee4bb63e7bbfca4e943cd553150c63b1b8c -->
+- [ ] Trang 351 — chính tả: "hormon→hormone", "somatostatin" <!-- hash:2b0fd475b5740f924e1af3a6fcb76bd6b38056db -->
+- [ ] Trang 352 — chính tả: "hormon→hormone", "mineralocorticoid", "catecholamin", "glucocorticoid", "vasopressin", "glucid", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:95b10cf085c22b3da06cad0bd7534d1c123c0391 -->
+- [ ] Trang 353 — chính tả: "hormon→hormone", "peptid→peptic", "adenohypophysis", "neurohypophysis", "tuberalis", "distalis", "infundibular", "infundiular", "supraoptic", "paraventricular", "prohormon", "vasopressin" <!-- hash:1ea587805bbc3ec5289b28b434877214b7e8da31 -->
+- [ ] Trang 354 — chính tả: "hormon→hormone", "thyrotroph", "corticotroph", "somatotroph", "gonadotroph", "luteinizing", "lactotroph", "hypophysiotropic", "hypophyseal" <!-- hash:a5b264c1a15006608ed2c554231b312086ca9e26 -->
+- [ ] Trang 355 — chính tả: "hypophyseal", "hormon→hormone", "thyrotropin", "corticotropin", "somatostatin", "somatotropin", "peptid→peptic", "dopamin→dopamine", "catecholamine" <!-- hash:6abd9e43729a3bef4a8bbb2e4637918404b22c95 -->
+- [ ] Trang 356 — chính tả: "hormon→hormone", "somatostatin", "dopamin→dopamine", "thyrotropin", "corticotropin", "luteinizing", "vasopressin", "antidiuretic", "infundiular", "peptid→peptic", "cys", "prohormon", "neurophysin" <!-- hash:67c8651c921c2d7a28157cfe9e4861eb488e127c -->
+- [ ] Trang 357 — chính tả: "insipidus→insidious", "prohormon", "hormon→hormone", "neurophysin", "vasopressin", "aquaporin", "hor", "hyperosmolality", "catecholamine", "angiotensin", "natriuretic", "peptid→peptic" <!-- hash:83fed68bf05a361f3626a71ac4b90e7fe04a7e1c -->
+- [ ] Trang 358 — chính tả: "antidiuretic", "hormon→hormone", "glucocorticoid", "triiodothyronine" <!-- hash:3f02cb0d13bd2e5b7bacfb8f3fb0ccef57dadaf9 -->
+- [ ] Trang 359 — chính tả: "hormon→hormone", "glucocorticoid", "luteinizing", "zona", "reticularis", "fasciculate", "glomerulosa", "glucocorticoids", "dehydroepiandrosterone", "epigenetic", "catecholamine", "mineralocorticoid", "peptid→peptic" <!-- hash:4436316103605bd54958e6341719e03f1531127c -->
+- [ ] Trang 360 — chính tả: "adenyl→deny", "cyclase→cycle", "phosphoryl→phosphorus", "pregnenolone", "hormon→hormone", "corticotroph", "prohormon", "proopiomelanocortin", "convertase", "peptid→peptic", "intermedia", "melanogenesis", "glucocorticoid" <!-- hash:4597462b579093b83b918e300a425e59c1781109 -->
+- [ ] Trang 361 — chính tả: "melanocortin", "hormon→hormone", "glucocorticoid", "mineralocorticoid", "vasopressin", "corticotropin", "prohormon", "convertase", "proopiomelanocortin", "paraventricular" <!-- hash:4794905c7ef8a197dfa87cbeddf77829403b09eb -->
+- [ ] Trang 362 — chính tả: "hormon→hormone" <!-- hash:32e34cbd987c8e218dc20adb24d144b618506340 -->
+- [ ] Trang 363 — chính tả: "hormon→hormone", "thyroglobulin", "adenyl→deny", "cyclase→cycle", "phosphoryl→phosphorus", "tripeptid", "pyroglutamyl", "histidyl", "prolin", "thyrotroph", "phospholipase", "trisphosphate", "diacylglycerol" <!-- hash:c5883e7b3a018e08a006dcd81cfcb874719985bd -->
+- [ ] Trang 364 — chính tả: "hormon→hormone", "granulosa", "androstenedione", "luteum", "decapeptid" <!-- hash:25ce5c2baf99e0af2c64cdec7999171d358a7f1c -->
+- [ ] Trang 365 — chính tả: "hormon→hormone", "inhibin" <!-- hash:0713619b1b2d39d1f39e9c0a492f55a03a2e408e -->
+- [ ] Trang 366 — chính tả: "hormon→hormone", "lactogenesis", "mitogen", "calci→cali", "dopamin→dopamine", "realeasing" <!-- hash:9383d0fadd15506991fc3bd4f82467d22dcb09eb -->
+- [ ] Trang 367 — chính tả: "hormon→hormone", "lactotroph", "progesteron", "hypersecretion", "hyposecretion", "galactorrhoea", "phosphoryl→phosphorus", "mitogen", "lipogenesis" <!-- hash:d8e5ed747ec4bbfe39510ddb43c09053f55d74f7 -->
+- [ ] Trang 368 — chính tả: "hormon→hormone", "mitogen", "phosphatidylinositol", "protid→parotid", "nito→into", "glucid", "somatomedin" <!-- hash:5b15247c1d0953a86c2dcfb964f04b310781ccc4 -->
+- [ ] Trang 369 — chính tả: "hormon→hormone", "somatostatin" <!-- hash:661e7d02e9453dd5de126b15c0e3e91def681379 -->
+- [ ] Trang 370 — chính tả: "hormon→hormone", "polypeptit→polypeptide", "somatostatin", "gonadotroph", "calci→cali", "glucid" <!-- hash:1ab8f3d9c7303217158b90a6b521d590baab2914 -->
+- [ ] Trang 371 — chính tả: "hormon→hormone", "coli", "glucocorticoid", "somatotroph", "parathormone", "iod" <!-- hash:4f10aa354c92da8f3f5f001e6dcb47643206035d -->
+- [ ] Trang 372 — chính tả: "hormon→hormone", "glucocorticoid", "vasopressin" <!-- hash:450551357ea2029f833332a4d8e156e262404953 -->
+- [ ] Trang 373 — chính tả: "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:18dcdb43e32d4d10ace4d80942e49950c5aa9cfc -->
+- [ ] Trang 374 — chính tả: "iod", "hormon→hormone", "triiodothyronine", "calcitonin", "parathormone", "dihydroxycholecalciferol", "calci→cali", "thyroglobulin" <!-- hash:3cbc3e7e09534315a412071b31f89ba4cf240a80 -->
+- [ ] Trang 375 — chính tả: "thyroglobulin", "hormon→hormone", "parafollicular", "calcitonin", "calci→cali", "parathormone", "iod", "clo→lo", "triiodothyronine", "tetraiodothyronine" <!-- hash:a01288d55aabd5db0b991d9c1eb5135d3344d7f9 -->
+- [ ] Trang 376 — chính tả: "hormon→hormone", "iodinase", "prohormone", "thyroglobulin", "iod", "symporter→supporter" <!-- hash:5af9b3905bf3bd690628acbf372fe3b5bab73468 -->
+- [ ] Trang 377 — chính tả: "hormon→hormone", "iod", "oxy→ox", "thyroglobulin", "iodinase", "monoiodotyrosine", "diiodotyrosine", "triiodothyronine", "methimazole", "lysosome→lysozyme" <!-- hash:03c56fc2e3eab2642b4cade47630298be5a2a851 -->
+- [ ] Trang 378 — chính tả: "iod", "deiodinase", "hormon→hormone", "prealbumin", "nmol", "bilan", "amiodarone", "adenyl→deny", "cyclase→cycle", "phosphoryl→phosphorus" <!-- hash:0d66b7a49dcfae726f8db4c40bbb2bc28fa3ead8 -->
+- [ ] Trang 379 — chính tả: "hormon→hormone", "glucid", "iodothyronine" <!-- hash:cb5dae80dd6b8c559d75a941dff2ae0967d88d0b -->
+- [ ] Trang 380 — chính tả: "hormon→hormone", "deiodinase", "retinoid", "oxy→ox", "catecholamine", "ure→are" <!-- hash:b0481b4a0350952805a057d5dbc37ea428561dbf -->
+- [ ] Trang 381 — chính tả: "hormon→hormone", "integrin→integrity", "phosphoryl→phosphorus", "phosphatidylinositol", "oxy→ox", "diiodothyronine", "cofactor", "retinoid", "glucid" <!-- hash:01c2e8ee702bb74afe0f32e34df23afcdb5afbc7 -->
+- [ ] Trang 382 — chính tả: "hormon→hormone", "oxy→ox", "protid→parotid", "catecholamine", "synap" <!-- hash:eaa063526cbef4a676616f4c4cf6d83b548effab -->
+- [ ] Trang 383 — chính tả: "iod", "hormon→hormone", "thyroglobulin", "amiodarone" <!-- hash:d379439c798689bb10b76858dfe25afba3bb29e2 -->
+- [ ] Trang 384 — chính tả: "jod", "basedow", "iod", "hormon→hormone", "downregulation", "natri→nature", "symporter→supporter", "amiodarone" <!-- hash:3819a54fb80aa91c7e41aefedb77ffdf647b405d -->
+- [ ] Trang 385 — chính tả: "hormon→hormone", "hyaluronic", "chondroitin", "iod" <!-- hash:32e9c3415f66cb0c01795aa03fd4a0ba24db5f15 -->
+- [ ] Trang 386 — chính tả: "iod", "hormon→hormone", "valin", "enzym→enzyme" <!-- hash:3431ff0c3e196bbd49868ccc7bfe4ca3f97b0731 -->
+- [ ] Trang 387 — chính tả: "hormon→hormone", "catecholamine", "iod", "thyroglobulin", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:dee8cac8f7b43afc967d6da2a261a87fa17720a8 -->
+- [ ] Trang 388 — chính tả: "hormon→hormone", "catecholamine", "mineralocorticoid", "glucocorticoid", "zona", "glomerulosa", "fasciculata", "reticularis", "androstenedione" <!-- hash:9e060823126a3d3432890b4188438fa0834e0e61 -->
+- [ ] Trang 389 — chính tả: "mineralocorticoid", "ceton→seton", "glucocorticoid", "transcortin", "hormon→hormone", "glucuronic", "natri→nature", "deoxycorticosterone", "pregnenolone", "isomerase", "deoxycortisol", "synthase", "hydroxylase", "lyase", "sulfotransferase", "androstenedione" <!-- hash:423a0bd15fbe984b0e09e083a9a3688763575f21 -->
+- [ ] Trang 390 — chính tả: "hormon→hormone", "synthase", "oxy→ox", "mineralocorticoid", "natriuretic" <!-- hash:cbdef1b0bc676d0e9202daee2791e104bbb123d7 -->
+- [ ] Trang 391 — chính tả: "corticoid", "hormon→hormone", "angiotensin", "natriuretic", "peptid→peptic", "deoxycorticosterone" <!-- hash:d52ab59e76c989394259218ef9c9ed956a5ecb5f -->
+- [ ] Trang 392 — chính tả: "hormon→hormone", "angiotensin", "alosterone", "hypoaldosteronism", "hyperaldosteronism", "aldosteron" <!-- hash:78b3c5fbfedd18bb013e594e917bf88c9a9e38b5 -->
+- [ ] Trang 393 — chính tả: "aldosteron", "hormon→hormone", "glucocorticoid", "pregnenolone", "hydroxysteroid", "transactivation", "lipocortin", "annexin", "phospholipase", "prostaglandin" <!-- hash:71d35883ba28d5f4f5a538a65af2f45d0671798b -->
+- [ ] Trang 394 — chính tả: "mitogen", "cytokine", "phosphoenolpyruvate", "carboxykinase", "aminotransferase", "glucocorticoid", "acetyltransferase", "transrepression", "deacetylase", "arachidonic" <!-- hash:0d4329f4a3be7a06184a831ec439c73b3295e1a7 -->
+- [ ] Trang 395 — chính tả: "hormon→hormone", "respone", "glucocorticoid", "adiponectin", "osteocalcin" <!-- hash:8d96b9a8e60fe648537781ef3bc197ad40453c51 -->
+- [ ] Trang 396 — chính tả: "hormon→hormone", "catecholamine", "cytokine", "lympho→lymph", "respone", "arachidonic", "prostaglandin", "leukotriene", "lysosome→lysozyme", "lipocortin", "phospholipase", "cyclooxygenase" <!-- hash:fd239727250b34c4c1d67ae1c643dd977c7e09f4 -->
+- [ ] Trang 397 — chính tả: "proinflammatory", "phospholipase", "arachidonic", "cyclooxygenase", "lipoxygenase", "thromboxane", "leukotrienes", "prostaglandins", "prostaglandin", "glucocorticoid", "lympho→lymph", "cytokine" <!-- hash:a29a6209e2dea1f824463f0440d4a0ea58fd3450 -->
+- [ ] Trang 398 — chính tả: "cytokine", "glucocorticoid", "lympho→lymph", "hormon→hormone" <!-- hash:6425866c9f163dee214bdd35686353a38d52b5c6 -->
+- [ ] Trang 399 — chính tả: "hormon→hormone", "glucocorticoid", "corticol", "chrom", "chromaffin", "catecholamine" <!-- hash:21e60176576ec2ffd9976825937a3e8036ed90f4 -->
+- [ ] Trang 400 — chính tả: "hormon→hormone", "nito→into", "catecholamine", "dopamin→dopamine", "norepinephrin→norepinephrine", "catecholamin", "carboxyl", "phenylethanolamine", "methyltransferase", "vanilmandelic", "decarboxylase" <!-- hash:d1869a7571f24aec31e086687bb21d32e54f51a3 -->
+- [ ] Trang 401 — chính tả: "hormon→hormone", "catecholamine", "adrenergic" <!-- hash:93c087b5b92d536b4008c58496e0cb82fd94f89f -->
+- [ ] Trang 402 — chính tả: "catecholamine", "adrenergic", "phospholipase", "adenyl→deny", "cyclase→cycle", "hormon→hormone", "catecholamin", "monoamine", "glucocorticoids", "hypothalamo" <!-- hash:01dec211c5ffab5f759c32a3e67af7b0bb9d7b3d -->
+- [ ] Trang 403 — chính tả: "hormon→hormone", "dopamin→dopamine", "catecholamine", "triglycerid→triglyceride" <!-- hash:e96b3bf315eb3faacb321c2c6969ea5d27ceec28 -->
+- [ ] Trang 404 — chính tả: "angiotensin", "hormon→hormone", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:9bfa5d5e04b3575059a67cf5ef6a85691ea10a36 -->
+- [ ] Trang 405 — chính tả: "hormon→hormone" <!-- hash:1ac20b955f3f58101d2c230be7e631d3fc71fa5d -->
+- [ ] Trang 406 — chính tả: "hormon→hormone", "autocrine", "paracrine", "somatostatin", "ghrelin", "polypeptid→polypeptide" <!-- hash:923d711477d792903f5e745d7c57fa53a9d40754 -->
+- [ ] Trang 407 — chính tả: "homotypic", "synytium", "hormon→hormone", "invitro", "invivo", "aminobutyric" <!-- hash:312b09d668fa0d62757a662d66b33b533c0e21e8 -->
+- [ ] Trang 408 — chính tả: "gly", "polypeptid→polypeptide", "hormon→hormone", "nonsuppressible" <!-- hash:39fe891be5d8a5d79c231943f95f05c776831a78 -->
+- [ ] Trang 409 — chính tả: "proinsulin", "peptid→peptic", "hormon→hormone", "polypeptid→polypeptide", "intron", "preproinsulin", "endosome", "insulinase", "tetramer" <!-- hash:c28d302958ca08eeb16bbce596790c7049554af7 -->
+- [ ] Trang 410 — chính tả: "phosporyl", "phosphoryl→phosphorus", "hormon→hormone" <!-- hash:d4a9c801b9fed0e53563d77c07e21d88e4e7e614 -->
+- [ ] Trang 411 — chính tả: "carboxyl" <!-- hash:e8ee1af21b6d976087aab02267e59a66ca4d1beb -->
+- [ ] Trang 412 — chính tả: "symporter→supporter" <!-- hash:dcbda2ed47ef0e85e778c431d0a1cb4eebc59576 -->
+- [ ] Trang 413 — chính tả: "phosphoryl→phosphorus", "endosome", "phosphatidylinositol" <!-- hash:deacc742216245740892177d5668bb250a7be901 -->
+- [ ] Trang 414 — chính tả: "glucokinase", "phosphoryl→phosphorus" <!-- hash:36457b31e2c96637ffce9fb2ce4bb5f3f01b3a94 -->
+- [ ] Trang 415 — chính tả: "synthase", "phosphatidylinositol", "pyruvate", "hormon→hormone" <!-- hash:82980eefc5cfb720a01b875ea5ea2b163e48d288 -->
+- [ ] Trang 416 — chính tả: "glucid", "hormon→hormone", "glucokinase", "synthase", "pyruvate" <!-- hash:44b27bc5c35afbb50059fda73a2584234c796d94 -->
+- [ ] Trang 417 — chính tả: "pyruvate", "coenzym", "hormon→hormone", "chylomicrons", "ceton→seton", "thiolase", "synthase", "lyase", "decarboxylation", "hydroxybutyrate", "methylglutaryl" <!-- hash:6bb3f0c0add49c6df02c8f921a3fcefd41bbe0bd -->
+- [ ] Trang 418 — chính tả: "oxy→ox", "acetoacetate", "hydroxybutyrate", "aceton", "ceton→seton", "protid→parotid", "lysosome→lysozyme", "hormon→hormone", "cetone" <!-- hash:da88075cb05945d67f7b3b7bd7f4c0d217fbbfbd -->
+- [ ] Trang 419 — chính tả: "monoglycerides", "hormon→hormone" <!-- hash:28ee2d74f61e404bc2d2b1b86ebe93b5d94cb07b -->
+- [ ] Trang 420 — chính tả: "pyruvate", "hormon→hormone", "ketoglutarate", "malate", "dicarboxylate", "isocitrate", "nicotin", "dinucleotide", "guanosine", "triphosphate", "diphosphate→phosphate" <!-- hash:74009fe6506b5232863d0c9782e17d2a6bd58f55 -->
+- [ ] Trang 421 — chính tả: "sulfonylureas", "phosphatidylinositol", "biphosphate", "pyruvic", "oxaloacetic", "ketoglutaric", "fumaric", "aspartate" <!-- hash:cba231e8cdc1a597ffbe521f5a9337494ad2ee21 -->
+- [ ] Trang 422 — chính tả: "hormon→hormone", "incretin", "peptid→peptic", "insulinotropic", "polypeptid→polypeptide", "glucid", "phosphoenolpyruvate", "carboxykinase", "pyruvate" <!-- hash:34d352a5499774dd34488d567209d8bf333b40af -->
+- [ ] Trang 423 — chính tả: "aspartate", "hormon→hormone", "alanin", "somatostatin", "cholecystokinin", "motilin", "octreotide" <!-- hash:2ca9e263f01050969093f202f1c0f9465b5cffc1 -->
+- [ ] Trang 424 — chính tả: "octreotide", "hormon→hormone" <!-- hash:d3eba77d9bd79c3b32abb12bf6abd51469cc520c -->
+- [ ] Trang 425 — chính tả: "hormon→hormone", "incretin", "hypothlamo", "protid→parotid" <!-- hash:ada564888315ecfe269fe9cd6a9d864ee014f12f -->
+- [ ] Trang 426 — chính tả: "glycohemoglobin", "ketoamin", "glycation" <!-- hash:70cb5a3095e43df2f986d720825c9db2cc7b4882 -->
+- [ ] Trang 427 — chính tả: "ceton→seton", "mellitus", "mmol" <!-- hash:e8c16d208849e3d17fd6f5e85edd130be539835d -->
+- [ ] Trang 428 — chính tả: "hormon→hormone", "preproinsulin", "proinsulin", "peptid→peptic", "triglycerid→triglyceride" <!-- hash:2a70be23bb477b656bc11106e39650d68cc851bc -->
+- [ ] Trang 429 — chính tả: "hormon→hormone", "ure→are", "ceton→seton", "triglycerid→triglyceride", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:c482e90a48f786123b287c0c73b39ba8572afe20 -->
+- [ ] Trang 430 — chính tả: "calci→cali", "phospho→phosphor", "hormon→hormone", "calcitonin", "calcitriol", "dihydroxycholecalciferol", "cofactor", "claudin", "vanilloid" <!-- hash:8b2f4999cddd00c5bea754237bcbf56a955507e1 -->
+- [ ] Trang 431 — chính tả: "calci→cali", "transcellular", "vanilloid", "claudin", "paracellular", "hormon→hormone", "calcitriol", "hydroxyapatite", "parathormone", "calcitonin", "multi", "lysosome→lysozyme", "collagenase" <!-- hash:ccf6bf3ef63b8138792c3c9929105f8bfd3532c2 -->
+- [ ] Trang 432 — chính tả: "calci→cali", "claudin", "vanilloid", "basolateral", "calbindin", "hormon→hormone", "calcitriol", "calcitonin", "polypeptit→polypeptide" <!-- hash:c6ba94b61d994dba6f17ec7aef78f24df069de36 -->
+- [ ] Trang 433 — chính tả: "preprohormon", "prohormon", "hormon→hormone", "calci→cali", "adenylyl", "cyclase→cycle", "phosphoryl→phosphorus", "calcitriol", "osteoprotegerin" <!-- hash:f5de9b2ac2aff06d1648e6e51ca37ba85c354e34 -->
+- [ ] Trang 434 — chính tả: "osteoprotegerin", "hormon→hormone", "calci→cali", "calcitriol", "dehydrocholesterol", "hydroxylase", "hydroxyvitamin", "calcidiol", "megalin", "dihydroxyvitamin" <!-- hash:d4e7a8ef0bb106118ae39391b6d9aff396edae81 -->
+- [ ] Trang 435 — chính tả: "keratinocety", "dehydrocholesterol", "calcitriol", "lympho→lymph", "calci→cali", "hormon→hormone", "calbindin" <!-- hash:96086126950dd409789e31c010970761a35c51d5 -->
+- [ ] Trang 436 — chính tả: "hormon→hormone", "calcitriol", "calci→cali", "hydroxylase", "hypoparathyroidism", "calcitonin", "dihydroxyvitamin", "parafollicular", "polypeptid→polypeptide" <!-- hash:ed77266ebb507394d8f2b820e2581251765caefa -->
+- [ ] Trang 437 — chính tả: "calcitonin", "calci→cali", "phospholipase", "arachidonic", "hydroxyeicosatetraenoic", "cotransporter", "claudin", "phosphoryl→phosphorus", "bisphosphonate", "bisphosphonates" <!-- hash:4b96f897fb3f954cdfef25fc8957f6cff35c9ea6 -->
+- [ ] Trang 438 — chính tả: "cotransporters→transporters", "calcitriol", "paracellular", "hormon→hormone", "hydroxyapatite", "calci→cali", "cotransporter" <!-- hash:785a0c0f883a10662b00863b1b71e4a75034705d -->
+- [ ] Trang 439 — chính tả: "hormon→hormone", "calcitriol", "calci→cali", "hypoparathyroidism", "pseudohypoparathyroidism", "bisphosphonate" <!-- hash:1a09c2666c2b6dbe05e28f4f9ddab27683715f65 -->
+- [ ] Trang 440 — chính tả: "calcitonin", "bisphosphonate", "absorptiometry" <!-- hash:37a09b3360703c8ad7197c46783463d3d5318116 -->
+- [ ] Trang 441 — chính tả: "calci→cali", "antiresorptive", "calcitonin", "bisphosphonate", "raloxifen", "teriparatide", "hormon→hormone" <!-- hash:19bf07e3527abd7ff9f73e37acdb3037aefb4edc -->
+- [ ] Trang 442 — chính tả: "hormon→hormone", "calcitriol", "calci→cali", "calcitonin", "ganong→along", "guyton→button", "elsevier→levier", "lippincott", "sascha", "geibel", "vezzoli" <!-- hash:035c4d6fd2829fa997dd7987871333f5509df07c -->
+- [ ] Trang 444 — chính tả: "hormon→hormone" <!-- hash:6de37f9b1f5e87a8791fe382d09834bc54a141ba -->
+- [ ] Trang 445 — chính tả: "seminiferous", "mesenchymal→mesenchyme", "hormon→hormone" <!-- hash:973edbf9c207a63f41d6e1a92381a3237dc93d1a -->
+- [ ] Trang 446 — chính tả: "mesonephric", "paramesonephric", "ductus", "deferens", "hormon→hormone" <!-- hash:0dba9f932177e2f6cd99571945571c7049a03d07 -->
+- [ ] Trang 448 — chính tả: "hormon→hormone" <!-- hash:8fd89646c88b8a9cbc73f20e045fc3f46d467341 -->
+- [ ] Trang 449 — chính tả: "hormon→hormone", "herbison", "oestradiol", "gonadotroph", "inhibin" <!-- hash:e0275fab34617b47e997831ccf1bbf5d90f18a70 -->
+- [ ] Trang 450 — chính tả: "hormon→hormone", "aromatase", "inhibin", "androstenedione", "enzym→enzyme" <!-- hash:bc6dc63376af74ffc8191b7b4df4dd46299bb717 -->
+- [ ] Trang 451 — chính tả: "hormon→hormone", "inhibin" <!-- hash:5f24695c8c9cbfd88d911c4233201eb22a7875fc -->
+- [ ] Trang 452 — chính tả: "acrosin", "enzym→enzyme" <!-- hash:c7bfbce83dc890a9eeaeb6131875c24def25153f -->
+- [ ] Trang 453 — chính tả: "cytotrophoblast", "syncytotrophoblast", "frondosum", "progesteron", "oxy→ox" <!-- hash:ce55d55f20f86426d0294879e22175b0c80ce037 -->
+- [ ] Trang 455 — chính tả: "hormon→hormone", "chorionic", "relaxin", "somatomammotropin" <!-- hash:fe8fedf8be2c9c1f4baee0fffc88e4770a332dab -->
+- [ ] Trang 456 — chính tả: "hormon→hormone", "prostaglandin", "linoleic" <!-- hash:ba35b0d3143cd36fc1d9e0d4311f404a7cb430b0 -->
+- [ ] Trang 457 — chính tả: "hormon→hormone", "mifepriston", "progesteron", "intrauterin", "mifepristone", "testosteron→testosterone" <!-- hash:5b669e3c9b5dc68c5ae0efaef602e5f96421657c -->
+- [ ] Trang 458 — chính tả: "hormon→hormone", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:73943b9f37b47b1df3c7128f42a920d8d3665692 -->
+- [ ] Trang 459 — chính tả: "seminiferous", "hormon→hormone", "testosteron→testosterone" <!-- hash:d1059109ee542c63b6455d09c1bf271f7c53ac58 -->
+- [ ] Trang 460 — chính tả: "adluminal", "glutamic", "aspartic", "lympho→lymph" <!-- hash:b5dd2f5ee73b0f5027b2743511f559b4c3728503 -->
+- [ ] Trang 461 — chính tả: "spermatogonia", "spermatogenesis", "spermatocytogenesis" <!-- hash:fb80861cc3d7616c5ea0290769e1ca1592e41ae6 -->
+- [ ] Trang 462 — chính tả: "spermatogonia", "adluminal", "spermatidogenesis", "clôn", "spermatogenesis", "hormon→hormone", "acrosome" <!-- hash:007ae239c4444c087d5f84a0dc658e4a02bbfecd -->
+- [ ] Trang 463 — chính tả: "dynein", "ase", "zona", "pellucida", "hormon→hormone" <!-- hash:3dde22e997acde511984b1cab3f6d1c5b4657a19 -->
+- [ ] Trang 464 — chính tả: "hormon→hormone", "inhibin", "prostaglandin" <!-- hash:ad63ec13707b73b671242def9cc073c5b8604d2a -->
+- [ ] Trang 465 — chính tả: "capacitation", "spongiosum", "cavernosum" <!-- hash:f1597947bc908ad47d84ca01c7d85e0a6d721f5b -->
+- [ ] Trang 466 — chính tả: "neurone", "endothial", "synthase", "guanylate", "cyclase→cycle", "adrenergic", "cholinergic", "phosphodiesterase", "bulbospongiosus", "hydroxytryptamine", "reuptake" <!-- hash:6f0c7efd724c64a55c6c7553ff76529c82e2be2d -->
+- [ ] Trang 467 — chính tả: "serotonergic", "hormon→hormone", "pregnenolone", "oxy→ox", "hydroxysteroid", "androstenedione", "keto", "testosteron→testosterone", "dihydrotestosterone", "aromatase" <!-- hash:097181fb9d2b88b38d830ff779bedf69f0a54f82 -->
+- [ ] Trang 468 — chính tả: "hormon→hormone", "ketosteroid", "etiocholanolone", "pregnenolone", "dihydrotestosterone" <!-- hash:0c9c992a5d58684b4eb733db4f0c9ffe94748e97 -->
+- [ ] Trang 469 — chính tả: "aromatase", "masculinization", "hormon→hormone", "gilling", "aetiology", "dehydroepiandrosterone", "dihydrotestosterone" <!-- hash:071d99a2653c54cb08cb328857422e55b9936339 -->
+- [ ] Trang 470 — chính tả: "hormon→hormone" <!-- hash:3ee61016e12ff052b58b2ba2d4c7ccf8a775c6e7 -->
+- [ ] Trang 471 — chính tả: "hormon→hormone", "inhibin", "biomarker" <!-- hash:affe2470e36c951a9b3aee2a680fc7643350a1b0 -->
+- [ ] Trang 472 — chính tả: "inhibin", "hormon→hormone" <!-- hash:3704dea5fd512966c71c764f543844b1c14ad96c -->
+- [ ] Trang 473 — chính tả: "hormon→hormone", "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:1348259e99b40a503d5d9a2becb54ba80f228030 -->
+- [ ] Trang 474 — chính tả: "folliculogenesis", "hormon→hormone" <!-- hash:7e532122f44108ca8b10f2239d33cf9363ba7722 -->
+- [ ] Trang 475 — chính tả: "hormon→hormone" <!-- hash:b5f965efe087daef2f247b39229bfc62b2c83b3b -->
+- [ ] Trang 476 — chính tả: "oocytogenesis", "ootidogenesis", "spermatogenesis", "folliculogenesis", "preovulatory" <!-- hash:63b72749cb0061c8d6acc8d678de5ae32c59c2e2 -->
+- [ ] Trang 477 — chính tả: "hormon→hormone" <!-- hash:507dd0d3accbe1e798f45e8983d02f13eb91f941 -->
+- [ ] Trang 478 — chính tả: "oooplasm", "microvilli", "zona", "pellucida", "radiata", "lutea", "albicantia", "stromal", "hilus" <!-- hash:b189c45513bf3022c591ac543703336e636b3d54 -->
+- [ ] Trang 479 — chính tả: "atresia", "hormon→hormone", "atretic", "folliculogenesis" <!-- hash:39c63950544950236b6d2c20d3a2781f72be22a2 -->
+- [ ] Trang 480 — chính tả: "preovulatory", "atresia", "luteum", "preantral", "granulosa" <!-- hash:df7616503398be546836a142e885997af18a5d09 -->
+- [ ] Trang 481 — chính tả: "folliculogenesis", "granulosa", "cuboidal", "paracrine", "hormon→hormone", "zona", "pellucida", "granulosum", "periantral", "membrana", "radiata", "oophorous", "androstenedione", "atresia", "inhibin", "preovulatory" <!-- hash:b8729f242c7f183c7831a8888db80362d8304238 -->
+- [ ] Trang 482 — chính tả: "zona", "pellucida", "interna", "externa", "radiata", "preovulatory", "hormon→hormone", "oophorus", "folliculogenesis", "preantral" <!-- hash:7e58906c0bd67770f9125bb5344ef10fc1559cf9 -->
+- [ ] Trang 483 — chính tả: "granulosa", "hormon→hormone", "folliculogenesis", "müllerian" <!-- hash:192bb3868c1290eeac1417f0c2212a677df881d2 -->
+- [ ] Trang 484 — chính tả: "hormon→hormone", "atresia", "preovulatory", "inhibitin" <!-- hash:c10ca6f5a8eaaf83edcef60f1d5cbf237203c7e2 -->
+- [ ] Trang 485 — chính tả: "luteum", "hormon→hormone", "radiata", "hyaluronic", "mucification", "lysosome→lysozyme", "plasminogen", "prostaglandin", "folliculogenesis" <!-- hash:fcdd2261e52a01062c1757e0555a1c44eeb02867 -->
+- [ ] Trang 486 — chính tả: "biomarkers", "hormon→hormone", "inhibin", "preovulatory" <!-- hash:a937c713f0d3538a34c43858dc44598e1a7b5ec4 -->
+- [ ] Trang 487 — chính tả: "inhibin", "hormon→hormone" <!-- hash:5fffba64ae63c76389e62057b83929f3e1f84dac -->
+- [ ] Trang 488 — chính tả: "hormon→hormone", "inhibin", "mittelschmerz", "luteum" <!-- hash:cd77ef3a31a3320027e82480e015776f09634333 -->
+- [ ] Trang 489 — chính tả: "hormon→hormone", "albicans", "chorionic", "syncytiotrophoblast", "basale", "functionale" <!-- hash:8a4fd59211bf9a80c693e20106b3e4412d9fb337 -->
+- [ ] Trang 490 — chính tả: "prostaglandin", "hormon→hormone" <!-- hash:2efad7f6576e9a8381253f7263f71eb6a45018b7 -->
+- [ ] Trang 491 — chính tả: "hormon→hormone", "anovulatory", "androstenedione", "granulosa", "aromatase" <!-- hash:8d5e5c0ba0ad3ad4814ea95ae93d133857e986ff -->
+- [ ] Trang 492 — chính tả: "hormon→hormone", "androstenedione", "aromatase" <!-- hash:c5ce2cc676849eb12070053b971ac5202373a062 -->
+- [ ] Trang 493 — chính tả: "chemokine" <!-- hash:49bdd881e0937cafb8bf53a2f7c79ebea518d68e -->
+- [ ] Trang 494 — chính tả: "hormon→hormone", "cofactors", "endothelial→endothelia", "synthase", "cyclin", "tyrosin", "calci→cali" <!-- hash:f33f6003d057fbe6cf8af60a4be987dd32357423 -->
+- [ ] Trang 495 — chính tả: "oxy→ox", "hormon→hormone", "superoxide", "phosphoryl→phosphorus" <!-- hash:c232140d6fff9b004be06f8f2c0a1f99f1d1b58f -->
+- [ ] Trang 496 — chính tả: "hormon→hormone", "dihydroxycholesterol", "pregnenolone", "oxy→ox", "keto", "tautomerization", "androstenedione", "pregnanediol", "pregnanetriol", "pregnanolone", "glucuronide", "chorionic" <!-- hash:9d0522af3d53d0304f6f96f8f7518c2fd770f386 -->
+- [ ] Trang 497 — chính tả: "hormon→hormone" <!-- hash:1896961a83c3e5cca45be216d6d64b0ecaac5792 -->
+- [ ] Trang 498 — chính tả: "glucocorticoid", "mineralocorticoid", "hormon→hormone" <!-- hash:496b12d0ec3cd362a60ad7c5aa3c8f732d1b1d8f -->
+- [ ] Trang 499 — chính tả: "hormon→hormone", "progesteron", "coregulator", "mitogen" <!-- hash:73d6f88b0f0ef40a694ea0f1ce5da6b0a305c0a0 -->
+- [ ] Trang 500 — chính tả: "hormon→hormone", "luteinizing", "preovulatory" <!-- hash:4b17310e9c242ae78bc678b686987dea749391e0 -->
+- [ ] Trang 501 — chính tả: "hormon→hormone", "feto", "aromatase", "masculinization", "fetoprotein" <!-- hash:02ba4499be0bbd589fdf4f0bcbe21622cf2fe73e -->
+- [ ] Trang 502 — chính tả: "androstenedione", "hormon→hormone", "inhibin" <!-- hash:661ed4240055a1783b15cd455045b6ecfde1ea81 -->
+- [ ] Trang 503 — chính tả: "hormon→hormone", "inhibin" <!-- hash:e3bb41f60a12a066712dfb49a39b901ee4d4ca88 -->
+- [ ] Trang 504 — chính tả: "hormon→hormone", "polypeptit→polypeptide", "inhibin", "activin", "follistatin" <!-- hash:081335c52ceb1633a8803e37695a5de61b8fb8c7 -->
+- [ ] Trang 505 — chính tả: "mifepristone", "hormon→hormone", "ganong→along", "guyton→button", "elsevier→levier", "visser", "laven", "themmen", "müllerian", "jie", "lippincott", "hamish" <!-- hash:d4556cc8f7d683addf877553842b132fa09d0a14 -->
+- [ ] Trang 506 — chính tả: "oxy→ox", "glial" <!-- hash:904f7203f8d0efb925cdef544ee801f1848f2215 -->
+- [ ] Trang 508 — chính tả: "mmol" <!-- hash:bd7bbb14bc26533fcfac03b2cc6d24f1d3dcf85c -->
+- [ ] Trang 509 — chính tả: "microfilament", "neurofilament", "tubublin", "microtubule", "kinesin", "kynesin", "dynein" <!-- hash:a1852eca8527450f3f475206c2b19d39b5d0d900 -->
+- [ ] Trang 510 — chính tả: "ependymal", "microglia" <!-- hash:874e704d3f17f7a8f5fa26f2d8a3db6aa37b023c -->
+- [ ] Trang 512 — chính tả: "cathod", "anod" <!-- hash:5b9498d64e7c4410d234ce0ffcd99580feffcd3f -->
+- [ ] Trang 513 — chính tả: "mili" <!-- hash:2983ed1d292dafe3d37576f6f4c96becf9693bba -->
+- [ ] Trang 515 — chính tả: "ganong→along", "guyton→button", "elsevier→levier", "lippincott" <!-- hash:bfeac426359485aa875c29438d732cbe4bbb334b -->
+- [ ] Trang 516 — chính tả: "dopamin→dopamine", "neuropeptid", "connexon", "connexin", "peptid→peptic" <!-- hash:7ced557c61128f8c5ce0263e590e56593a71b006 -->
+- [ ] Trang 517 — chính tả: "triphosphate" <!-- hash:3bc76279627bbe0596c5436afae43bc34a5eb3ec -->
+- [ ] Trang 518 — chính tả: "excitatory" <!-- hash:96252c27955cad68e52a1d309ee650825134a747 -->
+- [ ] Trang 519 — chính tả: "varicosities", "ach (thiếu dấu?)", "cholin→colin", "acetyltransferase", "nicotin", "acetylcholinesterase", "acetat" <!-- hash:53b2c943450d78b7b59fc85567d3cab6a5ae7da5 -->
+- [ ] Trang 520 — chính tả: "phospholipase", "adenyl→deny", "cyclase→cycle", "dopamin→dopamine", "tysosine", "hydroxylase", "decarboxylase", "adenylate", "cocain", "tyrosin", "phosphatidylinositol", "diacylglycerol", "autoreceptor", "hydroxytryptamine", "hydroxytryptophan" <!-- hash:1784273b9001ab7e9e2d7287bf5599b311193139 -->
+- [ ] Trang 521 — chính tả: "monoamin", "kainate", "aspartate", "quisqualate", "synthetase", "butyric", "glutamic", "decarboxylase", "benzodiazepin", "semialdehyde", "neuropeptid", "peptid→peptic", "vasopressin", "neurophysin", "tachykinin", "physalaemin", "uperolein", "eledoisin", "somatomedin", "relaxin", "somatostatin", "polypeptid→polypeptide", "cholecystokinin", "enkephalin", "dynorphin", "opiomelanocortin", "prodynorphin", "enkephalinase" <!-- hash:b23b19e74543f58fef986415a953540017b7c194 -->
+- [ ] Trang 522 — chính tả: "acetylcholin→acetylcholine", "dopamin→dopamine", "norepinephrin→norepinephrine", "glycin→glycine", "histamin→histamine" <!-- hash:fb03d91b98d78e8e8eae56eb2398e4abf5f7bd7a -->
+- [ ] Trang 523 — trang ngắn | chính tả: "mosby→mosey", "ganong→along", "guyton→button", "elsevier→levier" <!-- hash:8ccc027c2167296d5b32a162aaff3acd9764d956 -->
+- [ ] Trang 524 — chính tả: "oxy→ox" <!-- hash:603d976925f542367687397ad148466c7654513c -->
+- [ ] Trang 525 — chính tả: "endomysium", "perimysium", "epimysium", "myofilament", "myofibril", "troponin→tropeolin", "tropomyosin" <!-- hash:96370edfe2d4ec0c4fa97dee4908268b1657e5de -->
+- [ ] Trang 526 — chính tả: "myofibril", "myofilament", "tropomyosin", "troponin→tropeolin", "sarcolemma" <!-- hash:a0358f80be5133864510baed17deabde6076bc64 -->
+- [ ] Trang 527 — chính tả: "myofibril", "desmosom", "hormon→hormone" <!-- hash:0214d105c58a4c972e5ee91ae3629d8dadd2250a -->
+- [ ] Trang 528 — chính tả: "oxy→ox" <!-- hash:9e7518b7835dedee5611946a0be5ba106d9e4f4d -->
+- [ ] Trang 529 — chính tả: "hormon→hormone", "norepinephrin→norepinephrine", "tropo", "troponin→tropeolin" <!-- hash:97dd8679ea4b0e075a80d409429e162272bb4644 -->
+- [ ] Trang 530 — chính tả: "troponin→tropeolin", "phosphat→phosphate", "phosphoryl→phosphorus", "ase", "calmodulin" <!-- hash:7ad3c11b6399516b9ff646e5edbd3408268a047e -->
+- [ ] Trang 531 — chính tả: "phosphoryl→phosphorus", "phosphorylcreatin", "creatin→creating", "phosphat→phosphate", "isoenzym", "creatinephosphokinase", "pyruvic", "oxy→ox" <!-- hash:12771b23751317720e4d77abd1f75702676f37a8 -->
+- [ ] Trang 532 — chính tả: "oxy→ox", "phosphorylcreatin", "phosphat→phosphate", "glycotic", "phosphoryl→phosphorus" <!-- hash:5679f02c82a8c228984f67a7ea5e93cd6bcd3ff5 -->
+- [ ] Trang 533 — chính tả: "troponin→tropeolin", "phosphat→phosphate", "calmodulin" <!-- hash:cdd70e7d3df709bb2b58e54c97a3601615a7c9cf -->
+- [ ] Trang 534 — chính tả: "troponin→tropeolin", "tropomyosin", "mosby→mosey", "ganong→along", "guyton→button", "elsevier→levier" <!-- hash:2b7cd29687206a666db0615b53ed44b6d1d40c09 -->
+- [ ] Trang 537 — chính tả: "mechanoreceptor", "thermoreceptor", "nociceptor" <!-- hash:20f1d3f14e70884bde82e31cedec9a000df05681 -->
+- [ ] Trang 539 — chính tả: "merkel" <!-- hash:05559badfcebf952a81acdbcac120c251b57cbb7 -->
+- [ ] Trang 541 — chính tả: "bradykinin", "histamin→histamine" <!-- hash:7ab6019d956120d244476f4518115392d4246830 -->
+- [ ] Trang 542 — chính tả: "hypersensitization", "hyperalgesia", "histamin→histamine", "prostaglandin", "bradykinin", "hormon→hormone", "periaqueductal", "periventricular", "raphe", "magnus", "enkephalin" <!-- hash:4eecfab40c575ba99c588c44d2b00b504bf41c27 -->
+- [ ] Trang 543 — chính tả: "enkephalin", "dynorphin", "prostaglandin", "bradykinin" <!-- hash:40a169f8f9966f394ea27507be80878e3810af1a -->
+- [ ] Trang 544 — chính tả: "enkephalin", "raphe", "magnus", "serotonergic" <!-- hash:925c8b8340abe46b838e3735998a8ad90f2e64c8 -->
+- [ ] Trang 547 — chính tả: "histamin→histamine", "bradykinin", "prostaglandin", "acetylcholin→acetylcholine", "mosby→mosey", "boulpaep", "elsevier→levier", "ganong→along", "guyton→button", "lauralee", "nicholls" <!-- hash:003ec912fa9972af20977d77ff73dc1bcb038414 -->
+- [ ] Trang 548 — chính tả: "zonule" <!-- hash:04865fb8c176b44b1201788001be1b9556518048 -->
+- [ ] Trang 551 — chính tả: "glutamat" <!-- hash:fce6014b51c12bd42d6f79e73818944fb84a198a -->
+- [ ] Trang 553 — chính tả: "milimét" <!-- hash:320be24d4dcc8d073277b823db992afeecda853b -->
+- [ ] Trang 554 — chính tả: "rhodopsin", "cis", "trans", "opsin", "metarhodopsin", "isomerase", "transducin", "phosphodiesterase", "guanosin", "monophosphate" <!-- hash:eb9ef82b54550ff7cb46d1c008f283bdf74b600f -->
+- [ ] Trang 555 — chính tả: "rhodopsin", "transducing", "phosphodiesterase", "guanylate", "cyclase→cycle", "guanosine", "monophosphate", "triphosphate" <!-- hash:bbd713a2b812d261e5efc6d8a770d9fc38abdb62 -->
+- [ ] Trang 557 — chính tả: "magnocellular", "parvocellular" <!-- hash:d20dfd725fab2b690bf340ab51a9023b71248fb0 -->
+- [ ] Trang 558 — chính tả: "parvocellular", "magnocellular", "koniocellular" <!-- hash:bbdf86fff03797e65fc64d4c254d3652a7ac3d28 -->
+- [ ] Trang 561 — chính tả: "bitemporal" <!-- hash:e633653f980c4bf7b377a70f3ab5fa5e7baa2635 -->
+- [ ] Trang 562 — chính tả: "retinene", "trans", "transducin", "cis", "phosphodiesteras" <!-- hash:322609330288e5e5a0665da5f968dbd9a835d30b -->
+- [ ] Trang 563 — chính tả: "mosby→mosey", "boulpaep", "elsevier→levier", "ganong→along", "guyton→button", "lippincott", "nicholls", "vander" <!-- hash:0d896cb81d88be6c8ff5ebf810cbd649319cfe28 -->
+- [ ] Trang 565 — chính tả: "helicotrema", "stereocilia" <!-- hash:e55de8c6b46b0e8fc4dd05668ab0148914be5ef2 -->
+- [ ] Trang 567 — chính tả: "milligiây" <!-- hash:37d6b533402345ba3bdb162536ad571821362ad6 -->
+- [ ] Trang 569 — chính tả: "olivary", "streptomycine", "gentamycine", "kanamycine" <!-- hash:bfb16fc18e0a9b78bd8c9ae0d15748a5ca028cc9 -->
+- [ ] Trang 571 — chính tả: "striola" <!-- hash:5f749db33059601d6ca51910654a638cb626c6f1 -->
+- [ ] Trang 572 — chính tả: "striola" <!-- hash:2323583152a87b9d37ce70408c9e1aafad998398 -->
+- [ ] Trang 575 — chính tả: "mosby→mosey", "boulpaep", "elsevier→levier", "ganong→along", "guyton→button", "kandel", "lippincott", "nicholls", "vander" <!-- hash:3a15c7b3b926021d12c4449a3721bdf278800d8a -->
+- [ ] Trang 576 — chính tả: "umami", "nicotin", "strychnin", "chlorhydric" <!-- hash:d199c6fd56011b025c149910090772face1a23bc -->
+- [ ] Trang 578 — chính tả: "umami" <!-- hash:b01e69d35fd45bf39906d3d33b5d653423ac9b0a -->
+- [ ] Trang 579 — chính tả: "ageusia", "hypogeusia", "dysgeusia", "adenyl→deny", "cyclase→cycle", "phospholipase", "calci→cali" <!-- hash:95c9aec5067f19f05401971a1f075be0fa45751a -->
+- [ ] Trang 580 — chính tả: "phospholipase", "adenyl→deny", "cyclase→cycle", "phosphoinositol", "triphosphate", "mitral" <!-- hash:442a0934fc21da5b57c1f39225c19accc9cdc0e3 -->
+- [ ] Trang 581 — chính tả: "prepyriform" <!-- hash:804ba2c5b2abe8e654a700bd13ad807394a83857 -->
+- [ ] Trang 582 — chính tả: "natri→nature", "phospholipase", "calci→cali", "adenyl→deny", "cyclase→cycle" <!-- hash:349e235b32519f4d0a5a9fdee5fc19a84265518b -->
+- [ ] Trang 583 — chính tả: "mosby→mosey", "boulpaep", "elsevier→levier", "ganong→along", "guyton→button", "lippincott", "nicholls" <!-- hash:cabfe6c783550ab7bd68d79943b531032b756047 -->
+- [ ] Trang 585 — chính tả: "magendie" <!-- hash:e8989533b331238ffd90365e16d29c9788b49721 -->
+- [ ] Trang 586 — chính tả: "cóthể" <!-- hash:157fb31b042e30c7080c6e668d5021a75582d2a1 -->
+- [ ] Trang 588 — chính tả: "tétanos" <!-- hash:e045b98524dada80350b5e0b7eb3e19ee73d3213 -->
+- [ ] Trang 595 — chính tả: "ganong→along", "lange→large", "guyton→button", "elsevier→levier" <!-- hash:c54d112e4884799106647600e06630092e3c4353 -->
+- [ ] Trang 601 — chính tả: "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier" <!-- hash:f2df141b0dd12a15e758aab1a9b1387cdcffb001 -->
+- [ ] Trang 604 — chính tả: "miliiây", "flocculonodular" <!-- hash:a641438b832becae2f26445b483cdebf71623fc3 -->
+- [ ] Trang 609 — chính tả: "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier" <!-- hash:f8b400648c37e2fd3b55449e697edf721174b045 -->
+- [ ] Trang 610 — chính tả: "pulvinar" <!-- hash:ee38b3102a6d8fe6fe4090b8ee38bdc2c26507dd -->
+- [ ] Trang 611 — chính tả: "ventralis", "lateralis", "poetrolateralis", "posteromedialis", "medialis", "dorsalis", "medianum" <!-- hash:76af42c5311bcfdc7a8b5b46c7c1e1dea1eb58bd -->
+- [ ] Trang 612 — chính tả: "ventralis", "anteroventralis", "anterodorsalis", "anteromedialis", "caudalis", "globus", "pallidus", "dorsomedialis", "lateralis" <!-- hash:2bdb1a24d20cadcddea4f5079a476a7055787e86 -->
+- [ ] Trang 613 — chính tả: "lateralis", "dorsomedialis", "intralaminaris", "reticularis" <!-- hash:fdbd02ef5d16bfa3d7ab071969b49b97018d25af -->
+- [ ] Trang 615 — chính tả: "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier" <!-- hash:f90353b991e89b610de6e488a8802e02df227132 -->
+- [ ] Trang 616 — chính tả: "hormon→hormone" <!-- hash:628360b0c50717cc433e5f623f49d997f4caeca0 -->
+- [ ] Trang 617 — chính tả: "supraoptic", "paraventricular", "ventromedial", "amygdale", "hippocampo", "cortico", "amygdalo", "terminalis", "lenti", "mamillary" <!-- hash:3c6ed3524cb460303d705c79f34cc7cbb77b91bb -->
+- [ ] Trang 618 — chính tả: "vasopressin", "thyrotropin", "hormon→hormone", "tuyể", "corticoliberin", "thyroliberin" <!-- hash:d0facac2262c3b61008f1fb7fe9fc15c5c2a6744 -->
+- [ ] Trang 619 — chính tả: "luliberin", "folliberin", "melanoliberin", "prolactoliberin", "prolastatin", "melanostatin", "somatostatin", "hormon→hormone", "vasopressin", "antidiuretic", "mosm", "morphin", "nicotin" <!-- hash:aedddfb6b44c271b7e449202efe2f0df1eb501cf -->
+- [ ] Trang 621 — chính tả: "hormon→hormone", "morphin", "nicotin", "basedow" <!-- hash:77bd5e17f089ae0fa6f6fea082785e5e46247d07 -->
+- [ ] Trang 622 — chính tả: "hormon→hormone", "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier" <!-- hash:b7b67d59648729bb1834ea0afc23635e05f1ed0a -->
+- [ ] Trang 623 — chính tả: "neuropeptid", "hormon→hormone", "miligiây", "acetylcholin→acetylcholine" <!-- hash:3d11fd858fc34b27605925cb5224a9421e7de638 -->
+- [ ] Trang 624 — chính tả: "hormon→hormone" <!-- hash:438656fa82c9d4436b2e6ecade3580fa1a1a9d95 -->
+- [ ] Trang 625 — chính tả: "hormon→hormone", "norepinephrin→norepinephrine", "dopamin→dopamine", "ceruleus", "xináp", "substantia", "nigra", "raphe", "gigantocellular", "acetylcholin→acetylcholine", "enkephalin", "aminobutyric", "vasopressin", "angiotensin", "neurotensin", "histamin→histamine", "neuropeptid" <!-- hash:613768aeacd4a263fdc1ff98254b367a8d781647 -->
+- [ ] Trang 626 — chính tả: "norepinephrin→norepinephrine", "hormon→hormone", "dopamin→dopamine", "acetylcholin→acetylcholine" <!-- hash:5d897163c202d390a1c4789a195f903364b89d67 -->
+- [ ] Trang 628 — chính tả: "muramyl", "peptid→peptic", "nonapeptid", "acetylcholin→acetylcholine" <!-- hash:ba5148f0b07cbc3daf3daea34cdb631504b38380 -->
+- [ ] Trang 629 — chính tả: "acetylcholin→acetylcholine" <!-- hash:8322417fb634da166e7937acea06ca6dba898640 -->
+- [ ] Trang 630 — chính tả: "hormon→hormone", "dopamin→dopamine", "acetylcholin→acetylcholine", "norepinephrin→norepinephrine", "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier" <!-- hash:081c44d3a898ee8064cee2ee7102df0c40c6d2fe -->
+- [ ] Trang 634 — chính tả: "chlorpromazin" <!-- hash:7a5f1704e68c0b17cfe83f480442b78adec3bc4b -->
+- [ ] Trang 635 — chính tả: "hormon→hormone" <!-- hash:31417f216afab50a0386a621265662aff8a14573 -->
+- [ ] Trang 636 — chính tả: "norepinephrin→norepinephrine", "reserpin" <!-- hash:fcdd005295bb5ada3dd7e0d176e224f6b97e0762 -->
+- [ ] Trang 637 — chính tả: "monoamin", "imipramin", "amitriptylin", "dopamin→dopamine", "chlorpromazin", "haloperidol", "thiothixen", "acetylcholin→acetylcholine", "micromét", "apolipoprotein", "cholinergic" <!-- hash:970e6e30e96f34ee0bc3beae3de95baf7a8ddf07 -->
+- [ ] Trang 638 — chính tả: "cholinergic" <!-- hash:f62e2e7e0b75f6feee3fe41a5e6be93b95d141c2 -->
+- [ ] Trang 639 — chính tả: "dopamin→dopamine", "acetylcholin→acetylcholine", "norepinephrin→norepinephrine", "ganong→along", "lange→large", "tertora→terror", "silbernagl", "elsevier→levier" <!-- hash:e492f5019cd682fb02518816e7d433f46e02e97e -->
+- [ ] Trang 642 — chính tả: "subthalamus", "hemiballismus" <!-- hash:21ce1fe1983e57e48f821bf1b344fc0b7bbd3488 -->
+- [ ] Trang 644 — chính tả: "dopamin→dopamine", "aminobutyric", "bradykinesia" <!-- hash:70c4a000494276b7f4b1d14ca7ea69278da0966f -->
+- [ ] Trang 645 — chính tả: "glutamin", "dopamin→dopamine", "acetylcholin→acetylcholine" <!-- hash:bad8b20e75a490674137b8801e55d47fc1a46c6f -->
+- [ ] Trang 646 — chính tả: "histamin→histamine", "norepinephrin→norepinephrine", "dopamin→dopamine", "acetylcholin→acetylcholine", "ganong→along", "lange→large", "tertora→terror", "silbernagl" <!-- hash:452746fcc6bc5105efc5c8dadc8c289fc5233adc -->
+- [ ] Trang 648 — chính tả: "milimét", "brodmann" <!-- hash:9173cc34412712723ed4ef5cd908daf36f997e85 -->
+- [ ] Trang 651 — chính tả: "amorphosynthesis" <!-- hash:e9c9365aabe0671cb5562e51fe4ba2f6c853e6dc -->
+- [ ] Trang 656 — chính tả: "microvolts" <!-- hash:1250f36ef64bf11bcaf8b759bf0215159007ed57 -->
+- [ ] Trang 658 — chính tả: "ganong→along", "lange→large", "tertora→terror", "silbernagl" <!-- hash:69ceb5012f8faa5d90cfd78b38accd71c162ce1a -->
+- [ ] Trang 663 — chính tả: "norepinephrin→norepinephrine" <!-- hash:689fc11d7b851da7ba4cf6c53ebeb7932a3660b9 -->
+- [ ] Trang 664 — chính tả: "norepinephrin→norepinephrine", "acetylcholin→acetylcholine", "hormon→hormone" <!-- hash:aea3e88f95795fb4edcb29b701272f8eb8f5aefa -->
+- [ ] Trang 665 — chính tả: "acetylcholin→acetylcholine", "norepinephrin→norepinephrine" <!-- hash:96dd5ecd56948e0fe1c019ab99189567593a4a1f -->
+- [ ] Trang 666 — chính tả: "norepinephrin→norepinephrine", "oxy→ox", "adenyl→deny", "cylase", "sinapse" <!-- hash:1715d4a62887e645e18fa85c2d4269273dd6ce02 -->
+- [ ] Trang 668 — chính tả: "norepinephrin→norepinephrine", "acetylcholin→acetylcholine", "cholinergic", "muscarin", "nicotin", "muscarinic→muscarine", "nicotinic", "adrenergic", "hormon→hormone" <!-- hash:47ead803e1030fcdd12b9f451c47ef43825c9632 -->
+- [ ] Trang 669 — chính tả: "norepinephrin→norepinephrine", "triphosphat", "acetylcholin→acetylcholine" <!-- hash:4adb2523e04176283496b2302288a6b42537bdac -->
+- [ ] Trang 670 — chính tả: "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier" <!-- hash:c52890a5659a024b317b701bc7a08ab04e805533 -->
+- [ ] Trang 673 — chính tả: "respondant" <!-- hash:ccbb4224db1182cb4dc9052b3fd7a9bf7d99957e -->
+- [ ] Trang 674 — chính tả: "tauc (thiếu dấu?)" <!-- hash:7e1ce84c5b4e0fd69f77041164f8342de0e113ff -->
+- [ ] Trang 685 — chính tả: "anokhin" <!-- hash:3772872747e6e73d2e8c21211310ea9f49d2f1d0 -->
+- [ ] Trang 688 — chính tả: "synap", "calci→cali" <!-- hash:19263fb8ac08a959b29806feb5b12d923b8fee73 -->
+- [ ] Trang 689 — chính tả: "calci→cali", "calmodulin", "proteinkinase", "canxi" <!-- hash:66a8eb4c758f569949b5caaeda8edfd54ea30271 -->
+- [ ] Trang 690 — chính tả: "adenylatcyclase", "adenylat", "cyclase→cycle", "phosphoryl→phosphorus", "calci→cali", "proteinkinase", "phodrin", "neuropeptid", "enkephalin", "luliberin", "vasoimter", "tinalpeptid", "thyreoliberin", "cholecystokinin" <!-- hash:4fd8ee50e7a3844f8e0d53decb518d7698f5dc05 -->
+- [ ] Trang 691 — chính tả: "phosphoryl→phosphorus", "calci→cali", "proteinkinase", "calpein", "protid→parotid", "phodrin", "peptid→peptic" <!-- hash:91149821328a91700f09787647ffb635f1371c27 -->
+- [ ] Trang 692 — chính tả: "cholinergic", "dopaminergic", "cafein", "physostigmin", "amphetamin", "nicotin", "strychnin" <!-- hash:563382a590a5c266fd16fd60867604b9dda5fa7e -->
+- [ ] Trang 693 — chính tả: "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier", "koeppen→koppel" <!-- hash:1e35b2a4bb7c7b5aa8fb1de8042d8a605b5dffd1 -->
+- [ ] Trang 696 — chính tả: "morphin" <!-- hash:939957da8f7c3cd3b631d8cb05e4a0364f19307d -->
+- [ ] Trang 698 — chính tả: "sechenov" <!-- hash:c3fd29fe19b641f7e42101c91cf3fb218207b98c -->
+- [ ] Trang 699 — chính tả: "preoptic" <!-- hash:aa37e2239408a21fee90655982bbdd198e90ca8f -->
+- [ ] Trang 703 — chính tả: "acetylcholin→acetylcholine", "brodal", "ganong→along", "lange→large", "guyton→button", "elsevier→levier", "silbernagl" <!-- hash:870e123e308a437a9ee68700188e8b385cf4e7ee -->
+- [ ] Trang 707 — chính tả: "sanguinic" <!-- hash:6323435071d2dde56cbfce8b91cdbfa7caffe3ea -->
+- [ ] Trang 708 — chính tả: "hystéria" <!-- hash:9d4901c2f38e97408418bec7cacff02a3de04082 -->
+- [ ] Trang 710 — chính tả: "hormon→hormone" <!-- hash:3c027d798a2b4cd53df382f33bb3517b6dc9082e -->
+- [ ] Trang 711 — chính tả: "brodal", "ganong→along", "lange→large", "tertora→terror", "guyton→button", "elsevier→levier", "koeppen→koppel" <!-- hash:4c077c4842c70648f879b22be0ce0cc40a0772ac -->
+- [ ] Trang 712 — chính tả: "vnuhp", "vnuhcm", "edu" <!-- hash:082a6dc4bdb47b61932da18430c567cd441d5f4c -->

@@ -1,0 +1,339 @@
+# Báo cáo kiểm tra chất lượng
+
+Đánh dấu `[x]` sau khi đã rà soát trang tương ứng.
+
+- [ ] Trang 1 — trang ngắn | chính tả: "sachyhoc" <!-- hash:3e93b9ec3b3ce9ca8a685d637f89ce8fa2e6eadd -->
+- [ ] Trang 2 — trang ngắn <!-- hash:02ded4046d2329e6a74cb0a94e28ee414538da90 -->
+- [ ] Trang 7 — trang ngắn <!-- hash:fb78f7e8ae4ea9db84bfc8f8e6a542b1b8726b9b -->
+- [ ] Trang 9 — chính tả: "higdgut→hindgut" <!-- hash:5b27e016c1eb3803b978199d1928a2c9da065577 -->
+- [ ] Trang 10 — chính tả: "mesenteric→dysenteric", "midclavicular" <!-- hash:6f01f745f629b604f13f48a91167e7c8cb30d99e -->
+- [ ] Trang 13 — chính tả: "oropharyngeal" <!-- hash:dcef418b0767cd2c95c30bb50dbb37d4db2bbbee -->
+- [ ] Trang 14 — chính tả: "palatoglossal", "palatopharyngeal", "geniohyoid" <!-- hash:649b3788675c1ab34e5937b082c06e39289d7757 -->
+- [ ] Trang 15 — chính tả: "glossoepiglottic", "intrinsis→intrinsic", "verticle→versicle", "genioglossus", "hyoglossus", "styloglossus", "palatoglossus" <!-- hash:f45cbeae130d76eb44d45d39831038c0f3b67a74 -->
+- [ ] Trang 16 — chính tả: "sobotta→socotra" <!-- hash:3bf7ba19dfad47440736708e804fb09d86cdb931 -->
+- [ ] Trang 17 — chính tả: "submandibular" <!-- hash:d54377e6f372486af62e737e7014ecd1dc0a78ad -->
+- [ ] Trang 19 — chính tả: "sobotta→socotra", "portosystemic" <!-- hash:916609832b2af39c2094b97f48e5f880508c7398 -->
+- [ ] Trang 21 — chính tả: "cardia→cardiac" <!-- hash:f32dba41004d28c1afd8fac7d33688eca73094a4 -->
+- [ ] Trang 23 — chính tả: "sobotta→socotra", "fugae→fugue" <!-- hash:8923d1a5d5fd830a19d1d68f3cc5b11428895dee -->
+- [ ] Trang 24 — chính tả: "gastroduodenal", "gastroepiploic" <!-- hash:f6ac843e4349b68c93d5a558dedd98937d016f98 -->
+- [ ] Trang 25 — chính tả: "prepyloric", "gastroepiploic", "gastro→castro", "omental→mental" <!-- hash:94b7c7cc69e1f766327a789f0bd8f5feeb6c3418 -->
+- [ ] Trang 26 — chính tả: "hepatoduodenal", "paraesophageal" <!-- hash:bfedad090da6a4276b330fa5466960443b118445 -->
+- [ ] Trang 27 — chính tả: "standring→standing" <!-- hash:64320fdbc7c27f485bf35cd995ddceaf73d577b9 -->
+- [ ] Trang 28 — chính tả: "intestinum→intestines", "tenue→tense", "duodenojejunal", "ileocecal" <!-- hash:cbd59689c8697db01e5d54e0be383c54c0571701 -->
+- [ ] Trang 29 — chính tả: "duodenojejunal", "sobotta→socotra" <!-- hash:6c716b54d15f7a7d42ab86cc23baae852dc76c6d -->
+- [ ] Trang 33 — chính tả: "mesenteric→dysenteric" <!-- hash:5c08989c12a6ba48312f4a78b65dd03b1aa01c0b -->
+- [ ] Trang 34 — chính tả: "pancreaticoduodenal" <!-- hash:7c19eceaff9a6077a61d72d7185dbcc0be7f7c0f -->
+- [ ] Trang 35 — chính tả: "iliocolic", "cecalis→recalls", "appendicularis→appendicular" <!-- hash:ee40df2ecae4b5b01a302573915c49c27a3ca417 -->
+- [ ] Trang 38 — chính tả: "sobotta→socotra" <!-- hash:a2c51d5a90baa4d2db502bcaedc1e925ff025f18 -->
+- [ ] Trang 39 — chính tả: "skandalakis", "standring→standing" <!-- hash:53e65517c1f031ce7c69d53f6b6b1febd903a094 -->
+- [ ] Trang 40 — chính tả: "intestinum→intestines", "crassum→crassus" <!-- hash:2e09ff01e77f36b3e22022002e6d86303b478cf5 -->
+- [ ] Trang 41 — chính tả: "teniae→tenias", "coli→cold", "mesocolic→mesozoic", "omental→mental", "haustra→austria" <!-- hash:a7998cd6c8c0a3b32db9c26cf58ec571b1f36572 -->
+- [ ] Trang 42 — chính tả: "meso→mess", "ileocolic", "mesenteric→dysenteric" <!-- hash:7946f2e2ab15da3908b69c15bc68e011782b9048 -->
+- [ ] Trang 43 — chính tả: "retroperitoneal", "paracolic→parabolic", "phrenicocolic", "mesocolon" <!-- hash:5215f23f7542aed88af45aba3b088c511450088f -->
+- [ ] Trang 44 — chính tả: "paracolic→parabolic", "mesocolon", "mesenteric→dysenteric" <!-- hash:07e973c292a6b63f9d89b7ff1afcf70a3184a8af -->
+- [ ] Trang 45 — chính tả: "anorectal→anorectic", "rectovesical", "rectouterine", "rectovaginal", "pararectal" <!-- hash:69ea8396845607a97e5d45bff1138992296a4dc8 -->
+- [ ] Trang 46 — chính tả: "ileocecal", "haemorrhoidal→hemorrhoidal", "intersphincteric" <!-- hash:f48e1590a52fad82853a2a03eed0130609a6fd18 -->
+- [ ] Trang 48 — chính tả: "standring→standing" <!-- hash:5e57467771df379feb66af6749f025431b77ee4c -->
+- [ ] Trang 50 — chính tả: "subphrenic", "hepato→heat", "porta→port", "hepatis→hepatic", "ligamentum→ligament", "venosum→venom" <!-- hash:4567a3d1cdef33f4275f2564afeb3e005841df5f -->
+- [ ] Trang 51 — chính tả: "venosum→venom" <!-- hash:d56482cc5bdcfc86e174d327860f8b2f1e6d1dfc -->
+- [ ] Trang 52 — chính tả: "quadrade→quadrate" <!-- hash:c160a93dc72d5f194da9b27d97155a2064573566 -->
+- [ ] Trang 54 — chính tả: "sobotta→socotra" <!-- hash:34c676c80703ac94a88f2deb7dcf7c5391ed872f -->
+- [ ] Trang 55 — chính tả: "pancreaticoduodenal" <!-- hash:a7a112559d02cf061db89111d921b6c7f10a88ca -->
+- [ ] Trang 56 — chính tả: "hepatich→hepatic", "interlobular→interocular", "cystohepatic" <!-- hash:ce772ce8a59c553fc336a7bfbf4a3348c42f1be5 -->
+- [ ] Trang 58 — chính tả: "edtion→edition", "kyung→young", "standring→standing" <!-- hash:ac4b526211f159bf817d2a63c52058ddb22568ad -->
+- [ ] Trang 59 — chính tả: "skandalkis" <!-- hash:27642566a19a2875208bb3a1e0f7763a9df2a3e8 -->
+- [ ] Trang 61 — chính tả: "hepatopancreatic", "skandalkis" <!-- hash:f55e0380ec18aadc23692eadea3c5779e507bfa7 -->
+- [ ] Trang 62 — chính tả: "coeliac→celiac", "mesenteric→dysenteric", "pancreaticoduodenal" <!-- hash:d03c51cb94d12c27798a4d1de9473fc320713e5e -->
+- [ ] Trang 66 — chính tả: "acinar→cigar", "bicacbonat→bicarbonate", "trypsinogen", "somatostatin" <!-- hash:c4625063d3dd0b243571bd599d158f75d4cced17 -->
+- [ ] Trang 67 — chính tả: "netter→better", "skandalakis", "standring→standing" <!-- hash:56285fd79fb323b52de851a2b95862ac76386c21 -->
+- [ ] Trang 69 — chính tả: "latarjet→learjet", "traite→traits", "anatomie→anatomic", "humaine→humane", "cinquieme", "parital→partial" <!-- hash:a56b2aae9305d7dd08cc366aeb7ec1940ae2fba4 -->
+- [ ] Trang 71 — chính tả: "excavatio→excavation", "rectouterina", "vesicouterina", "rectovesicalis", "supravesicalis", "inguinalis→inguinal", "lateralis→lateral's", "recessus→recesses", "doudenalis", "interisgmoideus", "retrocecalis", "subphrenici", "subhepaticis", "hepatorenalis", "umbilicalis→umbilical", "medialis→medals" <!-- hash:b549ad651a2830d85ecf599078729cddcd3492e9 -->
+- [ ] Trang 73 — chính tả: "hepatoduodenal", "hepatogastric" <!-- hash:9c407cc939ccc3beba7cd4d3a678afbb78031195 -->
+- [ ] Trang 74 — chính tả: "vestibulum→vestibule", "omentalis→mentalist", "gastrocolic→gastronomic" <!-- hash:fcd1e11254c0ac4c8b78a51fc9908018e3f183a3 -->
+- [ ] Trang 75 — chính tả: "omental→mental" <!-- hash:57a7c407cf412b520b074803dc120e031e25881a -->
+- [ ] Trang 76 — chính tả: "omental→mental", "vestibulum→vestibule", "omentalis→mentalist", "gastropancreatic", "recessus→recesses", "lienalis" <!-- hash:a881971893e0105b70dc2f885caff0d13cc08810 -->
+- [ ] Trang 79 — chính tả: "histamin→histamine" <!-- hash:eba4fd2c3caa9faf521c2acc021c43f6c44f09a3 -->
+- [ ] Trang 80 — chính tả: "blount→blunt", "latarjet→learjet", "pertoine→heroine", "anatomie→anatomic", "humaine→humane", "cinquieme", "turnage→tunnage", "vol→vow" <!-- hash:d2a2b2a403b2931f816fe3e879544512a77d8340 -->
+- [ ] Trang 81 — trang ngắn <!-- hash:ba2337883a5e1f2ed0d66068dbf89ba85e822daa -->
+- [ ] Trang 82 — chính tả: "ovarium→ovarian", "progesteron→progesterone" <!-- hash:94e0aff1d250a698de1b9955b68e3a4f85433eef -->
+- [ ] Trang 83 — chính tả: "mesovarium", "ovarium→ovarian" <!-- hash:f804a2ca29a8eeb2cd89f414b1d3719a2b1a3753 -->
+- [ ] Trang 87 — chính tả: "sobotta→socotra" <!-- hash:833c039c5ac1121b5d82375f3b92b838b9be3455 -->
+- [ ] Trang 90 — chính tả: "sobotta→socotra" <!-- hash:e9171241c0c4c15316a3e443a576b14e98ebebbd -->
+- [ ] Trang 95 — chính tả: "schaeffer→chauffer", "netter→better", "marieb→marie", "skandalakis" <!-- hash:a9273ce26dbef5cd459d143c39d80abe30630cc2 -->
+- [ ] Trang 96 — chính tả: "hormon→hormone", "testosteron→testosterone", "dartos→darts", "netter→better", "scorum→scrum" <!-- hash:2f9c875d49395b29d14e10754530e0966b0c4d71 -->
+- [ ] Trang 97 — chính tả: "dartos→darts", "cloquet→croquet" <!-- hash:5168e0b0fabe984152b05b243e99a02b20a1aeac -->
+- [ ] Trang 98 — chính tả: "hormon→hormone", "testosteron→testosterone", "epidymis→epidemic", "marieb→marie" | nhiều [không rõ] <!-- hash:ade36d9d4501b5b757c27e0befdbfd1e6cbfaeb4 -->
+- [ ] Trang 99 — chính tả: "pampiniformis", "hinman→binman" <!-- hash:d4acd10ff350c663b196345ed9cf1e323464e69b -->
+- [ ] Trang 100 — chính tả: "sobotta→socotra", "deferens→deferent" <!-- hash:ca210f0e19366a2cf54d158cd2535dace49d6a07 -->
+- [ ] Trang 102 — chính tả: "marieb→marie", "sevicle→seville" <!-- hash:706e15e1d0316cddde667d9fb93fb8d1cffb1abd -->
+- [ ] Trang 104 — chính tả: "johanes→johannes", "periurethral", "cavernosum→cavernous", "spongiosum" <!-- hash:4af1b115debef9249d060f734f1908383b3f7691 -->
+- [ ] Trang 105 — chính tả: "dartos→darts" <!-- hash:2cb0ba99b1b18e14abf7980482337ebe5629d131 -->
+- [ ] Trang 106 — chính tả: "profunda→profound", "dorsalis→dorsal" <!-- hash:3deaecc387eb34391f6cb2626525fd96b2d6d086 -->
+- [ ] Trang 107 — chính tả: "skandalakis", "dorsalis→dorsal", "ilio→olio" <!-- hash:dd978047eace8f542820eec19f2207657926330d -->
+- [ ] Trang 108 — chính tả: "netter→better", "marieb→marie", "skandalakis" <!-- hash:52d28ffd84408bd46c87c9e55bb27847a45328cb -->
+- [ ] Trang 109 — trang ngắn <!-- hash:6e03b9967be542f41a1e572ffb6a9567affd9d42 -->
+- [ ] Trang 110 — chính tả: "interparietal" <!-- hash:848503b31272ba60ac14fd76c1847dc5794bda2c -->
+- [ ] Trang 111 — chính tả: "infratemporal", "sobotta→socotra" <!-- hash:96a20bfab56c1466904f9aebda7846308f9c0664 -->
+- [ ] Trang 112 — chính tả: "sobotta→socotra" <!-- hash:c2c2267cd69e72d76668c8c7e9a67ab7853f9bf7 -->
+- [ ] Trang 113 — chính tả: "superciliary", "sobotta→socotra" <!-- hash:a302602c36f1fedafef07a6ac71bbacfb5f3ced5 -->
+- [ ] Trang 114 — chính tả: "ethmoidal→ethmoid", "sobotta→socotra" <!-- hash:0b823c1591f3b0ea8d21ba31c765fc8b2bc7ee0a -->
+- [ ] Trang 115 — chính tả: "galli→gall", "sobotta→socotra" <!-- hash:f7735bd6fef44acae11739faf5a7214597f5e6c5 -->
+- [ ] Trang 116 — chính tả: "ethmoidal→ethmoid", "ethmoidalis", "sobotta→socotra" <!-- hash:21990fd0fe5615ff8490a251f7ed1d2aba9a5bf8 -->
+- [ ] Trang 117 — chính tả: "sobotta→socotra" <!-- hash:24dd14232ae23ef3789382f0d4fb36eaf696d0a7 -->
+- [ ] Trang 118 — chính tả: "sphenoidal→spheroidal", "petromastoid", "sobotta→socotra" <!-- hash:f92ea97125c52f3b6b51f5196de28338c61a1d13 -->
+- [ ] Trang 119 — chính tả: "sobotta→socotra" <!-- hash:77562274cabd628c3338483c2b71757be2f8c8a7 -->
+- [ ] Trang 120 — chính tả: "sobotta→socotra" <!-- hash:eb0292af127a00e1aa34e21aeccf62d9962b4da0 -->
+- [ ] Trang 121 — chính tả: "ghồ", "lacerum→sacrum", "styloid→steroid", "stylomastoid", "tympanomastoid" <!-- hash:ee2ac6b63bf55d68906e5c8a5ea6ed21c3363d25 -->
+- [ ] Trang 122 — chính tả: "styloid→steroid", "sphenoidal→spheroidal", "chiasmaticus", "hypophysial→hypophysis", "sella→sell", "turcica→murcia", "clinoid→crinoid" <!-- hash:ea8baa8ab2ad8f11edac42f9facfaab078eb588d -->
+- [ ] Trang 123 — chính tả: "rotundum→roundup", "ovale→oval", "spinosum→spinous", "infratemporal", "clinoid→crinoid", "pterygoid", "pterygopalatine" <!-- hash:782feed5428e39e72751f1e431da14845adc9a95 -->
+- [ ] Trang 124 — chính tả: "sobotta→socotra" <!-- hash:8338d0fa50434910032742b8735f64094f552bc1 -->
+- [ ] Trang 125 — chính tả: "sobotta→socotra", "nuchal→ducal" <!-- hash:85943a85e507c21ea74118c8da53f6717726af29 -->
+- [ ] Trang 126 — chính tả: "sobotta→socotra" <!-- hash:ed87e04dfe6f03d2a1db264ee0870b964bd3def8 -->
+- [ ] Trang 127 — chính tả: "infratemporal", "infraorbital", "ghồ", "zygomatic→zygotic", "ethmoidal→ethmoid" <!-- hash:3881ac5aebbdc4c1c2308a87a257af371a6cc910 -->
+- [ ] Trang 128 — chính tả: "sobotta→socotra", "ethmoidal→ethmoid", "conchal→conceal" <!-- hash:4d3e2ab7e843462cc5b595626caa7856856c6ecc -->
+- [ ] Trang 129 — chính tả: "sobotta→socotra", "zygomatic→zygotic", "zygomaticofacial", "conchae→concha" <!-- hash:140d81a27cf4c25bdc4e0c4aebeaebd4a682a683 -->
+- [ ] Trang 130 — chính tả: "nasolacrimal", "ethmoidal→ethmoid" <!-- hash:25ee69ae23d70e92a90670e71f8dc50d0be389d5 -->
+- [ ] Trang 131 — chính tả: "sobotta→socotra" <!-- hash:f12d207e49eff81e0ab7a1290743d279124cb305 -->
+- [ ] Trang 132 — chính tả: "sobotta→socotra", "submandibular", "diagastric→digastric", "lingula→lingua" <!-- hash:0efaf3d6b6b4e5489bc8537d86a66d00fbe89215 -->
+- [ ] Trang 133 — chính tả: "coronoid→conoid", "sobotta→socotra", "cornua→cornea", "temporomandibular" <!-- hash:bbbac4aa2a36a64fc825a583a5d6d850d7df9cd2 -->
+- [ ] Trang 134 — chính tả: "sobotta→socotra", "temporomandibular", "sphenomandibular", "stylomandibular" <!-- hash:7ac482ae30951520035e70c76a02a73afbc1bc08 -->
+- [ ] Trang 135 — chính tả: "sobotta→socotra" <!-- hash:e1de41116b39be68e6e3e7a6adfea6009f0580d6 -->
+- [ ] Trang 136 — chính tả: "sobotta→socotra" <!-- hash:ff215617b06be346b30ea4fa116aaecda5e6c840 -->
+- [ ] Trang 137 — chính tả: "sobotta→socotra" <!-- hash:e029eba7a772ab88042e3aaf6c61fcc8947d48fb -->
+- [ ] Trang 138 — chính tả: "vetebral→vertebral", "intervertebral", "sobotta→socotra" <!-- hash:001a798ad172ecd3f649bbaae05f95052461133b -->
+- [ ] Trang 139 — chính tả: "intervertebral", "anulus→annulus", "fibrosus→fibrous", "pulposus→purposes" <!-- hash:5bbd8dc8af4f4bb7924c60eb5e33fa53e6ef92c2 -->
+- [ ] Trang 140 — chính tả: "ligamenta→ligament", "flava→lava", "sobotta→socotra" <!-- hash:c53a651f7bbe5dee3ccfbb775fe22cef97817c21 -->
+- [ ] Trang 141 — chính tả: "supraspinous", "interspinous", "intertransverse", "sobotta→socotra" <!-- hash:7dbcee18b272879ffb807d3411db1bd7153ead67 -->
+- [ ] Trang 142 — chính tả: "sobotta→socotra" <!-- hash:2ba959537fa7462f4c52bfc17bc8adf2bae6ed4f -->
+- [ ] Trang 143 — chính tả: "prominens→prominent", "sobotta→socotra" <!-- hash:7d9324259fe69068389a0fb241018a9a2b98e276 -->
+- [ ] Trang 144 — chính tả: "sobotta→socotra" <!-- hash:a9bfdf31fab35bfecac52ef1cc5b1370e8559e04 -->
+- [ ] Trang 145 — chính tả: "sobotta→socotra" <!-- hash:2a41be0dab758cb67132a7cec4cabb866251ffb9 -->
+- [ ] Trang 146 — chính tả: "foramina→forming" <!-- hash:2d687648563181abf2d5b8dabc5827765ec1c9f7 -->
+- [ ] Trang 147 — chính tả: "sobotta→socotra" <!-- hash:d88991eede0b203174d71f2d511eac29ea94a1a2 -->
+- [ ] Trang 148 — chính tả: "sobotta→socotra" <!-- hash:4bd49089405723aecd4070ebde901b31de762355 -->
+- [ ] Trang 149 — chính tả: "standring→standing", "sobotta→socotra" <!-- hash:4f670d7c0f00beffe249c7379c71e776b675372c -->
+- [ ] Trang 151 — chính tả: "orbicularis→orbicularly", "oris→iris", "labii→labia", "inferioris→inferiors", "superioris→superiors", "mentalis→mentalist", "risorius→rigorous", "anguli→annuli", "zygomaticus", "labi→lab", "alaeque→plaque", "nasi→nazi", "corrugator→corrugated", "supercilii", "supercilli", "palpaebre→palpable", "procerus→process" <!-- hash:e66d8fb7dc5dbefc1b97823d1880ba1e0aca88d1 -->
+- [ ] Trang 152 — chính tả: "nasalis→nasal's", "septi→septic", "occipitofrontalis", "temporoparietalis", "temporalis→temporal", "pterygoid" <!-- hash:c0ec2f2ab8e992cc25fd3eb13d64fbb46d5f6fb6 -->
+- [ ] Trang 153 — chính tả: "suprahyoid", "infrahyoid", "geniohyoid", "stylohyoid→mylohyoid", "omohyoid", "sternohyoid", "sternothyroid", "thyrohyoid" <!-- hash:4260a28b0497b6aa55d0023a0f8c9ddcf0ce3e21 -->
+- [ ] Trang 154 — chính tả: "sobotta→socotra" <!-- hash:db258b4432175793a6058dfea220126194d554eb -->
+- [ ] Trang 155 — chính tả: "sternalcleiodmastoid", "scalenes→scalenus" <!-- hash:afc8e924e3a15fa4ecf107d73c9d9cebc24cdbcb -->
+- [ ] Trang 156 — chính tả: "cervicis→cervices", "semispinalis", "semispinals→semifinals" <!-- hash:ceef7747476bafe19f83bd868962650ea20075db -->
+- [ ] Trang 157 — chính tả: "standring→standing" <!-- hash:0358ed172aaa541739905e3a980a5b60d146495c -->
+- [ ] Trang 158 — chính tả: "transversus→transverses", "abdominis→abdominal" <!-- hash:c32474572618170d94e1ac638a3575378d19637e -->
+- [ ] Trang 160 — chính tả: "quadratus→quadrates", "lubodrum", "iliacus→iliac" <!-- hash:be856ab7c6ee6a7fa58ad2c852b151310cbd4263 -->
+- [ ] Trang 161 — chính tả: "ischiocavernosus", "bulbosponglosus" <!-- hash:2b82d8fb7949cb29acdd0d2a546ad8a074b81feb -->
+- [ ] Trang 162 — chính tả: "anococcygeal" <!-- hash:b7f81c1d0e4d3cd2f9dbb276d3272cd720a6b188 -->
+- [ ] Trang 163 — chính tả: "coccygeus→coccyges", "puborectalis", "pubococcygeus", "iliococcygeus", "anococcygeal", "ischiococcygeus" <!-- hash:68dd152a7b0f93ee16fe4e29e511c3b5b1b1610c -->
+- [ ] Trang 164 — chính tả: "sobotta→socotra" <!-- hash:d519fd0dbfeec34f65695eb8b5c067e587dfbad0 -->
+- [ ] Trang 165 — chính tả: "spinae→spinal", "transversospinalis", "interspinalis", "intertransversaris", "serratus→serrated", "iliocostalis", "longissimis", "spinalis→spinal's" <!-- hash:ff7e301bd1b78c85522ef6a01f75e60ba066e9bb -->
+- [ ] Trang 168 — chính tả: "standring→standing" <!-- hash:1c44dd4a1ea750a4ac3cba0e6af723f81caae8e6 -->
+- [ ] Trang 169 — chính tả: "sobotta→socotra" <!-- hash:92dffa761d6890790291bfb93f3f2c8927135521 -->
+- [ ] Trang 170 — chính tả: "scapularis→scapulars", "infraspinous", "supraspinous", "suprascapular", "supraglenoid", "infraglenoid", "intertubercular" <!-- hash:759d39adbbd110f82593e6fd9cba4e535543e194 -->
+- [ ] Trang 171 — chính tả: "capiculum→capitulum", "trochlea→trochlear", "coronoid→conoid", "epicondyl→epicotyl", "sobotta→socotra" <!-- hash:603075fccb6ef8427ec2bfb98f1434a25b5039a6 -->
+- [ ] Trang 172 — chính tả: "sobotta→socotra" <!-- hash:eec3aaa77e4b99f403389083f7fa17a1f772aefc -->
+- [ ] Trang 173 — chính tả: "glenohumeral", "coracohumeral" <!-- hash:1a6222672744b09e6b4e8ba7a44a7244bc7c3a23 -->
+- [ ] Trang 174 — chính tả: "supraclavicular", "clavipectoral", "supraspinous", "inospinous" <!-- hash:14d8967c7eae1b3fa1ca499f29083997071950bb -->
+- [ ] Trang 175 — chính tả: "serratus→serrated", "rhomboideus→rhomboids" <!-- hash:4651317591c90cf3ebbd7ebb0ddb86cf77977047 -->
+- [ ] Trang 176 — chính tả: "latissimus", "dorsi→doris" <!-- hash:326c191fb5c43f83bafd275644ab0018974c112b -->
+- [ ] Trang 177 — chính tả: "thoracodorsal", "teres→terms", "supraspinatus" <!-- hash:a99f64916216558a5e25ea6d6899ffaad402e15a -->
+- [ ] Trang 178 — chính tả: "infraspinatus", "subscapularis→subscapular", "coracobrachialis" <!-- hash:268e838ccd5f153be76add81f6a9fec9117967a3 -->
+- [ ] Trang 179 — chính tả: "brachii→brachia" <!-- hash:75862019d714c6373a5089267f3a92f75d2ef3ce -->
+- [ ] Trang 180 — chính tả: "brachili→brachial", "brachii→brachia" <!-- hash:88e2980c3908367c0a468848bbf5b0706fd7c49d -->
+- [ ] Trang 181 — chính tả: "suprascapular" <!-- hash:7d363092c51b50ce0ace22abe3f9a3e227f36eae -->
+- [ ] Trang 182 — chính tả: "acromiothoracic", "thoracodorsal" <!-- hash:6b509fc7a944ebe0a246f4ba4214a9d62ef94520 -->
+- [ ] Trang 183 — chính tả: "profunda→profound", "brachii→brachia" <!-- hash:00312b964e1566b01e4b8f2a14fb5ebd1632423f -->
+- [ ] Trang 184 — chính tả: "sobotta→socotra" <!-- hash:30d27a599ee29fa90777a1aabb45334b21ee5377 -->
+- [ ] Trang 185 — chính tả: "sobotta→socotra" <!-- hash:953a072ba47a4bc4a46447463518e86fd1d029ff -->
+- [ ] Trang 186 — chính tả: "sobotta→socotra" <!-- hash:e224b8c1f0271ad60016f24674bb96a68556c4e4 -->
+- [ ] Trang 187 — chính tả: "standring→standing" <!-- hash:70f0b7b0fac14d49cd0b70b5c9b72fd2696b1b12 -->
+- [ ] Trang 189 — chính tả: "styloid→steroid", "interosseous", "sobotta→socotra" <!-- hash:95c139f742240896b1ca6775b48985ab0a2a848c -->
+- [ ] Trang 190 — chính tả: "coronoid→conoid", "sobotta→socotra" <!-- hash:ec9304f0290e3c828e1f3544a35bceb39bc12050 -->
+- [ ] Trang 191 — chính tả: "humeroulnar", "humeroradial", "radioulnar" <!-- hash:c4f99d9fcd1b78e74efe4bbba385323633e0cd3b -->
+- [ ] Trang 192 — chính tả: "anular→angular", "sobotta→socotra" <!-- hash:6218a1518b6347356c31302f56d47cf439beacb0 -->
+- [ ] Trang 193 — chính tả: "sobotta→socotra" <!-- hash:3279e382c333c67dc5083ac4ec3d642e7edb3f4f -->
+- [ ] Trang 194 — chính tả: "basilic→basilica", "antebrachial" <!-- hash:def657782b8ebcd9f91cbddd96f7754805cc4285 -->
+- [ ] Trang 195 — chính tả: "teres→terms", "radialis→radials", "palmaris→palmers", "longus→long's", "ulnaris→ulnar", "digitorum", "superficialis→superficial", "tendinum→tending" <!-- hash:3e7a2874b4d76aa4126f80b33e8cd5fa7e560762 -->
+- [ ] Trang 196 — chính tả: "digitorum", "profundus", "pollicis→policies", "longus→long's", "quadratus→quadrates", "longum→long" <!-- hash:4de61d68d7662da496c244b6cc5928692545056f -->
+- [ ] Trang 197 — chính tả: "sobotta→socotra" <!-- hash:4a70d8262bc83ca54dc9efcc21571e5b0d9d5afd -->
+- [ ] Trang 198 — chính tả: "sobotta→socotra" <!-- hash:baa3490691a340787354eeee62b472934d846d29 -->
+- [ ] Trang 199 — chính tả: "brachioradialis", "radialis→radials", "longus→long's", "brevis→brewis", "digitorum", "digiti→digits", "minimi→minima" <!-- hash:d3afc556ac6104662e7cf8621fe2134b8c57f8ca -->
+- [ ] Trang 200 — chính tả: "ulnaris→ulnar", "anconeus→anyone's", "pollicis→policies", "longus→long's", "brevis→brewis", "indicis→indices" <!-- hash:4ba239ac5997d4554d95706c27dd3fe186168722 -->
+- [ ] Trang 201 — chính tả: "sobotta→socotra" <!-- hash:3e97df548722f08bc87a344af3057257d096a2a1 -->
+- [ ] Trang 202 — chính tả: "sobotta→socotra" <!-- hash:06a8d4c14a54fdb21a2eed63c0f40ef28001ef82 -->
+- [ ] Trang 203 — chính tả: "arterty→artery", "interosseous" <!-- hash:1d0b4b43ce9718ebd66cf0a7fb393fd3ea8867e9 -->
+- [ ] Trang 204 — chính tả: "princeps→princess", "pollicis→policies" <!-- hash:26eb34ad8fab25b1535cc5b71b13ca7d97ff01e4 -->
+- [ ] Trang 205 — chính tả: "interosseous" <!-- hash:faf43785099e6ad90d55d32639d47e54c1f76c4d -->
+- [ ] Trang 206 — chính tả: "standring→standing" <!-- hash:73f90a63a3e6e4fdede8e879f9d25ecc13259c7f -->
+- [ ] Trang 207 — chính tả: "triquetrum→triquetrous", "pisiform→pisciform" <!-- hash:e3427552dc9d733524777f8d9dc17589115c9399 -->
+- [ ] Trang 208 — chính tả: "sobotta→socotra" <!-- hash:6cecf894dd707d3b8dc41b8872dddbeb4a3f963c -->
+- [ ] Trang 209 — chính tả: "phalynx→phalanx", "radiocarpal", "interosseous", "intercarpal" <!-- hash:8cbbbd564d86bd4cd957e826843dd9f30c4e9d6f -->
+- [ ] Trang 210 — chính tả: "sobotta→socotra", "radiocarpal" <!-- hash:46013bb3121726ea25358b3f974503680dd13995 -->
+- [ ] Trang 211 — chính tả: "intercarpal", "carpometacarpal→carpometacarpus", "intermetacarpal", "metacarpophalangeal", "interphalangeal", "fasciculi→fascicule" <!-- hash:73310783abe1e896f55656fcc71aae65c2ae9f51 -->
+- [ ] Trang 212 — chính tả: "retinaculum→reticulum" <!-- hash:3c5b062b7c5bcce22be2f6bb1c6ef69e6b7cb594 -->
+- [ ] Trang 213 — chính tả: "pollicis→policies", "brevis→brewis", "opponens→opponent" <!-- hash:7ce209850f50b0751b6827f588556f423d72cdde -->
+- [ ] Trang 214 — chính tả: "pollicis→policies", "palmaris→palmers", "brevis→brewis", "digiti→digits", "minimi→minima", "opponens→opponent" <!-- hash:d1575a0aa364d518958297e95b05ff7e0c3897cb -->
+- [ ] Trang 215 — chính tả: "lumbrical→numerical", "sobotta→socotra", "interossei" <!-- hash:477991abdcdf655d3ed9025c6f9e54d941456637 -->
+- [ ] Trang 216 — chính tả: "interossei", "sobotta→socotra" <!-- hash:be0ee3c0ec1e8de721390c0b52176ea892e52123 -->
+- [ ] Trang 217 — chính tả: "sobotta→socotra" <!-- hash:772b81dbd7ecceffffced835bcfaa97966f47c98 -->
+- [ ] Trang 218 — chính tả: "princeps→princess", "pollicis→policies", "radialis→radials", "indicis→indices" <!-- hash:99245987f306e71163c46486446435c7abf5a197 -->
+- [ ] Trang 219 — chính tả: "sobotta→socotra" <!-- hash:a07616ab36825886ab2c7d41e965602d1be3068c -->
+- [ ] Trang 220 — chính tả: "standring→standing" <!-- hash:fc861b1656768f2d3626f3e7b6b9ffa6e35e9de6 -->
+- [ ] Trang 223 — chính tả: "sobotta→socotra", "ischiopubic", "ramus→ramps", "obturator", "ischial", "symphysial" <!-- hash:5821b94f6ee364cd20bab7a283742422206a0a10 -->
+- [ ] Trang 224 — chính tả: "obturator", "pectineal", "acetabular", "interpubic", "subpubic" <!-- hash:70f68f2d6ae4056935b578f421cfedcec8de3b78 -->
+- [ ] Trang 225 — chính tả: "sobotta→socotra" <!-- hash:b6256de38e0b429cb98a1cd2e11fb6078a5e39b2 -->
+- [ ] Trang 226 — chính tả: "sacro" <!-- hash:ac8b552a603b3ffe1e785dbae33e59d26ec547c9 -->
+- [ ] Trang 227 — chính tả: "faciate", "latae", "maximus" <!-- hash:221b15b44329e33cdd8058aba004ecffb098b66f -->
+- [ ] Trang 228 — chính tả: "piriformis", "obturator", "externus" <!-- hash:c9b9cc9b470882456faeb2e7f6f918c8582b6153 -->
+- [ ] Trang 229 — chính tả: "obturator", "internus", "sobotta→socotra", "gemellus" <!-- hash:78d1a3a24c8eb5e0ac082635b5e6776ea4e786ee -->
+- [ ] Trang 230 — chính tả: "quadratus→quadrates", "femoris" <!-- hash:c0eea1e61f09ea9e54f1c25b587f359a30b0d414 -->
+- [ ] Trang 232 — chính tả: "sobotta→socotra" <!-- hash:ccc0d2a5790771404a82c696601e27562f296c46 -->
+- [ ] Trang 233 — chính tả: "standring→standing" <!-- hash:00fb0c85a7b21d63b7062f523a6087d795a22071 -->
+- [ ] Trang 234 — chính tả: "intertrochanteric" <!-- hash:7137ef0290299880d681e3e0f00a3a9ff9eb49e1 -->
+- [ ] Trang 235 — chính tả: "trochanteric" <!-- hash:17b4b86f4d9ba9053428906bb9e778c17195af57 -->
+- [ ] Trang 236 — chính tả: "brizon", "femoris", "linea", "aspera", "pectinea", "supracondylar", "suprcondilar" <!-- hash:921af0ec718940a1ba08beb0b0a521891e22c140 -->
+- [ ] Trang 237 — chính tả: "intercondylar", "epicondyle", "sobotta→socotra" <!-- hash:0be67e0c59687bce34f2f918fc062882057a0eae -->
+- [ ] Trang 238 — chính tả: "epicondyle" <!-- hash:6b8532d487db873918fd78664f2a2e0430a38684 -->
+- [ ] Trang 239 — chính tả: "acetabular", "iliofemoral", "pubofemoral" <!-- hash:c97d048dcd8c1cd4399c4f395b0146db916f3d0a -->
+- [ ] Trang 240 — chính tả: "ischiofemoral" <!-- hash:7070990cae94e5108422aa917530c69daeed4c31 -->
+- [ ] Trang 241 — chính tả: "lata", "iliotibial", "intermuscular" <!-- hash:836af275ef38ffbef1168efe579fc2e0bc29b95b -->
+- [ ] Trang 242 — chính tả: "saphenous" <!-- hash:6f7d74c4377b1e828e626c8f2e92c50b9eee9f6c -->
+- [ ] Trang 243 — chính tả: "obturator" <!-- hash:b95469b5b366402c91f93e03e6303725aa70dfff -->
+- [ ] Trang 244 — chính tả: "anserinus", "sobotta→socotra" <!-- hash:346348e84634ed3c414decf34d121585a39ae079 -->
+- [ ] Trang 245 — chính tả: "femoris", "vastus", "medialis→medals", "lateralis→lateral's" <!-- hash:868a5882f797ea17e438b1f562f1b43a1f2e21d2 -->
+- [ ] Trang 246 — chính tả: "vastus", "intermedius", "gracilis", "longus→long's" <!-- hash:bf3704d55a35ecd02fb35a7e834024a8bce52a80 -->
+- [ ] Trang 247 — chính tả: "brevis→brewis", "magnus" <!-- hash:4941c9c7ae679fa45132862a9aadf59b0591a475 -->
+- [ ] Trang 248 — chính tả: "pectineus", "obturator", "subsartorial", "semitendinosus" <!-- hash:bbf01d486dc4009f8c9f7177dabe41d76254fa19 -->
+- [ ] Trang 249 — chính tả: "sobotta→socotra", "semimembranosus", "femoris" <!-- hash:a87f1624341e5679966099a329c03f806294ec5d -->
+- [ ] Trang 251 — chính tả: "epigastric" <!-- hash:85438178813f53926a124b33a15f427c3063fabe -->
+- [ ] Trang 252 — chính tả: "pudendal", "profunda→profound", "femoris" <!-- hash:995471110f24ea902333fdc5b2269f9674b33669 -->
+- [ ] Trang 253 — chính tả: "femoris" <!-- hash:57d4ef25bccbf794911a2b475267e8373453c341 -->
+- [ ] Trang 254 — chính tả: "genicular" <!-- hash:cbef28f72caa074c9be68a00de219b7edb64bb1a -->
+- [ ] Trang 255 — chính tả: "trochanteric" <!-- hash:3cef6a26a3ab9b94dbe6a20139cbc9627072e012 -->
+- [ ] Trang 256 — chính tả: "profunda→profound", "femoris", "saphenous" <!-- hash:83bee2ccf822d0a46a4e47124ee110026c365f36 -->
+- [ ] Trang 258 — chính tả: "saphenous" <!-- hash:05c43c3079c097963b06b7d9bdcf071e34d2f17f -->
+- [ ] Trang 259 — chính tả: "obturator" <!-- hash:8c5a025dd97ca0fee13d82fe6da519ba3d0e0e85 -->
+- [ ] Trang 260 — chính tả: "subsartorial" <!-- hash:57cf78bcc3251a2542e2ea74ae84ea7727d8ae76 -->
+- [ ] Trang 263 — chính tả: "standring→standing" <!-- hash:3ede8d79fe87c3a367fd4871552af733b09a1dce -->
+- [ ] Trang 264 — chính tả: "femorotibial", "tibiofemoral", "femoropatellar", "patellofimoral" <!-- hash:19dfd7e10b1876eca363467fccda9f5bba47093d -->
+- [ ] Trang 265 — chính tả: "transerve", "meniscofemoral", "mambrane", "suprapatellar" <!-- hash:340f00f2478557cfdde7e1ad102086129bc867dc -->
+- [ ] Trang 267 — chính tả: "infrapatellar", "peripatellar" <!-- hash:6c4e254224aacedbf202f2fe9353cb5a24324cb7 -->
+- [ ] Trang 268 — chính tả: "arsac" <!-- hash:8b30c7bad385841c5d547b9f157ac35aba05442e -->
+- [ ] Trang 270 — chính tả: "genicular", "sobotta→socotra" <!-- hash:b876168975fb426ea22ae77037612424978c379c -->
+- [ ] Trang 271 — chính tả: "genicular", "saphenous" <!-- hash:cadbac072f8dc07626850ea8d3a5a253d9b0e703 -->
+- [ ] Trang 272 — chính tả: "brizon", "libraibri", "madier", "ditions", "mondod", "schémas", "netter→better", "standring→standing" <!-- hash:b6e749ae8aa6384929ab56aa1fa7d93143508705 -->
+- [ ] Trang 273 — chính tả: "intercondylar" <!-- hash:41e13f5359b618f54d19e71fee98de169bcd048a -->
+- [ ] Trang 274 — chính tả: "soleal", "interosseous" <!-- hash:9f54f9b3f074d45501b35b8683da93591e599f2e -->
+- [ ] Trang 275 — chính tả: "sobotta→socotra", "tibiofibular", "interosseous", "mambrane" <!-- hash:4c6593f1ea637515506ce26a2fa5e7622e134314 -->
+- [ ] Trang 276 — chính tả: "saphenous", "calcaneal", "sephanous" <!-- hash:e9a19ab91e61150426b6ccdf2cfad95da614839b -->
+- [ ] Trang 277 — chính tả: "intermuscular", "interosseous", "mambrane", "sobotta→socotra" <!-- hash:8c0299008d45b4f85a0aa27cf7402c1b07f412dd -->
+- [ ] Trang 278 — chính tả: "tibialis", "hallicus", "longus→long's", "digitorum", "fibularis", "tertius" <!-- hash:02f52b31f405d3d266f20cf1667dbb3c37bac205 -->
+- [ ] Trang 279 — chính tả: "fibularis", "longus→long's", "brevis→brewis", "sobotta→socotra" <!-- hash:4b0bea3e772b54819051befa457ca6365cf70d85 -->
+- [ ] Trang 280 — chính tả: "tranverse", "intermuscular", "surae", "plantaris", "soleus", "popliteus", "digitorum", "longus→long's", "hallucis", "tibialis", "calcaneal" <!-- hash:de39f7c4d714e19e34967546f9e64431c4a9c20e -->
+- [ ] Trang 282 — chính tả: "sobotta→socotra" <!-- hash:e5f954f42d677c5fc0dba56bfd5c44eeddf2ea02 -->
+- [ ] Trang 283 — chính tả: "kkhoeo" <!-- hash:97ae878bae9bf96b554fdfdd233718a430a9e49a -->
+- [ ] Trang 284 — chính tả: "sobotta→socotra" <!-- hash:fd442e903cb4685a3a6a56f7dddc466d4c809f18 -->
+- [ ] Trang 285 — chính tả: "recurent", "malleolar" <!-- hash:2c96ec91abb9cb569dcfac743657c1df2b7de945 -->
+- [ ] Trang 286 — chính tả: "malleolar", "calcaneal" <!-- hash:bf43a42b7383f5b5a31b7b0535d9991d126a6585 -->
+- [ ] Trang 287 — chính tả: "sobotta→socotra" <!-- hash:0d22195beb5420c2881407b554f6e097c6dae736 -->
+- [ ] Trang 288 — chính tả: "malleolar", "calcaneal", "peroneal", "footdrop" <!-- hash:cfadd2e7792f6c70c26e232cd6f1ae88b8daa922 -->
+- [ ] Trang 290 — chính tả: "standring→standing" <!-- hash:f13e6c57d3dec461fbc6d6affea23fc109c26263 -->
+- [ ] Trang 291 — chính tả: "calcaneal" <!-- hash:8fe799311a0be9c2e96e64b93167ef54332a884c -->
+- [ ] Trang 292 — chính tả: "calcaneal", "sobotta→socotra", "malleolar" <!-- hash:c9835544a5fcabf3e8a781e94dfcecc7eec9363c -->
+- [ ] Trang 293 — chính tả: "malleolar", "trochlea→trochlear", "proces", "hallucis", "longus→long's", "calcaneal", "talar" <!-- hash:289550ab9d08e29d9517f3be66efc16fc62e0104 -->
+- [ ] Trang 294 — chính tả: "sustentaculum", "talar", "trochlea→trochlear", "fibularis", "longus→long's", "hallucis", "calcaneal", "tubecurosity" <!-- hash:cdeb905e5886af535940c3828a5dddd686537f78 -->
+- [ ] Trang 295 — chính tả: "navicula" <!-- hash:a2b38846700cd9bf8cbb6dbb193b41b3a9ea793b -->
+- [ ] Trang 296 — chính tả: "fibularis", "longus→long's" <!-- hash:2feeefb7bd864e400923298570696c7cc76a97ed -->
+- [ ] Trang 297 — chính tả: "tuberosiy", "talocrural" <!-- hash:42c2325ea723abdcb36be507206c23d51194fbae -->
+- [ ] Trang 298 — chính tả: "tibiotalar", "tibocalcaneal", "tibonavicular", "talofibular", "calcaneofibular", "subtalar", "talocalcaneal" <!-- hash:54706676a771fd27db34717363de8a2b4912e27d -->
+- [ ] Trang 299 — chính tả: "talocalcaneonavicular", "interosseous", "talocalcaneal", "calcaneonavicular", "ligamentum→ligament", "calcaneocuboideum", "calcaneonavicularis", "talonaviculare", "calcaneocuboidea", "plantare", "longum→long" <!-- hash:7c5918b611d51e06ec5887c9e0d6e8de30765acf -->
+- [ ] Trang 300 — chính tả: "cuneonavicular", "ligamenta→ligament", "cuneonavicularia", "dorsalia", "plantaria", "intercuneiformia", "ligamentum→ligament", "cuneocuboideum", "dorsale", "articulationes", "tarsometatarseae", "metatarsophalangeae", "interphalangeae", "pedis" <!-- hash:e8de1474922967690593db4dbcf71bc92d332eac -->
+- [ ] Trang 302 — chính tả: "ghót" <!-- hash:48ef3972e0fbb6b286a1f2744bfdd723711df0e0 -->
+- [ ] Trang 303 — chính tả: "retinaculum→reticulum" <!-- hash:148c2563d9fe98247207b89e10de22898c3e9554 -->
+- [ ] Trang 304 — chính tả: "sobotta→socotra" <!-- hash:fa22ae69bc17987f59ef091f3746c3593575387b -->
+- [ ] Trang 305 — chính tả: "intermuscular", "pedis" <!-- hash:9cf8d999b18bd77bdec2438a0e190afc13a1aab3 -->
+- [ ] Trang 306 — chính tả: "saphenous", "cancaneal", "digitorium", "hallucis", "brevis→brewis" <!-- hash:d00cbbad534c43e08e15c6b0964c0171287c30e7 -->
+- [ ] Trang 307 — chính tả: "hallucis", "brevis→brewis", "digitorum" <!-- hash:6a246e950287d70006cb334ee15490ac4baaa1c5 -->
+- [ ] Trang 308 — chính tả: "digiti→digits", "minimi→minima", "quadratus→quadrates", "plantae", "digitorum", "accessorius", "lumbrical→numerical" <!-- hash:fb318234cea60d168b0154ce101fe31f86f9f2f8 -->
+- [ ] Trang 309 — chính tả: "hallucis", "brevis→brewis" <!-- hash:906ef30441c9e4588e1095f09bfee59792063758 -->
+- [ ] Trang 310 — chính tả: "digiti→digits", "minimi→minima", "brevis→brewis", "interossei" <!-- hash:3483afa9cfd115f082e3a999c3cf7650311181ed -->
+- [ ] Trang 311 — chính tả: "interossei" <!-- hash:0a32c50cdda07dcc56c84a8ce045da03084f713a -->
+- [ ] Trang 313 — chính tả: "platar" <!-- hash:86df07f76ed642cc2e6bcff24254d8d6354d29e3 -->
+- [ ] Trang 317 — chính tả: "sobotta→socotra" <!-- hash:f984e4f914060a6495363b350a964c7449908c89 -->
+- [ ] Trang 319 — chính tả: "brizon", "libraibri", "madier", "ditions", "mondod", "schémas", "standring→standing" <!-- hash:695eece9adca5433f6e88f5a2efa75bc747c5e75 -->
+- [ ] Trang 320 — trang ngắn <!-- hash:35a830fc347980849820b87d82801a00b071973c -->
+- [ ] Trang 322 — chính tả: "ramus→ramps" <!-- hash:bbcf65c3104a0801965a9834714aa3000f798633 -->
+- [ ] Trang 323 — chính tả: "rami", "communicante", "preganglionic", "postganglionic" <!-- hash:b1e9ada49acbf313d6627e41691c90e4b9ec4cc9 -->
+- [ ] Trang 324 — chính tả: "pterygopalatine", "corda", "submandibular", "ganlion", "mesenteric→dysenteric", "hypogastric" <!-- hash:eafa9c0a932e32e3f20f50dbf1bb6fb27f7d5501 -->
+- [ ] Trang 325 — chính tả: "standring→standing" <!-- hash:69923dd94e2c2c05f3394b0fb706e68bf72c096f -->
+- [ ] Trang 332 — chính tả: "hollinshead", "pansky", "testut", "humaine→humane", "troisième" <!-- hash:75ec8a450a8b3dea4edd665518d1dad4fe68ee1a -->
+- [ ] Trang 348 — chính tả: "cm²" <!-- hash:2bf1462c772385b569062014da12a11788fe9aa1 -->
+- [ ] Trang 350 — chính tả: "hollinshead", "pansky", "testut", "humaine→humane", "troisième" <!-- hash:b6621e03ef35e8c21864cac5956b37e87ab043fc -->
+- [ ] Trang 352 — chính tả: "dura", "endosteal", "sobotta→socotra" <!-- hash:9605231642705110b0046631f2a3f962821b3a8d -->
+- [ ] Trang 353 — chính tả: "falx", "cerebri", "cerebelli", "diaphragma", "sellae", "tentorium", "supratentorial", "infratentorial", "tentorial" <!-- hash:358eeaf768c997d0369e627575d591ef8a3a272e -->
+- [ ] Trang 354 — chính tả: "subarachnoid" <!-- hash:f640c19fbc7aa5fe52976e0e11a87e779fcc39ac -->
+- [ ] Trang 355 — chính tả: "sobotta→socotra" <!-- hash:b1a3a1e994f4300f8b993d43a92d38dc8ccdc714 -->
+- [ ] Trang 356 — chính tả: "sobotta→socotra", "standring→standing" <!-- hash:088d0d8329af760468b0911260235a11f2ed98ee -->
+- [ ] Trang 357 — chính tả: "basalar", "sobotta→socotra" <!-- hash:1cdad5fb3bfe6f96f6a3103dffde0f5014a40f11 -->
+- [ ] Trang 358 — chính tả: "opthalmic" <!-- hash:16306fedc05e6ce8c9d66d4954d8cf8f348a5abb -->
+- [ ] Trang 359 — chính tả: "sobotta→socotra" <!-- hash:d9764bce13506eedb8dcbdfb8764b656b4f5b917 -->
+- [ ] Trang 360 — chính tả: "sobotta→socotra" <!-- hash:bde5536d5353c3b2431aed6c88316650cefb098a -->
+- [ ] Trang 361 — chính tả: "vertebrobasilar" <!-- hash:b7a71476bb7b02dd63e8a4350974cbe5d8cdfbbb -->
+- [ ] Trang 362 — chính tả: "sobotta→socotra", "artetery", "callosomarginal" <!-- hash:bd735edae318a9d18a155b917303837193bd2ae9 -->
+- [ ] Trang 363 — chính tả: "sylvius" <!-- hash:0e1687ec0db4b43cea308bf3eb59eddfe2e36fdc -->
+- [ ] Trang 364 — chính tả: "sobotta→socotra", "terminalis" <!-- hash:e76829d8314b9aa0f349c87836a92d26e1d84a67 -->
+- [ ] Trang 365 — chính tả: "netter→better", "choroidea", "circulus", "arteriosus", "cerebri" <!-- hash:0abd6ab020d4af210bc5bea3ef3dfcc64165002c -->
+- [ ] Trang 366 — chính tả: "netter→better", "confluens", "sinuum" <!-- hash:aa7e5a588becddfa6b01b0ad1cbede1f46b52344 -->
+- [ ] Trang 367 — chính tả: "transversus→transverses", "petrosus", "sphenoparietal", "sobotta→socotra" <!-- hash:caa3a8a8e7458ff12fddfd49b6b8beb0de3cb526 -->
+- [ ] Trang 370 — chính tả: "crossman", "netter→better" <!-- hash:2fde73f21878025e9bba2026ad6b443ae299e39a -->
+- [ ] Trang 374 — chính tả: "pusky", "musculocutaneous" <!-- hash:258b79166b710b30fc38e1a6b4b4742addfbfe18 -->
+- [ ] Trang 375 — chính tả: "pusky", "axillry", "denta" <!-- hash:3df8dd90f2f9d524002b9494c701e20ba0201d74 -->
+- [ ] Trang 376 — chính tả: "pusky" <!-- hash:baf4cd31f38510e9415bc63ab3257d1526413bdc -->
+- [ ] Trang 377 — chính tả: "pusky" <!-- hash:77c8db6352000048e832a918ea47ca0e8f9dd61e -->
+- [ ] Trang 378 — chính tả: "iliohypogastric", "pusky", "ilioinguinal" <!-- hash:c60218009ba7f43bdc8058c6e69bd7c74073c6ba -->
+- [ ] Trang 379 — chính tả: "obturator" <!-- hash:3ceb99fa47a16301b722e94dcb88aa36fd927be0 -->
+- [ ] Trang 380 — chính tả: "pusky" <!-- hash:5d85596bf69e7bff3aef56dcd028af791bda5a8c -->
+- [ ] Trang 382 — chính tả: "pusky", "pudendal" <!-- hash:5cb3e163c8a6683baafb94a9403241dd385d72cd -->
+- [ ] Trang 383 — chính tả: "pusky" <!-- hash:986b9de621d5a8d2390d4b1afaa8ce5701149071 -->
+- [ ] Trang 384 — chính tả: "pusky" <!-- hash:73cd7106883b80eb36db1f151bdd3465ac6b311a -->
+- [ ] Trang 385 — chính tả: "hollinshead", "pansky", "testut", "humaine→humane", "troisième" <!-- hash:271eac6901cb410a1c21445be28c2f8d8daa3ba6 -->
+- [ ] Trang 388 — chính tả: "vestibulocochlear" <!-- hash:d671e44b746996026339c08f56bf3f53086114f3 -->
+- [ ] Trang 390 — chính tả: "testut" <!-- hash:6656a150d3f8e66b703117608e127da710960533 -->
+- [ ] Trang 391 — chính tả: "testut", "trochear" <!-- hash:cc33223946f3d2d8112c742571cac69784569424 -->
+- [ ] Trang 392 — chính tả: "pterygopalatine" <!-- hash:6a4438ed6026c12cd678e73d388a83813882fb65 -->
+- [ ] Trang 393 — chính tả: "testut" <!-- hash:2c28eb48268d6805e1e8b4141fc30d2257f2a4c7 -->
+- [ ] Trang 394 — chính tả: "testut" <!-- hash:4de6d8ee873dc2ed7c20d84e4ada8d1fac4bf066 -->
+- [ ] Trang 395 — chính tả: "submandibular" <!-- hash:66b3282b0077703ac4b5c38eaf49394c9360ced7 -->
+- [ ] Trang 396 — chính tả: "testut" <!-- hash:cb1068d6d09f96fd40279a3d1571ddce6c2b1d62 -->
+- [ ] Trang 397 — chính tả: "testut", "glossopharyngeal" <!-- hash:e86b93b3fe7b7e97ba07d20de56ed5718ae9a74c -->
+- [ ] Trang 400 — chính tả: "testut" <!-- hash:10edffcfc9175bd5791b8f1c8041ea2135d7bcfe -->
+- [ ] Trang 401 — chính tả: "testut" <!-- hash:eb0737a4679b4042a566222a7f56637108c89630 -->
+- [ ] Trang 402 — chính tả: "testut" <!-- hash:193f3188c0e7cf3c2f752d35df856277a8847346 -->
+- [ ] Trang 403 — chính tả: "testut" <!-- hash:87517aa14653b6cbcfe2d412915c2fa68a47e29a -->
+- [ ] Trang 404 — chính tả: "testut" <!-- hash:e473e4d320860b4bd8de38060c5f6ea0e22add9e -->
+- [ ] Trang 405 — chính tả: "hollinshead", "pansky", "testut", "humaine→humane", "troisième" <!-- hash:30344ab434ef8ebbeb70d24e34e78efb3e457860 -->
+- [ ] Trang 406 — trang ngắn <!-- hash:af923f9444c26bf5a178d30b1a86e2929b1dd8e2 -->
+- [ ] Trang 407 — chính tả: "sobotta→socotra" <!-- hash:889f7414eac6f7b1178a3159392b2ea415515785 -->
+- [ ] Trang 409 — chính tả: "catecholamine", "norepinephrin", "nơron", "hormon→hormone", "carbohydrat", "mineralocorticoid", "aldosteron", "glucocorticoid" <!-- hash:93a7ee8d638dd9e4d8f700f5ccaeb598fa8b50f5 -->
+- [ ] Trang 412 — chính tả: "marieb→marie", "standring→standing" <!-- hash:9aee866364a4cef6eb8ec5e58dd20da476fc14a6 -->
+- [ ] Trang 415 — chính tả: "sobotta→socotra" <!-- hash:98a8a454468ff8098eea1731119f57819721cb4a -->
+- [ ] Trang 416 — chính tả: "standring→standing" <!-- hash:b7c670bc7b7389e82b616403e8fcbf440a687c05 -->
+- [ ] Trang 417 — trang ngắn <!-- hash:02ac483ad4fc1a36e4599435ca697859c55dd4bc -->
+- [ ] Trang 420 — chính tả: "serrata" <!-- hash:d069d2958d9565526329d040880d8bf248ca8e8c -->
+- [ ] Trang 421 — chính tả: "macular", "centralis" <!-- hash:81813811fb7509f7714199c68419761de755c303 -->
+- [ ] Trang 422 — chính tả: "periorbita" <!-- hash:8d0fada1ff7f8fecde8ea8c924402e1e1e42096e -->
+- [ ] Trang 423 — chính tả: "palpebral" <!-- hash:edd280c4d1d12475c16e7171187fd6e1b98d970f -->
+- [ ] Trang 424 — chính tả: "palpebral", "hordeolum", "chalazion" <!-- hash:4d1958f815892a74a1cf96a0b4c1ddf22b3d2bc8 -->
+- [ ] Trang 425 — chính tả: "oxy", "puncta", "nasolamicral", "microlit" <!-- hash:352cb18f604c38453e9915147ca28d5bd1b4363f -->
+- [ ] Trang 427 — chính tả: "trochlea→trochlear", "palpebrae", "superioris→superiors" <!-- hash:dcb2b2d41f1acd0db1b90934566c572ed785ff9e -->
+- [ ] Trang 428 — chính tả: "standring→standing" <!-- hash:4f2923184d14cc18b1ea19160316a94e32db9333 -->
+- [ ] Trang 429 — chính tả: "intertragus" <!-- hash:a625fe5356b9c088d02f7e070afa211011f308e6 -->
+- [ ] Trang 430 — chính tả: "sobotta→socotra" <!-- hash:1b3aae9497c60cce2ce2f4d66bc69b20fc409834 -->
+- [ ] Trang 431 — chính tả: "sobotta→socotra", "epitympanic", "antrium" <!-- hash:a69e3cc89cd18da21fc7b118a68c88fe6f48854a -->
+- [ ] Trang 432 — chính tả: "vestibuli", "chochleae" <!-- hash:e209bc6e7b869da3a6c020209cae93de3f511dbb -->
+- [ ] Trang 433 — chính tả: "malleolar", "auriculotemporal", "oscicle" <!-- hash:820e041adc76b3f8987635568ac3b0e44de2676e -->
+- [ ] Trang 434 — chính tả: "stapedius", "pharyngotympanic" <!-- hash:de7a2c2dad2e33b978d1c3fbce78f7f0e4b4e267 -->
+- [ ] Trang 435 — chính tả: "vestibulocochlear", "semicular" <!-- hash:8583f0bf988be8b466ed3048a2395d97e139d34c -->
+- [ ] Trang 436 — chính tả: "utriculosaccular", "ductus", "reuniens", "maculae", "endolymphatic" <!-- hash:4c5f2903be421ac023b41f0d153924ddf746b163 -->
+- [ ] Trang 437 — chính tả: "sobotta→socotra", "hydromechanical", "natri" <!-- hash:d091ec3702c32c923d10f1d00653b4be2a9bb95b -->
+- [ ] Trang 438 — chính tả: "natri", "vascularis", "endolymphatic", "modiolar", "scala", "endocochlear", "oxy", "vestibulocochlear" <!-- hash:c8aaeaa0ebdae6f76b31b5f836a7fd54b2fbc854 -->
+- [ ] Trang 441 — chính tả: "standring→standing" <!-- hash:9ba12054a3f6125cc6087f685f298b44e14df4fa -->

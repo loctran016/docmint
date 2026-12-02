@@ -1,0 +1,299 @@
+# Báo cáo kiểm tra chất lượng
+
+Đánh dấu `[x]` sau khi đã rà soát trang tương ứng.
+
+- [ ] Trang 2 — trang ngắn <!-- hash:5cabe1479f55b4be19098ef2a3bb05bc8b497e32 -->
+- [ ] Trang 8 — chính tả: "vii→via" <!-- hash:beafff4a78b6e41f74bd0a1b2c3221c0e3e8b2e8 -->
+- [ ] Trang 10 — trang ngắn <!-- hash:d785c52efe403abbb92a648f5615e772d6758372 -->
+- [ ] Trang 16 — chính tả: "corticoid→cricoid", "cocain→cocaine" <!-- hash:51046016b7ed342a56155651d723eb2a5e5e9f8d -->
+- [ ] Trang 17 — chính tả: "natri→nature", "clorua→cloud", "markandu→yarkand" <!-- hash:a688731b82876b4d4a1bcec9a506f2722aeae220 -->
+- [ ] Trang 18 — chính tả: "polyphenol", "phytosterol", "nonsodium", "folate→foliate", "magie→magic" <!-- hash:be4a6d3d9405547d22b07e97ade846f808130622 -->
+- [ ] Trang 20 — chính tả: "carbohydrat→carbohydrate", "sofrito→frito", "selen→seen", "phospho→phosphor", "iod→i'd", "lutein→latin", "zeaxanthin", "oxy→ox", "polyphenol" <!-- hash:19099226dc43beca538337bff1d1b227efdcde80 -->
+- [ ] Trang 22 — chính tả: "thiazide→thiazine", "calci→cali", "angiotensin", "thiazides→thiazines", "spironolactone", "amiloride" <!-- hash:8a9042c4e80cde69edd5ac79b44840d5652b90c9 -->
+- [ ] Trang 23 — chính tả: "thiazide→thiazine" <!-- hash:f2a69369acf421e3345055386c05435c96a23bfe -->
+- [ ] Trang 24 — chính tả: "spironolactone", "thiazide→thiazine", "natri→nature", "angiotensin", "bendroflumethiazide", "hydrochlorthiazide", "chlortalidone", "indapamide", "anhydrase→anhydrite", "triglycéride" <!-- hash:4c1518f5151fd360790cc26acddb427b8de670f8 -->
+- [ ] Trang 25 — chính tả: "amiloride", "triamterene", "spironolactone", "thiazide→thiazine", "natri→nature", "angiotensin", "furosemide", "ethacrynic", "bumetanide", "calci→cali", "dihydropyridine" <!-- hash:7c422e9af03b85ee6ae816a4115fd46719b9478d -->
+- [ ] Trang 26 — chính tả: "amiloride", "triamterene", "spironolactone", "thiazide→thiazine", "natri→nature", "angiotensin", "chlorthalidone", "hydrochlorothiazide", "polythiazide", "indapamide", "metolazone", "torsemide→horsehide", "furosemide", "ethacrynic", "bumetanide", "calci→cali", "dihydropyridine" <!-- hash:4c454e847d297fa81248f05da66350d5dad67d48 -->
+- [ ] Trang 27 — chính tả: "dihydropyridine", "nifedipine", "amlodipine", "calci→cali", "diltiazem", "verapamil", "angiotensin", "dihydropyridin", "nimodipine", "nitrendipine", "felodipine", "lacidipine" <!-- hash:fc18c7b32f89627789b6a20849b0c0d5c4fdb237 -->
+- [ ] Trang 28 — chính tả: "angiotensin", "sulfhydryl", "alacepril", "altiopril", "zofenopril", "carboyl→carboys", "bezanepril", "cilazapril", "perindopril", "quinapril", "ramipril", "delapril", "spirapril", "phosphoryl→phosphorus", "fosinopril→eosinophil", "captopril", "moexipril", "enalapril", "lisinopril", "trandolapril", "angiotensine", "losartan" <!-- hash:50035a309b3ed9792390e2c79587bfdb4c5ff5be -->
+- [ ] Trang 29 — chính tả: "azilsartan", "candesartan", "irbesartan", "olmesartan", "telmisartan", "valsartan", "bradykinin", "angiotensin", "losartan" <!-- hash:73ccec26d4263e8e29c2436e55290e75b03e7231 -->
+- [ ] Trang 30 — chính tả: "propranolol", "atenolol", "bisoprolol", "metoprolol", "carvedilol", "nebivolol", "prazosin", "doxazosin", "terazosin", "methyldopa", "clonidine→coniine", "adrenergic", "thiazide→thiazine", "nitrendipine" <!-- hash:54fc33a7421ece5a20258bc93160243df40d1238 -->
+- [ ] Trang 31 — chính tả: "hydralazine→hydrazine", "thiazide→thiazine", "chlorthalidone", "indapamide", "calci→cali", "dihydropyridines", "verapamil", "diltiazem", "mmol→mom", "angiotensin" <!-- hash:f50583567a41e165ac705edc6799b748205beae4 -->
+- [ ] Trang 32 — chính tả: "calci→cali", "microalbumin", "angiotensin", "methyldopa" <!-- hash:8db9693de76430183af29833c65912ad3a3d4e9b -->
+- [ ] Trang 33 — chính tả: "angiotensin", "calci→cali", "perindopril", "methyldopa" <!-- hash:57c9d92c34d78cadde3537b8705bf773897fdf22 -->
+- [ ] Trang 34 — chính tả: "labetalol", "nifedipine", "calci→cali", "carvedilol", "valsartan", "diltiazem", "amlodipine", "laure→lure", "obarzanek", "vollmer→volume", "svetkey", "vogt→volt", "bernier→bernie", "dinu→dine", "pagliai→paglia", "casini→casino", "sofi→soft", "randomised→randomized" <!-- hash:04a73a1de0d9ef4a67d84a1703100f8a241d44e0 -->
+- [ ] Trang 35 — chính tả: "estruch→struck", "ros→cos", "salvado→salvador", "opie→pie", "markandu→yarkand", "gea→get", "canela→canola", "ravussin", "redman→redan", "cardiometabolic", "nonobese", "preedy→greedy", "eds→ends", "beyl→bell", "cefalu→befall", "prediabetes" <!-- hash:7c5617f37459053689a3efff849c3dfaf45a92ca -->
+- [ ] Trang 37 — chính tả: "iii→wii" <!-- hash:fbfb3fd799aed4bafbe1652470c85b24424a079f -->
+- [ ] Trang 38 — chính tả: "dobutamine" <!-- hash:41f3f5669eff750f14d36a99a4cdc89ef26abb67 -->
+- [ ] Trang 39 — chính tả: "nicotin→nicotine" <!-- hash:0432b431fdb051ffd005ed29a23bb1f4cef6453f -->
+- [ ] Trang 40 — chính tả: "calci→cali", "statin→station", "ivabradine", "nicorandil", "ranolazine", "trimetazidine" <!-- hash:d81ab07b488ceff588a7490c3e5192f59d6e1167 -->
+- [ ] Trang 41 — chính tả: "calci→cali", "ranolazine", "trimetazidine", "ivabradine", "nicorandil" <!-- hash:d836e44dd5c85fac29a33f05b59538e60b96a710 -->
+- [ ] Trang 42 — chính tả: "isosorbide", "dinitrate→denitrate", "mononitrate", "calci→cali", "dihydropyridine", "sildenafil", "tadalafil", "vardenafil", "riociguat", "verapamil", "diltiazem" <!-- hash:411939193095486ee0c6df07b94963616720055e -->
+- [ ] Trang 43 — chính tả: "calci→cali", "dihydropyridine", "verapamil", "metoprolol", "atenolol", "diltiazem", "nifedipin" <!-- hash:e8b29f9df4f82791511e9fc6b1c76c67b34d7005 -->
+- [ ] Trang 44 — chính tả: "amlodipin", "amlodipine", "atenolol", "calci→cali", "ivabradine", "nicorandil", "nicotinamide" <!-- hash:400851ce7c53905edcb25922fb95ab40cf8f1596 -->
+- [ ] Trang 45 — chính tả: "ranolazine", "calci→cali", "trimetazidine", "atenolol", "nitrat→nitrate" <!-- hash:a0004f2266c27ac9bff1f24a33616e823d4b3ad4 -->
+- [ ] Trang 46 — chính tả: "allopurinol", "calci→cali", "ivabradine", "ivabradineᵈ", "ronalazine", "trimetazidineᵉ", "nicorandil", "ranolazine", "trimetazidine" <!-- hash:4ecf866d3c599a9656bc55bdebafe93ae330b16a -->
+- [ ] Trang 47 — chính tả: "calci→cali" <!-- hash:738f984bf6440f6179796e9d2fc08bf79d807781 -->
+- [ ] Trang 48 — chính tả: "verapamil", "diltiazem", "dihydropyridine", "trimetazidine", "nicorandil", "ivabradine", "ranolazine" <!-- hash:4c9a8e003a63717efc167999b07ff39c789d74a0 -->
+- [ ] Trang 49 — chính tả: "calci→cali", "nondihydropyridine", "diltiazem", "verapamil", "ivabradine", "nicorandil", "ranolazine", "trimetazidine" <!-- hash:21a710ce80f484c4d98d0dc0cf94d9fd262eadae -->
+- [ ] Trang 50 — chính tả: "verapamil", "trimetazidine", "calci→cali", "ivabradine", "nicorandil", "ranolazine", "carvedilol", "nebivolol" <!-- hash:fccf0410e7ba9206217606e39c69ce2f96467464 -->
+- [ ] Trang 51 — chính tả: "ranolazine", "trimetazidine", "bisoprolol", "ivabradine", "diltiazem", "verapamil", "calci→cali", "adrenergic" <!-- hash:bd786515c6b46f39da49b8db1a3ebcc9696c2379 -->
+- [ ] Trang 52 — chính tả: "ivabradine", "ranolazine", "trimetazidine", "calci→cali", "oxy→ox", "propranolol", "diltiazem", "verapamil" <!-- hash:08be3c6916283270d451b9a7e3c60eb5e9d36402 -->
+- [ ] Trang 53 — chính tả: "ivabradine", "bisoprolol", "diltiazem", "verapamil", "ranolazine", "trimetazidine", "imipramine", "calci→cali" <!-- hash:592503d83c6deeec1a538da35237bba66ea2e7e2 -->
+- [ ] Trang 54 — chính tả: "nicorandil", "ranolazine", "ivabradine", "trimetazidine", "calci→cali", "cyclooxygenase", "thromboxane" <!-- hash:f30bd724f8e0cc1fef56fa156dfaf7d6d814d5e8 -->
+- [ ] Trang 55 — chính tả: "clopidogrel", "prasugrel", "thienopyridine", "ticagrelor", "omeprazole" <!-- hash:489cd01218012ce26c13a1c62a4f13e5479c7988 -->
+- [ ] Trang 56 — chính tả: "clopidogrel", "prasugrel", "ticagrelor", "apixaban" <!-- hash:4bd3594ee144bba853ba7077551a779df95b464d -->
+- [ ] Trang 57 — chính tả: "rivaroxaban", "clopidogrel", "apixaban", "dabigatran", "edoxaban", "prasugrel", "ticargrelor" <!-- hash:1c92b3c8395a24d04660f17146fe6151563a6d70 -->
+- [ ] Trang 58 — chính tả: "clopidogrel", "apixaban", "ticagrelor", "prasugrel", "magne→magnet", "omeprazole", "esomeprazole", "rivaroxaban", "edoxaban", "dabigatran" <!-- hash:38ca5358425be92774284a64edc8fb58e580ad6a -->
+- [ ] Trang 59 — chính tả: "rivaroxaban", "clopidogrel" <!-- hash:f954546a2f0960749789e4a42e1d1b7cb0e0e0bd -->
+- [ ] Trang 60 — chính tả: "clopidogrel", "prasugrel", "ticagrelor", "apixaban", "dabigatran", "edoxaban", "rivaroxaban" <!-- hash:dd72745e50d9ea29d5c1726d6b565225ae594deb -->
+- [ ] Trang 61 — chính tả: "dabigatran", "clopidogrel", "ticagrelor", "prasugrel" <!-- hash:94e88858285585d10f6cc92b3bc3c3f203785637 -->
+- [ ] Trang 62 — chính tả: "clopidogrel", "prasugrel", "rivaroxaban", "ticagrelor", "statin→station" <!-- hash:4abf11496ef3d787898a01fa157e81d62c3f6a41 -->
+- [ ] Trang 63 — chính tả: "mmol→mom", "statin→station", "ezetimibe", "phytosterol", "proprotein", "convertase→converse", "subtilisin→subtilizing", "kexin→kevin", "evolocumab", "alirocumab", "mipomersen", "lomitapide", "atorvastatin", "angiotensin", "adolsterone→aldosterone", "angietesin", "neprilysin", "bradykinin", "natriuretic", "natri→nature" <!-- hash:0f3c769a1aeec8c50ea46fd9b8e47e13df7735ea -->
+- [ ] Trang 64 — chính tả: "valsartan", "sacubitril", "neprilysin", "mineralocorticoid", "spironolactone", "eplerenone", "statin→station", "ezetimibe", "angiotensin" <!-- hash:c2e82a94071d0382d45e7427859912291aa895e8 -->
+- [ ] Trang 68 — chính tả: "calci→cali", "trimetazidine", "clopidogrel", "ticagrelor" <!-- hash:de0a6877b668563ef101f69f384329e7989239ad -->
+- [ ] Trang 69 — chính tả: "elsevier→levier", "knuuti→knuth", "camici→comic" <!-- hash:4e592121da9ddb3ae0e24d0606175aafa8c2e3a7 -->
+- [ ] Trang 72 — chính tả: "troponin→tropeolin" <!-- hash:0a6bbc8ff46fad302f9dba4ed080a695e1bf9820 -->
+- [ ] Trang 73 — chính tả: "oxy→ox" <!-- hash:e33c8bef96d342defa64a3c95c8b36e6c52f7041 -->
+- [ ] Trang 74 — chính tả: "troponin→tropeolin" <!-- hash:03b7a80d43a1c7d2ca520c77199764041d6e81f4 -->
+- [ ] Trang 75 — chính tả: "troponin→tropeolin" <!-- hash:f4f3cfd905ac45d82902a2f147e0aef16eef515b -->
+- [ ] Trang 76 — chính tả: "thromboxan", "thyenopyridine", "clopidogrel", "prasugrel", "ticagrelor", "bivalirudin", "fondaparinux", "enoxaparin" <!-- hash:c5a0d37112b78c15ed2c63682366407edfefa3ca -->
+- [ ] Trang 77 — chính tả: "bivalirudin", "fondaparinux", "eptifibatid", "tirofiban", "oxy→ox", "phosphodiesterase", "morphin→morphine" <!-- hash:435b12a0bd850a8b54cf0959e93967c446c9c4a3 -->
+- [ ] Trang 78 — chính tả: "metoprolol", "carvedilol", "bisoprolol", "calci→cali", "nondihydropyridine", "nifedipin", "angiotensin", "aldosteron→aldosterone", "statin→station", "atorvastatin", "rosuvastatin" <!-- hash:701a971a489c85336339fdd8431dac64ad7ab08c -->
+- [ ] Trang 79 — chính tả: "statin→station", "calci→cali", "angiotensin" <!-- hash:ba5a98c2c1b9f0419af99695fca7724b781adc20 -->
+- [ ] Trang 80 — chính tả: "natriclorua", "oxy→ox", "sulfat→sulfate", "phosphodiesterase", "calci→cali", "trimetazidine" <!-- hash:b9410a2738fa98ade5d654463750d8289228c11a -->
+- [ ] Trang 81 — chính tả: "enoxaparin", "fondaparinux" <!-- hash:de534d4b3abaa41f3cd5ed3d91b9c6bb67dbe077 -->
+- [ ] Trang 82 — chính tả: "enoxaparin", "fondaparinux", "prasugrel", "ticagrelor", "clopidogrel" <!-- hash:0ac84f62b3d25f1787364efa0896d5937720dae8 -->
+- [ ] Trang 83 — chính tả: "ticagrelor", "clopidogrel", "prasugrel" <!-- hash:2cb3f99ddd39c25842564e2fdffdd567f8b95a1e -->
+- [ ] Trang 84 — chính tả: "bisoprolol", "carvedilol", "metoprolol", "statin→station", "atorvastatin", "rosuvastatin", "captopril", "enalapril", "lisinopril", "angiotensin", "losartan", "valsartan", "candesartan" <!-- hash:369e25c0e7b89eec5d31fd1a924240cb77246ddd -->
+- [ ] Trang 85 — chính tả: "mmol→mom" <!-- hash:9627af186611a0e0e27eed46d54ec1a4a1ecf771 -->
+- [ ] Trang 87 — chính tả: "alteplase", "ticagrelor", "prasugrel", "clopidogrel", "angiotensin", "statin→station", "ezetimibe" <!-- hash:59070670c1e6d485827ff1c83b51b98ab18593b4 -->
+- [ ] Trang 88 — chính tả: "dobutamin", "statin→station", "amiodarone", "digoxin→dioxin", "lidocain→lidocaine" <!-- hash:52945f0c560555faa0b4ccc72d557b953bda9134 -->
+- [ ] Trang 89 — chính tả: "mmol→mom", "magie→magic", "corticoid→cricoid" <!-- hash:6119bbd754156dfbe0ff73409a1765fee7b6a79f -->
+- [ ] Trang 90 — chính tả: "troponin→tropeolin", "ticagrelor", "clopidogrel" <!-- hash:118de10176323273ef465dea53a0e87a73645b83 -->
+- [ ] Trang 91 — chính tả: "ibanez→inane", "agewall→gadwall", "gara→gala", "kushner→usher", "ascheim→isocheim", "thygesen", "jaffe→jaffa", "revascularization" <!-- hash:f4724713380aa77fb391576471e3bffe743e3b14 -->
+- [ ] Trang 93 — chính tả: "holter→hotter" <!-- hash:d7185e0dbfaaf8db1506f86c2712ca3a465c3db0 -->
+- [ ] Trang 94 — chính tả: "calci→cali", "digoxin→dioxin", "amiodarone", "cm²" <!-- hash:050baed41fb68185986d66e96b88471521ea456a -->
+- [ ] Trang 95 — chính tả: "cm²", "vahanian→bahamian", "mitral→mistral" <!-- hash:9988b61bb97a82655cf98f58958e696ea53d1a20 -->
+- [ ] Trang 97 — chính tả: "cm²" <!-- hash:aefc72fcb869ca6072fe8a3f6bfd819a96f9c817 -->
+- [ ] Trang 98 — chính tả: "cm²" <!-- hash:c30c05812b619b7fcab20644bc616884c37b5484 -->
+- [ ] Trang 99 — chính tả: "calci→cali", "amiodarone" <!-- hash:5c1ab54fc67527a2df17d73921fd94cacbe27df0 -->
+- [ ] Trang 102 — chính tả: "nitroprusside" <!-- hash:9523cb46e4c89be1e4cf031e38c0de9bc9dd314b -->
+- [ ] Trang 103 — chính tả: "digoxin→dioxin", "trinitrate", "oxy→ox", "cm²" <!-- hash:4e2a1985d3477104d3f8641a37afdd63686d53c9 -->
+- [ ] Trang 104 — chính tả: "nitroprusside", "hydralazine→hydrazine", "nifedipine", "enalapril", "quinalapril", "calci→cali", "hydropiridine", "losartan" <!-- hash:8e12d871d9aca3b2a18b92ce4ec5d1edcd1c9c4b -->
+- [ ] Trang 106 — chính tả: "nitroprusside", "dobutamine", "nifedipine", "hydralazine→hydrazine" <!-- hash:172962711324af379e4559f2bda54dbed70a30e7 -->
+- [ ] Trang 108 — chính tả: "angiotensin", "carvedilol" <!-- hash:f5a7a7a5b3898237ba689a8ef419d233c400d7bc -->
+- [ ] Trang 109 — chính tả: "carvedilol", "nebivolol", "metoprolol", "bisoprolol", "mineralocorticoid", "spironolactone", "eplerenone", "digoxin→dioxin", "aldactone→lactone", "neprilysin", "angiotensin", "valsartan", "sacubitril", "bradykinin" <!-- hash:0b134e5aa4d7d8958cdcf60ba7b938fc73202faf -->
+- [ ] Trang 110 — chính tả: "natri→nature", "sacubitril", "valsartan", "enalapril", "furosemide", "torsemide→horsehide", "bumetanide", "hydrochlorthiazide", "metolazone", "captopril", "lisinopril", "ramipril", "trandolapril", "perindopril" <!-- hash:04ef82e153ed6a4e355c3abcd1f615a660ae894b -->
+- [ ] Trang 111 — chính tả: "angiotensin", "valsartan", "candesartan", "losartan", "neprilysin", "sacubitril", "carvedilol", "bisoprolol", "metoprolol", "nebivolol", "spironolactone", "eplerenone", "hydralazine→hydrazine", "isosorbide", "dinitrate→denitrate", "digoxin→dioxin", "thiazide→thiazine", "creatinin→creatinine", "ivabradine" <!-- hash:0b472d7620e270ae671c3e672991ac269718a8ff -->
+- [ ] Trang 112 — chính tả: "lisinopril", "digoxin→dioxin", "indapamide", "valsartan", "atenolol", "bisoprolol", "acebutolol", "pindolol" <!-- hash:30ea8e6f474e4a95e6160025e72a87964ba12813 -->
+- [ ] Trang 113 — chính tả: "creatinin→creatinine", "pharmacother", "swedberg", "randomised→randomized", "angiotensin", "neprilysin", "enalapril", "pharmacotherapy" <!-- hash:2567a068093f098c4a5667a9a81c3b04caefb9e7 -->
+- [ ] Trang 114 — chính tả: "furosemide" <!-- hash:c5fa679e7348b5fc16e20e1053e2c693f72c15bb -->
+- [ ] Trang 115 — chính tả: "cytokine→cytosine" <!-- hash:684bb2e62c6df46932b4e38270d026e05f5101b5 -->
+- [ ] Trang 119 — chính tả: "natri→nature", "troponin→tropeolin" <!-- hash:c83d1d4f1bdad4e0b360601ecc6428dcea108ca8 -->
+- [ ] Trang 122 — chính tả: "troponin→tropeolin", "oxy→ox" <!-- hash:1ebafdf8b5a8419f11e4ce3f3fce748307eaa9c3 -->
+- [ ] Trang 123 — chính tả: "pneumoniae→pneumonia", "oxy→ox" <!-- hash:c5df4d852caa5ba353ed503a5e1eee11314b7b39 -->
+- [ ] Trang 124 — chính tả: "oxy→ox" <!-- hash:8a0274a6300601f5eed9006404c2cda5c1e1f11c -->
+- [ ] Trang 125 — chính tả: "oxy→ox" <!-- hash:376372b2ff670e000022a0a12130f0fb95b11b5b -->
+- [ ] Trang 126 — chính tả: "oxy→ox", "phosphodiesterase", "furosemide" <!-- hash:7068bcfbb3f5675b336285a3231a0abd27701d78 -->
+- [ ] Trang 127 — chính tả: "dobutamin", "dobutamine" <!-- hash:9b7c05cb58491ebedc529975d838f6963268f155 -->
+- [ ] Trang 129 — chính tả: "oxy→ox" <!-- hash:8ec6d04ed3fd7b215064b7e3abe58c01794a0340 -->
+- [ ] Trang 130 — chính tả: "oxy→ox", "glucocorticoid", "elastase→diastase", "ketoconazole", "lysofylline", "statin→station", "albuterol" <!-- hash:8d08fd26824eb1b331b65a4cb1b857b184faccf5 -->
+- [ ] Trang 131 — chính tả: "oxy→ox" <!-- hash:eeb11a01fba3588b33f5256436ce7556a7eea10b -->
+- [ ] Trang 132 — chính tả: "orthostatic" <!-- hash:4548eaff49008b5719e852a1739135288a40fd26 -->
+- [ ] Trang 133 — chính tả: "orthostatic", "vasopressin", "juxtaglomerular", "angiotensin" <!-- hash:1252ea85d824e55895b8500d1a9e1de409304426 -->
+- [ ] Trang 134 — chính tả: "fabrizio", "raffaele→raffle", "orthostatic" <!-- hash:d30299378aaff37cebe56733cb5455c70eea8a5a -->
+- [ ] Trang 135 — chính tả: "angiotensin", "angiotensinogen", "levick→device" <!-- hash:605421d9db67925c2acb9e713352d48d5e85e823 -->
+- [ ] Trang 136 — chính tả: "superoxyde", "natri→nature" <!-- hash:1e057d60df5570361d82dc4f5ebf0eb3d48b8ced -->
+- [ ] Trang 137 — chính tả: "prazosin", "terazosin", "doxazosin", "labetalol", "guanethidine", "angiotensin", "monoamine→monocline", "hexamethonium", "mecamylamine", "hydralazine→hydrazine", "calci→cali", "methyldopa", "clonidine→coniine" <!-- hash:1ddac4245ec2d722d7589954116b8133e84a8de5 -->
+- [ ] Trang 140 — chính tả: "creatinin→creatinine", "endothelin→endothelia", "holter→hotter", "antidiuretic", "iodobenzylguanidine" <!-- hash:ef088c6ff4d6d9c7892b6acade544a10db158583 -->
+- [ ] Trang 141 — chính tả: "angiotensin", "natri→nature", "mmol→mom" <!-- hash:c874b21c812cf920f567a73acd7b3e1ba7e6422c -->
+- [ ] Trang 142 — chính tả: "midodrine", "desglymidodrine", "fludrocortisone", "droxidopa", "threo→three", "dihydroxyphenylserine", "hydroxylase→hydroxyls", "pyridostigmine", "acetylcholin→acetylcholine" <!-- hash:c16b3362119faddbc72d767e840287680709adb4 -->
+- [ ] Trang 143 — chính tả: "cholinergic", "fludrocortisone", "mineralcorticoid", "fluorohydrocortisone", "glucocorticoid", "catecholamines", "desmopressin", "vasopressin", "natri→nature", "monoamine→monocline", "calci→cali" <!-- hash:eb7ee1b71c6d1b6e6763b8044dd332325c53d883 -->
+- [ ] Trang 144 — chính tả: "midorine→midline", "droxidopa" <!-- hash:85ce6d5b3996639e1a7ffdcf0c9c993769043c71 -->
+- [ ] Trang 145 — chính tả: "pyridostigmine", "desmopressin", "adrianus→adrian", "orthostatic", "fabrizio", "raffaele→raffle", "braunwald", "sapira→sapir", "levick→device", "nikolaos→nikolai", "costas→costs", "pathophysiology" <!-- hash:cbdbbf34a629b9f42fb929c986382bb5708aec12 -->
+- [ ] Trang 146 — chính tả: "inotrope→isotope" <!-- hash:d484fff028529ba66a4fc51a4c2711db50492267 -->
+- [ ] Trang 151 — chính tả: "niehues→nieces", "pasquier→masquer" <!-- hash:1a6ba7b25829965a3f5aed141c96530f55294a95 -->
+- [ ] Trang 157 — chính tả: "famotidine", "nizatidine", "dexlansoprazole", "esomeprazole", "pantoprazole", "rabeprazole", "omeprazole", "lansoprazole" <!-- hash:2e910051afd89911705e58a98305257b2486f688 -->
+- [ ] Trang 158 — chính tả: "sucralfate", "trisilicat", "ranitidine", "omeprazole", "lansoprazole", "pantoprazole" <!-- hash:d38428b263d6b40557fcaf3dc696ae726793341c -->
+- [ ] Trang 161 — chính tả: "helicobacter", "heilmannii", "biphosphonate", "clopidogrel", "corticoid→cricoid", "spironolactone", "crohn→crown" <!-- hash:2ef923674dd2d3ce72d8d7ab03a465ef168b10c4 -->
+- [ ] Trang 163 — chính tả: "khhem→them", "omeprazole", "pantoprazole", "dexlansoprazole", "esomeprazole", "rabeprazole", "lansoprazole" <!-- hash:c9370e9dbf0ba5d4771d7e84b77549fd46abf38c -->
+- [ ] Trang 164 — chính tả: "esomeprazole", "pantoprazole", "rabeprazole", "omeprazole", "lansoprazole", "clarithromycin", "tinidazole→imidazole", "metronidazole", "tetracyclin→tetracycline", "levofloxacin", "subsalicylate" <!-- hash:1f1224ea23310d483e1faa5bf6e53361336cb912 -->
+- [ ] Trang 165 — chính tả: "corticoid→cricoid", "crohn→crown" <!-- hash:319ac43dbd9a31323f411adb01ce5e11d6048a19 -->
+- [ ] Trang 166 — chính tả: "corticoid→cricoid", "aspririn→aspirin" <!-- hash:c463032c454d63ae8541fc0c91a18b40379402b4 -->
+- [ ] Trang 170 — chính tả: "levosulpiride", "dopamin→dopamine", "metoclopramide", "domperidone", "itopride→topside", "acetylcholinesterase", "mosapride", "aticonamide" <!-- hash:c664265467bcf2f26e92089f0b0c6fe2a8608b49 -->
+- [ ] Trang 171 — chính tả: "carbamazepine", "tramadol", "pregabalin" <!-- hash:ef4ec79e91030d07bc79f1e90d987dee051bdf85 -->
+- [ ] Trang 172 — chính tả: "sucralfate", "ranitidine", "omeprazole", "pantoprazole" <!-- hash:c0fe73c1f102dbcc5ab3cc73d11d31e12a065d7c -->
+- [ ] Trang 173 — chính tả: "angiotensin", "vasopressin", "cytokine→cytosine", "chemokine" <!-- hash:e60d1a5f546a2979264c7b73b8673f873e796ec5 -->
+- [ ] Trang 174 — chính tả: "rifaximin", "statin→station" <!-- hash:a5ad684f5627a45f1686c6789c6a2b4bc9925858 -->
+- [ ] Trang 175 — chính tả: "natri→nature", "spironolactone", "furosemide", "mmol→mom", "canrenone", "canrenoate" <!-- hash:69400db9a60d22b12b77491b6b050fed1a9b35a5 -->
+- [ ] Trang 176 — chính tả: "furosemide", "spirononactone", "spironolactone", "natri→nature", "mmol→mom" <!-- hash:31b057fee131cba27de3990703e4e5a4039a77c0 -->
+- [ ] Trang 177 — chính tả: "bilirubin" <!-- hash:51c33673001a896e067f27812a3aca76f21ab183 -->
+- [ ] Trang 178 — chính tả: "mm³", "cephalosporin", "piperacillin", "tazobactam", "carbapenem", "daptomycin", "vancomycin", "linezolid" <!-- hash:63168a6b761d09384c378a294bc28aed4f0cac41 -->
+- [ ] Trang 179 — chính tả: "coli", "enterococcus", "ceftriaxone", "cefotaxime", "imipeneme", "meropenem", "piperacillin", "vancomycin", "linezolid", "bilirubin", "creatinin→creatinine" <!-- hash:ca29e1b20fe2a4d147bef17f2ddcd6abc6641d81 -->
+- [ ] Trang 180 — chính tả: "lactulose", "rifaximin", "aspartate", "metronidazole" <!-- hash:9e8e1ba01cb6e165d588dc94f93f4cc044e4c20c -->
+- [ ] Trang 181 — chính tả: "gelatinase", "lipocalin", "terlipressin", "midodrine", "octreotide" <!-- hash:42c2ac1be767cb536a98b543d5775a1afb1bc20c -->
+- [ ] Trang 182 — chính tả: "bilirubin", "natri→nature", "norfloxacin", "ceftriaxone", "rifaximin", "quinolone", "ciprofloxacin", "levofloxacin", "lactulose" <!-- hash:96f59f67b88131a7257c644540406b0722ff0996 -->
+- [ ] Trang 183 — chính tả: "lactulose", "rifaximin", "carcinom", "hepatocellular", "folic" <!-- hash:285eefc371e6626d38706e796ea8bd5cdc89c74b -->
+- [ ] Trang 184 — chính tả: "elearning", "edu", "hepatology", "decompensated", "schiff", "sorrrell", "maddrey", "lippincott", "fauci", "hendrik", "disese" <!-- hash:8b536205b1a752b77ad9f19a3081f0faead9ba22 -->
+- [ ] Trang 186 — chính tả: "natri→nature", "clorua→cloud", "calci→cali" <!-- hash:79b0c7ce289dae5a0598f9ad0f6932c4e301af82 -->
+- [ ] Trang 187 — chính tả: "calci→cali", "hct", "fentanyl", "cholinergic" <!-- hash:8c90bdaa8771d3d2c03b8735afa9c5c7a6bae6e9 -->
+- [ ] Trang 188 — chính tả: "oxy→ox", "hct", "calci→cali", "magie→magic" <!-- hash:be7da44d5e261661abe532c5cbadbfdca84b027b -->
+- [ ] Trang 190 — chính tả: "carbapenem", "quinolone", "metronidazole", "imipenem", "fluroquinolone", "cephalosporine", "octreotide", "uptodate" <!-- hash:054ecbdf6c765ea165aa77d2f176b17e652bc735 -->
+- [ ] Trang 191 — chính tả: "uptodate", "yamada", "coli" <!-- hash:458ce9071cdd5bee09eae6e949d834ca694e337f -->
+- [ ] Trang 192 — chính tả: "uptodate" <!-- hash:c87d2d00047789992fe921f34a33c7cbb16b9c8f -->
+- [ ] Trang 193 — chính tả: "uptodate", "dopamin→dopamine" <!-- hash:c55f2566e8bd58cfb9aadfc1b85350eb393c36f7 -->
+- [ ] Trang 194 — chính tả: "yamada", "chylomicron" <!-- hash:19ccb25fb4d251888a653c019ba681fb4335d8e5 -->
+- [ ] Trang 195 — chính tả: "calci→cali", "latic", "fibrate", "fenofibrate", "hct" <!-- hash:b2881b0c7a3af0cb32f12848f58cfbe83d786be9 -->
+- [ ] Trang 196 — chính tả: "macrolide", "cholinergic", "fenofibrate", "ceton", "steinberg", "sleisenger", "elsevier→levier", "hana", "yamada", "willey", "conwell", "editon", "ari" <!-- hash:3114dab49cf4ba170f749546ec817e8a7877ad3d -->
+- [ ] Trang 198 — chính tả: "oxy→ox", "natri→nature", "clorua→cloud", "hematocrit", "clopidogrel" <!-- hash:8d288dc39081c783e0924759434bf9ae1425d34e -->
+- [ ] Trang 199 — chính tả: "omeprazole", "pantoprazole", "esomeprazole" <!-- hash:9f78e42e09ea2a04e49a566e3dedec4aa3ea5de1 -->
+- [ ] Trang 200 — chính tả: "hemospray", "nano", "theurapeutic" <!-- hash:cd8ceb06a18cb1d5740e0fc3eb5b60ac959b6cb5 -->
+- [ ] Trang 201 — chính tả: "intrahepatic", "portosystemic", "transvenous" <!-- hash:612e3f118390c10ea4e671641a1abe5b5d5850e9 -->
+- [ ] Trang 202 — chính tả: "octreotide", "intrahepatic", "portosystemic", "transvenous", "endothelial", "jaume", "ceftriaxone", "quinolone", "ciprofloxacin", "lactulose" <!-- hash:c9d1a6854de42bc46f5912eed81e94ecaf774574 -->
+- [ ] Trang 203 — chính tả: "vasopressin", "somatostatin", "terlipressin", "octreotide", "natri→nature", "variceal" <!-- hash:c8a29f7be3b485c237c0537a0c34fecdb19539a7 -->
+- [ ] Trang 204 — chính tả: "cyanoacrylate", "theurapeutic" <!-- hash:a25e3223fcad12503bad74b7c7b26e10a19b4dbd -->
+- [ ] Trang 205 — chính tả: "demetriades", "inaba", "lumb", "eds→ends" <!-- hash:e1572503f5ff93ef209fb25676b89ba81489ee41 -->
+- [ ] Trang 206 — chính tả: "propranolol", "nadolol", "carvedilol" <!-- hash:fb947549a5f4ce2497d9b8a95bf1005f5d0e4e5d -->
+- [ ] Trang 207 — chính tả: "propranolol", "carvedilol", "nadolol", "cyanoacrylate" <!-- hash:51d2043a38f26a8600bca8012af1252a422d379c -->
+- [ ] Trang 209 — chính tả: "propranolol" <!-- hash:92caf9819dbab7b1b503c91a2a2efb2b753daf24 -->
+- [ ] Trang 210 — chính tả: "terlipressin" <!-- hash:16f44f92d3734667688a1b381070cdacfa392b95 -->
+- [ ] Trang 211 — chính tả: "clopidogrel" <!-- hash:3f7ced1994a7143510fb48a232766d6cd2d11456 -->
+- [ ] Trang 212 — chính tả: "uptodate", "gralnek", "nonvariceal", "decompensated", "barkun", "variceal" <!-- hash:f1c9309b6fc654d00bac49be2cde4be72baab99e -->
+- [ ] Trang 214 — chính tả: "iod→i'd", "lidocain→lidocaine" <!-- hash:c3d7718535fc4a40e694e15573d8d0a7271c3159 -->
+- [ ] Trang 216 — chính tả: "lidocain→lidocaine" <!-- hash:37a989e9b56fdb3cda9d82d972598548eeceb523 -->
+- [ ] Trang 218 — chính tả: "paracentesis", "natri→nature", "catecholamine" <!-- hash:338e1dc6363abbb725f8892c314db16550a13ab3 -->
+- [ ] Trang 219 — chính tả: "natri→nature", "clorua→cloud", "thomsen", "paracentesis", "engl", "med", "drossman", "gastroenterologic", "feldman", "pathophysiology" <!-- hash:a076eaf7601ca9557f39fba8b46087c33668a83a -->
+- [ ] Trang 221 — trang ngắn <!-- hash:241874c1620215a4e0fb8fc98c5629536a347a41 -->
+- [ ] Trang 222 — chính tả: "oxy→ox" <!-- hash:5b35ff42506a3f8716c246f8702e835a12c111a9 -->
+- [ ] Trang 223 — chính tả: "oxy→ox" <!-- hash:de40b8aafbd61e523a9659aa7884824611a03c1d -->
+- [ ] Trang 224 — chính tả: "cocain→cocaine" <!-- hash:785a5e566a9c250a9c6aa8876e85a13743cdd907 -->
+- [ ] Trang 225 — chính tả: "oxy→ox", "tranexamic" <!-- hash:adda2e65544c2c35d43d9cfed7328e691741b11b -->
+- [ ] Trang 226 — chính tả: "terlipressin", "tranexamic", "oxy→ox", "cyanoacrylate" <!-- hash:e34c4d03d82ea487d0175b76e7a61515fab649f2 -->
+- [ ] Trang 228 — chính tả: "oxy→ox" <!-- hash:ed1dc67e996ce122d58e369fe21a3c1779d63d1f -->
+- [ ] Trang 229 — chính tả: "oxy→ox", "natriclorua" <!-- hash:8d842007a643989c5d80b0fa7ec0a96e2ea7f466 -->
+- [ ] Trang 230 — chính tả: "cordovilla", "hemoptysis", "ibrahim", "haemoptysis", "sakr", "ittrich", "bockhorn", "klose", "dtsch", "interventional", "fishman", "fartoukh", "voiriot", "hadad", "radchenko", "alraiyes", "yoon", "nonbronchial", "embolization", "radiographics", "hollingsworth", "vilvendhan", "bhalla", "sopko", "semin", "simoff", "lally", "slade" <!-- hash:e83e2fdcd7dd95b13c3567a0e02c1199cc4049a7 -->
+- [ ] Trang 232 — chính tả: "rhinovirus", "parainfluenza", "mycoplasma", "pneumoniae→pneumonia", "influenzae", "catarrhalis", "macrolide", "betalactam", "betalactamase", "clavulanic", "cefuroxim" <!-- hash:2d631c1d743078b60da59c268155b3390a739a39 -->
+- [ ] Trang 233 — chính tả: "pneumoniae→pneumonia", "influenzae", "catarrhalis", "legionella", "betalactam", "macrolide", "fluoroquinolone", "pencillin", "azithromycin", "clarithromycin", "quinolone", "haemophilus", "betalactamase", "lactamase", "clavulanate", "cefuroxime", "cefaclor", "ceftriaxone", "pseudomallei", "ceftazidim", "meropenem", "sulfamethoxazole", "trimethoprim", "corticoid→cricoid" <!-- hash:63efd3ca3195e83ee5c153fc2e058319df810d87 -->
+- [ ] Trang 234 — chính tả: "methicillin", "betalactamase", "betalactam", "influenzae", "catarrhalis", "clavulanate", "macrolide", "azithromycin", "clarithromycin", "fluoroquinolone", "betalactama", "quinolone", "ertapenem", "piperacillin", "tazobactam", "cefepime", "imipenem", "meropenem", "doripenem", "ciprofloxacin", "levofloxacin", "aminoglycoside", "vancomycin", "teicoplanin", "linezolid" <!-- hash:a00a6c7f5bfb2d261bc85ef80f90c2be73d20ef3 -->
+- [ ] Trang 235 — chính tả: "pneumoniae→pneumonia", "aeruginosa", "coli", "influenzae", "methicilin", "betalactam", "betalactamase", "piperacilin", "tazobactam", "ticarcillin", "clavulanate", "ceftriaxone", "fluoroquinolone", "aminoglycoside", "carbapenem", "cefoperazone", "sulbactam", "cefepime", "amikacin", "piperacillin", "levofloxacine", "imipenem", "meropenem" <!-- hash:e441c290552e351ac46448b67b2b4c65c5c79708 -->
+- [ ] Trang 236 — chính tả: "ceftazidime", "levofloxacine", "ciprofloxacine", "meropenem", "atreonam", "imipenem", "vancomycin", "teicoplanin", "linezolide", "piperacillin", "tazobactam", "amikacin", "gentamycine", "tobramycin", "pneumoniae→pneumonia", "aeruginosa", "baumannii", "coli", "cefepime" <!-- hash:38889c0fb17625a193164c41b18add828b587aee -->
+- [ ] Trang 237 — chính tả: "procalcitonin", "influenzae" <!-- hash:1d6ce5bef0e923a3b600d1893a615e0ddec7d6dc -->
+- [ ] Trang 238 — chính tả: "pneumoniae→pneumonia", "catarrhalis", "influenzae", "betalactamase", "pencillin", "coli", "aeruginosa" <!-- hash:c8efa0cde0aeb29d4c25d86e1f5de11e944f27e1 -->
+- [ ] Trang 239 — chính tả: "pneumoniae→pneumonia", "haemophilus", "influenzae", "moraxella", "catarrhalis", "macrolide" <!-- hash:bbfc643512fc70174631dfe15967c306252b5a85 -->
+- [ ] Trang 241 — chính tả: "siddiqi", "exacerbations", "int", "crisafulli", "multidiscip", "worrall", "vol", "kinkade", "marrie", "fishman", "kalil", "clin" <!-- hash:885e6f9732ed3e7e9492bb0d1adcf475c7f48d66 -->
+- [ ] Trang 242 — chính tả: "oxy→ox" <!-- hash:31d8f232321ba5916d3e7be7fee7ed30c77ede13 -->
+- [ ] Trang 244 — chính tả: "methylprednisolon", "diphenhydramin", "oxy→ox" <!-- hash:9e5f94a3048bdcdc9fde2a13d864af0514eab588 -->
+- [ ] Trang 245 — chính tả: "natriclorid", "corticoid→cricoid" <!-- hash:6cf292451130475b7070108c8564567cdbf4ffb4 -->
+- [ ] Trang 246 — chính tả: "oxy→ox", "venturi", "corticoid→cricoid" <!-- hash:e2c7ebf0af33ee1ddd2e11ce95d1844cb91510cd -->
+- [ ] Trang 247 — chính tả: "oxy→ox", "corticoid→cricoid", "cholinergic", "methylxathines", "iberiotoxin", "muscarinic" <!-- hash:22cc2cb3a7e3d4be73142ca810751adbc7b09ffc -->
+- [ ] Trang 248 — chính tả: "cholinergic", "ipratropium", "salbutamol", "fenoterol", "terbutalin" <!-- hash:6b297d1be4a0346433ceea3ea8a5fa766ee3c261 -->
+- [ ] Trang 249 — chính tả: "fenoterol", "siro", "levalbuterol", "salbutamol", "terbutaline", "arformoterol", "formoterol", "indacaterol", "olodaterol", "salmeterol", "ipratropium", "oxitropium", "aclidinium", "glycopyrronium", "tiotropium", "umeclidinium", "glycopyrrolate", "revefenacin" <!-- hash:d5adef8d25f82d3e58aa77817db955144277ea47 -->
+- [ ] Trang 250 — chính tả: "salbutamol", "ipratropium", "formoterol", "aclidium", "indacaterol", "vilanterol", "olodaterol", "tiotropium", "methylxanthine", "aminophylline", "beclometasone", "budesonide", "mometasone", "salmeterol", "fluticasone", "furoate", "umeclidinium", "glycopyrronium", "rofumilast", "erdosteine", "carbocysteine", "acetylcysteine" <!-- hash:f02526a928b604dc3bed8929cf7967d3cb4263d7 -->
+- [ ] Trang 251 — chính tả: "corticoid→cricoid", "methylprednisolone", "prednison", "prednisolon", "calci→cali", "prednisone" <!-- hash:dee8db5a4120d034a594a991af480c892bbf084c -->
+- [ ] Trang 252 — chính tả: "budesonide", "eosinophile", "corticoid→cricoid" <!-- hash:5517392493d09c3568ca6b9374a8eb85b82645d4 -->
+- [ ] Trang 253 — chính tả: "roflumilast", "azithromycin" <!-- hash:1602155e96d4c614a4a9b9190c6b99b4861f54d6 -->
+- [ ] Trang 254 — chính tả: "formoterol", "corticoid→cricoid" <!-- hash:a05630f43c0ef3e0d25e9c9277bef6a682f0b70e -->
+- [ ] Trang 255 — chính tả: "fenoterol", "albuterol", "itraconazole", "formoterol", "tiotropium", "leukotrien" <!-- hash:4b4e56b84a0355fa21eb8961b81e2eedb097322b -->
+- [ ] Trang 256 — chính tả: "formoterol", "budesonide", "beclometasone", "tiotropium" <!-- hash:60b3bb7d09b270200285dbafb180d1895e4c8756 -->
+- [ ] Trang 257 — chính tả: "tiotropium", "azithromycine" <!-- hash:747d8769f3678fa41ee5b9f826efd89785427f6c -->
+- [ ] Trang 258 — chính tả: "corticoid→cricoid", "beclometasone", "dipropionate", "budesonide", "ciclesonide", "fluticasone", "furoate", "propionate", "mometasone", "methylsolone", "methylprednisolone" <!-- hash:bb578b4ad23c9f10d7eaf7b5eccec1addfa090a7 -->
+- [ ] Trang 259 — chính tả: "oxy→ox", "methylsolone", "combivent" <!-- hash:99b9ce6c4c81aa0cb0212bb5ad02d430875c6be8 -->
+- [ ] Trang 260 — chính tả: "mm³", "azithromycin", "alvar" <!-- hash:817e89145abeded6db9651f626526d1d66de0d32 -->
+- [ ] Trang 261 — chính tả: "oxy→ox" <!-- hash:93b79e53b5028761b8d81900169fb3a44631f28b -->
+- [ ] Trang 262 — chính tả: "oxy→ox", "pathophysiology" <!-- hash:473092c008fa295bbf7b339350966dc4f3489f0e -->
+- [ ] Trang 263 — chính tả: "carbamino", "oxy→ox", "khuyếch" <!-- hash:569758f261796cb2a9d4439d6acca751fc8482cc -->
+- [ ] Trang 264 — chính tả: "oxy→ox", "pathophysiology" <!-- hash:8599be9df27a937b8723e04661edc1bdb7eb0c73 -->
+- [ ] Trang 266 — chính tả: "amiăng", "oxy→ox" <!-- hash:ecfb9655bf97d516e753a015b4df50894dabe7c2 -->
+- [ ] Trang 267 — chính tả: "oxy→ox", "magie→magic", "troponin→tropeolin" <!-- hash:057f267ceff26329fb57bea7e159f82051ebda4e -->
+- [ ] Trang 268 — chính tả: "oxy→ox", "corticoid→cricoid", "histamin" <!-- hash:df77243478f81207cd37f8aaea20d8b597b4b08b -->
+- [ ] Trang 269 — chính tả: "oxy→ox" <!-- hash:aaf4035d972446aa19b0eed21527f240ebb06ccb -->
+- [ ] Trang 270 — chính tả: "oxy→ox" <!-- hash:b09829e5b302698f786a6b955b2dbfb5a426ea4f -->
+- [ ] Trang 271 — chính tả: "oxy→ox" <!-- hash:d47d7e32acb921d115f3da59f4c0ea8d670c3846 -->
+- [ ] Trang 272 — chính tả: "oxy→ox" <!-- hash:1cec5d4374a0f1b2038c5c66a45d1fd9fee74c9d -->
+- [ ] Trang 273 — chính tả: "oxy→ox" <!-- hash:362be1154971a9cacbd5851ea8197454ec1e6a18 -->
+- [ ] Trang 274 — chính tả: "oxy→ox", "nmol" <!-- hash:96704fdf3a0eaf4c00511c8988a4d15558c9551c -->
+- [ ] Trang 275 — chính tả: "oxy→ox", "venturi" <!-- hash:1eabdee4d223533193d82ce0ad50f5b24ec2fff3 -->
+- [ ] Trang 276 — chính tả: "oxy→ox" <!-- hash:ba541dc3fce02ea3908eef840bdd4001cc4cbed4 -->
+- [ ] Trang 277 — chính tả: "oxy→ox", "oxygenator" <!-- hash:64cc4897f0e84c1a5d575a7effa9abc969cc79c0 -->
+- [ ] Trang 278 — chính tả: "oxy→ox" <!-- hash:017d43001ef5b611f043342775c89730791a2503 -->
+- [ ] Trang 279 — chính tả: "oxy→ox", "mmol→mom" <!-- hash:53b38d64ac0aa006bdb90eca1f07f26e24aae091 -->
+- [ ] Trang 280 — chính tả: "oxy→ox" <!-- hash:bb1335d26d8c89c208cd196c5dfe5d1f9a8c806b -->
+- [ ] Trang 281 — chính tả: "oxy→ox", "elsevier→levier", "driscoll", "earis", "pathophysiology", "lippincott", "esmond", "mosenifar", "eds→ends" <!-- hash:0452353e8b5a9e9139da8a6fd30e2c2662b20a11 -->
+- [ ] Trang 283 — chính tả: "oxy→ox", "furosemide", "bumetanide", "hydrochlorothiazide", "metolazone", "spironolactone", "triamterene" <!-- hash:e3a626da681d8a95c7592b667b53b8cec5a296b1 -->
+- [ ] Trang 284 — chính tả: "lactamase", "amoxiclav", "piperacillin", "tazobactam", "metronidazole", "cephalosporin", "aminoglycoside", "macrolide", "clindamycin", "ciprofloxacin", "carbapenem", "pseudomonas", "pneumoniae→pneumonia", "milleri", "intermedius", "coli", "spp" <!-- hash:98411219128ca166534765554e087f200985a803 -->
+- [ ] Trang 285 — chính tả: "spp", "milleri", "pneumoniae→pneumonia", "intermedius", "enterobacteriaceae", "coli", "fusobacterium", "bacteroides", "peptostreptococcus", "methicillin", "pseudomonas", "aeruginosa", "klebsiella" <!-- hash:52f530344a45ef895a9a9aa5663f0ed80e5cbd7f -->
+- [ ] Trang 286 — chính tả: "rifampin", "pyrazinamide", "ethambutol" <!-- hash:2d7e159537991061fd5ba05f5e33dd21d1114a84 -->
+- [ ] Trang 287 — chính tả: "bleomycin", "tetracyclin→tetracycline", "benzodiazepine", "oxy→ox" <!-- hash:fd37e5ac356af00f56cdeb0af625bac61f9c317a -->
+- [ ] Trang 290 — chính tả: "levofloxacin", "amikacin", "cefotaxim", "ceftazidim", "azithromycin" <!-- hash:ff902eeed34d2bed7d57597911c114b8d1abb07e -->
+- [ ] Trang 292 — chính tả: "josé", "porcel" <!-- hash:6e2ab4b17ee8a58cbb8097fc8bad25c19ad400c5 -->
+- [ ] Trang 293 — chính tả: "josé", "altmann", "intra", "fibrinolytic", "parapneumonic", "cochrane", "engel", "bhuniya", "thoracentesis", "simoff", "suppl", "schiff", "iyer", "sahn", "grippi", "eds→ends", "fishman" <!-- hash:91e1650f63237e16d074b0efcf825da89901b79c -->
+- [ ] Trang 294 — chính tả: "oxy→ox" <!-- hash:94bfb8d0c7be5719e9041c46d024bd4470440f5a -->
+- [ ] Trang 295 — chính tả: "oxy→ox", "intl", "vyaire", "lidocain→lidocaine" <!-- hash:11dd2ae582380b0433fa6185c8e22c7a7f444847 -->
+- [ ] Trang 297 — chính tả: "labo" <!-- hash:e3aff5a7f7020b898b9e56bf4c468b4c40835578 -->
+- [ ] Trang 299 — chính tả: "kellum", "crit" <!-- hash:4c808cd2730a3ced4c632fe3cd4df445c2477961 -->
+- [ ] Trang 308 — chính tả: "salbutamol", "propionate", "methate", "budesonide", "fluticasone", "ipratropium", "colisti" <!-- hash:01f9054c6f4186dfb646b46a78c4cf6a555ea2ce -->
+- [ ] Trang 310 — chính tả: "usmani", "ther", "chrystyn", "lavoriniet", "burchett", "aerosolized", "kamin", "physico", "nebulizers", "sanchis" <!-- hash:2466e30e66bfc586652bfa75ffe5061de8d6b774 -->
+- [ ] Trang 312 — trang ngắn <!-- hash:346fe48d35f9ac540c46e16bd08d6401181135b3 -->
+- [ ] Trang 314 — chính tả: "microalbumin", "angiotensin" <!-- hash:08c9b3c32e5531887022d856997451ac89b9d307 -->
+- [ ] Trang 315 — chính tả: "statin→station", "angiotensin", "mmol→mom" <!-- hash:25fa178ad1d50c827151843f605df60b958766fc -->
+- [ ] Trang 317 — chính tả: "angiotensin", "calci→cali", "bicarbonat", "microalbumin", "phospho→phosphor", "natri→nature" <!-- hash:4404d40e03b3c529db7d48f9e0167c4c78ee2ea1 -->
+- [ ] Trang 318 — chính tả: "natri→nature", "thiazide→thiazine", "aldosteron→aldosterone", "calciclorua", "calcigluconat", "salbutamol", "natribicarbonate", "furosemide", "resonium", "natribicarbonat", "calci→cali" <!-- hash:53639755301f9be4e61fb46221dfb0941bf69214 -->
+- [ ] Trang 319 — chính tả: "calcitriol", "calci→cali", "fibrosa", "adynamic", "phosphat", "phospho→phosphor", "sevelamer", "hydroxyt", "socola", "mg²", "erythropoetin", "transferrin", "folate→foliate" <!-- hash:471aa260087aada9c5e89d6b2f8bb6aed1588646 -->
+- [ ] Trang 320 — chính tả: "erythropoetin" <!-- hash:2db6dd180bb700f665f9e5833a528996eb4b99f1 -->
+- [ ] Trang 321 — chính tả: "demopressine", "vaccin" <!-- hash:94313d77a11209b5ba17a169876e2295be95878b -->
+- [ ] Trang 323 — chính tả: "calci→cali", "perindopril", "mmol→mom", "clorua→cloud", "furosemide", "kayexalate", "µmol" <!-- hash:aeea27ce2af6f8832c9430e12c0323289d18ba65 -->
+- [ ] Trang 324 — chính tả: "ferritine", "transferrin", "erythropoietin" <!-- hash:2dd8c6f9dfd4c291bf42aff942787dd36e61d6c2 -->
+- [ ] Trang 325 — chính tả: "nephrology" <!-- hash:7926626679ef6da6710549072adc547694e12fb9 -->
+- [ ] Trang 326 — chính tả: "nitơ" <!-- hash:548e9feb2e7000ecf0f3da2fca33bc86e64118b8 -->
+- [ ] Trang 327 — chính tả: "calci→cali", "nonsteroid", "prostaglandin", "angiotensin", "glomerular" <!-- hash:1a1cd8b9d09ef0fbf95320d4d5d92838fb75fe1a -->
+- [ ] Trang 328 — chính tả: "prostaglandin", "angiotensin", "aminoglycoside", "methicilline", "cholinergic" <!-- hash:9125dba838c18712551634ee4613fc5a1642a092 -->
+- [ ] Trang 329 — chính tả: "glomerular", "calci→cali" <!-- hash:67d6b9cf8d0ae16751bdf1f394c0c97b962733d0 -->
+- [ ] Trang 330 — chính tả: "eosinophile", "ethylen", "indinavir", "sulfadiazine" <!-- hash:000eeecb554fbb2b4d2d304d60cfe7abe70a74f1 -->
+- [ ] Trang 331 — chính tả: "natri→nature" <!-- hash:58276377fad8ee575ad18b2b694b31df8fd85358 -->
+- [ ] Trang 333 — chính tả: "iod→i'd", "acetylcystein", "aminoglycosides", "cisplatin", "tenofovir", "vancomycin", "zoledronate", "aristolochic", "tacrolimus", "nonsteroid" <!-- hash:0bb81521e9925d0fcf741c479fc99b750e24c518 -->
+- [ ] Trang 334 — chính tả: "cryoglobulin", "angiotensin", "antobody" <!-- hash:1783029c45c700aedeea8c26d8a5ca9a683c42af -->
+- [ ] Trang 335 — chính tả: "natri→nature", "ceton", "phospho→phosphor", "calci→cali", "hormon", "erythropoietin" <!-- hash:4ca0f09b3f3d8c309927882ab71e5bdeb91eb6d2 -->
+- [ ] Trang 336 — chính tả: "aminoglycoside", "allopurinol", "rasburicase", "natri→nature", "vasopressin" <!-- hash:90033ae5cefb138dff8d8423535dadae8952e728 -->
+- [ ] Trang 337 — chính tả: "gluconate", "mmol→mom", "phospho→phosphor", "sevelamer", "hydroxyde", "calci→cali", "magne→magnet", "nitơ" <!-- hash:603e92e9bf16646296a52d91da4196da92e871b4 -->
+- [ ] Trang 338 — chính tả: "natribicarbonate", "natri→nature" <!-- hash:3fce0a2698f675be8caae24bdf73ac70068c67d8 -->
+- [ ] Trang 339 — chính tả: "creatinin→creatinine", "bellomo", "crit", "rahman" <!-- hash:04b37b0269bd5746c71d6c23495ccad53b781a6c -->
+- [ ] Trang 340 — chính tả: "asymtomatic" <!-- hash:5a82801fbb15e54cc730049c90db677efbcf233d -->
+- [ ] Trang 343 — chính tả: "coli", "fimbriae", "aerobactin" <!-- hash:a5e403de657a7a26c5fc0e97b7055fdbb7d59eb6 -->
+- [ ] Trang 344 — chính tả: "coli", "saprophyticus" <!-- hash:052c5668649355d4d89cca95fb87c4116b389f0b -->
+- [ ] Trang 345 — chính tả: "enterococci", "coli", "citrobacter", "spp", "enterobacter", "aeruginosa", "mirabilis", "klebsiella", "pseudomonas", "saprophyticus" <!-- hash:f700123deb8ad37eaadddcb0c2e2946728dc4312 -->
+- [ ] Trang 346 — chính tả: "trachomatis", "gonorrhoeae", "spp", "vaginalis" <!-- hash:f802bd5c7e4dc2eb771af7113c6d4fffbde71069 -->
+- [ ] Trang 347 — chính tả: "nitrofurantoin", "monohydrate", "macrocrystal", "trimethoprim", "sulfamethoxazole", "cefpodoxime", "proxetil", "fosfomycin", "fluoroquinolone", "clavulanate", "ciprofloxacin", "fluoroquinolones", "levofloxacin", "ofloxacin", "coli" <!-- hash:6fe088df7cab82ed8e14cf5d491bf70cb934cffb -->
+- [ ] Trang 348 — chính tả: "fluoroquinolone", "fluoroquinolones", "cefixime", "cefpodoxime", "cefprozil", "cefaclor", "clavulanate", "vitro", "proxetil", "ciprofloxacin", "cephalosporin", "phenazopyridine", "natri→nature", "ceftriaxone", "enterococus", "cephalosprine", "nitrofurantoin", "fosfomycin" <!-- hash:5efaaa26eece3f98a050b64b3225503195e787f7 -->
+- [ ] Trang 349 — chính tả: "lactamase", "sulbactam", "ticarcillin", "clavulanate", "piperacillin", "tazobactam", "imipenem", "cilastatin", "ceftriaxone", "enterococci", "gentamycin", "cefepime", "fluoroquinolone", "ciprofloxacin", "levofloxacin", "gentamicin", "trimethoprim", "sulfamethoxazole", "aztreonam", "meropenem", "ertapenem", "ceftolozane", "ceftazidime", "avibactam", "vancomycin", "methicillin" <!-- hash:75f729d65053ce6a1dc7d7198629b4191784d48c -->
+- [ ] Trang 350 — chính tả: "ciprofloxacin", "fluoroquinolone", "levofloxacin", "trimethoprim", "sulfamethoxazole", "cefpodoxime", "proxetil", "enterococci", "carbapenem" <!-- hash:46a3a912ea86013c64ac6b20190de0a4fd9c8883 -->
+- [ ] Trang 351 — chính tả: "mirabilis", "spp", "fluoroquinolone", "moxifloxacin", "nitrofurantoin", "fosfomycin", "methicillin", "vancomycin" <!-- hash:716ac95ea5908919471cf47dd3351eb9f2b507f1 -->
+- [ ] Trang 352 — chính tả: "coli", "enterococci", "pneumoniae→pneumonia", "aeruginosa", "mirabilis", "ceton" <!-- hash:0b98926a0c4e9d05f7ca1b00a2a3ff6e8b129d41 -->
+- [ ] Trang 353 — chính tả: "fluoroquinolone", "coliform" <!-- hash:2f9214300c5fae337aa32ffd2f2c109615c82dea -->
+- [ ] Trang 354 — chính tả: "trimethoprim", "sulfamethoxazole", "nitrofurantoin", "cefaclor", "cefalexin", "cephalexin", "norfloxacin", "fluoroquinolone", "ciprofloxacin", "ofloxacin", "sulfemethoxazole", "ceftriaxone", "meropenem" <!-- hash:2a4ecdb590e773f85af78c61320d120c8aa48820 -->
+- [ ] Trang 355 — chính tả: "hooton", "nicolle", "kalpana", "trautner", "liang" <!-- hash:3037959be284f3345240c978b8c75f0b07de2c6f -->
+- [ ] Trang 357 — chính tả: "creatinin→creatinine", "albmin" <!-- hash:137102d5a24c3efd3d24fb0aac5af7b1425b856c -->
+- [ ] Trang 358 — chính tả: "angiotensin", "iod→i'd" <!-- hash:bdc3cbcf99a533b2c9af296a1f3cdeaaa51211dc -->
+- [ ] Trang 359 — chính tả: "phospho→phosphor", "angiotensin" <!-- hash:c5f89d4106d2de7286b1cd1c5ac1813594b0d3dc -->
+- [ ] Trang 360 — chính tả: "natri→nature" <!-- hash:1d1d2cd7bbfa9bece58305946021111aec7b7e89 -->
+- [ ] Trang 361 — chính tả: "natri→nature", "insuline" <!-- hash:8b5111cfb0066c04325b7e8c41bae1888540fc9e -->
+- [ ] Trang 362 — chính tả: "glycated", "fructosamine", "carbamyl" <!-- hash:2f16f90e2f37190a59bb9a08064fb605bdebdd82 -->
+- [ ] Trang 363 — chính tả: "oxy→ox", "angiotensin", "inflammasome" <!-- hash:f74cfce34afaa083db86ac663d6965f6d897f8d7 -->
+- [ ] Trang 364 — chính tả: "insulins", "glucosidase" <!-- hash:9ebcb3c58a31d2917c5df5129195c236ca1e6776 -->
+- [ ] Trang 365 — chính tả: "canagliflozin", "empagliflozin", "dapagliflozin" <!-- hash:aa0cad867731d50cd0d248c729164103bceb9184 -->
+- [ ] Trang 366 — chính tả: "microalbumin", "creatinin→creatinine", "natri→nature", "angiotensin" <!-- hash:45147b142a704f3e2b53e9565b75ed7ef86e31bf -->
+- [ ] Trang 367 — chính tả: "thiazide→thiazine", "calci→cali", "dihydropyridine", "mineralocorticoid", "spironolactone", "eplerenone", "finerenone" <!-- hash:1cddfb884ccba3a337586507c71397a15c00d030 -->
+- [ ] Trang 368 — chính tả: "angiotensin", "creatinin→creatinine" <!-- hash:5d12e739f57e994fae1cbe63c074a4a676609539 -->
+- [ ] Trang 369 — chính tả: "microalbumin", "angiotensin" <!-- hash:b1fa4ed1270d9af00dce17919f3dcc01b8f16256 -->
+- [ ] Trang 370 — chính tả: "fornoni", "najafian", "eds→ends", "elsevier→levier", "feehally", "floege", "tonelli", "nephrology" <!-- hash:a3d57dd8cee85a23e6898b14ebc083a9916fa7c7 -->
+- [ ] Trang 373 — chính tả: "catecholamine", "hydroxysteroids" <!-- hash:a4011d1aabc978d38c301b19a740922eb7f82168 -->
+- [ ] Trang 374 — chính tả: "povidine" <!-- hash:92042b8c466209fd22aa4714317aaa28d7663ee7 -->
+- [ ] Trang 375 — chính tả: "pre" <!-- hash:90b0490262c6a969441d5cbc60da0e3f5b0e84d6 -->
+- [ ] Trang 378 — chính tả: "bilirubin", "oxy→ox", "biliverdin", "urobilinogen", "urobilin", "trichomonas" <!-- hash:befa257c8c7f839df40fe2ea5bec282b5af2f509 -->
+- [ ] Trang 380 — chính tả: "bilirubin", "urobilinogen" <!-- hash:c36b92b13fa993f1115b0930f58cc16cd4c82907 -->
+- [ ] Trang 381 — chính tả: "allopurinol", "calci→cali" <!-- hash:51da10dfa73638f38342abeeb32cfc8d0aef2558 -->
+- [ ] Trang 382 — chính tả: "natri→nature", "ivabradine", "pre" <!-- hash:c869dd93173c90a4863e03ba67f0145ebdefd6de -->
+- [ ] Trang 383 — chính tả: "nicorandil", "ranolazine", "oxy→ox" <!-- hash:be38a5b99324636a97edcb47967f0677f0011908 -->
+- [ ] Trang 384 — chính tả: "trimetazidine" <!-- hash:72e5e354f4edf29ce793e0e62357b4e000541d7f -->
+- [ ] Trang 385 — chính tả: "vnuhp", "vnuhcm", "edu" <!-- hash:5598120cc8c21fec8c7a19281588de2666fc71b6 -->
+- [ ] Trang 386 — trang ngắn | chính tả: "bomonnoikhoaytphcm", "edu" <!-- hash:e29bab348269bd36fa436421c15992e493abb461 -->
