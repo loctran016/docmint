@@ -1,0 +1,165 @@
+# Báo cáo kiểm tra chất lượng
+
+Đánh dấu `[x]` sau khi đã rà soát trang tương ứng.
+
+- [ ] Trang 1 — trang ngắn <!-- hash:21c22841cd6fa9f29e05b44b6a86b369bb73ed7f -->
+- [ ] Trang 3 — trang ngắn <!-- hash:c8684495f7b78810ddd9ecc9e5e0e3478354affb -->
+- [ ] Trang 8 — trang ngắn <!-- hash:f4b94f913bdacd79714f7f02e2fd3a8ac6e541a3 -->
+- [ ] Trang 13 — chính tả: "nonsteroid→nonsteroidal", "iondinated→indicated", "lipiodol" <!-- hash:96b474c10e4b37b7cf8f3ace3f218c51a80df5f2 -->
+- [ ] Trang 14 — chính tả: "trachomatis→trachomas" <!-- hash:b3157affb72d5f6af3d91e3f8be59dd81966fb15 -->
+- [ ] Trang 15 — chính tả: "trachomatis→trachomas", "peptidoglycan", "oxid→oxide", "pannekoek", "iod→i'd" <!-- hash:ea95dad4a388ea45a8b3473e0f6b91d5fc1c3161 -->
+- [ ] Trang 16 — chính tả: "lipopolysaccharide", "trachomatis→trachomas" <!-- hash:501c4a6385373428c4ef34a3fbc7feeeafb9bc1c -->
+- [ ] Trang 17 — chính tả: "trachomatis→trachomas", "anteflexio" <!-- hash:ec04ab6c26e574fec529c7434e7ae75c23ab5f93 -->
+- [ ] Trang 23 — chính tả: "lympho→lymph", "basalis→basalts", "capsularis→capsular", "parietalis→parietals" <!-- hash:829f1b72c34ce2172b0053966ddafe5360267783 -->
+- [ ] Trang 24 — chính tả: "transabdominal", "transvaginal" <!-- hash:c8c68f434f572cbc9170d114b269751a9acd1c36 -->
+- [ ] Trang 27 — chính tả: "proteoglycans", "proteoglycan" <!-- hash:709cb569d4d13dd398c76833390d6ddefa131dec -->
+- [ ] Trang 29 — chính tả: "feto→veto", "cytokines→cytosine's", "lympho→lymph", "prostaglandin" <!-- hash:445a7ab19aac8f83a16060470af2baeef6f526bb -->
+- [ ] Trang 30 — chính tả: "vitro→nitro", "vivo→vive", "prostaglandin", "virachgyne", "blogspot", "pinterest→interest" <!-- hash:c45e560715b8b9f365b8159ab1ddb3cba4ce7810 -->
+- [ ] Trang 31 — chính tả: "leiomyomas" <!-- hash:7853179e9f0fd87123df82c4ccc38fbe70d63075 -->
+- [ ] Trang 32 — chính tả: "myofibroblasts", "edu→du", "diagnosticpathology", "biomedcentral" <!-- hash:5647cbe9c5d9806829161d4a7041dd8450d4d431 -->
+- [ ] Trang 33 — chính tả: "cmdrc→cmdr" <!-- hash:3ccaf9a63eb6ce694a0c422f500b309528601fe3 -->
+- [ ] Trang 36 — chính tả: "lympho→lymph", "microbiome→microtome", "microbiota" <!-- hash:b99d39e7d6a0e823089caeacdfe3f58304beb0ab -->
+- [ ] Trang 37 — chính tả: "med→me", "unsw→know", "edu→du", "crispatus→crispate", "iners→miners", "gasseri→gasser", "jensenii→jensen" <!-- hash:7517ebc92de9be50c28fc624adfae3cdfa10f0a7 -->
+- [ ] Trang 38 — chính tả: "crispatus→crispate", "homolactic", "heterolactic", "gasseri→gasser", "iners→miners", "jensenii→jensen", "femsre→female", "oxfordjournals", "org→or", "vaginalis→vaginal", "spp→spy" <!-- hash:c7eb98949b3146c721fd11ac7a0c0df3b922dede -->
+- [ ] Trang 39 — chính tả: "vitro→nitro", "mcwealthcare" <!-- hash:27ff29df506ddb88448d2e0527bd2f44ef530b56 -->
+- [ ] Trang 40 — chính tả: "ovarium→ovarian", "progesteron→progesterone" <!-- hash:db7a8ba001491086ab515ab414b4ff6cea8ab865 -->
+- [ ] Trang 45 — chính tả: "zona→zone", "pellucida→pellucid" <!-- hash:81fd8dc074b37667bbda478b9b4c36cdcd388b26 -->
+- [ ] Trang 46 — chính tả: "hyaluronate", "oophorus", "radiata→radiate" <!-- hash:d5759c61699b0c127d694f904404d4d7c0b2c093 -->
+- [ ] Trang 47 — chính tả: "androstenedione", "aromatase→aromatize", "glycosaminoglycan" <!-- hash:734f7667feb32112ae1e0718b50b885ac9261fe6 -->
+- [ ] Trang 48 — chính tả: "folliculogenesis", "preovulatory", "atresia→amnesia", "callen→called", "obstertrics→obstetrics", "hamn→damn" <!-- hash:a1ea5972e667a0def961734aed35e9590a6ac27a -->
+- [ ] Trang 49 — chính tả: "estrane→estrange", "androstane", "pregnane→pregnant" <!-- hash:38ace64f81cf52f8947513f8a825c7797817783c -->
+- [ ] Trang 50 — chính tả: "hydroxylation→hydrolyzation", "monooxygenase", "conenzym→coenzyme", "isomerisation", "pregnenolone", "oxy→ox" <!-- hash:b0619a9f67c3a314f655f0418193d7283438d62e -->
+- [ ] Trang 51 — chính tả: "aromatization→dramatization", "metyl→metal", "mineralocorticoids", "hydroxylase→hydroxyls", "hydroxypregnenolone", "hydroxyprogesterone", "hydroxysteroid", "deoxycortisol", "synthase→syntheses" <!-- hash:340349637c98ea50b0362b55ddef9b53a70be9d9 -->
+- [ ] Trang 52 — chính tả: "glucuronic", "pregn→preen", "ene→one", "progestogen", "pregnandiol", "glucuronate" <!-- hash:70a9b0599dd5a83c6d59277b7c6db69e4347c4a8 -->
+- [ ] Trang 53 — chính tả: "dimerization", "coactivator→activator" <!-- hash:8e1a5b2a0cbe6bb458550dc15acaade21a1f8adb -->
+- [ ] Trang 55 — chính tả: "chemokine", "cofactors→factors" <!-- hash:3ca777de52381980b50a548ea9b71267816bfb0d -->
+- [ ] Trang 56 — chính tả: "endothelial→endothelia", "synthase→syntheses" <!-- hash:7edc4cc04db54de578008c383fc5d94adf612a5e -->
+- [ ] Trang 57 — chính tả: "tyrosin→tyrosine", "calci→cali", "oxy→ox", "superoxide→peroxide", "phosphoryl→phosphorus" <!-- hash:08b8e1ccd1758897bd4cc08d4fad563e61b1c8f4 -->
+- [ ] Trang 58 — chính tả: "glucocorticoid", "mineralocorticoid", "nongenomic" <!-- hash:d55064dee365c6a30e95014e1fd95e8864b0db71 -->
+- [ ] Trang 59 — chính tả: "coregulator→regulator", "mitogen→nitrogen" <!-- hash:92f3cc1f62d16a1e5a8ce725f93750771e467143 -->
+- [ ] Trang 63 — chính tả: "guyton→button", "jie→die" <!-- hash:69ac3fe7219cb4576e9f223e8cbd73208b2ce3e8 -->
+- [ ] Trang 64 — chính tả: "langman→hangman" <!-- hash:83d3ab4f756c324ab4f6f63828a788bf85aaa34d -->
+- [ ] Trang 65 — chính tả: "archimetra", "archimyometrium", "neometra→geometry" <!-- hash:23be9a2e8429d14612eedc07fc4355a1e8343677 -->
+- [ ] Trang 66 — chính tả: "langman→hangman" <!-- hash:232d16b62db0e1a58fe066b8f73ddc624c15fb64 -->
+- [ ] Trang 68 — chính tả: "subseptate", "behr→bear", "vol→vow", "nussbaum", "sadler→sadder", "langman→hangman", "schoenwolf", "bleyl→blew", "brauer→braver" <!-- hash:43b7660ea73b2115632853576efe47c90829ccaf -->
+- [ ] Trang 71 — chính tả: "transcriptome→transcriptive" <!-- hash:449515027ff448c4d4992cfd0be452bd9522efcc -->
+- [ ] Trang 72 — chính tả: "trachomatis→trachomas" <!-- hash:c0a38cb928696a3f62328d204fbfebaca9043e69 -->
+- [ ] Trang 73 — trang ngắn <!-- hash:93e73496cb1258c34def327f2e5dfc7d4d48bab5 -->
+- [ ] Trang 74 — chính tả: "dartos→darts" <!-- hash:e9e264a2132998f2e50a1b518a3542b0df816cec -->
+- [ ] Trang 75 — chính tả: "dartos→darts" <!-- hash:e9ed451ed2487a5a42b1f1bce6ce58ca56ab6330 -->
+- [ ] Trang 78 — chính tả: "ductus→ducts", "deferentis→deferential", "diverticular→diverticula", "excretorius", "ejaculatorius→ejaculators", "colliculus", "seminalis→seminal" <!-- hash:cd7c63493a1b931a425a6403a02c91ec5ee5548e -->
+- [ ] Trang 79 — chính tả: "pampiniformis", "vestigium→vestigial", "processus→processes", "vaginalis→vaginal", "tunica→tunic", "albuginea", "mediastinum" <!-- hash:c2805789ea570feb64a90d8fca8b9aa199ffd97e -->
+- [ ] Trang 80 — chính tả: "seminiferous→spiniferous", "tunica→tunic", "vaginalis→vaginal", "tubuli→tumuli", "ductuli→ductile", "efferente→efferent", "pararosaniline" <!-- hash:325b0a8493b62f4cc9158bbb905f881e36f538c0 -->
+- [ ] Trang 81 — chính tả: "seminiferous→spiniferous", "tunica→tunic", "propria→peoria", "myoid→hyoid", "spermatogenesis→spermiogenesis" <!-- hash:3b2c7b45e2d29566308c2c29d67734cc49189275 -->
+- [ ] Trang 82 — chính tả: "ribosom→ribosome", "dynein→dyeing" <!-- hash:2aed293dfa6dc9f77d6bbd97942f6f954b2134a1 -->
+- [ ] Trang 83 — chính tả: "lysosom→lissom" <!-- hash:95000e12f6e1e3c9f2a5b35000147aab7eebebe0 -->
+- [ ] Trang 84 — chính tả: "adluminal→luminal", "lysosom→lissom", "tetosterone→testosterone", "peptid→peptic", "inhibin→inhibit", "mullerian→mullein" <!-- hash:bc4548c881f0a0249a893275ae556103c022b5ed -->
+- [ ] Trang 85 — chính tả: "lysosom→lissom", "masto→mast" <!-- hash:c6101197fd48cc658fe7cc8b4e5f6e8eab256619 -->
+- [ ] Trang 86 — chính tả: "tetosterone→testosterone", "pregnenolone", "axetat→acetate", "benzodiazepine", "hydroxysteroid", "hydroxylase→hydroxyls", "lyase→lease" <!-- hash:a5875ca0a9d5d86c965ee3cb69b9e4b2f8817f83 -->
+- [ ] Trang 87 — chính tả: "inhibin→inhibit", "activin→action", "prostaglandins", "adrenergic", "androgens→androgen's" <!-- hash:0dfe8afbf47a1608af3ea9d2c74ec36a7e37b919 -->
+- [ ] Trang 88 — chính tả: "piwi→kiwi", "spermatogenesis→spermiogenesis", "spermatogonia→spermatogonium", "synaptonemal", "chiasmata→charismata", "homologs→homology", "ductus→ducts", "epididymidis→epididymis", "deferens→deferent" <!-- hash:782de2de4fa61e0480db40a6778188a9a1ad7792 -->
+- [ ] Trang 89 — chính tả: "trichrome→trichome", "ductus→ducts", "epididymidis→epididymis", "stereocilia", "deferens→deferent" <!-- hash:abac26824d78b48ea37c2e0141d99be525f39b39 -->
+- [ ] Trang 90 — chính tả: "endopelvic" <!-- hash:a01450158afc838118a18570396a2a2452977792 -->
+- [ ] Trang 91 — chính tả: "detrusor→detrusion", "roehrborn" <!-- hash:e01fc427005b3d7d584c7920ec38f4dc3c9f0e84 -->
+- [ ] Trang 93 — chính tả: "utricular→auricular" <!-- hash:5e37a17647ec4712c79ec367fb65f4396a4c9149 -->
+- [ ] Trang 94 — chính tả: "serotonergic", "dopaminergic", "cholinergic", "adrenergic", "oxytocinergic", "aminobutyric" <!-- hash:cc77f4c2f9980165997aa802b62398dca8bc497f -->
+- [ ] Trang 95 — chính tả: "serotonergic", "synap→snap", "netter→better", "marieb→marie", "wein→win", "kavoussi", "partin→parting", "junqueira" <!-- hash:c69847ae7e151ec9fb8c58d160c5f2b1f40f0460 -->
+- [ ] Trang 96 — chính tả: "allosome→autosome", "sciencenewsforstudents", "org→or", "pseudoautosomal" <!-- hash:c630e164aaa4286f2948a62f9fe92428c9104f0f -->
+- [ ] Trang 97 — chính tả: "sciencedirect" <!-- hash:8d96dcdc949179588b44c4df1652747707145213 -->
+- [ ] Trang 100 — chính tả: "novo→nova", "microdeletions", "microdeletion", "slideshare" <!-- hash:6cfacbfe644b3110b10a59005095952d26e511fb -->
+- [ ] Trang 101 — chính tả: "nussbaum" <!-- hash:8606e635385a321552f11c6c7faed36dc48c5957 -->
+- [ ] Trang 104 — chính tả: "spermatogenesis→spermiogenesis" <!-- hash:556a3ddb8855e0be8ec1e633f2786223a9f0d637 -->
+- [ ] Trang 105 — chính tả: "androgens→androgen's" <!-- hash:9025d0d5fb6eb6d4f93a697d22b4907566074157 -->
+- [ ] Trang 106 — trang ngắn <!-- hash:2fd6d65272fbebb4ef02183b7698f519af8d811f -->
+- [ ] Trang 108 — chính tả: "oophora→amphora", "meded→mended", "ucsd→us", "edu→du" <!-- hash:afbbf19c4cb51564702e4c74a28f3c697dabe83c -->
+- [ ] Trang 109 — chính tả: "dreamstime" <!-- hash:a37e7fc61a70e621c4ccd6b98aad1b49bc42fc98 -->
+- [ ] Trang 110 — chính tả: "oophora→amphora", "zona→zone", "pellucida→pellucid", "fineartamerica" <!-- hash:86cd4f3b7e627b5622653a7b7e0e645afd9673d0 -->
+- [ ] Trang 111 — chính tả: "lysosome→lysozyme", "spermatogonia→spermatogonium" <!-- hash:c8d8f2027e476d362fa21cb6fc5b99954167994d -->
+- [ ] Trang 112 — chính tả: "spermatogenesis→spermiogenesis" <!-- hash:cbd2c3b7a71caa60f2657c58b8ff8bb247d6b407 -->
+- [ ] Trang 113 — chính tả: "histonano", "wordpress→wordless" <!-- hash:78f53f66a2cfc315211e97fc010ecfed9e2ff20b -->
+- [ ] Trang 114 — chính tả: "deferens→deferent", "acrosome→acrodrome" <!-- hash:aa3f31bf5e901ffe8eb12cf39744eda852ff93e9 -->
+- [ ] Trang 115 — chính tả: "axoneme→toneme", "acrosome→acrodrome" <!-- hash:5031a90ecda91bceb2ae8541365781f65d94f8a8 -->
+- [ ] Trang 118 — chính tả: "monosomy→monosome", "trisomy→trilogy" <!-- hash:4447abde2fa642cf6d736ff26008e62f15713dd6 -->
+- [ ] Trang 123 — chính tả: "purin→putin", "missense→misses" <!-- hash:b9aa01c6622624dc3af3018f041bcace211106b4 -->
+- [ ] Trang 124 — chính tả: "nussbaum" <!-- hash:fd87081f97dac7b5895a841a2181c4fcf3e25a71 -->
+- [ ] Trang 126 — chính tả: "capacitation→capitation", "acrosome→acrodrome", "researchgate" <!-- hash:a9e527e5a1521b2c3b32164d1786388a6d3f5369 -->
+- [ ] Trang 127 — chính tả: "acrosome→acrodrome", "oophora→amphora" <!-- hash:d29561b99a7a6e9708c0cd756cbd03850b4df8ff -->
+- [ ] Trang 128 — chính tả: "pronuclei→pronuclear", "decondensation→recondensation", "acrosome→acrodrome", "zona→zone", "pellucida→pellucid", "vcharkarn" <!-- hash:1253f8f8b22da1a550399bc38231ae8fd118cef3 -->
+- [ ] Trang 129 — chính tả: "hlwe→howe" <!-- hash:19d8fbbecc4fbfbe303f86757f16649f56ad2c17 -->
+- [ ] Trang 130 — chính tả: "takashi→takas" <!-- hash:aba601b60de0b64a0124612b8c9f50e3a78730ee -->
+- [ ] Trang 131 — chính tả: "dallasfertility" <!-- hash:cdaa022a504a352e11a0abedd10cf05a58eceea8 -->
+- [ ] Trang 132 — chính tả: "oxy→ox" <!-- hash:606b7918e910e1297dcea01890b960df88192ec2 -->
+- [ ] Trang 133 — chính tả: "discovermagazine", "liberalvaluesblog", "barbieri→barrier" <!-- hash:f67d1ec19f78bd872d06e4b3526d5c30e4c5909e -->
+- [ ] Trang 134 — chính tả: "nucleotid→nucleotide" <!-- hash:9a233d462374d701fd33db3663c338a230435820 -->
+- [ ] Trang 135 — chính tả: "frameshift", "missense→misses" <!-- hash:171220f626f7dee3f0be6386f3c2101acc6a5cb5 -->
+- [ ] Trang 136 — chính tả: "oophorus", "zona→zone", "pellucida→pellucid" <!-- hash:26b65a92aa34eeca5e2b4a0f4a82f4db16ee16eb -->
+- [ ] Trang 137 — chính tả: "acrosome→acrodrome" <!-- hash:abf7adff090850017de4ec2e5bbae9525da3c98e -->
+- [ ] Trang 138 — trang ngắn <!-- hash:38c7da999df3e1e480c750b8da03fdd3662f9fcf -->
+- [ ] Trang 139 — chính tả: "nơron", "luteinizing→latinizing" <!-- hash:7974ee0015c41105d6d718d924bdf1504b868b3e -->
+- [ ] Trang 140 — chính tả: "preovulatory", "feto→veto" <!-- hash:6cac95eb0933a7e500a647aa820c976f78817dff -->
+- [ ] Trang 141 — chính tả: "aromatase→aromatize", "masculinization", "hypophyseal→hypophyses", "nơron", "adenohypophysis", "neurohypophysis" <!-- hash:fbb404dcae3295a4ffac6057ce70125b9271ddfa -->
+- [ ] Trang 142 — chính tả: "tuberalis→tubercles", "distalis→distal", "infundibular→infundibulum", "infundiular", "corticotroph", "thyrotroph", "somatotroph", "lactotroph→autotroph", "gonadotroph→gonadotrophic", "hypophysiotropic", "granulosa→granuloma", "androstenedione", "luteum→museum", "decapeptide" <!-- hash:36acaf621c591baefc9e59463fc32db04f84ec11 -->
+- [ ] Trang 143 — chính tả: "adenyl→deny", "cyclase→cycle", "phosphory→phosphor", "androstenedione", "inhibin→inhibit" <!-- hash:365764d58157f2efbab29ef32cf806f738454e68 -->
+- [ ] Trang 145 — chính tả: "inhibin→inhibit", "activin→action", "follistatin" <!-- hash:e9c511708d51b481ac53cbb4605d2f3994b3c390 -->
+- [ ] Trang 146 — chính tả: "pregnenolone", "transferrin→transferring", "clusterin→clustering" <!-- hash:e03aa6fcc7aa314017fd9c7834cfd95f70f545c0 -->
+- [ ] Trang 147 — chính tả: "phosphoryl→phosphorus", "deoxyribonucleic", "petide→petite", "phosphorylation", "canxi→can" <!-- hash:7f972dc794c3ff8ab567329dc7b97a7e8a6297f2 -->
+- [ ] Trang 148 — chính tả: "androgens→androgen's", "pregnenolone", "adenylate→acetylate", "cyclase→cycle", "dihydrotestosterone", "aromatase→aromatize" <!-- hash:eee3d620e3a0504d70d5e6a71b7101a6f5fd85f5 -->
+- [ ] Trang 149 — chính tả: "opioids→opioid", "catecholamines", "prostaglandins", "kisspeptins", "leptins→leptons", "inhibin→inhibit", "activin→action", "petide→petite", "lippincott", "wein→win", "kavoussi", "partin→parting", "lue→lie" <!-- hash:e0a00eddaa7033cbc03a87754af57552115fa4eb -->
+- [ ] Trang 150 — chính tả: "androstenedione" <!-- hash:f95a21b20f6703d829476c0c7fa0ece4ddcfac78 -->
+- [ ] Trang 151 — chính tả: "aromatase→aromatize", "granulosa→granuloma", "androstenedione", "inhibin→inhibit" <!-- hash:93df45d1a1729d4f8f4cf69ac6cf46f12f6b526f -->
+- [ ] Trang 152 — chính tả: "inhibin→inhibit", "pmol→pool", "ipsum→ipsus" <!-- hash:a974636449adf58d04c710870a9b71415a5e1089 -->
+- [ ] Trang 153 — chính tả: "chorionic→chronic", "inhibin→inhibit" <!-- hash:762a2927e1768a4ec2fe23e44fad5612521176c0 -->
+- [ ] Trang 154 — chính tả: "paracrine→paraffine", "autocrine→apocrine", "phosphoryl→phosphorus", "akt→at", "biochimica→biochemical" <!-- hash:be212703c01c9e757e198396a7af007ada40e65e -->
+- [ ] Trang 155 — chính tả: "roness→one's", "autocrine→apocrine", "paracrine→paraffine", "activin→action", "scand→stand" <!-- hash:5b4a1a24fca77c7ad42a04cd49cd40774af1da5e -->
+- [ ] Trang 156 — chính tả: "granulosa→granuloma" <!-- hash:0ea6d7607af96a997c52a0f5c8b5a3dc20741db5 -->
+- [ ] Trang 157 — chính tả: "androstenedione", "aromatase→aromatize", "researchgate" <!-- hash:f093691c02110977864c30f4ae7de554d88abb03 -->
+- [ ] Trang 158 — chính tả: "pgcc→pick", "edu→du", "inhibin→inhibit" <!-- hash:f413eb98123f363aff7ab6b2492966f472533736 -->
+- [ ] Trang 159 — chính tả: "inhibin→inhibit", "researchgate" <!-- hash:ea760dd884a3e1a045bc359371953d99b473a06a -->
+- [ ] Trang 160 — chính tả: "staticflickr", "inhibin→inhibit" <!-- hash:bdf86548410aa5dead88ffd839b2ac5a0445b915 -->
+- [ ] Trang 161 — chính tả: "oophora→amphora", "prostaglandin", "preovulatory", "inhibin→inhibit", "tankonyvtar" <!-- hash:3a21f156da7440dea1bfa68d4f73afdfaa702941 -->
+- [ ] Trang 162 — chính tả: "oophora→amphora", "luteum→museum", "hốç", "albuginea", "researchgate" <!-- hash:95630c63267c1fdbfccc9d7766513a023a7d0790 -->
+- [ ] Trang 163 — chính tả: "albicans→africans", "weebly→weekly" <!-- hash:a4b028d75fbb396a2a558d371aeaa006d0d66203 -->
+- [ ] Trang 164 — chính tả: "med→me", "unsw→know", "edu→du" <!-- hash:4c003f2c0c8e1c71a8b58db035dca4116311c4df -->
+- [ ] Trang 165 — chính tả: "myoid→hyoid", "lipofuscin" <!-- hash:236cca069ff7a8bad8feab8d56902b2b4bd7e06c -->
+- [ ] Trang 166 — chính tả: "spermatogonia→spermatogonium", "axit→exit", "adenylate→acetylate", "cyclase→cycle", "lippincott", "wein→win", "kavoussi", "partin→parting", "beckmannd→beckmann", "barbieri→barrier" <!-- hash:c91bbf88af9c6c5a3a3e67b07b542b46294bc3e9 -->
+- [ ] Trang 168 — chính tả: "aromatase→aromatize", "kispeptin" <!-- hash:dc4fb482f6d9bcab02f671091be71f011793a475 -->
+- [ ] Trang 169 — chính tả: "inhibin→inhibit" <!-- hash:77a1c1d103ba028e4f7fbf8e549e5869ff84b200 -->
+- [ ] Trang 171 — trang ngắn <!-- hash:aa3872b9fff7289ce2f1993604002e96d73b1f65 -->
+- [ ] Trang 172 — chính tả: "pinopode→monopode" <!-- hash:0bc20a5305ba99b86006c23f9cc53aff5ab3778e -->
+- [ ] Trang 173 — chính tả: "pinopode→monopode", "junqueira", "stavreus→stares", "evers→ever", "pinopodes" <!-- hash:b8731d955540dbe45de9fa5d7cef6490f3179a15 -->
+- [ ] Trang 174 — chính tả: "linopodes", "integrins→integrity", "kup (thiếu dấu?)", "pinopode→monopode" <!-- hash:6525290dbd169ea520bfb3e66d7a601d767c5afe -->
+- [ ] Trang 175 — chính tả: "pinopodes", "humrep→hump", "oxfordjournals", "org→or", "fert→felt" <!-- hash:b26e0fe7f7c9f53cf715f8b92a6e2a0cbd050bc7 -->
+- [ ] Trang 176 — chính tả: "hemi→hem", "allograft→allograph", "mescher→escher", "junqueira", "lamiaa→lamina", "abd→and", "pinopodes", "barbieri→barrier" <!-- hash:0ab419f2bc4071270b07b593a878fc543dc9e4df -->
+- [ ] Trang 177 — chính tả: "pellucida→pellucid", "trophectoderm", "blogspot" <!-- hash:6cb4893195c00dd0891ea8e7d02cee8b33cdaec1 -->
+- [ ] Trang 178 — chính tả: "cytokins→cytosine" <!-- hash:a236672844a120ba08cce6eb4c336b7a0a0a4d75 -->
+- [ ] Trang 179 — chính tả: "pinodes→pinones", "prostaglandin", "cytokines→cytosine's", "abortionpills" <!-- hash:d88b228bf6e1dc32263d8710b7b9783dcf6267fa -->
+- [ ] Trang 180 — chính tả: "immunol→immune" <!-- hash:29c2c2559705f02ea562f182faf7508bf68d1952 -->
+- [ ] Trang 181 — chính tả: "junqueira", "histonano", "syncytiotrophoblast" <!-- hash:1e7b1c1f4349d3736c9e8b613180fa79daa95ab9 -->
+- [ ] Trang 183 — chính tả: "progstaglandin", "cytokines→cytosine's", "chemokines", "indoleamine", "dioxygenase→deoxygenate", "laboratoriumwiezi" <!-- hash:13545424e8e0829b1c38d9065d1b1ebfe239bc20 -->
+- [ ] Trang 185 — chính tả: "apsubiology", "org→or", "barbieri→barrier" <!-- hash:11eaa3f136232fa6ab01fe61a635aef9fe27f6b2 -->
+- [ ] Trang 186 — chính tả: "transcriptome→transcriptive", "trophectoderm", "pinopodes", "integrins→integrity" <!-- hash:a3ba877e9e567278bebc29aa0ba9d406fc88154d -->
+- [ ] Trang 187 — chính tả: "pinopodes", "hyaluronan", "transcriptome→transcriptive", "trophectoderm" <!-- hash:351b3ca3a7cac2e328daad195ec542053f2f6768 -->
+- [ ] Trang 188 — chính tả: "transcriptome→transcriptive", "trophectoderm", "pinopodes" <!-- hash:fceda6150e3439598742ab7837ef36bdadf8f383 -->
+- [ ] Trang 190 — trang ngắn <!-- hash:9854a3a365570352849d4499dbc640cee881cdd9 -->
+- [ ] Trang 191 — chính tả: "epigenetics→epigenesis" <!-- hash:4f519e0e19adce157e27a5ee0af66af76c01e163 -->
+- [ ] Trang 192 — chính tả: "dinucleotide→nucleotide", "novo→nova", "methyltransferases", "adenosyl", "methylcytosine", "methylation" <!-- hash:687e0de100e55547228ffcc08a4626ba87acea52 -->
+- [ ] Trang 193 — chính tả: "novo→nova", "nucleosome" <!-- hash:d74711c34ef744c67ff7072fbbded43dbd01e881 -->
+- [ ] Trang 194 — chính tả: "phosphoryl→phosphorus", "ubiquitination", "ribosylation", "transferases", "deacetylases" <!-- hash:d6b97b3baf0308edff9a17ba0a7f18a145f2e5f5 -->
+- [ ] Trang 195 — chính tả: "nts", "piwi→kiwi", "microarray" <!-- hash:98fb296fd27fc0521565088ab7be78c37d2e5c1c -->
+- [ ] Trang 196 — chính tả: "totipotent", "novo→nova", "monomethyl" <!-- hash:a19d80a007d43e8044b89f24106408bdaa1c65fd -->
+- [ ] Trang 197 — chính tả: "elegans", "pre", "helicase", "exonuclease", "microarray", "lnc", "epigenetics→epigenesis", "subhrangsu", "mandal" <!-- hash:73e2e89d256d0df6cce50005dd9a2d1ff543f107 -->
+- [ ] Trang 200 — chính tả: "trisomy→trilogy", "monosomy→monosome" <!-- hash:0dba5288584d47cce88e8411c3618cb9203c82c8 -->
+- [ ] Trang 201 — chính tả: "trisomy→trilogy", "monosomy→monosome", "microdelection" <!-- hash:d717139d1b60a87ff2aab00f77f36e0e92f13e60 -->
+- [ ] Trang 202 — chính tả: "trisomy→trilogy", "microarray" <!-- hash:fa882e12b157395862bca2a9d9ca6650b38d43f5 -->
+- [ ] Trang 204 — chính tả: "chorionic→chronic", "lactogen", "endothelial→endothelia", "lympho→lymph", "cytokine" <!-- hash:ad54b590634066553761944c5d15920983b7873b -->
+- [ ] Trang 206 — chính tả: "manokhina", "biomarkers", "vermeesch", "pre" <!-- hash:b3c2f01d466af5d7a7a3f7aaa31f7bac7eb7234b -->
+- [ ] Trang 207 — chính tả: "epigenetic" <!-- hash:ae96f3b30dc5b74a1cf86a913767dbc18880e10d -->
+- [ ] Trang 208 — chính tả: "transcriptome→transcriptive", "proteome" <!-- hash:89b7c2f2c1b57b5576287ee2c13f02a69f2b2863 -->
+- [ ] Trang 209 — chính tả: "proteome" <!-- hash:4b87684f8331e206286a5f08590fa82dbc7b2354 -->
+- [ ] Trang 210 — chính tả: "glutamic", "trophectoderm", "monosomy→monosome", "trisomy→trilogy" <!-- hash:8e37e5caf28a26ad62d6a10b6d2961c02f4db533 -->
+- [ ] Trang 211 — chính tả: "trachomatis→trachomas" <!-- hash:70d4c3893d38ec49a87edf5de993df9298e64f22 -->
+- [ ] Trang 213 — chính tả: "testosteron" <!-- hash:c8fb597db8050843cf1a35075b09e4f53aa873f8 -->
+- [ ] Trang 214 — chính tả: "spermatogenesis→spermiogenesis" <!-- hash:01c1c18a134861c1981d4c23078e18d02b46ad2a -->
+- [ ] Trang 215 — chính tả: "petide→petite", "autocrine→apocrine", "paracrine→paraffine" <!-- hash:fdf0d9f1fcfaf8bd0cea10e2feea32e8d0b09684 -->
+- [ ] Trang 216 — chính tả: "cnxuatbanyhoc", "gmail" <!-- hash:ac01e6c418b75ae74c338b2f21bb55b5ca8f55b4 -->
+- [ ] Trang 217 — trang ngắn | chính tả: "cnxuatbanyhoc", "gmail" <!-- hash:db2a6fd4689b67786c772d0a586c11fac279cace -->
