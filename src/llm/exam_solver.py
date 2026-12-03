@@ -209,7 +209,7 @@ def _strict_null(value: Any) -> Any:
 
 def _normalized_status(value: Any) -> str:
     status = str(value or "").strip().lower()
-    return status if status in {"verified", "conflict", "ai_only"} else "ai_only"
+    return status if status in {"verified", "conflict", "ai_only", "ai_low"} else "ai_only"
 
 
 def _json_hash(value: Any) -> str:

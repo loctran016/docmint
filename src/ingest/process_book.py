@@ -53,6 +53,12 @@ Model Gemma được gộp system prompt vào lời nhắn nếu API không nh�
 Gộp trang: --pages-per-req 2 gửi 2 ảnh rời trong 1 request (tiết kiệm RPD). Nếu Gemini trả thiếu/sai thẻ
 <<<PAGE_xxxxx>>> hoặc bị cắt (MAX_TOKENS) thì tự chạy lại từng trang một.
 
+Sửa dữ liệu cũ không cần PDF/API:
+    uv run src/ingest/process_book.py --fix-existing --out workspace/output_md/
+    uv run src/ingest/process_book.py --fix-existing --dry-run --book "Da-lieu"
+    uv run src/ingest/process_book.py --fix-existing --no-backup --split
+    uv run src/ingest/process_book.py --fix-existing --no-heading-fix
+
 Giới hạn thời gian: --max-runtime 20400 (giây) dừng êm, gộp file rồi thoát exit 0 (dùng cho GitHub Actions).
 
 Cách dùng (thường chạy qua menu -> [15]):
@@ -89,6 +95,7 @@ import os
 import random
 import re
 import shutil
+import statistics
 import sys
 import time
 import unicodedata
@@ -405,12 +412,56 @@ def perturb_jpeg(data: bytes) -> bytes:
 
 
 def strip_markers(text: str) -> str:
-    """Xóa thẻ [§] (chèn để phá chuỗi n-gram) và chuẩn hóa khoảng trắng thừa, giữ nguyên thụt lề đầu dòng."""
-    text = re.sub(r"[ \t]*\[§\][ \t]*", " ", text)
-    text = re.sub(r"(?<=\S)[ \t]{2,}(?=\S)", " ", text)
-    text = re.sub(r"(?<=\S) +([,.;:!?)\]])", r"\1", text)
-    text = re.sub(r"[ \t]+$", "", text, flags=re.M)
-    return text.strip()
+    """Giữ tương thích API cũ; vệ sinh toàn bộ văn bản Markdown."""
+    return sanitize_text(text)
+
+
+_ZERO_WIDTH = str.maketrans("", "", "\u200b\u200c\u200d\ufeff\u00ad")
+_PAGE_TAG_RE = re.compile(r"<<<\s*PAGE_\d+\s*>>>", re.IGNORECASE)
+_NUMERIC_MATH_RE = re.compile(
+    r"\$([0-9][0-9.,%\-]*(?:\s*(?:mg|g|kg|mm|cm|m|ml|l|°c|%))?)\$",
+    re.IGNORECASE,
+)
+
+
+def sanitize_text(text: str) -> str:
+    """Làm sạch ký tự OCR/marker theo cách idempotent, không sửa bảng hoặc khối code."""
+    text = unicodedata.normalize("NFC", text.translate(_ZERO_WIDTH)).replace("\u00a0", " ")
+    text = _PAGE_TAG_RE.sub("", text)
+    text = _NUMERIC_MATH_RE.sub(r"\1", text)
+    text = re.sub(r"(?m)^([ \t]*)\[\s*§\s*\][ \t]*", r"\1", text)
+    text = re.sub(r"\[\s*§\s*\]", "", text)
+    cleaned: list[str] = []
+    in_code = False
+    blank_count = 0
+    for raw in text.splitlines():
+        line = raw
+        if re.match(r"^\s*(```|~~~)", line):
+            in_code = not in_code
+            cleaned.append(line)
+            blank_count = 0
+            continue
+        if not in_code:
+            is_table = line.lstrip().startswith("|")
+            if not is_table:
+                marker_count = len(re.findall(r"(?<!\S)§(?!\S)", line))
+                if marker_count >= 2:
+                    line = re.sub(r"(?<!\S)§(?!\S)", "", line)
+                line = re.sub(r"(?<=\S)[ \t]{2,}(?=\S)", " ", line)
+                line = re.sub(r"(?<=\S)[ \t]+([,.;:!?)\]])", r"\1", line)
+                indent = re.match(r"^[ \t]*", line).group(0)
+                content = line[len(indent):]
+                content = re.sub(r"[ \t]{2,}", " ", content)
+                line = indent + content
+                line = re.sub(r"[ \t]+$", "", line)
+        if not line.strip():
+            blank_count += 1
+            if blank_count > 2:
+                continue
+        else:
+            blank_count = 0
+        cleaned.append(line)
+    return "\n".join(cleaned).strip("\n")
 
 
 # ----------------------------------------------------------------------------
@@ -508,8 +559,18 @@ def unfence(text: str) -> str:
     return t
 
 
-def clean_output(text: str) -> str:
-    t = nfc(unfence(text))
+def clean_output(text: str, *, preserve_page_tags: bool = False) -> str:
+    t = unfence(text)
+    page_tags: list[str] = []
+    if preserve_page_tags:
+        def protect(match: re.Match[str]) -> str:
+            page_tags.append(match.group(0))
+            return f"\x00{len(page_tags) - 1}\x00"
+
+        t = _PAGE_TAG_RE.sub(protect, t)
+    t = sanitize_text(t)
+    for index, tag in enumerate(page_tags):
+        t = t.replace(f"\x00{index}\x00", tag)
     if t == SENTINEL or (SENTINEL in t and len(t) < len(SENTINEL) + 20):
         return SENTINEL
     return t
@@ -937,13 +998,12 @@ class Transcriber:
                 self.paid_reqs += 1
                 self.paid_tokens += int(getattr(um, "total_token_count", 0) or 0)
             if text:
+                text = clean_output(text, preserve_page_tags=len(images) > 1)
                 slot.daily_hits = 0  # Google vẫn nhả slot: bỏ đếm khóa cứng
                 self.last_label = slot.label
                 self.last_source = slot.model + (" (trả phí)" if slot.paid else "")
                 if slot.paid:
                     self.paid_pages += len(images)
-                if inject:
-                    text = strip_markers(text)  # xóa [§] và chuẩn hóa khoảng trắng
                 truncated = "MAX_TOKENS" in finish.upper()
                 return text, ("bị cắt do MAX_TOKENS" if truncated else ""), truncated
             reason = block or finish or "rỗng"
@@ -965,6 +1025,7 @@ class Transcriber:
                     log("    ⇢ Gemini vẫn từ chối (RECITATION) → gửi trang này sang Groq Vision")
                     gtext, gmodel, gnote = self.groq.transcribe(images[0], self.system_prompt, user_text)
                     if gtext:
+                        gtext = sanitize_text(gtext)
                         self.last_source = "groq/" + gmodel.split("/")[-1]
                         self.last_label = self.last_source
                         self.last_groq = True
@@ -1111,8 +1172,13 @@ def split_chapters(text: str) -> list[tuple[str, str]]:
     chunks: list[tuple[str, str]] = []
     title = "Mở đầu"
     cur: list[str] = []
+    in_toc = False
     for line in text.splitlines():
-        if re.match(r"^#\s+\S", line):
+        if line.strip() == "<!-- toc:start -->":
+            in_toc = True
+        elif line.strip() == "<!-- toc:end -->":
+            in_toc = False
+        if not in_toc and re.match(r"^#\s+\S", line):
             body = "\n".join(cur).strip()
             if body:
                 chunks.append((title, body))
@@ -1126,9 +1192,315 @@ def split_chapters(text: str) -> list[tuple[str, str]]:
     return chunks
 
 
+@dataclass(frozen=True)
+class TocEntry:
+    title: str
+    level: int
+    page: int | None = None
+
+
+TOC_THRESHOLD = 0.85
+_TOC_LABEL_RE = re.compile(r"\b(?:MỤC\s+LỤC|NỘI\s+DUNG|TABLE\s+OF\s+CONTENTS)\b", re.I)
+_TOC_PAGE_RE = re.compile(r"^(.*?)(?:\.{2,}|\s|\t|\|)+([0-9]+|[ivxlcdm]+)\s*\|?\s*$", re.I)
+_HEADING_RE = re.compile(r"^(#{1,6})\s+(.+?)\s*$")
+_NUMBERED_HEADING_RE = re.compile(r"^\s*((?:\d+\.)+\d*\.?)\s*(.*?)\s*$")
+_AUTHOR_TAIL_RE = re.compile(
+    r"\s+((?:(?:PGS(?:\.?\s*TS)?|GS|TS|ThS|BS(?:\.?CKI{1,2})?)\.?\s+)"
+    r"[A-ZÀ-ỸĐ][A-Za-zÀ-ỹĐđ.'’-]*(?:\s+[A-ZÀ-ỸĐ][A-Za-zÀ-ỹĐđ.'’-]*){1,4})\.?\s*$",
+)
+
+
+def _roman_number(value: str) -> int | None:
+    value = value.upper()
+    if not re.fullmatch(r"[IVXLCDM]+", value):
+        return None
+    values = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+    total, previous = 0, 0
+    for char in reversed(value):
+        amount = values[char]
+        total += -amount if amount < previous else amount
+        previous = max(previous, amount)
+    return total
+
+
+def _toc_page_ids(pages: dict[int, str]) -> set[int]:
+    ids: set[int] = set()
+    for number in sorted(pages):
+        if number > 25:
+            continue
+        text = pages[number]
+        lines = [line.strip() for line in text.splitlines() if line.strip()]
+        numbered = sum(bool(_TOC_PAGE_RE.match(line)) for line in lines)
+        has_label = any(_TOC_LABEL_RE.fullmatch(line.strip("# :")) for line in lines)
+        if has_label or (lines and numbered / len(lines) >= 0.4):
+            ids.add(number)
+    return ids
+
+
+def _toc_level(title: str, indent: int = 0) -> int:
+    if re.match(r"^\s*Chương\s+\w+", title, re.I):
+        return 1
+    m = re.match(r"^\s*(\d+(?:\.\d+)*)(?:\.)?\s+", title)
+    if m:
+        token = m.group(1)
+        return min(4, token.count(".") + 2)
+    if title.strip().isupper():
+        return 1
+    return min(4, max(1, indent // 2 + 1))
+
+
+def _parse_toc_lines(lines: list[str]) -> list[TocEntry]:
+    entries: list[TocEntry] = []
+    pending = ""
+    pending_indent = 0
+    for raw in lines:
+        line = raw.strip()
+        if not line or _TOC_LABEL_RE.fullmatch(line.strip("# :")):
+            continue
+        # Markdown table borders and separator rows are not TOC entries.
+        if re.fullmatch(r"\|?[\s:|-]+\|?", line):
+            continue
+        m = _TOC_PAGE_RE.match(line)
+        if not m:
+            if pending:
+                pending += " " + line
+            else:
+                pending = re.sub(r"^\|?|\|?$", "", line).strip()
+                pending_indent = len(raw) - len(raw.lstrip())
+            continue
+        title = m.group(1).strip(" .\t|")
+        page_token = m.group(2)
+        if pending:
+            title = (pending + " " + title).strip()
+            indent = pending_indent
+            pending = ""
+        else:
+            indent = len(raw) - len(raw.lstrip())
+        title = re.sub(r"\s+", " ", title).strip()
+        title = re.sub(r"^\|+\s*|\s*\|+$", "", title).strip()
+        title = re.sub(r"\.{2,}\s*$", "", title).strip()
+        if len(title) < 2:
+            continue
+        page = int(page_token) if page_token.isdigit() else _roman_number(page_token)
+        entries.append(TocEntry(title, _toc_level(title, indent), page))
+    return entries
+
+
+def parse_toc(pages: dict[int, str]) -> list[TocEntry]:
+    """Đọc mục lục từ tối đa 25 trang đầu; nội dung trang được phát hiện sẽ được gom liên tiếp."""
+    ids = _toc_page_ids(pages)
+    groups: list[list[str]] = []
+    previous = 0
+    for number in sorted(ids):
+        if not groups or number != previous + 1:
+            groups.append([])
+        groups[-1].extend(pages[number].splitlines())
+        previous = number
+    return [entry for group in groups for entry in _parse_toc_lines(group)]
+
+
+def _comparison_text(text: str) -> str:
+    text = unicodedata.normalize("NFC", text)
+    text = re.sub(r"^\s*Chương\s+\w+[\s.:—-]*", "", text, flags=re.I)
+    text = re.sub(r"^\s*\d+(?:\.\d+)*\.?\s*", "", text)
+    text = _AUTHOR_TAIL_RE.sub("", text)
+    text = unicodedata.normalize("NFD", text.lower())
+    text = "".join(ch for ch in text if unicodedata.category(ch) != "Mn")
+    text = text.replace("đ", "d")
+    return re.sub(r"[\W_]+", "", text, flags=re.UNICODE)
+
+
+def _author_suffix(title: str) -> tuple[str, str]:
+    match = _AUTHOR_TAIL_RE.search(title)
+    if not match:
+        if re.fullmatch(
+            r"[A-ZÀ-ỸĐ][A-Za-zÀ-ỹĐđ.'’-]*(?:\s+[A-ZÀ-ỸĐ][A-Za-zÀ-ỹĐđ.'’-]*){1,4}",
+            title.strip(),
+        ) and any(char.islower() for char in title):
+            return "", title.strip()
+        return title, ""
+    author = re.sub(
+        r"^(?:PGS(?:\.?\s*TS)?|GS|TS|ThS|BS(?:\.?CKI{1,2})?)\.?\s+",
+        "",
+        match.group(1).strip(),
+        flags=re.I,
+    )
+    heading_title = title[:match.start()].rstrip()
+    if not heading_title:
+        return "", author
+    return heading_title, author
+
+
+def _line_pdf_page(line_number: int, pages: dict[int, str] | None) -> int | None:
+    if not pages:
+        return None
+    ordered = sorted(pages)
+    target = max(0, line_number)
+    traversed = 0
+    for number in ordered:
+        traversed += max(1, len(pages[number].splitlines()))
+        if target < traversed:
+            return number
+    return ordered[-1] if ordered else None
+
+
+def normalize_headings(
+    body: str,
+    toc: list[TocEntry],
+    *,
+    threshold: float = TOC_THRESHOLD,
+    pages: dict[int, str] | None = None,
+) -> tuple[str, list[str]]:
+    """Gán cấp heading theo TOC; khi thiếu TOC chỉ áp dụng heuristic đánh số/tác giả."""
+    import difflib
+    lines = body.splitlines()
+    headings: list[tuple[int, int, str]] = []
+    in_toc = False
+    for index, line in enumerate(lines):
+        if line.strip() == "<!-- toc:start -->":
+            in_toc = True
+            continue
+        if line.strip() == "<!-- toc:end -->":
+            in_toc = False
+            continue
+        match = _HEADING_RE.match(line)
+        if match and not in_toc:
+            headings.append((index, len(match.group(1)), match.group(2)))
+
+    assigned: dict[int, tuple[int, TocEntry]] = {}
+    used_entries: set[int] = set()
+    previous_line = -1
+    page_offsets: list[int] = []
+    if toc:
+        for entry_index, entry in enumerate(toc):
+            key = _comparison_text(entry.title)
+            candidates = []
+            for heading_index, (line_no, _level, title) in enumerate(headings):
+                if heading_index in assigned or line_no <= previous_line:
+                    continue
+                score = difflib.SequenceMatcher(None, key, _comparison_text(title)).ratio()
+                if score >= threshold:
+                    candidate_page = _line_pdf_page(line_no, pages)
+                    page_distance = 0
+                    if entry.page is not None and candidate_page is not None:
+                        offset = statistics.median(page_offsets) if page_offsets else 0
+                        page_distance = abs(candidate_page - (entry.page + offset))
+                    candidates.append((score, -page_distance, -line_no, heading_index, candidate_page))
+            if not candidates:
+                continue
+            _score, _distance, _order, heading_index, candidate_page = max(candidates)
+            assigned[heading_index] = (entry_index, entry)
+            used_entries.add(entry_index)
+            previous_line = headings[heading_index][0]
+            if entry.page is not None and candidate_page is not None:
+                page_offsets.append(candidate_page - entry.page)
+
+    output = list(lines)
+    downgraded: list[str] = []
+    inserted_authors: dict[int, str] = {}
+    for heading_index, (line_no, old_level, title) in enumerate(headings):
+        level = old_level
+        author_title, author = _author_suffix(title)
+        if heading_index in assigned:
+            _entry_index, entry = assigned[heading_index]
+            level = entry.level
+        elif toc and old_level == 1:
+            level = 2
+            downgraded.append(title)
+        else:
+            numbered = _NUMBERED_HEADING_RE.match(title)
+            if numbered:
+                token = numbered.group(1).rstrip(".")
+                if "." in token:
+                    level = min(6, token.count(".") + 2)
+                else:
+                    level = max(level, 2)
+        if author:
+            if author_title:
+                output[line_no] = f"{'#' * level} {author_title}"
+                inserted_authors[line_no] = author
+            else:
+                output[line_no] = author
+        else:
+            output[line_no] = f"{'#' * level} {title}"
+    if inserted_authors:
+        expanded: list[str] = []
+        for index, line in enumerate(output):
+            expanded.append(line)
+            if index in inserted_authors:
+                expanded.append(inserted_authors[index])
+        output = expanded
+
+    missing: list[str] = []
+    if toc:
+        in_toc = False
+        for entry_index, entry in enumerate(toc):
+            if entry_index in used_entries:
+                continue
+            key = _comparison_text(entry.title)
+            best: tuple[float, int] | None = None
+            for index, line in enumerate(output):
+                if line.strip() == "<!-- toc:start -->":
+                    in_toc = True
+                    continue
+                if line.strip() == "<!-- toc:end -->":
+                    in_toc = False
+                    continue
+                if in_toc or _HEADING_RE.match(line):
+                    continue
+                score = difflib.SequenceMatcher(None, key, _comparison_text(line.strip())).ratio()
+                if best is None or score > best[0]:
+                    best = (score, index)
+            if best and best[0] >= 0.9:
+                output[best[1]] = f"{'#' * entry.level} {output[best[1]].strip()}"
+                used_entries.add(entry_index)
+            else:
+                missing.append(f"{entry.title}" + (f" (trang {entry.page})" if entry.page is not None else ""))
+
+    result = "\n".join(output)
+    nonblank: list[tuple[int, int, str]] = []
+    in_toc = False
+    for index, line in enumerate(result.splitlines()):
+        if line.strip() == "<!-- toc:start -->":
+            in_toc = True
+            continue
+        if line.strip() == "<!-- toc:end -->":
+            in_toc = False
+            continue
+        if in_toc:
+            continue
+        match = _HEADING_RE.match(line)
+        if match:
+            nonblank.append((index, len(match.group(1)), match.group(2)))
+    adjacent = [
+        f"{first[2]} ↔ {second[2]}"
+        for first, second in zip(nonblank, nonblank[1:])
+        if second[0] - first[0] < 5
+    ]
+    jumps = [
+        f"h{first[1]} → h{second[1]}: {first[2]} → {second[2]}"
+        for first, second in zip(nonblank, nonblank[1:])
+        if second[1] > first[1] + 1
+    ]
+    counts = {f"h{level}": sum(1 for _line, found_level, _title in nonblank if found_level == level)
+              for level in (1, 2, 3)}
+    report = [
+        f"Mục lục: {len(toc)} mục; khớp {len(used_entries)}; chưa khớp {len(missing)}.",
+        "Chưa khớp: " + ("; ".join(missing) if missing else "không có."),
+        "H1 hạ cấp do không khớp: " + ("; ".join(downgraded) if downgraded else "không có."),
+        "H1 liền kề dưới 5 dòng: " + ("; ".join(adjacent) if adjacent else "không có."),
+        "Nhảy cấp: " + ("; ".join(jumps) if jumps else "không có."),
+        f"Tổng heading: h1={counts['h1']}, h2={counts['h2']}, h3={counts['h3']}.",
+    ]
+    return result, report
+
+
 def merge_book(name: str, work: Path, total: int, out_dir: Path,
-               split: bool, join: bool) -> dict:
+               split: bool, join: bool, *, no_heading_fix: bool = False,
+               no_toc: bool = False, toc_threshold: float = TOC_THRESHOLD,
+               dry_run: bool = False, track_changes: bool = False) -> dict:
     pages: list[str] = []
+    page_map: dict[int, str] = {}
     missing: list[int] = []
     review: list[int] = []
     for n in range(1, total + 1):
@@ -1136,32 +1508,103 @@ def merge_book(name: str, work: Path, total: int, out_dir: Path,
         if not pf.exists():
             missing.append(n)
             continue
-        t = pf.read_text(encoding="utf-8").strip()
+        t = sanitize_text(pf.read_text(encoding="utf-8")).strip()
         if not t or t == SENTINEL:
             continue
         if "[không rõ" in t:
             review.append(n)
         pages.append(t)
+        page_map[n] = t
 
     outputs: list[Path] = []
+    heading_report: list[str] = []
+    changed_outputs = 0
     if pages:
-        body = join_pages(pages) if join else "\n\n".join(pages)
+        toc_ids = _toc_page_ids(page_map) if not no_toc and not no_heading_fix else set()
+        toc_path = work / "toc.txt"
+        used_manual_toc = False
+        toc: list[TocEntry] = []
+        if toc_ids:
+            toc = parse_toc(page_map)
+        if toc_path.exists() and not no_toc and not no_heading_fix:
+            used_manual_toc = True
+            toc = []
+            for line_number, raw in enumerate(toc_path.read_text(encoding="utf-8").splitlines(), 1):
+                if not raw.strip() or raw.lstrip().startswith("#"):
+                    continue
+                fields = raw.split("\t")
+                if len(fields) != 3 or fields[0] not in {"1", "2", "3", "4"}:
+                    raise ValueError(f"{toc_path}:{line_number}: định dạng cần level<TAB>tiêu đề<TAB>trang")
+                page = int(fields[2]) if fields[2].strip().isdigit() else _roman_number(fields[2].strip())
+                toc.append(TocEntry(fields[1].strip(), int(fields[0]), page))
+        if toc_ids and not used_manual_toc and not dry_run:
+            atomic_write(
+                work / "toc.auto.txt",
+                "".join(f"{entry.level}\t{entry.title}\t{entry.page or ''}\n" for entry in toc),
+            )
+        body_pages: list[str] = []
+        in_toc = False
+        for number in sorted(page_map):
+            marked = number in toc_ids
+            if marked and not in_toc:
+                body_pages.append("<!-- toc:start -->")
+            elif not marked and in_toc:
+                body_pages.append("<!-- toc:end -->")
+            body_pages.append(page_map[number])
+            in_toc = marked
+        if in_toc:
+            body_pages.append("<!-- toc:end -->")
+        body = join_pages(body_pages) if join else "\n\n".join(body_pages)
+        if not no_heading_fix:
+            body, heading_report = normalize_headings(
+                body, toc if not no_toc else [], threshold=toc_threshold, pages=page_map
+            )
+        if not no_heading_fix:
+            heading_report.insert(1, f"Mục lục ghi đè: {'có' if used_manual_toc else 'không'}.")
+        for line in heading_report:
+            log("  " + line)
+        report_h1 = 0
+        inside_toc = False
+        for line in body.splitlines():
+            if line.strip() == "<!-- toc:start -->":
+                inside_toc = True
+            elif line.strip() == "<!-- toc:end -->":
+                inside_toc = False
+            elif not inside_toc and re.match(r"^#\s", line):
+                report_h1 += 1
+        if toc and not no_heading_fix and report_h1 != sum(1 for entry in toc if entry.level == 1):
+            log("  ⚠ CẢNH BÁO: số H1 sau chuẩn hóa khác số chương cấp 1 trong mục lục.")
         base = safe_filename(name)
         if split:
             chunks = split_chapters(body)
             folder = out_dir / base
-            folder.mkdir(parents=True, exist_ok=True)
-            for old in folder.glob("*.md"):
-                old.unlink()
+            expected: dict[Path, str] = {}
             for i, (title, chunk) in enumerate(chunks, 1):
                 path = folder / f"{i:02d} - {safe_filename(title)}.md"
-                atomic_write(path, chunk + "\n")
-                outputs.append(path)
+                expected[path] = chunk + "\n"
+            existing = set(folder.glob("*.md")) if folder.is_dir() else set()
+            if track_changes:
+                changed_outputs = sum(
+                    1 for path, content in expected.items()
+                    if not path.exists() or path.read_text(encoding="utf-8") != content
+                ) + len(existing - set(expected))
+            if not dry_run:
+                folder.mkdir(parents=True, exist_ok=True)
+                for old in existing - set(expected):
+                    old.unlink()
+                for path, content in expected.items():
+                    atomic_write(path, content)
+                    outputs.append(path)
         else:
             path = out_dir / f"{base}.md"
-            atomic_write(path, body + "\n")
-            outputs.append(path)
-    return {"outputs": outputs, "missing": missing, "review": review}
+            content = body + "\n"
+            if track_changes:
+                changed_outputs = int(not path.exists() or path.read_text(encoding="utf-8") != content)
+            if not dry_run:
+                atomic_write(path, content)
+                outputs.append(path)
+    return {"outputs": outputs, "missing": missing, "review": review, "heading_report": heading_report,
+            "body": body if pages else "", "changed_outputs": changed_outputs}
 
 
 # ----------------------------------------------------------------------------
@@ -1214,7 +1657,9 @@ def run_quality(work: Path, total: int, sources: dict, src_path: Path, args, bri
         f"{res['cached']} trang đã kiểm tra trước đó")
     for line in quality_check.format_report(res, brief=brief):
         log(line)
-    sources["_warnings"] = {k: res[k] for k in ("checked", "short", "repeat", "unclear", "spell")}
+    sources["_warnings"] = {
+        k: res[k] for k in ("checked", "short", "repeat", "unclear", "section", "spell")
+    }
     try:
         atomic_write(cache_path, json.dumps(cache, ensure_ascii=False, indent=2))
     except OSError as e:
@@ -1258,6 +1703,8 @@ def run_quality(work: Path, total: int, sources: dict, src_path: Path, args, bri
             parts.append("lặp dòng")
         if n in issue_sets["unclear"]:
             parts.append("nhiều [không rõ]")
+        if record.get("section"):
+            parts.append(f"còn {record['section']} ký tự §")
         if not parts:
             continue
         is_reviewed = reviewed.get(page_num) == record["hash"]
@@ -1414,6 +1861,7 @@ def process_book(pdf: Path, args, out_dir: Path, transcriber: Transcriber | None
                         text = strip_watermark_lines(
                             text, getattr(args, "watermark_patterns", DEFAULT_WATERMARK_PATTERNS)
                         )
+                        text = sanitize_text(text)
                         failed_now.pop(n, None)
                         if args.test:
                             log(f"\n----- TRANG {n} ({transcriber.last_label}, {dt:.0f}s/trang) -----\n{text}\n")
@@ -1471,10 +1919,20 @@ def process_book(pdf: Path, args, out_dir: Path, transcriber: Transcriber | None
             doc.close()
             return res
 
-        merged = merge_book(name, work, total, out_dir, args.split, not args.no_join)
+        merged = merge_book(
+            name, work, total, out_dir, args.split, not args.no_join,
+            no_heading_fix=args.no_heading_fix,
+            no_toc=args.no_toc,
+            toc_threshold=args.toc_threshold,
+        )
         res["outputs"] = merged["outputs"]
         res["missing"] = merged["missing"]
         res["review"] = merged["review"]
+        sources["_heading_report"] = merged["heading_report"]
+        try:
+            atomic_write(src_path, json.dumps(sources, ensure_ascii=False))
+        except OSError as e:
+            log(f"  (không lưu được báo cáo heading vào sources.json: {one_line(str(e))})")
         if sources:
             counts: dict[str, int] = {}
             for n in range(1, total + 1):
@@ -1517,6 +1975,124 @@ def env_float(name: str, default: float) -> float:
         return float(os.environ.get(name) or default)
     except ValueError:
         return default
+
+
+def fix_existing(out_dir: Path, args) -> int:
+    """Sửa Markdown đã có, không mở PDF và không khởi tạo provider/API."""
+    pages_root = out_dir / ".pages"
+    dry_run = bool(args.dry_run)
+    changed_files = 0
+    removed_sections = 0
+    residuals: list[str] = []
+    books: list[tuple[str, Path, int]] = []
+
+    if pages_root.is_dir():
+        for work in sorted((path for path in pages_root.iterdir() if path.is_dir()), key=natural_key):
+            if args.book and nfc(args.book).lower() not in nfc(work.name).lower():
+                continue
+            page_files = sorted(work.glob("p*.md"), key=natural_key)
+            if not page_files:
+                continue
+            meta_path = work / "meta.json"
+            total = 0
+            if meta_path.exists():
+                try:
+                    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                    total = int(meta.get("pages", 0))
+                except (OSError, UnicodeError, json.JSONDecodeError, TypeError, ValueError):
+                    total = 0
+            if total <= 0:
+                numbers = [int(match.group(1)) for path in page_files
+                           if (match := re.fullmatch(r"p(\d+)\.md", path.name))]
+                total = max(numbers, default=0)
+                log(f"  ⚠ {work.name}: không có total hợp lệ trong meta.json; dùng trang lớn nhất ({total}).")
+            for path in page_files:
+                try:
+                    original = path.read_text(encoding="utf-8")
+                except (OSError, UnicodeError) as e:
+                    log(f"  ⚠ Không đọc được {path}: {one_line(str(e))}")
+                    continue
+                cleaned = sanitize_text(original)
+                if original != cleaned:
+                    changed_files += 1
+                    removed_sections += max(0, original.count("§") - cleaned.count("§"))
+                    if not dry_run:
+                        backup_dir = work / "_backup_before_fix"
+                        backup = backup_dir / path.name
+                        if not args.no_backup and not backup.exists():
+                            backup_dir.mkdir(parents=True, exist_ok=True)
+                            shutil.copy2(path, backup)
+                        atomic_write(path, cleaned)
+                for line_no, line in enumerate(cleaned.splitlines(), 1):
+                    if "§" in line:
+                        residuals.append(f"{path}:{line_no}: {line.strip()}")
+            books.append((work.name, work, total))
+
+    for name, work, total in books:
+        log(f"\n=== Sửa sách cũ: {name} ===")
+        merged = merge_book(
+            name, work, total, out_dir, args.split, not args.no_join,
+            no_heading_fix=args.no_heading_fix,
+            no_toc=args.no_toc,
+            toc_threshold=args.toc_threshold,
+            dry_run=dry_run,
+            track_changes=True,
+        )
+        log(f"  Gộp lại: {len(merged['outputs']) if not dry_run else merged['changed_outputs']} file "
+            f"{'dự kiến thay đổi' if dry_run else 'đã thay đổi'}; "
+            f"thiếu {len(merged['missing'])} trang.")
+        changed_files += merged["changed_outputs"]
+        if not dry_run:
+            sources_path = work / "sources.json"
+            try:
+                sources = json.loads(sources_path.read_text(encoding="utf-8")) if sources_path.exists() else {}
+            except (OSError, UnicodeError, json.JSONDecodeError):
+                sources = {}
+            sources["_heading_report"] = merged["heading_report"]
+            atomic_write(sources_path, json.dumps(sources, ensure_ascii=False))
+            if not args.no_quality:
+                run_quality(work, total, sources, sources_path, args)
+
+    for path in sorted(out_dir.glob("*.md"), key=natural_key):
+        matching_work = pages_root / safe_filename(path.stem)
+        has_page_sources = matching_work.is_dir() and any(matching_work.glob("p*.md"))
+        if has_page_sources or (args.book and nfc(args.book).lower() not in nfc(path.name).lower()):
+            continue
+        try:
+            original = path.read_text(encoding="utf-8")
+        except (OSError, UnicodeError) as e:
+            log(f"  ⚠ Không đọc được {path}: {one_line(str(e))}")
+            continue
+        cleaned = sanitize_text(original)
+        if not args.no_heading_fix:
+            cleaned, report = normalize_headings(
+                cleaned, [], threshold=args.toc_threshold
+            )
+            for report_line in report:
+                log(f"  {path.name}: {report_line}")
+        if original != cleaned:
+            changed_files += 1
+            removed_sections += max(0, original.count("§") - cleaned.count("§"))
+            if not dry_run:
+                backup = path.with_suffix(path.suffix + ".bak")
+                if not args.no_backup and not backup.exists():
+                    shutil.copy2(path, backup)
+                atomic_write(path, cleaned)
+        for line_no, line in enumerate(cleaned.splitlines(), 1):
+            if "§" in line:
+                residuals.append(f"{path}:{line_no}: {line.strip()}")
+
+    log(f"\nBáo cáo sửa dữ liệu cũ: {'DRY-RUN — không ghi file; ' if dry_run else ''}"
+        f"{changed_files} trang/file thay đổi; {removed_sections} ký tự § đã xóa.")
+    if residuals:
+        log(f"  Còn {len(residuals)} dòng có §:")
+        for item in residuals[:30]:
+            log("    " + item)
+        if len(residuals) > 30:
+            log(f"    … còn {len(residuals) - 30} dòng khác.")
+    else:
+        log("  Không còn dòng nào chứa §.")
+    return 0
 
 
 def parse_args() -> argparse.Namespace:
@@ -1593,6 +2169,18 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--no-join", action="store_true", help="không nối đoạn văn bị cắt giữa hai trang")
     ap.add_argument("--force", action="store_true", help="làm lại từ đầu, xóa tiến độ cũ của sách")
     ap.add_argument("--merge-only", action="store_true", help="chỉ gộp lại từ các trang đã có, không gọi API")
+    ap.add_argument("--fix-existing", action="store_true",
+                    help="sửa và gộp Markdown cũ trong out/.pages mà không cần PDF hoặc API key")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="chỉ báo cáo thay đổi dự kiến khi dùng --fix-existing")
+    ap.add_argument("--no-backup", action="store_true",
+                    help="không sao lưu file gốc khi dùng --fix-existing")
+    ap.add_argument("--no-heading-fix", action="store_true",
+                    help="không chuẩn hóa heading khi gộp hoặc sửa Markdown cũ")
+    ap.add_argument("--no-toc", action="store_true",
+                    help="bỏ qua mục lục, chỉ dùng quy tắc heading dự phòng")
+    ap.add_argument("--toc-threshold", type=float, default=TOC_THRESHOLD,
+                    help=f"ngưỡng so khớp heading/TOC (mặc định {TOC_THRESHOLD:g})")
     ap.add_argument("--test", action="store_true",
                     help="thử sách đầu tiên (mặc định 3 trang đầu), in ra màn hình và lưu ảnh đã xử lý trong output/.debug/")
     ap.add_argument("--list-models", action="store_true", help="liệt kê model dùng được với key rồi thoát")
@@ -1605,6 +2193,17 @@ def main() -> int:
     args = parse_args()
     args.watermark_patterns = load_watermark_patterns()
     deadline = start + args.max_runtime if args.max_runtime and args.max_runtime > 0 else None
+
+    if args.fix_existing:
+        out_dir, out_default = common.resolve_dir("process_book_output", DEFAULT_OUT, args.out)
+        common.announce_default_dirs([("process_book_output", out_default, out_dir)])
+        if not 0 <= args.toc_threshold <= 1:
+            log("--toc-threshold phải nằm trong khoảng 0-1.")
+            return 2
+        return fix_existing(out_dir, args)
+    if not 0 <= args.toc_threshold <= 1:
+        log("--toc-threshold phải nằm trong khoảng 0-1.")
+        return 2
 
     if args.list_models:
         client = get_client(get_keys(args.keys)[0], args.timeout, API_BETA)

@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any, Callable, Literal
 
 SENTINEL = "<<TRANG_TRONG>>"
-QC_VERSION = 1
+QC_VERSION = 2
 
 WATERMARK_RE = re.compile(
     r"\s*BIÊN\s+SOẠN\s+BỞI\s+.*?NGHIÊM\s+CẤM\s+CHIA\s+SẺ[^\n]*",
@@ -468,6 +468,7 @@ def analyze_incremental(
                 and isinstance(old.get("len"), int)
                 and isinstance(old.get("repeat"), bool)
                 and isinstance(old.get("unclear"), bool)
+                and isinstance(old.get("section"), int)
                 and isinstance(old.get("spell"), list)
                 and isinstance(old.get("checked_at"), str)):
             updated_pages[str(n)] = old
@@ -502,6 +503,7 @@ def analyze_incremental(
             "len": len(text),
             "repeat": _has_repeat(text),
             "unclear": text.count("[không rõ") >= max_unclear,
+            "section": text.count("§"),
             "spell": found,
             "checked_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         }
@@ -522,6 +524,7 @@ def analyze_incremental(
         "short": [],
         "repeat": [],
         "unclear": [],
+        "section": {},
         "spell": {},
         "spell_available": spell_available,
     }
@@ -533,6 +536,8 @@ def analyze_incremental(
             res["repeat"].append(n)
         if record["unclear"]:
             res["unclear"].append(n)
+        if record["section"]:
+            res["section"][str(n)] = record["section"]
         if record["spell"]:
             res["spell"][str(n)] = record["spell"]
     updated_cache = {"version": 1, "settings_key": settings, "pages": updated_pages}
@@ -579,6 +584,14 @@ def format_report(res: dict, max_pages: int = 30, max_tokens: int = 6, brief: bo
     if res["unclear"]:
         issues = True
         lines.append(f"    - Nhiều thẻ [không rõ] ({len(res['unclear'])}): {_rng(res['unclear'])}")
+    section = res.get("section", {})
+    if section:
+        issues = True
+        total = sum(section.values())
+        lines.append(
+            f"    - Còn sót ký tự §: {total} ký tự trên {len(section)} trang "
+            f"({_rng([int(page) for page in section])})"
+        )
     sp = res["spell"]
     if sp:
         issues = True

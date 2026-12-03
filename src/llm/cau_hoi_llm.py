@@ -66,6 +66,7 @@ DEFAULT_SO_CAU = 20
 OPTION_COUNT = 4
 OPTION_KEYS = "ABCD"
 MAX_QUESTIONS_PER_CHUNK = 10
+MAX_QUESTIONS_HARD = 15
 MIN_CHARS_CHUNK = 700
 MAX_CHARS_CHUNK = 9000
 MAX_RETRY = 3
@@ -75,6 +76,11 @@ SEC_PER_QUESTION = 60
 DUP_RATIO = 0.85
 NO_SOURCE = "KHÔNG_CÓ_NGUỒN"
 SOURCE_INPAGE = True  # cả hai luồng đều thuộc nhóm "Ôn theo bài" (inpage=true)
+LOW_CONFIDENCE_LABEL = "(câu hỏi ngoài, độ tin cậy thấp)"
+
+
+def _cap_for(n_min: int) -> int:
+    return min(MAX_QUESTIONS_HARD, n_min + max(2, math.ceil(n_min * 0.5)))
 
 SKIP_HEADING_RE = re.compile(
     r"^(tóm tắt( nhanh)?|câu hỏi tự (kiểm tra|luyện)|bài (học )?tiếp theo|tài liệu tham khảo)\b",
@@ -178,6 +184,7 @@ def _hash(*parts: object) -> str:
 PROMPT_SIG = _hash(render_prompt(
     "cau_hoi_bai_giang",
     so_cau=0,
+    so_cau_toi_da=0,
     tieu_de_bai="",
     da_co="",
     noi_dung="",
@@ -373,8 +380,7 @@ def validate_item(raw: dict, chunk_text: str, accepted_norm: list[str]) -> tuple
         return None, "nhac_chu_cai"
 
     excerpt = _s(raw.get("excerpt") or raw.get("trich_dan"))
-    if not excerpt or not _is_grounded(excerpt, chunk_text):
-        return None, "khong_bam_nguon"
+    grounded = bool(excerpt) and _is_grounded(excerpt, chunk_text)
 
     ns = norm(stem)
     for prev in accepted_norm:
@@ -388,6 +394,7 @@ def validate_item(raw: dict, chunk_text: str, accepted_norm: list[str]) -> tuple
         "hint": hint,
         "explanation": explanation,
         "excerpt": excerpt,
+        "grounded": grounded,
         "norm_stem": ns,
     }, "ok"
 
@@ -420,11 +427,12 @@ def _generate_for_chunk(
     chunk: dict, n: int, title: str, accepted: list[dict], cache_file: Path
 ) -> tuple[list[dict], list[str], bool]:
     accepted_norm = [a["norm_stem"] for a in accepted]
+    cap = _cap_for(n)
 
     if cache_file.exists():
         try:
             cached = json.loads(cache_file.read_text(encoding="utf-8"))
-            valid, rejects = _validate_all(cached, chunk["text"], accepted_norm, n)
+            valid, rejects = _validate_all(cached, chunk["text"], accepted_norm, cap)
             if valid:
                 return valid, rejects, True
         except (OSError, json.JSONDecodeError):
@@ -434,12 +442,16 @@ def _generate_for_chunk(
     collected_raw: list[dict] = []
     all_rejects: list[str] = []
     for attempt in range(1, MAX_RETRY + 1):
-        need = n - len(collected_valid)
-        if need <= 0:
+        need_min = n - len(collected_valid)
+        if need_min <= 0:
+            break
+        room = cap - len(collected_valid)
+        if room <= 0:
             break
         prompt = render_prompt(
             "cau_hoi_bai_giang",
-            so_cau=need,
+            so_cau=need_min,
+            so_cau_toi_da=room,
             tieu_de_bai=title,
             da_co=_da_co_text(accepted + collected_valid),
             noi_dung=chunk["text"],
@@ -457,11 +469,11 @@ def _generate_for_chunk(
             raw_items,
             chunk["text"],
             accepted_norm + [item["norm_stem"] for item in collected_valid],
-            need,
+            room,
         )
         collected_valid.extend(valid)
         all_rejects.extend(rejects)
-        if len(collected_valid) >= max(1, math.ceil(n * 0.7)):
+        if len(collected_valid) >= n:
             break
         time.sleep(CALL_SLEEP)
 
@@ -492,12 +504,12 @@ def finalize_questions(items: list[dict], exam_id: str, group_id: int) -> list[d
             "stem": it["stem"],
             "options": [{"key": OPTION_KEYS[i], "text": t} for i, t in enumerate(texts)],
             "answer": answer_key,
-            "status": "ai_only",
+            "status": "ai_only" if it["grounded"] else "ai_low",
             "legacy_key": None,
             "student_note": None,
             "hint": it["hint"],
             "formula_work": None,
-            "textbook_excerpt": it["excerpt"],
+            "textbook_excerpt": it["excerpt"] if it["grounded"] else None,
             "explanation": it["explanation"],
             "note_ref": it["heading"],
             "image": None,
@@ -646,12 +658,17 @@ def generate_lesson(
         for v in valid:
             v["heading"] = chunk["heading"]
         accepted.extend(valid)
+        cap = _cap_for(n)
         audit_chunks.append({
-            "heading": chunk["heading"], "chars": len(chunk["text"]), "requested": n,
+            "heading": chunk["heading"], "chars": len(chunk["text"]), "requested": n, "cap": cap,
             "accepted": len(valid), "from_cache": cached,
+            "low_confidence": sum(not v["grounded"] for v in valid),
             "rejected": {r: rejects.count(r) for r in sorted(set(rejects))},
         })
-        print(f"  [{i}/{len(chunks)}] {chunk['heading'][:50]}: {len(valid)}/{n} câu{' (cache)' if cached else ''}")
+        print(
+            f"  [{i}/{len(chunks)}] {chunk['heading'][:50]}: {len(valid)} câu "
+            f"(tối thiểu {n}, tối đa {cap}){' (cache)' if cached else ''}"
+        )
         if not cached:
             time.sleep(CALL_SLEEP)
 
@@ -722,7 +739,7 @@ def _ask_settings() -> dict:
         print(f"  {gid}. {name}")
     raw_gid = _ask("Chọn nhóm 1-8", str(DEFAULT_GROUP))
     group_id = int(raw_gid) if raw_gid.isdigit() and int(raw_gid) in GROUPS else DEFAULT_GROUP
-    raw_n = _ask("Số câu mục tiêu mỗi bài", str(DEFAULT_SO_CAU))
+    raw_n = _ask("Số câu tối thiểu mỗi bài", str(DEFAULT_SO_CAU))
     so_cau = int(raw_n) if raw_n.isdigit() and int(raw_n) > 0 else DEFAULT_SO_CAU
     return {"subject": subject, "subject_label": label, "group_id": group_id, "so_cau": so_cau}
 

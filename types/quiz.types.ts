@@ -28,7 +28,7 @@ export interface QuizOption {
 }
 
 export type ExamGroupId = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
-export type ExamQuestionStatus = 'verified' | 'conflict' | 'ai_only'
+export type ExamQuestionStatus = 'verified' | 'conflict' | 'ai_only' | 'ai_low'
 
 export interface ExamQuestion {
   id: string // e.g. "Y21-70_Q38"
