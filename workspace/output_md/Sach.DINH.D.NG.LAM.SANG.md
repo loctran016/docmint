@@ -342,7 +342,7 @@ Phụ lục 8: Chỉ số đường máu của một số thức ăn ...........
 | WHO | World Health Organization | Tổ chức Y tế Thế giới |
 | WHR | Weight Hip Ratio | Tỷ lệ Cân nặng/Vòng Hông |
 
-# §1. DINH DƯỠNG VÀ SỨC KHOẺ
+# 1. DINH DƯỠNG VÀ SỨC KHOẺ
 PGS.TS.BS. Lâm Vĩnh Niên
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -730,7 +730,7 @@ Nguồn:
 4. Commission of Dietetic Registration, website https://www.cdrnet.org/, access on 27.07.2022.
 5. Cannon G, Leitzmann C (2022). Food and nutrition science: the new paradigm. Asia Pac J Clin Nutr 2022;31(1):1-15.
 
-# §2. CÁC ĐẠI CHẤT DINH DƯỠNG
+# 2. CÁC ĐẠI CHẤT DINH DƯỠNG
 
 PGS.TS.BS. Lâm Vĩnh Niên
 
@@ -1309,7 +1309,7 @@ An toàn. Trứng dễ nhiễm trùng như vi khuẩn *Salmonella*, gây triệu
 Nguồn:
 1. Lisa Hark (2005). *Nutrition for life*, Dorling Kindersley Limited, London.
 
-§3. VITAMIN VÀ CHẤT KHOÁNG
+3. VITAMIN VÀ CHẤT KHOÁNG
 
 PGS.TS.BS. Lâm Vĩnh Niên
 
@@ -1815,7 +1815,7 @@ Nguồn:
 1. Wikipedia, vitamins.
 2. Semba RD 2012. The discovery of vitamin. *Int J Vitam Nutr Res.*
 
-# §4. CÂN BẰNG NĂNG LƯỢNG
+# 4. CÂN BẰNG NĂNG LƯỢNG
 PGS.TS.BS. Lâm Vĩnh Niên
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -2078,7 +2078,7 @@ Nguồn:
 2. Attina A (2021). Fasting: how to guide. Nutrient 2021, 13:1750.
 3. Barendregt K (2008). Basic in clinical nutrition: simple and stress starvation. *Eur J Clin Nutr Metab* 2008, 3:e267-e271.
 
-# §5. DINH DƯỠNG THAI KỲ VÀ CHO CON BÚ
+# 5. DINH DƯỠNG THAI KỲ VÀ CHO CON BÚ
 PGS.TS.BS. Bùi Quang Vinh
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -2358,7 +2358,7 @@ Cha uống rượu cũng ảnh hưởng đến khả năng sinh con và tăng tr
 **Nguồn:**
 1. Rolfes SR et al (2018). *Understanding normal and clinical nutrition*, $11^{\text{th}}$ edition. Cengage Learning, Boston MA.
 
-# §6. DINH DƯỠNG NGƯỜI TRƯỞNG THÀNH
+# 6. DINH DƯỠNG NGƯỜI TRƯỞNG THÀNH
 PGS.TS.BS. Bùi Quang Vinh
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -2655,7 +2655,7 @@ Lối sống cũng quan trọng vì chế độ ăn chỉ là một yếu tố �
 Nguồn:
 1. Rolfes SR et al (2018). *Understanding normal and clinical nutrition*, 11<sup>th</sup> edition. Cengage Learning, Boston MA.
 
-# §7. DINH DƯỠNG NGƯỜI CAO TUỔI
+# 7. DINH DƯỠNG NGƯỜI CAO TUỔI
 PGS.TS.BS. Bùi Quang Vinh
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -2940,7 +2940,7 @@ Tuy nhiên không có thực phẩm nào đơn độc được xem là thần d�
 Nguồn:
 1. Rolfes SR et al (2018). *Understanding normal and clinical nutrition*, $11^{\text{th}}$ edition. Cengage Learning, Boston MA.
 
-# §8. VẬN ĐỘNG VÀ HOẠT ĐỘNG THỂ CHẤT
+# 8. VẬN ĐỘNG VÀ HOẠT ĐỘNG THỂ CHẤT
 *PGS.TS.BS. Bùi Quang Vinh*
 
 ## MỤC TIÊU BÀI GIẢNG
@@ -3495,7 +3495,7 @@ Nguồn:
 2. Website: https://www.cdc.gov/physicalactivity/index.html.
 3. Website: https://www.healthline.com/health/what-are-mets#calculation.
 
-§9. THAM VẤN DINH DƯỠNG
+9. THAM VẤN DINH DƯỠNG
 
 PGS.TS.BS. Bùi Quang Vinh
 
@@ -3797,7 +3797,7 @@ Nguồn:
 2. Adams RC (2019). *Food addictions, implication for treatment and over-eating. Nutrients*
 3. Wikipedia: *food addiction.*
 
-# §10. CÁC PHƯƠNG PHÁP ĐÁNH GIÁ DINH DƯỠNG
+# 10. CÁC PHƯƠNG PHÁP ĐÁNH GIÁ DINH DƯỠNG
 PGS.TS.BS. Bùi Quang Vinh
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -4243,7 +4243,7 @@ Hematocrite: 33,0% (BT: 36-46%).
 **Nguồn:**
 1. Lisa Hark (2014). *Medical nutrition and disease*. Wiley Blackwell, West Sussex, UK.
 
-# §11. XÁC ĐỊNH NHU CẦU DINH DƯỠNG
+# 11. XÁC ĐỊNH NHU CẦU DINH DƯỠNG
 PGS.TS.BS. Lâm Vĩnh Niên
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -4430,7 +4430,7 @@ CÂU HỎI TỰ LƯỢNG GIÁ
 - C. 120-150 ml/kg
 - D. 70-100 ml/kg
 
-# §12. SUY DINH DƯỠNG
+# 12. SUY DINH DƯỠNG
 
 PGS.TS.BS. Bùi Quang Vinh
 
@@ -4708,7 +4708,7 @@ Nguồn:
 1. Thompson JL et al (2017). *The Science of Nutrition*, 4th edition, Pearson Education, New York, NY;
 2. USDA website: https://www.ers.usda.gov/amber-waves/2010/march/access-to-affordable-nutritious-food-is-limited-in-food-deserts/ (access on 27.07.2022).
 
-# §13. BÉO PHÌ
+# 13. BÉO PHÌ
 
 TS.BS. Trần Quang Nam
 

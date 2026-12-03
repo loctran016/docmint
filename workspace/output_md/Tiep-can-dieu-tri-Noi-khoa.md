@@ -8846,9 +8846,9 @@ Bảng 23.6. Kháng sinh trong điều trị viêm thận bể thận cấp khô
 | Ertapenem** | 1.000 | Mỗi 24 giờ |
 | Ceftolozane/tazobactam | 1.500 | Mỗi 8 giờ |
 | Ceftazidime/avibactam | 2.500 | Mỗi 8 giờ |
-| Vancomycin§ | 1.000 | Mỗi 12 giờ |
+| Vancomycin | 1.000 | Mỗi 12 giờ |
 
-Ghi chú: *Thời gian phụ thuộc vào bối cảnh lâm sàng. †Tránh, nếu có thể, trong thai kỳ. § Khuyến cáo nếu nghi ngờ hoặc xác định S. aureus kháng methicillin (MRSA). ** khuyến cáo nếu nhiễm Enterobacteriacea sinh ESBL. Ertapenem không dùng khi nhiễm Pseudomonas
+Ghi chú: *Thời gian phụ thuộc vào bối cảnh lâm sàng. †Tránh, nếu có thể, trong thai kỳ.  Khuyến cáo nếu nghi ngờ hoặc xác định S. aureus kháng methicillin (MRSA). ** khuyến cáo nếu nhiễm Enterobacteriacea sinh ESBL. Ertapenem không dùng khi nhiễm Pseudomonas
 
 Thời gian điều trị viêm thận bể thận cấp không phức tạp có thể kéo dài 1 tuần đối với các người bệnh có đáp ứng lâm sàng nhanh như hết sốt và các triệu chứng khác sau khi khởi đầu điều trị. Tuy nhiên, chế độ điều trị với β-lactam dưới 14 ngày thường sẽ có tỉ lệ thất bại cao. Một nghiên cứu cho thấy dùng ciprofloxacin 7 ngày vượt trội hơn so với TMP-SMX dùng 14 ngày về hiệu quả và mức độ kháng thuốc.
 
