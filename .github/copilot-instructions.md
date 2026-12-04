@@ -7,6 +7,14 @@
 - Dùng `pathlib.Path` và giữ tương thích với WSL/Linux và Windows.
 - Menu phải giữ nguyên bố cục 22 mục trong 4 nhóm.
 
+## Phối hợp Terra–Luna
+
+- Terra phụ trách phân tích yêu cầu, thiết kế kiến trúc, lập kế hoạch, điều phối và review cuối; chủ yếu review Git diff, báo cáo triển khai và kết quả test. Terra chỉ trực tiếp viết code khi gặp lỗi phức tạp, vấn đề kiến trúc hoặc Luna không xử lý được.
+- Luna là kỹ sư triển khai chính mặc định: viết code, sửa lỗi, refactor trong phạm vi được giao và chạy test phù hợp; báo cáo file đã đổi, lệnh kiểm tra, kết quả thực tế và giới hạn còn lại.
+- Small: Luna triển khai, Terra review. Medium: Terra lập kế hoạch, Luna triển khai và test, Terra review. Large: Terra thiết kế và chia giai đoạn, Luna triển khai từng phần, Terra review.
+- Tối ưu context bằng diff nhỏ, chỉ đọc file liên quan, tránh khảo sát trùng lặp và không đọc lại nội dung không đổi nếu không có lý do cụ thể.
+- Giữ nguyên cách gọi native subagent `luna` hiện có; Terra giữ quyền quyết định cuối cùng.
+
 ## Cấu trúc đã refactor
 
 ```text

@@ -8,65 +8,46 @@ This repository is an independent project.
 - Never claim a command, test, or verification succeeded unless it was actually run and its result checked.
 - Run Python from the repository root with `uv run ...` (Python 3.11+). Use `pathlib.Path` and preserve compatibility with WSL/Linux and Windows.
 
-## 2. Protected Submodule: `benh_an_sv/`
+## 2. Terra–Luna Coordination
 
-`benh_an_sv/` is an independent Git submodule with its own workflow and instructions.
+### Terra — Architect, Orchestrator and Reviewer
 
-**Default policy: DO NOT ACCESS.**
+- Analyze requirements, design architecture, plan work, coordinate execution, and perform the final review.
+- Review primarily through focused Git diffs, Luna's implementation report, and actual test results.
+- Implement code directly only for complex defects, architectural issues, or when Luna cannot complete the work.
+- Retain responsibility for final decisions and deliverables.
 
-Unless the user explicitly requests work involving `benh_an_sv/`:
+### Luna — Primary Implementation Engineer
 
-- Do not enter or inspect the submodule.
-- Do not read any files inside it, including its `AGENTS.md` or skill files.
-- Do not scan, search, index, analyze, or execute anything inside it.
-- Do not create, modify, delete, move, rename, or overwrite anything inside it.
-- Do not delegate work that requires access to it.
-- Do not treat it as part of this project's implementation or testing workflow.
-
-Access it only when the user explicitly authorizes a task involving it, and stay within the authorized scope.
-
-## 3. Terra–Luna Coordination
-
-### Terra — Main Agent
-
-- Owns task planning, implementation, testing, and final reporting.
-- Evaluates and verifies all findings from Luna.
-- Retains responsibility for all final decisions and deliverables.
-
-### Luna — Subagent
-
-- Use the native Codex custom subagent named `luna`.
-- Focus on independent investigation, bug analysis, risk assessment, and code review.
-- Do not implement changes or modify repository files.
-- Report concrete evidence, severity, affected files, and recommended corrections.
-- Clearly distinguish confirmed defects from potential risks.
+- Use the native Codex custom subagent named `luna` as the default engineer for code changes, bug fixes, scoped refactors, and relevant tests.
+- Implement only the agreed scope and report changed files, implementation details, and test results.
+- Keep changes focused; avoid broad repository scans, duplicate investigations, and rereading unchanged files without a concrete reason.
 
 ### Delegation Policy
 
-- Delegate only when independent analysis is useful; do not invoke Luna for trivial or obvious changes.
-- Give Luna a narrow scope and clearly defined expected output.
-- Avoid duplicate repository scans, repeated file reads, and unnecessary tool calls.
-- Never delegate work requiring access to `benh_an_sv/` without explicit user authorization.
+- **Small:** Luna implements; Terra reviews.
+- **Medium:** Terra plans; Luna implements and tests; Terra reviews.
+- **Large:** Terra designs and divides the work into phases; Luna implements each agreed phase; Terra reviews each result.
+- Keep context efficient: share only relevant files and requirements, favor small diffs, and do not repeat completed exploration.
+- Give Luna a bounded scope and concrete deliverables.
 
 ### Workflow
 
-1. Terra investigates the task and creates an implementation plan.
-2. Luna independently investigates when appropriate.
-3. Terra implements the changes.
-4. Luna reviews meaningful changes when appropriate.
-5. Terra verifies the findings, runs relevant tests, and resolves remaining issues.
-6. Terra reports actual changes, verification results, and known limitations.
+1. Terra analyzes requirements and defines the design and scope appropriate to task size.
+2. Luna implements the agreed changes and runs relevant tests.
+3. Terra reviews the focused diff, implementation report, and test results; Terra directly addresses only complex or blocked work.
+4. Terra makes final decisions and reports actual changes, verification results, and known limitations.
 
-**Final authority:** Terra owns implementation and final decisions. Luna provides independent analysis and recommendations.
+**Final authority:** Terra owns architecture, orchestration, final review, and decisions. Luna is the default implementation engineer.
 
-## 4. Data Safety
+## 3. Data Safety
 
 - User data is stored in `workspace/`, `.cache/`, and legacy data directories such as `output_md/`, `input_pdfs/`, `output_ocr/`, `ket_qua/`, `transcripts/`, `slides_out/`, and `giang_out/`. Read only what is needed; avoid bulk scans or indexing of large files.
 - Do not modify, move, rename, or delete data in these locations unless the user explicitly requests it. If a requested change affects these files, first identify the exact files, actions, and reasons, then wait for the user's approval. Before changing them, back up the originals and add a one-line entry to `docs/DATA_CHANGES.md` (outside `workspace/`) with timestamp, paths, action, reason, and backup location. Mention the data change in the final report.
 - These directories are generally ignored by Git. Do not assume Git can restore them.
 - Keep `workspace/`, `.cache/`, `.env`, `.menu_settings.json`, and `tessdata/` in `.gitignore`.
 
-## 5. Paths, Project Layout, and Execution
+## 4. Paths, Project Layout, and Execution
 
 - `src/core/common.py` defines the canonical `ROOT_DIR`, `CONFIG_DIR`, and `WORKSPACE_DIR`. `ROOT_DIR = Path(__file__).resolve().parents[2]`. Configuration defaults belong under `config/`; data and output defaults belong under `workspace/`.
 - Every script under `src/` must run from the repository root in both forms: `uv run src/<area>/<script>.py` and `uv run -m src.<area>.<module>`. Every package under `src/` must contain `__init__.py`. Use package imports such as `from src.core import common`. A directly executed script must add the repository root to `sys.path` safely.
@@ -75,7 +56,7 @@ Access it only when the user explicitly authorizes a task involving it, and stay
 - CI and other automated scripts, including `process_book.py`, must be fully non-interactive, must not call `input()`, and must return appropriate exit codes for GitHub Actions.
 - GitHub Actions should call scripts under `src/notebook/`, `src/ingest/`, or `src/llm/`. Lesson lists belong in `config/*.txt`; generated output and checkpoints belong in `workspace/`. `.github/scripts/nlm_report.py` must read and write output paths in `workspace/`.
 
-## 6. Implementation Conventions
+## 5. Implementation Conventions
 
 - Any feature that reads, extracts, or uploads PDFs must use the shared helpers in `src/core/pdf_utils.py` (or `common.py`). Do not add separate PDF-opening or reading logic using `fitz.open`, `PdfReader`, or equivalent APIs.
 - Prefix private/internal functions with `_`. Do not use `except BaseException` in new or refactored code. Catch specific exceptions, or catch `Exception` only when there is a clear reason and handling strategy. Fix existing violations only when relevant to the task; do not broaden the scope unnecessarily.
@@ -88,7 +69,7 @@ Access it only when the user explicitly authorizes a task involving it, and stay
 - When adding or changing a flow that accepts a subject, topic, or lesson name, add or update regression tests with at least these cases: `Nội Tiết` → `noi-tiet` (display `Nội Tiết`); `Đái tháo đường` → `dai-thao-duong`; `Tim mạch` → `tim-mach`; slug `noi-tiet` remains `noi-tiet` and has default label `Noi Tiet`.
 - Before fixing Vietnamese text handling in one menu item, review related usages across the repository (for example, `slugify`, `input(`, and `read -`) so equivalent flows remain consistent.
 
-## 7. Business Rules to Preserve
+## 6. Business Rules to Preserve
 
 - PDF-to-Markdown must use incremental page processing and resumable state under `workspace/output_md/.pages/`.
 - Editing outputs belong under `workspace/ket_qua/{giang_bai,raw,polished}/`.
@@ -96,7 +77,7 @@ Access it only when the user explicitly authorizes a task involving it, and stay
 - Do not rerun migrations or validation against existing JSON files in `workspace/ket_qua/giai_de/`.
 - Exam/bank export is allowed only after `validate_exam_data` succeeds. If validation fails, write no output files. Preserve current provider routing, cache formats, batching/retry behavior, and `verified`/`conflict`/`ai_only` audit states.
 
-## 8. Prompts and LLM Behavior
+## 7. Prompts and LLM Behavior
 
 - Canonical prompts live in `config/prompts/*.md`. The loader is `src/core/prompts.py`; call prompts through `render_prompt(name, **kwargs)`.
 - Do not hard-code system prompts, user prompt templates, formatting instructions, or multiline LLM instructions in Python.
@@ -105,7 +86,7 @@ Access it only when the user explicitly authorizes a task involving it, and stay
 - Read `docs/HUONG_DAN_PROMPT.md` before adding or renaming a prompt.
 - After prompt changes, run relevant checks, including `uv run python -m compileall -q src`, a prompt import smoke check, and related tests.
 
-## 9. Exam Solver Routing and Pipeline
+## 8. Exam Solver Routing and Pipeline
 
 - Text provider order: DeepSeek → Gemini API → Gemini Web. Image provider order: Gemini API → Gemini Web. `--backend web` forces Gemini Web for both text and images. Gemini API uses `GeminiExecutor` in `src/core/ai_client.py`; Gemini Web uses `GeminiWebEngine` in `src/core/llm_router.py` via `gemini-webapi`. Preserve current routing; “Gemini solves the exam” does not necessarily mean Gemini Flash.
 - Preserve the current CLI options: `--in`, `--out`, `--subject`, `--formula-mode` (`calc_only|all|off`), `--yes`, `--web-model`, `--web-gem`, `--force`, `--backend` (`auto|web`), and `--verbose`. Default input is `workspace/de_thi/`.
