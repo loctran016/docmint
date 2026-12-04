@@ -19,7 +19,7 @@ Vì sao như vậy:
 
 - NotebookLM đọc chữ tốt, đọc sơ đồ kém, nên mọi nguồn đều thành **Markdown thuần chữ**. Ảnh slide chỉ để bạn đọc trong Obsidian.
 - **Quy ước tên nguồn là chìa khoá** nối input với output. Bước tải đặt tên có tiền tố; bước giảng chọn nguồn **thật sự** bằng `source_ids` theo tiền tố, nên "chỉ sách" hay "chỉ giảng viên" bị giới hạn ở tầng nguồn chứ không chỉ nhờ prompt.
-- Transcript có 2 tầng: tầng 1 lấy phụ đề YouTube ngay trên máy (nhẹ, nhanh); tầng 2 chạy Whisper trên GitHub Actions, chỉ khi video không có phụ đề (máy không có GPU).
+- Transcript mặc định dùng Groq Whisper trên máy; có thể dùng phụ đề YouTube với `--backend subs`. Nếu bị ngắt, chạy lại để tiếp tục từ cache các đoạn đã chép xong.
 
 ## 2. Quy ước tên nguồn (bắt buộc nhất quán)
 
@@ -40,18 +40,18 @@ Vì sao như vậy:
 input/transcripts/transcript_utils.py  yt-dlp, ffmpeg, cache STT thô; giữ hàm phụ đề .vtt cũ
 input/transcripts/groq_stt.py          Groq Whisper (urllib, xoay key, whisper-large-v3 rồi turbo)
 input/transcripts/build_transcript.py  Gemini làm sạch thuật ngữ y khoa (mode `clean`); còn mode cũ `subs`/`whisper`
-input/transcripts/get_medical_transcript.py  bộ điều phối: máy cá nhân hoặc Actions
+src/ingest/transcripts/get_medical_transcript.py  bộ điều phối transcript
 input/slides/slides_to_md.py           slide → Markdown bằng Gemini
-input/upload_sources.py                tải .md lên notebook, đặt tên theo quy ước
+src/ingest/upload_sources.py           tải .md lên notebook, đặt tên theo quy ước
 output/prompts.py                      prompt tách riêng
-output/ask_notebook.py                 hỏi một bài / kiểm tra note, chọn nguồn theo tiền tố
+src/notebook/ask_notebook.py           hỏi một bài / kiểm tra note, chọn nguồn theo tiền tố
 output/giang_hang_loat.py              giảng hàng loạt từ giao_trinh.txt / giang_bai.txt
 output/generate_artifacts.py           quiz, flashcards, mindmap, infographic theo nguồn
-menu_nguon_gv.py                       menu phụ gom các việc trên
-requirements_nguon_gv.txt, .env.nguon_gv.example, README_nguon_gv.md
+src/menus/menu_nguon_gv.py             menu phụ gom các việc trên
+requirements_nguon_gv.txt, .env.nguon_gv.example, docs/HUONG_DAN_NGUON_GV.md
 ```
 
-Các file này đã nằm sẵn trong thư mục gốc toolkit (cùng cấp với `common.py`, `menu.py`). Các script chạy **từ thư mục gốc**, ví dụ `uv run output/ask_notebook.py ...`. Tên file `requirements_nguon_gv.txt`, `.env.nguon_gv.example`, `README_nguon_gv.md` được đặt khác tên mặc định để không đè `README.md` / `.env.example` có sẵn.
+Các script chạy **từ thư mục gốc** bằng `uv run`, theo đường dẫn trong `src/`. Ví dụ: `uv run src/notebook/ask_notebook.py ...`.
 
 `giang_hang_loat.py` và `upload_sources.py` dùng `common.py` của toolkit (đọc `giao_trinh.txt`, ID notebook, lưu `.md`, kiểu Obsidian).
 
@@ -78,7 +78,7 @@ Notebook: dùng `notebook_id.txt` của toolkit (menu chính mục Đặt ID not
 
 ### Menu chính
 
-Đã gắn sẵn mục **[6]** trong `menu.py` (bản đã có mục [5]). Cũng có thể chạy riêng: `uv run menu_nguon_gv.py`.
+Đã gắn sẵn mục **[6]** trong `menu.py` (bản đã có mục [5]). Cũng có thể chạy riêng: `uv run src/menus/menu_nguon_gv.py`.
 
 ### `.gitignore`
 
@@ -97,11 +97,11 @@ giang_out/
 **A. Transcript (Groq Whisper + Gemini, cần `GROQ_API_KEYS`; `GEMINI_API_KEYS` để làm sạch thuật ngữ)**
 
 ```bash
-uv run input/transcripts/get_medical_transcript.py --url "https://youtu.be/..." --lang vi
-uv run input/transcripts/get_medical_transcript.py --url "https://www.youtube.com/playlist?list=..." --slides slide.notebooklm.md
+uv run src/ingest/transcripts/get_medical_transcript.py --url "https://youtu.be/..." --lang vi
+uv run src/ingest/transcripts/get_medical_transcript.py --url "https://www.youtube.com/playlist?list=..." --slides slide.notebooklm.md
 ```
 
-Luồng: yt-dlp tải audio → ffmpeg nén mono 16kHz 48kbps và cắt đoạn ~15 phút → Groq (`whisper-large-v3`, bị giới hạn thì `whisper-large-v3-turbo`, xoay `GROQ_API_KEYS`) → cache thô `.cache/transcripts/raw/{video_id}.json` → Gemini sửa thuật ngữ, dấu câu, chia đề mục, giữ nguyên nội dung → `transcripts/<tên video>.md`. Cache thô có rồi thì bỏ qua STT; từng đoạn audio cũng được cache nên chạy dở có thể chạy lại tiếp. Cờ: `--upgrade-stt` (chép lại), `--no-clean` (chỉ bản thô), `--force`, `--slides`, `--cookies`/`--browser` (video Unlisted hoặc YouTube chặn). Link video có `&list=...` vẫn chỉ tải video đó. Cách cũ vẫn dùng được: `--backend subs` (phụ đề yt-dlp) và `--backend actions` (cũng là cờ `--whisper` cũ).
+Luồng Groq cần `GROQ_API_KEYS` và `ffmpeg`: yt-dlp tải audio → ffmpeg nén và cắt đoạn → Groq Whisper → cache thô → Gemini làm sạch thuật ngữ, dấu câu và đề mục → `workspace/transcripts/<tên video>.md`. Nếu bị ngắt, chạy lại sẽ dùng cache của các đoạn đã chép xong. Dùng `--upgrade-stt` để chép lại và bỏ cache cũ; `--no-clean` chỉ xuất bản thô, `--force` làm lại cả khi file kết quả đã có. Có thể chọn phụ đề YouTube bằng `--backend subs` thay cho Groq. Với video bị giới hạn độ tuổi, dùng cookie của trình duyệt/tài khoản YouTube đã đăng nhập và xác nhận tuổi (`--browser chrome` hoặc `--cookies cookies.txt`; trong menu có thể đặt `YT_COOKIES_BROWSER` hoặc `YT_COOKIES_FILE` trong `.env`). Nếu yt-dlp gặp lỗi do giới hạn video/IP, cũng có thể cấu hình cookie theo cách này.
 
 **B. Slide**
 
@@ -114,21 +114,21 @@ Ra `slides_out/<tên>/<tên>.md` (có ảnh, cho Obsidian) và `<tên>.notebookl
 **C. Tải nguồn lên (xem trước bằng --dry-run)**
 
 ```bash
-uv run input/upload_sources.py --prefix GV transcripts/ --dry-run
-uv run input/upload_sources.py --prefix GV transcripts/
-uv run input/upload_sources.py --prefix SLIDE slides_out/            # chỉ lấy *.notebooklm.md
-uv run input/upload_sources.py --prefix SGK output_md/               # sách đã chuyển bằng process_book.py
-uv run input/upload_sources.py --prefix SLIDE --merge-as "Sinh lý gan" slides_out/Gan1 slides_out/Gan2
+uv run src/ingest/upload_sources.py --prefix GV workspace/transcripts/ --dry-run
+uv run src/ingest/upload_sources.py --prefix GV workspace/transcripts/
+uv run src/ingest/upload_sources.py --prefix SLIDE slides_out/            # chỉ lấy *.notebooklm.md
+uv run src/ingest/upload_sources.py --prefix SGK workspace/output_md/     # sách đã chuyển bằng process_book.py
+uv run src/ingest/upload_sources.py --prefix SLIDE --merge-as "Sinh lý gan" slides_out/Gan1 slides_out/Gan2
 ```
 
-Nguồn trùng tên được bỏ qua. Script đọc hạn mức nguồn từ tài khoản và cảnh báo khi sắp đầy (không ghi cứng con số).
+Tiền tố nguồn là `[SGK]`, `[GV]` hoặc `[SLIDE]`. Trong menu, mặc định chọn `--dry-run` để xem kế hoạch; chọn không để tiếp tục tải thật. Nguồn trùng tên được bỏ qua khi chạy lại. Có thể dùng `--merge-as "Tên nguồn"` để gộp các file đầu vào thành một nguồn. Script đọc hạn mức nguồn từ tài khoản và cảnh báo khi sắp đầy (không ghi cứng con số).
 
 **D. Giảng bài**
 
 ```bash
-uv run output/ask_notebook.py ca_hai "Sinh lý gan"                 # một bài, in ra màn hình
-uv run output/ask_notebook.py giaovien "Sinh lý gan" -o bai.md
-uv run output/ask_notebook.py kiemtra_note "Sinh lý gan" --note note.txt
+uv run src/notebook/ask_notebook.py ca_hai "Sinh lý gan"                 # một bài, in ra màn hình
+uv run src/notebook/ask_notebook.py giaovien "Sinh lý gan" -o bai.md
+uv run src/notebook/ask_notebook.py kiemtra_note "Sinh lý gan" --note note.txt
 uv run output/giang_hang_loat.py ca_hai --test                      # hàng loạt: thử bài đầu
 uv run output/giang_hang_loat.py ca_hai --obsidian --book "Sinh lý"
 ```
@@ -147,8 +147,8 @@ uv run output/generate_artifacts.py mindmap "Sinh lý gan" --source giaovien
 
 Kết quả trong `ket_qua/artifacts_nguon/<loại>/`. Script tải đúng artifact vừa tạo (theo `artifact_id`). Hạn mức tạo nội dung tuỳ gói tài khoản.
 
-**Menu phụ:** `uv run menu_nguon_gv.py` gom các bước A đến E (hỏi từng thông tin, có chế độ `--dry-run`/`--test`).
-Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn hoặc video/playlist YouTube; vì vậy không cần tự gõ lệnh `get_medical_transcript.py --audio ...`. Có thể mở menu bằng `menu.sh`, `menu.cmd`, hoặc chọn mục `[6]` trong `menu.py`.
+**Menu phụ:** `uv run src/menus/menu_nguon_gv.py` gom các bước A đến E (hỏi từng thông tin, có chế độ `--dry-run`/`--test`).
+Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn hoặc video/playlist YouTube, kể cả đường dẫn có dấu tiếng Việt; vì vậy không cần tự gõ lệnh `get_medical_transcript.py --audio ...`. Có thể mở menu bằng `uv run src/menus/menu_nguon_gv.py`, `menu.sh`, `menu.cmd`, hoặc chọn mục `[6]` trong `menu.py`. Mục [6] Hỏi một bài và [7] Kiểm tra note giữ nguyên file kết quả trong `hoi_nguon` nếu file đã tồn tại; muốn tạo lại, đổi tên bài hoặc xoá file cũ. Mục [7] hỗ trợ note dài bằng cách chia thành nhiều phần và hiển thị nhãn các nguồn được chọn. Sau khi hoàn tất, cả hai mục quay lại menu.
 
 ## 6. GitHub Actions
 
@@ -180,9 +180,11 @@ Trong menu phụ, mục transcript cho phép chọn file audio đã tải sẵn 
 | Slide: `Không còn model nào dùng được`                      | Sửa `GEMINI_MODEL` theo `--list-models`, hoặc đợi quota ngày reset (checkpoint đã lưu, chạy lại là tiếp tục).                                     |
 | Transcript: `Không thấy yt-dlp`                             | Chạy bằng `uv run ...` (tự cài) hoặc `pip install yt-dlp`.                                                                                        |
 | Transcript: không kích hoạt được workflow                   | Workflow chưa được đẩy lên repo, chưa `gh auth login`, hoặc đang đứng sai thư mục repo.                                                           |
+| Transcript: video YouTube bị giới hạn độ tuổi                  | Dùng cookie của tài khoản YouTube đã đăng nhập và xác nhận tuổi; cấu hình `YT_COOKIES_BROWSER` hoặc `YT_COOKIES_FILE` trong `.env`.                |
+| Mục [6]/[7] báo file kết quả đã tồn tại                        | File cũ được giữ nguyên, không ghi đè. Đổi tên bài để tạo file khác hoặc tự xoá file cũ trước khi chạy lại.                                      |
 | Actions: giảng bài báo phiên đăng nhập hết hạn              | Cập nhật secret `NOTEBOOKLM_AUTH_JSON`.                                                                                                           |
 | `generate_*` lỗi / hết hạn mức                              | Hạn mức tạo nội dung tuỳ gói tài khoản. Chạy lại sau.                                                                                             |
 | Câu trả lời lẫn nội dung bài trước                          | Hỏi nối vào cuộc trò chuyện cũ. Dùng `--new`/`--new-each` (xoá lịch sử chat, không khôi phục được).                                               |
-| `menu_nguon_gv.py` báo thiếu hàm trong `menu`               | `menu.py` của bạn là bản cũ; dùng bản có mục [5] (đã có `has_key`, `md_set_key`).                                                                 |
+| `src/menus/menu_nguon_gv.py` báo thiếu hàm trong `menu`     | `menu.py` của bạn là bản cũ; dùng bản có mục [5] (đã có `has_key`, `md_set_key`).                                                                 |
 
 Khi báo lỗi, gửi: tên bước đang làm (ví dụ "C. upload slide"), dòng lệnh đã chạy, và **nguyên văn** thông báo lỗi (cả traceback).

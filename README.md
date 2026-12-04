@@ -168,12 +168,12 @@ notebooklm-toolkit/
 ├── 8_kiem_tra_pdf.py              kiểm tra lớp chữ của PDF
 ├── 9_cap_nhat_obsidian.py         cập nhật note mục lục Obsidian
 ├── common.py                      hàm dùng chung (đừng xóa)
-├── menu_nguon_gv.py               menu phụ nguồn giảng viên (menu [6])
+├── src/menus/menu_nguon_gv.py     menu phụ nguồn giảng viên (menu [6])
 ├── input/                         chuẩn bị nguồn: transcripts/, slides/, upload_sources.py
 ├── output/                        khai thác nguồn: ask_notebook.py, giang_hang_loat.py, generate_artifacts.py, prompts.py
 ├── .github/workflows/             transcribe.yml (Whisper), giang_bai.yml (giảng 1 bài từ iPhone), notebooklm_batch.yml (giảng bài / câu hỏi hàng loạt)
 ├── .github/scripts/               nlm_report.py (tóm tắt kết quả cho Release)
-├── requirements_nguon_gv.txt  .env.nguon_gv.example  README_nguon_gv.md
+├── docs/HUONG_DAN_NGUON_GV.md    hướng dẫn nguồn giảng viên
 ├── notebook_id.txt                ID notebook
 ├── giao_trinh.txt                 DANH SÁCH CHUNG: chương và bài của sách
 ├── giang_bai.txt  cau_hoi.txt  mindmaps.txt  infographics.txt  videos.txt
@@ -505,6 +505,8 @@ Xem trước (preview) của nguồn hiển thị **hình ảnh** trang, nên b�
 | Mở thư mục mà Explorer không hiện              | WSL: kiểm tra `explorer.exe .` chạy được. Windows: kiểm tra đường dẫn thư mục đầu ra có tồn tại.                                    |
 | Menu hiện `OCR: chưa` dù đã cài                | Vào `[19] Kiểm tra trạng thái` để làm mới (nó kiểm tra Tesseract, Ghostscript, tiếng Việt).                                         |
 | Muốn xóa các công tắc đã nhớ                   | Xóa file ẩn `.menu_settings.json`.                                                                                                  |
+| Video YouTube trong mục transcript bị giới hạn độ tuổi | Dùng cookie của tài khoản YouTube đã đăng nhập và xác nhận tuổi; cấu hình `YT_COOKIES_BROWSER` hoặc `YT_COOKIES_FILE` trong `.env`. |
+| Mục [6]/[7] báo file kết quả đã tồn tại         | File cũ được giữ nguyên, không ghi đè. Đổi tên bài để tạo file khác hoặc tự xóa file cũ trước khi chạy lại.                        |
 
 ---
 
@@ -628,17 +630,19 @@ PDF đầu vào có thể là bản gốc trong `input_pdfs/` hoặc bản đã 
 
 ## 13. Nguồn giảng viên (menu mục [6])
 
-Gói này thêm transcript bài giảng (video), slide, tải nguồn lên notebook theo quy ước tên `[SGK]` / `[GV]` / `[SLIDE]`, rồi giảng bài / kiểm tra note **chỉ dựa trên nguồn đã chọn**. Hướng dẫn đầy đủ, thứ tự chạy thử và bảng debug nằm trong **`README_nguon_gv.md`**.
+Gói này thêm transcript bài giảng (video), slide, tải nguồn lên notebook theo quy ước tên `[SGK]` / `[GV]` / `[SLIDE]`, rồi giảng bài / kiểm tra note **chỉ dựa trên nguồn đã chọn**. Hướng dẫn đầy đủ, thứ tự chạy thử và bảng debug nằm trong **`docs/HUONG_DAN_NGUON_GV.md`**.
 
-Mở bằng menu chính `[6]`, hoặc chạy riêng `uv run menu_nguon_gv.py`. Các script chạy **từ thư mục gốc toolkit**, ví dụ `uv run output/ask_notebook.py ca_hai "Sinh lý gan"`.
+Mở bằng menu chính `[6]`, hoặc chạy riêng `uv run src/menus/menu_nguon_gv.py`. Các script chạy **từ thư mục gốc toolkit**, ví dụ `uv run src/notebook/ask_notebook.py ca_hai "Sinh lý gan"`.
 
 Luồng gợi ý cho mỗi môn (mỗi môn một notebook, đổi ID ở `[18]`):
 
-0. Transcript video: `uv run input/transcripts/get_medical_transcript.py --url ...` dùng Groq Whisper rồi Gemini làm sạch (cần `GROQ_API_KEYS`, ffmpeg; chi tiết ở `README_nguon_gv.md`).
-1. `[5]` chuyển sách sang Markdown → mục tải nguồn trong menu giảng viên với tiền tố `[SGK]` (`upload_sources.py --prefix SGK output_md/`).
+0. Transcript video: `uv run src/ingest/transcripts/get_medical_transcript.py --url ...` dùng Groq Whisper rồi Gemini làm sạch (cần `GROQ_API_KEYS`, ffmpeg; chi tiết ở `docs/HUONG_DAN_NGUON_GV.md`).
+1. `[5]` chuyển sách sang Markdown → mục tải nguồn trong menu giảng viên với tiền tố `[SGK]` (`src/ingest/upload_sources.py --prefix SGK workspace/output_md/`).
 2. Transcript video giảng viên → tải lên với tiền tố `[GV]`.
 3. Slide → Markdown chỉ chữ (`*.notebooklm.md`) → tải lên với tiền tố `[SLIDE]`.
 4. Giảng bài ba chế độ: `sach`, `giaovien`, `ca_hai`; thêm `kiemtra_note` để soát note của bạn.
+
+Trong menu phụ, mục [1] tiếp tục được sau khi gián đoạn và dùng lại cache Whisper của các đoạn đã xong; `--upgrade-stt` chép lại và bỏ cache cũ. Menu nhận file audio có đường dẫn tiếng Việt. Video giới hạn độ tuổi cần cookie của tài khoản YouTube đã đăng nhập, xác nhận tuổi. Mục [3] gắn tiền tố `[SGK]`/`[GV]`/`[SLIDE]`, mặc định xem kế hoạch bằng `--dry-run`; chạy lại bỏ qua nguồn trùng tên, còn `--merge-as` gộp đầu vào thành một nguồn. Mục [6] Hỏi một bài và [7] Kiểm tra note không ghi đè file kết quả đã có trong `hoi_nguon` (đổi tên bài hoặc xóa file cũ để tạo lại); mục [7] hỗ trợ note dài và hiển thị nhãn nguồn đã chọn. Khi xong, mục [6]/[7] quay lại menu.
 
 > **Chưa kiểm chứng:** gói này chưa được chạy thật (cần key Gemini, tài khoản NotebookLM, GitHub Actions). Chạy thử từng bước, rồi báo lỗi kèm nguyên văn thông báo.
 
