@@ -1,122 +1,136 @@
 {
   "version": 1,
-  "settings_key": "f5a85c347c746315f636af8eb5bcffe4ba1de72a9011ec17ad4eaabe00be6d8e",
+  "settings_key": "6eb51f177da40b5c0fde8c29ef51a890642c5caacbabb222149b288d1df2bd6e",
   "pages": {
     "1": {
       "hash": "21c22841cd6fa9f29e05b44b6a86b369bb73ed7f",
       "len": 201,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "3": {
       "hash": "c8684495f7b78810ddd9ecc9e5e0e3478354affb",
       "len": 211,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "4": {
       "hash": "3c2a1701107af63bfa99f316b6ad65521c44c8a9",
       "len": 948,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "5": {
       "hash": "8f8518565fbaf5d2046bc528c6fe941dfda51733",
       "len": 822,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "6": {
       "hash": "3e9a2776d26917a91a23b62f4cee38d0714148d9",
       "len": 2311,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "7": {
       "hash": "b2c67aff933193b2b08ccd80196f7dd498d37dbb",
       "len": 2448,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "8": {
       "hash": "f4b94f913bdacd79714f7f02e2fd3a8ac6e541a3",
       "len": 56,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "9": {
       "hash": "af7e6744844e5af2b405d89909dba7d0e669e84f",
       "len": 1906,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "10": {
       "hash": "113ee30b5dfd7f432ae3914ca9cc15d353bedcef",
       "len": 407,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "11": {
       "hash": "5b8649dba9bd57f2bf3f77365e1ec79212e86a60",
       "len": 1183,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "12": {
       "hash": "a6e939bb7b95b415b6a481d0e6a02d82282e1f93",
       "len": 774,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:21+00:00"
+      "checked_at": "2026-12-04T17:05:35+00:00"
     },
     "13": {
       "hash": "96b474c10e4b37b7cf8f3ace3f218c51a80df5f2",
       "len": 1476,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nonsteroid→nonsteroidal",
         "iondinated→indicated",
         "lipiodol"
       ],
-      "checked_at": "2026-12-02T07:51:23+00:00"
+      "checked_at": "2026-12-04T17:05:37+00:00"
     },
     "14": {
       "hash": "b3157affb72d5f6af3d91e3f8be59dd81966fb15",
       "len": 1807,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trachomatis→trachomas"
       ],
-      "checked_at": "2026-12-02T07:51:23+00:00"
+      "checked_at": "2026-12-04T17:05:37+00:00"
     },
     "15": {
       "hash": "ea95dad4a388ea45a8b3473e0f6b91d5fc1c3161",
       "len": 1841,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trachomatis→trachomas",
         "peptidoglycan",
@@ -124,147 +138,162 @@
         "pannekoek",
         "iod→i'd"
       ],
-      "checked_at": "2026-12-02T07:51:25+00:00"
+      "checked_at": "2026-12-04T17:05:39+00:00"
     },
     "16": {
       "hash": "501c4a6385373428c4ef34a3fbc7feeeafb9bc1c",
       "len": 2225,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lipopolysaccharide",
         "trachomatis→trachomas"
       ],
-      "checked_at": "2026-12-02T07:51:26+00:00"
+      "checked_at": "2026-12-04T17:05:40+00:00"
     },
     "17": {
       "hash": "ec04ab6c26e574fec529c7434e7ae75c23ab5f93",
       "len": 1548,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trachomatis→trachomas",
         "anteflexio"
       ],
-      "checked_at": "2026-12-02T07:51:27+00:00"
+      "checked_at": "2026-12-04T17:05:41+00:00"
     },
     "18": {
       "hash": "2019b3fd45002d216df8328129a1a061f2136b10",
       "len": 1418,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:27+00:00"
+      "checked_at": "2026-12-04T17:05:41+00:00"
     },
     "19": {
       "hash": "f5ef9bfeceb9faa7070ab7a39bc8b7bb8037332e",
       "len": 2382,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:27+00:00"
+      "checked_at": "2026-12-04T17:05:41+00:00"
     },
     "20": {
       "hash": "c7a94a228c0c17531336b8b81c759b6ebfb11c55",
       "len": 1737,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:27+00:00"
+      "checked_at": "2026-12-04T17:05:41+00:00"
     },
     "21": {
       "hash": "f4cc4336aa7f33684f4f0ea537c870e7a6523dcd",
       "len": 1856,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:27+00:00"
+      "checked_at": "2026-12-04T17:05:41+00:00"
     },
     "22": {
       "hash": "1ffd0957bce720da01e707290ff2f24f4e9e9921",
       "len": 2690,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:27+00:00"
+      "checked_at": "2026-12-04T17:05:41+00:00"
     },
     "23": {
       "hash": "829f1b72c34ce2172b0053966ddafe5360267783",
       "len": 1911,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lympho→lymph",
         "basalis→basalts",
         "capsularis→capsular",
         "parietalis→parietals"
       ],
-      "checked_at": "2026-12-02T07:51:27+00:00"
+      "checked_at": "2026-12-04T17:05:41+00:00"
     },
     "24": {
       "hash": "c8c68f434f572cbc9170d114b269751a9acd1c36",
       "len": 1769,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transabdominal",
         "transvaginal"
       ],
-      "checked_at": "2026-12-02T07:51:29+00:00"
+      "checked_at": "2026-12-04T17:05:43+00:00"
     },
     "25": {
       "hash": "b0a4aa90354ce2fd31dac7f1a70313d0985256a6",
       "len": 1287,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:29+00:00"
+      "checked_at": "2026-12-04T17:05:43+00:00"
     },
     "26": {
       "hash": "1f5b2d2f69158d5e1f6b33e76b947538e93643da",
       "len": 729,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:29+00:00"
+      "checked_at": "2026-12-04T17:05:43+00:00"
     },
     "27": {
       "hash": "709cb569d4d13dd398c76833390d6ddefa131dec",
       "len": 1405,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "proteoglycans",
         "proteoglycan"
       ],
-      "checked_at": "2026-12-02T07:51:30+00:00"
+      "checked_at": "2026-12-04T17:05:45+00:00"
     },
     "28": {
       "hash": "41482e8d657bcfcd7178fca8e47efa2118bed383",
       "len": 3006,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:30+00:00"
+      "checked_at": "2026-12-04T17:05:45+00:00"
     },
     "29": {
       "hash": "445a7ab19aac8f83a16060470af2baeef6f526bb",
       "len": 3001,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "feto→veto",
         "cytokines→cytosine's",
         "lympho→lymph",
         "prostaglandin"
       ],
-      "checked_at": "2026-12-02T07:51:31+00:00"
+      "checked_at": "2026-12-04T17:05:46+00:00"
     },
     "30": {
       "hash": "c45e560715b8b9f365b8159ab1ddb3cba4ce7810",
       "len": 2091,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vitro→nitro",
         "vivo→vive",
@@ -273,74 +302,81 @@
         "blogspot",
         "pinterest→interest"
       ],
-      "checked_at": "2026-12-02T07:51:32+00:00"
+      "checked_at": "2026-12-04T17:05:47+00:00"
     },
     "31": {
       "hash": "7853179e9f0fd87123df82c4ccc38fbe70d63075",
       "len": 1399,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "leiomyomas"
       ],
-      "checked_at": "2026-12-02T07:51:33+00:00"
+      "checked_at": "2026-12-04T17:05:48+00:00"
     },
     "32": {
       "hash": "5647cbe9c5d9806829161d4a7041dd8450d4d431",
       "len": 1801,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "myofibroblasts",
         "edu→du",
         "diagnosticpathology",
         "biomedcentral"
       ],
-      "checked_at": "2026-12-02T07:51:36+00:00"
+      "checked_at": "2026-12-04T17:05:52+00:00"
     },
     "33": {
       "hash": "3ccaf9a63eb6ce694a0c422f500b309528601fe3",
       "len": 2169,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cmdrc→cmdr"
       ],
-      "checked_at": "2026-12-02T07:51:36+00:00"
+      "checked_at": "2026-12-04T17:05:52+00:00"
     },
     "34": {
       "hash": "a447d365e8db4966c72a0e38b46ce5917f62742f",
       "len": 1584,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:36+00:00"
+      "checked_at": "2026-12-04T17:05:52+00:00"
     },
     "35": {
       "hash": "895c98a80944c34a213963a55f10a70c71591f92",
       "len": 1969,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:36+00:00"
+      "checked_at": "2026-12-04T17:05:52+00:00"
     },
     "36": {
       "hash": "b99d39e7d6a0e823089caeacdfe3f58304beb0ab",
       "len": 2093,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lympho→lymph",
-        "microbiome→microtome",
+        "microbiome→microsome",
         "microbiota"
       ],
-      "checked_at": "2026-12-02T07:51:37+00:00"
+      "checked_at": "2026-12-04T17:05:53+00:00"
     },
     "37": {
       "hash": "7517ebc92de9be50c28fc624adfae3cdfa10f0a7",
       "len": 2162,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "med→me",
         "unsw→know",
@@ -350,13 +386,14 @@
         "gasseri→gasser",
         "jensenii→jensen"
       ],
-      "checked_at": "2026-12-02T07:51:38+00:00"
+      "checked_at": "2026-12-04T17:05:54+00:00"
     },
     "38": {
       "hash": "c7eb98949b3146c721fd11ac7a0c0df3b922dede",
       "len": 2144,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "crispatus→crispate",
         "homolactic",
@@ -370,102 +407,112 @@
         "vaginalis→vaginal",
         "spp→spy"
       ],
-      "checked_at": "2026-12-02T07:51:41+00:00"
+      "checked_at": "2026-12-04T17:05:57+00:00"
     },
     "39": {
       "hash": "27ff29df506ddb88448d2e0527bd2f44ef530b56",
       "len": 1881,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vitro→nitro",
         "mcwealthcare"
       ],
-      "checked_at": "2026-12-02T07:51:41+00:00"
+      "checked_at": "2026-12-04T17:05:58+00:00"
     },
     "40": {
       "hash": "db7a8ba001491086ab515ab414b4ff6cea8ab865",
       "len": 1717,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ovarium→ovarian",
         "progesteron→progesterone"
       ],
-      "checked_at": "2026-12-02T07:51:42+00:00"
+      "checked_at": "2026-12-04T17:05:58+00:00"
     },
     "41": {
       "hash": "a92d3bb0ce7857b46a3fd6f756f3b345fc50d518",
       "len": 1124,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:42+00:00"
+      "checked_at": "2026-12-04T17:05:58+00:00"
     },
     "42": {
       "hash": "abbfab31785067d3541a2278b9302134d7966e94",
       "len": 1540,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:42+00:00"
+      "checked_at": "2026-12-04T17:05:58+00:00"
     },
     "43": {
       "hash": "84edb035278fdaf761c3ea1dc7753d81ef6869fa",
       "len": 1186,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:42+00:00"
+      "checked_at": "2026-12-04T17:05:58+00:00"
     },
     "44": {
       "hash": "37ed03438ec8b907d99a360bc9f6dc9a1b3a471d",
       "len": 1589,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:51:42+00:00"
+      "checked_at": "2026-12-04T17:05:58+00:00"
     },
     "45": {
       "hash": "81fd8dc074b37667bbda478b9b4c36cdcd388b26",
       "len": 1835,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "zona→zone",
         "pellucida→pellucid"
       ],
-      "checked_at": "2026-12-02T07:51:42+00:00"
+      "checked_at": "2026-12-04T17:05:58+00:00"
     },
     "46": {
       "hash": "d5759c61699b0c127d694f904404d4d7c0b2c093",
       "len": 1341,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hyaluronate",
         "oophorus",
         "radiata→radiate"
       ],
-      "checked_at": "2026-12-02T07:51:43+00:00"
+      "checked_at": "2026-12-04T17:05:59+00:00"
     },
     "47": {
       "hash": "734f7667feb32112ae1e0718b50b885ac9261fe6",
       "len": 1868,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "androstenedione",
         "aromatase→aromatize",
         "glycosaminoglycan"
       ],
-      "checked_at": "2026-12-02T07:51:45+00:00"
+      "checked_at": "2026-12-04T17:06:02+00:00"
     },
     "48": {
       "hash": "a1ea5972e667a0def961734aed35e9590a6ac27a",
       "len": 2897,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "folliculogenesis",
         "preovulatory",
@@ -474,25 +521,27 @@
         "obstertrics→obstetrics",
         "hamn→damn"
       ],
-      "checked_at": "2026-12-02T07:51:48+00:00"
+      "checked_at": "2026-12-04T17:06:05+00:00"
     },
     "49": {
       "hash": "38ace64f81cf52f8947513f8a825c7797817783c",
       "len": 1655,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "estrane→estrange",
         "androstane",
         "pregnane→pregnant"
       ],
-      "checked_at": "2026-12-02T07:51:48+00:00"
+      "checked_at": "2026-12-04T17:06:05+00:00"
     },
     "50": {
       "hash": "b0619a9f67c3a314f655f0418193d7283438d62e",
       "len": 1176,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hydroxylation→hydrolyzation",
         "monooxygenase",
@@ -501,13 +550,14 @@
         "pregnenolone",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T07:51:51+00:00"
+      "checked_at": "2026-12-04T17:06:09+00:00"
     },
     "51": {
       "hash": "340349637c98ea50b0362b55ddef9b53a70be9d9",
       "len": 2273,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "aromatization→dramatization",
         "metyl→metal",
@@ -519,13 +569,14 @@
         "deoxycortisol",
         "synthase→syntheses"
       ],
-      "checked_at": "2026-12-02T07:52:00+00:00"
+      "checked_at": "2026-12-04T17:06:19+00:00"
     },
     "52": {
       "hash": "70a9b0599dd5a83c6d59277b7c6db69e4347c4a8",
       "len": 2283,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glucuronic",
         "pregn→preen",
@@ -534,54 +585,59 @@
         "pregnandiol",
         "glucuronate"
       ],
-      "checked_at": "2026-12-02T07:52:02+00:00"
+      "checked_at": "2026-12-04T17:06:22+00:00"
     },
     "53": {
       "hash": "8e1a5b2a0cbe6bb458550dc15acaade21a1f8adb",
       "len": 2290,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dimerization",
         "coactivator→activator"
       ],
-      "checked_at": "2026-12-02T07:52:03+00:00"
+      "checked_at": "2026-12-04T17:06:23+00:00"
     },
     "54": {
       "hash": "c009f57769f03b3a53c5231839c72ee8cee350be",
       "len": 1729,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:03+00:00"
+      "checked_at": "2026-12-04T17:06:23+00:00"
     },
     "55": {
       "hash": "3ca777de52381980b50a548ea9b71267816bfb0d",
       "len": 3106,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "chemokine",
         "cofactors→factors"
       ],
-      "checked_at": "2026-12-02T07:52:04+00:00"
+      "checked_at": "2026-12-04T17:06:24+00:00"
     },
     "56": {
       "hash": "7edc4cc04db54de578008c383fc5d94adf612a5e",
       "len": 1892,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "endothelial→endothelia",
         "synthase→syntheses"
       ],
-      "checked_at": "2026-12-02T07:52:04+00:00"
+      "checked_at": "2026-12-04T17:06:24+00:00"
     },
     "57": {
       "hash": "08b8e1ccd1758897bd4cc08d4fad563e61b1c8f4",
       "len": 3100,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tyrosin→tyrosine",
         "calci→cali",
@@ -589,111 +645,122 @@
         "superoxide→peroxide",
         "phosphoryl→phosphorus"
       ],
-      "checked_at": "2026-12-02T07:52:05+00:00"
+      "checked_at": "2026-12-04T17:06:25+00:00"
     },
     "58": {
       "hash": "d55064dee365c6a30e95014e1fd95e8864b0db71",
       "len": 2841,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glucocorticoid",
         "mineralocorticoid",
         "nongenomic"
       ],
-      "checked_at": "2026-12-02T07:52:08+00:00"
+      "checked_at": "2026-12-04T17:06:29+00:00"
     },
     "59": {
       "hash": "92f3cc1f62d16a1e5a8ce725f93750771e467143",
       "len": 2337,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coregulator→regulator",
         "mitogen→nitrogen"
       ],
-      "checked_at": "2026-12-02T07:52:08+00:00"
+      "checked_at": "2026-12-04T17:06:30+00:00"
     },
     "60": {
       "hash": "cdbee30d561c2255d27b527d5b297493c0d614be",
       "len": 2876,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:08+00:00"
+      "checked_at": "2026-12-04T17:06:30+00:00"
     },
     "61": {
       "hash": "6071469df0e982268e959dad9618361496d65d3d",
       "len": 1726,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:08+00:00"
+      "checked_at": "2026-12-04T17:06:30+00:00"
     },
     "62": {
       "hash": "0288fc9a494435282a7943f2215dc0d969e91bb9",
       "len": 1944,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:08+00:00"
+      "checked_at": "2026-12-04T17:06:30+00:00"
     },
     "63": {
       "hash": "69ac3fe7219cb4576e9f223e8cbd73208b2ce3e8",
       "len": 2213,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "guyton→button",
         "jie→die"
       ],
-      "checked_at": "2026-12-02T07:52:09+00:00"
+      "checked_at": "2026-12-04T17:06:30+00:00"
     },
     "64": {
       "hash": "83d3ab4f756c324ab4f6f63828a788bf85aaa34d",
       "len": 1376,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "langman→hangman"
       ],
-      "checked_at": "2026-12-02T07:52:09+00:00"
+      "checked_at": "2026-12-04T17:06:30+00:00"
     },
     "65": {
       "hash": "23be9a2e8429d14612eedc07fc4355a1e8343677",
       "len": 3099,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "archimetra",
         "archimyometrium",
         "neometra→geometry"
       ],
-      "checked_at": "2026-12-02T07:52:11+00:00"
+      "checked_at": "2026-12-04T17:06:32+00:00"
     },
     "66": {
       "hash": "232d16b62db0e1a58fe066b8f73ddc624c15fb64",
       "len": 2035,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "langman→hangman"
       ],
-      "checked_at": "2026-12-02T07:52:11+00:00"
+      "checked_at": "2026-12-04T17:06:32+00:00"
     },
     "67": {
       "hash": "061c75585858557e74eb570dc702e042ac904823",
       "len": 1064,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:11+00:00"
+      "checked_at": "2026-12-04T17:06:32+00:00"
     },
     "68": {
       "hash": "43b7660ea73b2115632853576efe47c90829ccaf",
       "len": 1381,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "subseptate",
         "behr→bear",
@@ -705,93 +772,103 @@
         "bleyl→blew",
         "brauer→braver"
       ],
-      "checked_at": "2026-12-02T07:52:12+00:00"
+      "checked_at": "2026-12-04T17:06:34+00:00"
     },
     "69": {
       "hash": "e9382774d3c0e747e7def9f4ecb5897a68caa0d1",
       "len": 1731,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:12+00:00"
+      "checked_at": "2026-12-04T17:06:34+00:00"
     },
     "70": {
       "hash": "8fdb040b048b3cd7c7eaaac9fbd93bcb0a974c02",
       "len": 1627,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:12+00:00"
+      "checked_at": "2026-12-04T17:06:34+00:00"
     },
     "71": {
       "hash": "449515027ff448c4d4992cfd0be452bd9522efcc",
       "len": 1959,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transcriptome→transcriptive"
       ],
-      "checked_at": "2026-12-02T07:52:13+00:00"
+      "checked_at": "2026-12-04T17:06:35+00:00"
     },
     "72": {
       "hash": "c0a38cb928696a3f62328d204fbfebaca9043e69",
       "len": 1808,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trachomatis→trachomas"
       ],
-      "checked_at": "2026-12-02T07:52:13+00:00"
+      "checked_at": "2026-12-04T17:06:35+00:00"
     },
     "73": {
       "hash": "93e73496cb1258c34def327f2e5dfc7d4d48bab5",
       "len": 29,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:13+00:00"
+      "checked_at": "2026-12-04T17:06:35+00:00"
     },
     "74": {
       "hash": "e9e264a2132998f2e50a1b518a3542b0df816cec",
       "len": 1259,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dartos→darts"
       ],
-      "checked_at": "2026-12-02T07:52:13+00:00"
+      "checked_at": "2026-12-04T17:06:35+00:00"
     },
     "75": {
       "hash": "e9ed451ed2487a5a42b1f1bce6ce58ca56ab6330",
       "len": 2031,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dartos→darts"
       ],
-      "checked_at": "2026-12-02T07:52:13+00:00"
+      "checked_at": "2026-12-04T17:06:35+00:00"
     },
     "76": {
       "hash": "7deabf7f38ca6ead55d59fbbe4138436eb78e0d4",
       "len": 1738,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:13+00:00"
+      "checked_at": "2026-12-04T17:06:35+00:00"
     },
     "77": {
       "hash": "bb1cff468561187c36c8325422663db7c38c52ba",
       "len": 1808,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:13+00:00"
+      "checked_at": "2026-12-04T17:06:35+00:00"
     },
     "78": {
       "hash": "cd7c63493a1b931a425a6403a02c91ec5ee5548e",
       "len": 1951,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ductus→ducts",
         "deferentis→deferential",
@@ -801,13 +878,14 @@
         "colliculus",
         "seminalis→seminal"
       ],
-      "checked_at": "2026-12-02T07:52:15+00:00"
+      "checked_at": "2026-12-04T17:06:38+00:00"
     },
     "79": {
       "hash": "c2805789ea570feb64a90d8fca8b9aa199ffd97e",
       "len": 1524,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pampiniformis",
         "vestigium→vestigial",
@@ -817,13 +895,14 @@
         "albuginea",
         "mediastinum"
       ],
-      "checked_at": "2026-12-02T07:52:18+00:00"
+      "checked_at": "2026-12-04T17:06:40+00:00"
     },
     "80": {
       "hash": "325b0a8493b62f4cc9158bbb905f881e36f538c0",
       "len": 2476,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "seminiferous→spiniferous",
         "tunica→tunic",
@@ -833,13 +912,14 @@
         "efferente→efferent",
         "pararosaniline"
       ],
-      "checked_at": "2026-12-02T07:52:19+00:00"
+      "checked_at": "2026-12-04T17:06:43+00:00"
     },
     "81": {
       "hash": "3b2c7b45e2d29566308c2c29d67734cc49189275",
       "len": 1914,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "seminiferous→spiniferous",
         "tunica→tunic",
@@ -847,60 +927,65 @@
         "myoid→hyoid",
         "spermatogenesis→spermiogenesis"
       ],
-      "checked_at": "2026-12-02T07:52:21+00:00"
+      "checked_at": "2026-12-04T17:06:44+00:00"
     },
     "82": {
       "hash": "2aed293dfa6dc9f77d6bbd97942f6f954b2134a1",
       "len": 3027,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ribosom→ribosome",
         "dynein→dyeing"
       ],
-      "checked_at": "2026-12-02T07:52:21+00:00"
+      "checked_at": "2026-12-04T17:06:44+00:00"
     },
     "83": {
       "hash": "95000e12f6e1e3c9f2a5b35000147aab7eebebe0",
       "len": 1783,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lysosom→lissom"
       ],
-      "checked_at": "2026-12-02T07:52:21+00:00"
+      "checked_at": "2026-12-04T17:06:45+00:00"
     },
     "84": {
       "hash": "bc4548c881f0a0249a893275ae556103c022b5ed",
       "len": 3318,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "adluminal→luminal",
+        "adluminal→alumina",
         "lysosom→lissom",
         "tetosterone→testosterone",
         "peptid→peptic",
         "inhibin→inhibit",
         "mullerian→mullein"
       ],
-      "checked_at": "2026-12-02T07:52:22+00:00"
+      "checked_at": "2026-12-04T17:06:46+00:00"
     },
     "85": {
       "hash": "c6101197fd48cc658fe7cc8b4e5f6e8eab256619",
       "len": 2763,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lysosom→lissom",
         "masto→mast"
       ],
-      "checked_at": "2026-12-02T07:52:22+00:00"
+      "checked_at": "2026-12-04T17:06:46+00:00"
     },
     "86": {
       "hash": "a5875ca0a9d5d86c965ee3cb69b9e4b2f8817f83",
       "len": 2388,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tetosterone→testosterone",
         "pregnenolone",
@@ -910,45 +995,48 @@
         "hydroxylase→hydroxyls",
         "lyase→lease"
       ],
-      "checked_at": "2026-12-02T07:52:23+00:00"
+      "checked_at": "2026-12-04T17:06:47+00:00"
     },
     "87": {
       "hash": "0dfe8afbf47a1608af3ea9d2c74ec36a7e37b919",
       "len": 2652,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "inhibin→inhibit",
         "activin→action",
         "prostaglandins",
         "adrenergic",
-        "androgens→androgen's"
+        "androgens→androgen"
       ],
-      "checked_at": "2026-12-02T07:52:25+00:00"
+      "checked_at": "2026-12-04T17:06:49+00:00"
     },
     "88": {
       "hash": "782de2de4fa61e0480db40a6778188a9a1ad7792",
       "len": 2446,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "piwi→kiwi",
         "spermatogenesis→spermiogenesis",
         "spermatogonia→spermatogonium",
         "synaptonemal",
-        "chiasmata→charismata",
-        "homologs→homology",
+        "chiasmata→miasmata",
+        "homologs→homolog",
         "ductus→ducts",
         "epididymidis→epididymis",
         "deferens→deferent"
       ],
-      "checked_at": "2026-12-02T07:52:27+00:00"
+      "checked_at": "2026-12-04T17:06:52+00:00"
     },
     "89": {
       "hash": "abac26824d78b48ea37c2e0141d99be525f39b39",
       "len": 1774,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trichrome→trichome",
         "ductus→ducts",
@@ -956,52 +1044,57 @@
         "stereocilia",
         "deferens→deferent"
       ],
-      "checked_at": "2026-12-02T07:52:28+00:00"
+      "checked_at": "2026-12-04T17:06:53+00:00"
     },
     "90": {
       "hash": "a01450158afc838118a18570396a2a2452977792",
       "len": 1947,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "endopelvic"
       ],
-      "checked_at": "2026-12-02T07:52:28+00:00"
+      "checked_at": "2026-12-04T17:06:53+00:00"
     },
     "91": {
       "hash": "e01fc427005b3d7d584c7920ec38f4dc3c9f0e84",
       "len": 2283,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "detrusor→detrusion",
         "roehrborn"
       ],
-      "checked_at": "2026-12-02T07:52:29+00:00"
+      "checked_at": "2026-12-04T17:06:54+00:00"
     },
     "92": {
       "hash": "10e680782c4c221eadcc4a9d1e36ff13a7edf7ab",
       "len": 3131,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:29+00:00"
+      "checked_at": "2026-12-04T17:06:54+00:00"
     },
     "93": {
       "hash": "5e37a17647ec4712c79ec367fb65f4396a4c9149",
       "len": 1819,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "utricular→auricular"
       ],
-      "checked_at": "2026-12-02T07:52:29+00:00"
+      "checked_at": "2026-12-04T17:06:54+00:00"
     },
     "94": {
       "hash": "cc77f4c2f9980165997aa802b62398dca8bc497f",
       "len": 2457,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "serotonergic",
         "dopaminergic",
@@ -1010,13 +1103,14 @@
         "oxytocinergic",
         "aminobutyric"
       ],
-      "checked_at": "2026-12-02T07:52:33+00:00"
+      "checked_at": "2026-12-04T17:06:58+00:00"
     },
     "95": {
       "hash": "c69847ae7e151ec9fb8c58d160c5f2b1f40f0460",
       "len": 1164,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "serotonergic",
         "synap→snap",
@@ -1027,468 +1121,514 @@
         "partin→parting",
         "junqueira"
       ],
-      "checked_at": "2026-12-02T07:52:34+00:00"
+      "checked_at": "2026-12-04T17:06:59+00:00"
     },
     "96": {
       "hash": "c630e164aaa4286f2948a62f9fe92428c9104f0f",
       "len": 1639,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "allosome→autosome",
         "sciencenewsforstudents",
         "org→or",
         "pseudoautosomal"
       ],
-      "checked_at": "2026-12-02T07:52:37+00:00"
+      "checked_at": "2026-12-04T17:07:04+00:00"
     },
     "97": {
       "hash": "8d96dcdc949179588b44c4df1652747707145213",
       "len": 1628,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sciencedirect"
       ],
-      "checked_at": "2026-12-02T07:52:38+00:00"
+      "checked_at": "2026-12-04T17:07:05+00:00"
     },
     "98": {
       "hash": "7bc86d5f09c7fd740d036c7e4ecb4ae95ff2b285",
       "len": 2169,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:38+00:00"
+      "checked_at": "2026-12-04T17:07:05+00:00"
     },
     "99": {
       "hash": "08fe127f6303ef50e7a8016675a5fa5ba0a4588e",
       "len": 1845,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:38+00:00"
+      "checked_at": "2026-12-04T17:07:05+00:00"
     },
     "100": {
       "hash": "6cfacbfe644b3110b10a59005095952d26e511fb",
       "len": 2067,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "novo→nova",
         "microdeletions",
         "microdeletion",
         "slideshare"
       ],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "101": {
       "hash": "8606e635385a321552f11c6c7faed36dc48c5957",
       "len": 1738,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nussbaum"
       ],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "102": {
       "hash": "0670495d9327378317a385262e082e370a73ff89",
       "len": 1903,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "103": {
       "hash": "3795ea91ebc7f7418e6e6f5405cb9e4239f4bfbb",
       "len": 1275,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "104": {
       "hash": "556a3ddb8855e0be8ec1e633f2786223a9f0d637",
       "len": 1447,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "spermatogenesis→spermiogenesis"
       ],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "105": {
       "hash": "9025d0d5fb6eb6d4f93a697d22b4907566074157",
       "len": 1469,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "androgens→androgen's"
+        "androgens→androgen"
       ],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "106": {
       "hash": "2fd6d65272fbebb4ef02183b7698f519af8d811f",
       "len": 92,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "107": {
       "hash": "b65c5a0981e7eb103c797f91fe8f359935039673",
       "len": 2274,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:40+00:00"
+      "checked_at": "2026-12-04T17:07:07+00:00"
     },
     "108": {
       "hash": "afbbf19c4cb51564702e4c74a28f3c697dabe83c",
       "len": 1831,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oophora→amphora",
         "meded→mended",
         "ucsd→us",
         "edu→du"
       ],
-      "checked_at": "2026-12-02T07:52:41+00:00"
+      "checked_at": "2026-12-04T17:07:08+00:00"
     },
     "109": {
       "hash": "a37e7fc61a70e621c4ccd6b98aad1b49bc42fc98",
       "len": 2219,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dreamstime"
       ],
-      "checked_at": "2026-12-02T07:52:41+00:00"
+      "checked_at": "2026-12-04T17:07:08+00:00"
     },
     "110": {
       "hash": "86cd4f3b7e627b5622653a7b7e0e645afd9673d0",
       "len": 2573,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oophora→amphora",
         "zona→zone",
         "pellucida→pellucid",
         "fineartamerica"
       ],
-      "checked_at": "2026-12-02T07:52:42+00:00"
+      "checked_at": "2026-12-04T17:07:09+00:00"
     },
     "111": {
       "hash": "c8d8f2027e476d362fa21cb6fc5b99954167994d",
       "len": 2404,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lysosome→lysozyme",
         "spermatogonia→spermatogonium"
       ],
-      "checked_at": "2026-12-02T07:52:43+00:00"
+      "checked_at": "2026-12-04T17:07:10+00:00"
     },
     "112": {
       "hash": "cbd2c3b7a71caa60f2657c58b8ff8bb247d6b407",
       "len": 2051,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "spermatogenesis→spermiogenesis"
       ],
-      "checked_at": "2026-12-02T07:52:43+00:00"
+      "checked_at": "2026-12-04T17:07:10+00:00"
     },
     "113": {
       "hash": "78f53f66a2cfc315211e97fc010ecfed9e2ff20b",
       "len": 1643,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histonano",
         "wordpress→wordless"
       ],
-      "checked_at": "2026-12-02T07:52:43+00:00"
+      "checked_at": "2026-12-04T17:07:11+00:00"
     },
     "114": {
       "hash": "aa3f31bf5e901ffe8eb12cf39744eda852ff93e9",
       "len": 2461,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "deferens→deferent",
-        "acrosome→acrodrome"
+        "acrosome→microsome"
       ],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:11+00:00"
     },
     "115": {
       "hash": "5031a90ecda91bceb2ae8541365781f65d94f8a8",
       "len": 1371,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "axoneme→toneme",
-        "acrosome→acrodrome"
+        "axoneme→phoneme",
+        "acrosome→microsome"
       ],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:11+00:00"
     },
     "116": {
       "hash": "54ac91ac109a72b8c29442b41d1b0be8ec4da756",
       "len": 2507,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:11+00:00"
     },
     "117": {
       "hash": "a21abd878c2e4f87ed65afa3b95c298c21e5b7ca",
       "len": 1637,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:11+00:00"
     },
     "118": {
       "hash": "4447abde2fa642cf6d736ff26008e62f15713dd6",
       "len": 2039,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "monosomy→monosome",
         "trisomy→trilogy"
       ],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "119": {
       "hash": "5ceb4f30e0b2ae2d81ee95a4eda8cab8b07081bd",
       "len": 1606,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "120": {
       "hash": "06459442df4d033c0628b5ba57c678390193f90e",
       "len": 2695,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "121": {
       "hash": "d5de72e077fcbd3b05a7bb85e230fc1cde9e5d6b",
       "len": 2296,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "122": {
       "hash": "5885f6c30ae840960ad172d0b584fe938dfeff5f",
       "len": 759,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:44+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "123": {
       "hash": "b9aa01c6622624dc3af3018f041bcace211106b4",
       "len": 2191,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "purin→putin",
         "missense→misses"
       ],
-      "checked_at": "2026-12-02T07:52:45+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "124": {
       "hash": "fd87081f97dac7b5895a841a2181c4fcf3e25a71",
       "len": 1200,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nussbaum"
       ],
-      "checked_at": "2026-12-02T07:52:45+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "125": {
       "hash": "52e8fc9c292157d084c031b1eacec90bef026865",
       "len": 1949,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:45+00:00"
+      "checked_at": "2026-12-04T17:07:12+00:00"
     },
     "126": {
       "hash": "a9e527e5a1521b2c3b32164d1786388a6d3f5369",
       "len": 2278,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "capacitation→capitation",
-        "acrosome→acrodrome",
+        "capacitation→capacitating",
+        "acrosome→microsome",
         "researchgate"
       ],
-      "checked_at": "2026-12-02T07:52:46+00:00"
+      "checked_at": "2026-12-04T17:07:14+00:00"
     },
     "127": {
       "hash": "d29561b99a7a6e9708c0cd756cbd03850b4df8ff",
       "len": 2275,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "acrosome→acrodrome",
+        "acrosome→microsome",
         "oophora→amphora"
       ],
-      "checked_at": "2026-12-02T07:52:46+00:00"
+      "checked_at": "2026-12-04T17:07:14+00:00"
     },
     "128": {
       "hash": "1253f8f8b22da1a550399bc38231ae8fd118cef3",
       "len": 2094,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "pronuclei→pronuclear",
+        "pronuclei→pronucleus",
         "decondensation→recondensation",
-        "acrosome→acrodrome",
+        "acrosome→microsome",
         "zona→zone",
         "pellucida→pellucid",
         "vcharkarn"
       ],
-      "checked_at": "2026-12-02T07:52:47+00:00"
+      "checked_at": "2026-12-04T17:07:15+00:00"
     },
     "129": {
       "hash": "19d8fbbecc4fbfbe303f86757f16649f56ad2c17",
       "len": 2156,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hlwe→howe"
       ],
-      "checked_at": "2026-12-02T07:52:47+00:00"
+      "checked_at": "2026-12-04T17:07:15+00:00"
     },
     "130": {
       "hash": "aba601b60de0b64a0124612b8c9f50e3a78730ee",
       "len": 1398,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "takashi→takas"
       ],
-      "checked_at": "2026-12-02T07:52:47+00:00"
+      "checked_at": "2026-12-04T17:07:15+00:00"
     },
     "131": {
       "hash": "cdaa022a504a352e11a0abedd10cf05a58eceea8",
       "len": 1793,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dallasfertility"
       ],
-      "checked_at": "2026-12-02T07:52:48+00:00"
+      "checked_at": "2026-12-04T17:07:16+00:00"
     },
     "132": {
       "hash": "606b7918e910e1297dcea01890b960df88192ec2",
       "len": 2550,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T07:52:48+00:00"
+      "checked_at": "2026-12-04T17:07:16+00:00"
     },
     "133": {
       "hash": "f67d1ec19f78bd872d06e4b3526d5c30e4c5909e",
       "len": 1408,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "discovermagazine",
         "liberalvaluesblog",
         "barbieri→barrier"
       ],
-      "checked_at": "2026-12-02T07:52:51+00:00"
+      "checked_at": "2026-12-04T17:07:20+00:00"
     },
     "134": {
       "hash": "9a233d462374d701fd33db3663c338a230435820",
       "len": 2126,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nucleotid→nucleotide"
       ],
-      "checked_at": "2026-12-02T07:52:51+00:00"
+      "checked_at": "2026-12-04T17:07:20+00:00"
     },
     "135": {
       "hash": "171220f626f7dee3f0be6386f3c2101acc6a5cb5",
       "len": 2144,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "frameshift",
         "missense→misses"
       ],
-      "checked_at": "2026-12-02T07:52:52+00:00"
+      "checked_at": "2026-12-04T17:07:20+00:00"
     },
     "136": {
       "hash": "26b65a92aa34eeca5e2b4a0f4a82f4db16ee16eb",
       "len": 2088,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oophorus",
         "zona→zone",
         "pellucida→pellucid"
       ],
-      "checked_at": "2026-12-02T07:52:52+00:00"
+      "checked_at": "2026-12-04T17:07:20+00:00"
     },
     "137": {
       "hash": "abf7adff090850017de4ec2e5bbae9525da3c98e",
       "len": 2080,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "acrosome→acrodrome"
+        "acrosome→microsome"
       ],
-      "checked_at": "2026-12-02T07:52:52+00:00"
+      "checked_at": "2026-12-04T17:07:20+00:00"
     },
     "138": {
       "hash": "38c7da999df3e1e480c750b8da03fdd3662f9fcf",
       "len": 104,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:52:52+00:00"
+      "checked_at": "2026-12-04T17:07:20+00:00"
     },
     "139": {
       "hash": "7974ee0015c41105d6d718d924bdf1504b868b3e",
       "len": 2031,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nơron",
         "luteinizing→latinizing"
       ],
-      "checked_at": "2026-12-02T07:52:52+00:00"
+      "checked_at": "2026-12-04T17:07:21+00:00"
     },
     "140": {
       "hash": "6cac95eb0933a7e500a647aa820c976f78817dff",
       "len": 1745,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "preovulatory",
         "feto→veto"
       ],
-      "checked_at": "2026-12-02T07:52:52+00:00"
+      "checked_at": "2026-12-04T17:07:21+00:00"
     },
     "141": {
       "hash": "fbb404dcae3295a4ffac6057ce70125b9271ddfa",
       "len": 2156,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "aromatase→aromatize",
         "masculinization",
@@ -1497,13 +1637,14 @@
         "adenohypophysis",
         "neurohypophysis"
       ],
-      "checked_at": "2026-12-02T07:52:56+00:00"
+      "checked_at": "2026-12-04T17:07:25+00:00"
     },
     "142": {
       "hash": "36acaf621c591baefc9e59463fc32db04f84ec11",
       "len": 3204,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tuberalis→tubercles",
         "distalis→distal",
@@ -1513,20 +1654,21 @@
         "thyrotroph",
         "somatotroph",
         "lactotroph→autotroph",
-        "gonadotroph→gonadotrophic",
+        "gonadotroph→gonadotropic",
         "hypophysiotropic",
         "granulosa→granuloma",
         "androstenedione",
         "luteum→museum",
         "decapeptide"
       ],
-      "checked_at": "2026-12-02T07:53:03+00:00"
+      "checked_at": "2026-12-04T17:07:33+00:00"
     },
     "143": {
       "hash": "365764d58157f2efbab29ef32cf806f738454e68",
       "len": 2993,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adenyl→deny",
         "cyclase→cycle",
@@ -1534,45 +1676,49 @@
         "androstenedione",
         "inhibin→inhibit"
       ],
-      "checked_at": "2026-12-02T07:53:03+00:00"
+      "checked_at": "2026-12-04T17:07:34+00:00"
     },
     "144": {
       "hash": "b4f3745e9769298eb3647331e41a3c69d0d1dc79",
       "len": 1836,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:03+00:00"
+      "checked_at": "2026-12-04T17:07:34+00:00"
     },
     "145": {
       "hash": "e9c511708d51b481ac53cbb4605d2f3994b3c390",
       "len": 1774,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "inhibin→inhibit",
         "activin→action",
         "follistatin"
       ],
-      "checked_at": "2026-12-02T07:53:04+00:00"
+      "checked_at": "2026-12-04T17:07:34+00:00"
     },
     "146": {
       "hash": "e03aa6fcc7aa314017fd9c7834cfd95f70f545c0",
       "len": 2781,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pregnenolone",
         "transferrin→transferring",
         "clusterin→clustering"
       ],
-      "checked_at": "2026-12-02T07:53:04+00:00"
+      "checked_at": "2026-12-04T17:07:34+00:00"
     },
     "147": {
       "hash": "7f972dc794c3ff8ab567329dc7b97a7e8a6297f2",
       "len": 2441,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phosphoryl→phosphorus",
         "deoxyribonucleic",
@@ -1580,34 +1726,36 @@
         "phosphorylation",
         "canxi→can"
       ],
-      "checked_at": "2026-12-02T07:53:06+00:00"
+      "checked_at": "2026-12-04T17:07:37+00:00"
     },
     "148": {
       "hash": "eee3d620e3a0504d70d5e6a71b7101a6f5fd85f5",
       "len": 3482,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "androgens→androgen's",
+        "androgens→androgen",
         "pregnenolone",
         "adenylate→acetylate",
         "cyclase→cycle",
         "dihydrotestosterone",
         "aromatase→aromatize"
       ],
-      "checked_at": "2026-12-02T07:53:08+00:00"
+      "checked_at": "2026-12-04T17:07:40+00:00"
     },
     "149": {
       "hash": "e0a00eddaa7033cbc03a87754af57552115fa4eb",
       "len": 2016,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "opioids→opioid",
         "catecholamines",
         "prostaglandins",
         "kisspeptins",
-        "leptins→leptons",
+        "leptins→leptin",
         "inhibin→inhibit",
         "activin→action",
         "petide→petite",
@@ -1617,59 +1765,64 @@
         "partin→parting",
         "lue→lie"
       ],
-      "checked_at": "2026-12-02T07:53:10+00:00"
+      "checked_at": "2026-12-04T17:07:42+00:00"
     },
     "150": {
       "hash": "f95a21b20f6703d829476c0c7fa0ece4ddcfac78",
       "len": 1176,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "androstenedione"
       ],
-      "checked_at": "2026-12-02T07:53:10+00:00"
+      "checked_at": "2026-12-04T17:07:42+00:00"
     },
     "151": {
       "hash": "93df45d1a1729d4f8f4cf69ac6cf46f12f6b526f",
       "len": 3051,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "aromatase→aromatize",
         "granulosa→granuloma",
         "androstenedione",
         "inhibin→inhibit"
       ],
-      "checked_at": "2026-12-02T07:53:10+00:00"
+      "checked_at": "2026-12-04T17:07:42+00:00"
     },
     "152": {
       "hash": "a974636449adf58d04c710870a9b71415a5e1089",
       "len": 697,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "inhibin→inhibit",
         "pmol→pool",
         "ipsum→ipsus"
       ],
-      "checked_at": "2026-12-02T07:53:10+00:00"
+      "checked_at": "2026-12-04T17:07:42+00:00"
     },
     "153": {
       "hash": "762a2927e1768a4ec2fe23e44fad5612521176c0",
       "len": 2945,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "chorionic→chronic",
         "inhibin→inhibit"
       ],
-      "checked_at": "2026-12-02T07:53:11+00:00"
+      "checked_at": "2026-12-04T17:07:43+00:00"
     },
     "154": {
       "hash": "be212703c01c9e757e198396a7af007ada40e65e",
       "len": 2755,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "paracrine→paraffine",
         "autocrine→apocrine",
@@ -1677,13 +1830,14 @@
         "akt→at",
         "biochimica→biochemical"
       ],
-      "checked_at": "2026-12-02T07:53:12+00:00"
+      "checked_at": "2026-12-04T17:07:44+00:00"
     },
     "155": {
       "hash": "5b4a1a24fca77c7ad42a04cd49cd40774af1da5e",
       "len": 2450,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "roness→one's",
         "autocrine→apocrine",
@@ -1691,69 +1845,75 @@
         "activin→action",
         "scand→stand"
       ],
-      "checked_at": "2026-12-02T07:53:12+00:00"
+      "checked_at": "2026-12-04T17:07:44+00:00"
     },
     "156": {
       "hash": "0ea6d7607af96a997c52a0f5c8b5a3dc20741db5",
       "len": 2653,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "granulosa→granuloma"
       ],
-      "checked_at": "2026-12-02T07:53:12+00:00"
+      "checked_at": "2026-12-04T17:07:44+00:00"
     },
     "157": {
       "hash": "f093691c02110977864c30f4ae7de554d88abb03",
       "len": 2191,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "androstenedione",
         "aromatase→aromatize",
         "researchgate"
       ],
-      "checked_at": "2026-12-02T07:53:12+00:00"
+      "checked_at": "2026-12-04T17:07:44+00:00"
     },
     "158": {
       "hash": "f413eb98123f363aff7ab6b2492966f472533736",
       "len": 1890,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pgcc→pick",
         "edu→du",
         "inhibin→inhibit"
       ],
-      "checked_at": "2026-12-02T07:53:12+00:00"
+      "checked_at": "2026-12-04T17:07:45+00:00"
     },
     "159": {
       "hash": "ea760dd884a3e1a045bc359371953d99b473a06a",
       "len": 2276,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "inhibin→inhibit",
         "researchgate"
       ],
-      "checked_at": "2026-12-02T07:53:12+00:00"
+      "checked_at": "2026-12-04T17:07:45+00:00"
     },
     "160": {
       "hash": "bdf86548410aa5dead88ffd839b2ac5a0445b915",
       "len": 2341,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "staticflickr",
         "inhibin→inhibit"
       ],
-      "checked_at": "2026-12-02T07:53:13+00:00"
+      "checked_at": "2026-12-04T17:07:45+00:00"
     },
     "161": {
       "hash": "3a21f156da7440dea1bfa68d4f73afdfaa702941",
       "len": 1646,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oophora→amphora",
         "prostaglandin",
@@ -1761,13 +1921,14 @@
         "inhibin→inhibit",
         "tankonyvtar"
       ],
-      "checked_at": "2026-12-02T07:53:14+00:00"
+      "checked_at": "2026-12-04T17:07:46+00:00"
     },
     "162": {
       "hash": "95630c63267c1fdbfccc9d7766513a023a7d0790",
       "len": 2069,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oophora→amphora",
         "luteum→museum",
@@ -1775,47 +1936,51 @@
         "albuginea",
         "researchgate"
       ],
-      "checked_at": "2026-12-02T07:53:14+00:00"
+      "checked_at": "2026-12-04T17:07:46+00:00"
     },
     "163": {
       "hash": "a4b028d75fbb396a2a558d371aeaa006d0d66203",
       "len": 1721,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "albicans→africans",
         "weebly→weekly"
       ],
-      "checked_at": "2026-12-02T07:53:14+00:00"
+      "checked_at": "2026-12-04T17:07:46+00:00"
     },
     "164": {
       "hash": "4c003f2c0c8e1c71a8b58db035dca4116311c4df",
       "len": 1771,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "med→me",
         "unsw→know",
         "edu→du"
       ],
-      "checked_at": "2026-12-02T07:53:14+00:00"
+      "checked_at": "2026-12-04T17:07:46+00:00"
     },
     "165": {
       "hash": "236cca069ff7a8bad8feab8d56902b2b4bd7e06c",
       "len": 1148,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "myoid→hyoid",
         "lipofuscin"
       ],
-      "checked_at": "2026-12-02T07:53:14+00:00"
+      "checked_at": "2026-12-04T17:07:47+00:00"
     },
     "166": {
       "hash": "c91bbf88af9c6c5a3a3e67b07b542b46294bc3e9",
       "len": 2785,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "spermatogonia→spermatogonium",
         "axit→exit",
@@ -1828,68 +1993,75 @@
         "beckmannd→beckmann",
         "barbieri→barrier"
       ],
-      "checked_at": "2026-12-02T07:53:14+00:00"
+      "checked_at": "2026-12-04T17:07:47+00:00"
     },
     "167": {
       "hash": "a6b7ee6aa7e68e03b7afe350af02085791d6a4e7",
       "len": 1622,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:14+00:00"
+      "checked_at": "2026-12-04T17:07:47+00:00"
     },
     "168": {
       "hash": "dc4fb482f6d9bcab02f671091be71f011793a475",
       "len": 1719,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "aromatase→aromatize",
         "kispeptin"
       ],
-      "checked_at": "2026-12-02T07:53:15+00:00"
+      "checked_at": "2026-12-04T17:07:47+00:00"
     },
     "169": {
       "hash": "77a1c1d103ba028e4f7fbf8e549e5869ff84b200",
       "len": 1736,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "inhibin→inhibit"
       ],
-      "checked_at": "2026-12-02T07:53:15+00:00"
+      "checked_at": "2026-12-04T17:07:47+00:00"
     },
     "170": {
       "hash": "891e9195833b04521b79cb7951f8354494be12b7",
       "len": 1703,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:15+00:00"
+      "checked_at": "2026-12-04T17:07:47+00:00"
     },
     "171": {
       "hash": "aa3872b9fff7289ce2f1993604002e96d73b1f65",
       "len": 113,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:15+00:00"
+      "checked_at": "2026-12-04T17:07:47+00:00"
     },
     "172": {
       "hash": "0bc20a5305ba99b86006c23f9cc53aff5ab3778e",
       "len": 2329,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pinopode→monopode"
       ],
-      "checked_at": "2026-12-02T07:53:15+00:00"
+      "checked_at": "2026-12-04T17:07:48+00:00"
     },
     "173": {
       "hash": "b8731d955540dbe45de9fa5d7cef6490f3179a15",
       "len": 1943,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pinopode→monopode",
         "junqueira",
@@ -1897,26 +2069,28 @@
         "evers→ever",
         "pinopodes"
       ],
-      "checked_at": "2026-12-02T07:53:16+00:00"
+      "checked_at": "2026-12-04T17:07:49+00:00"
     },
     "174": {
       "hash": "6525290dbd169ea520bfb3e66d7a601d767c5afe",
       "len": 1890,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "linopodes",
         "integrins→integrity",
         "kup (thiếu dấu?)",
         "pinopode→monopode"
       ],
-      "checked_at": "2026-12-02T07:53:17+00:00"
+      "checked_at": "2026-12-04T17:07:50+00:00"
     },
     "175": {
       "hash": "b26e0fe7f7c9f53cf715f8b92a6e2a0cbd050bc7",
       "len": 1395,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pinopodes",
         "humrep→hump",
@@ -1924,13 +2098,14 @@
         "org→or",
         "fert→felt"
       ],
-      "checked_at": "2026-12-02T07:53:17+00:00"
+      "checked_at": "2026-12-04T17:07:50+00:00"
     },
     "176": {
       "hash": "0ab419f2bc4071270b07b593a878fc543dc9e4df",
       "len": 1973,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hemi→hem",
         "allograft→allograph",
@@ -1941,78 +2116,85 @@
         "pinopodes",
         "barbieri→barrier"
       ],
-      "checked_at": "2026-12-02T07:53:17+00:00"
+      "checked_at": "2026-12-04T17:07:50+00:00"
     },
     "177": {
       "hash": "6cb4893195c00dd0891ea8e7d02cee8b33cdaec1",
       "len": 1255,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pellucida→pellucid",
         "trophectoderm",
         "blogspot"
       ],
-      "checked_at": "2026-12-02T07:53:18+00:00"
+      "checked_at": "2026-12-04T17:07:51+00:00"
     },
     "178": {
       "hash": "a236672844a120ba08cce6eb4c336b7a0a0a4d75",
       "len": 2282,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cytokins→cytosine"
       ],
-      "checked_at": "2026-12-02T07:53:18+00:00"
+      "checked_at": "2026-12-04T17:07:52+00:00"
     },
     "179": {
       "hash": "d88b228bf6e1dc32263d8710b7b9783dcf6267fa",
       "len": 1385,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pinodes→pinones",
         "prostaglandin",
         "cytokines→cytosine's",
         "abortionpills"
       ],
-      "checked_at": "2026-12-02T07:53:19+00:00"
+      "checked_at": "2026-12-04T17:07:53+00:00"
     },
     "180": {
       "hash": "29c2c2559705f02ea562f182faf7508bf68d1952",
       "len": 2162,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "immunol→immune"
       ],
-      "checked_at": "2026-12-02T07:53:20+00:00"
+      "checked_at": "2026-12-04T17:07:53+00:00"
     },
     "181": {
       "hash": "1e7b1c1f4349d3736c9e8b613180fa79daa95ab9",
       "len": 1336,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "junqueira",
         "histonano",
         "syncytiotrophoblast"
       ],
-      "checked_at": "2026-12-02T07:53:21+00:00"
+      "checked_at": "2026-12-04T17:07:55+00:00"
     },
     "182": {
       "hash": "1273c0ed21d0caa16819dfe9130f07609d44d28e",
       "len": 2489,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:21+00:00"
+      "checked_at": "2026-12-04T17:07:55+00:00"
     },
     "183": {
       "hash": "13545424e8e0829b1c38d9065d1b1ebfe239bc20",
       "len": 1474,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "progstaglandin",
         "cytokines→cytosine's",
@@ -2021,97 +2203,106 @@
         "dioxygenase→deoxygenate",
         "laboratoriumwiezi"
       ],
-      "checked_at": "2026-12-02T07:53:25+00:00"
+      "checked_at": "2026-12-04T17:08:00+00:00"
     },
     "184": {
       "hash": "afa9f61b8f91cf298aacf165d8fa14c53cf4ebf9",
       "len": 2408,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:25+00:00"
+      "checked_at": "2026-12-04T17:08:00+00:00"
     },
     "185": {
       "hash": "11eaa3f136232fa6ab01fe61a635aef9fe27f6b2",
       "len": 2123,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "apsubiology",
         "org→or",
         "barbieri→barrier"
       ],
-      "checked_at": "2026-12-02T07:53:26+00:00"
+      "checked_at": "2026-12-04T17:08:01+00:00"
     },
     "186": {
       "hash": "a3ba877e9e567278bebc29aa0ba9d406fc88154d",
       "len": 1747,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transcriptome→transcriptive",
         "trophectoderm",
         "pinopodes",
         "integrins→integrity"
       ],
-      "checked_at": "2026-12-02T07:53:26+00:00"
+      "checked_at": "2026-12-04T17:08:01+00:00"
     },
     "187": {
       "hash": "351b3ca3a7cac2e328daad195ec542053f2f6768",
       "len": 2032,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pinopodes",
         "hyaluronan",
         "transcriptome→transcriptive",
         "trophectoderm"
       ],
-      "checked_at": "2026-12-02T07:53:26+00:00"
+      "checked_at": "2026-12-04T17:08:01+00:00"
     },
     "188": {
       "hash": "fceda6150e3439598742ab7837ef36bdadf8f383",
       "len": 1923,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transcriptome→transcriptive",
         "trophectoderm",
         "pinopodes"
       ],
-      "checked_at": "2026-12-02T07:53:26+00:00"
+      "checked_at": "2026-12-04T17:08:01+00:00"
     },
     "189": {
       "hash": "739bf3cafbee94ed6e877a832693453636fb68f6",
       "len": 1709,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:26+00:00"
+      "checked_at": "2026-12-04T17:08:01+00:00"
     },
     "190": {
       "hash": "9854a3a365570352849d4499dbc640cee881cdd9",
       "len": 97,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:26+00:00"
+      "checked_at": "2026-12-04T17:08:01+00:00"
     },
     "191": {
       "hash": "4f519e0e19adce157e27a5ee0af66af76c01e163",
       "len": 1838,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "epigenetics→epigenesis"
       ],
-      "checked_at": "2026-12-02T07:53:27+00:00"
+      "checked_at": "2026-12-04T17:08:02+00:00"
     },
     "192": {
       "hash": "687e0de100e55547228ffcc08a4626ba87acea52",
       "len": 2460,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dinucleotide→nucleotide",
         "novo→nova",
@@ -2120,24 +2311,26 @@
         "methylcytosine",
         "methylation"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "193": {
       "hash": "d74711c34ef744c67ff7072fbbded43dbd01e881",
       "len": 1972,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "novo→nova",
         "nucleosome"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "194": {
       "hash": "d6b97b3baf0308edff9a17ba0a7f18a145f2e5f5",
       "len": 2180,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phosphoryl→phosphorus",
         "ubiquitination",
@@ -2145,37 +2338,40 @@
         "transferases",
         "deacetylases"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "195": {
       "hash": "98fb296fd27fc0521565088ab7be78c37d2e5c1c",
       "len": 2278,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nts",
         "piwi→kiwi",
         "microarray"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "196": {
       "hash": "a19d80a007d43e8044b89f24106408bdaa1c65fd",
       "len": 3041,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "totipotent",
         "novo→nova",
         "monomethyl"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "197": {
       "hash": "73e2e89d256d0df6cce50005dd9a2d1ff543f107",
       "len": 2570,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "elegans",
         "pre",
@@ -2187,71 +2383,78 @@
         "subhrangsu",
         "mandal"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "198": {
       "hash": "efefa92509e4f78c223231a6a14dfc9a192aa29a",
       "len": 1279,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "199": {
       "hash": "a5b649aadc42e1934acef9a2440d119ba311882b",
       "len": 1120,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "200": {
       "hash": "0dba5288584d47cce88e8411c3618cb9203c82c8",
       "len": 2117,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trisomy→trilogy",
         "monosomy→monosome"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "201": {
       "hash": "d717139d1b60a87ff2aab00f77f36e0e92f13e60",
       "len": 1723,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trisomy→trilogy",
         "monosomy→monosome",
         "microdelection"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "202": {
       "hash": "fa882e12b157395862bca2a9d9ca6650b38d43f5",
       "len": 1658,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trisomy→trilogy",
         "microarray"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "203": {
       "hash": "c78fb809e6eb9a66edca6737e5f7fca8669bc232",
       "len": 2377,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "204": {
       "hash": "ad54b590634066553761944c5d15920983b7873b",
       "len": 2678,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "chorionic→chronic",
         "lactogen",
@@ -2259,144 +2462,157 @@
         "lympho→lymph",
         "cytokine"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "205": {
       "hash": "b3adf52914c34f495256fdee3d99c724b5cfe1aa",
       "len": 1967,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "206": {
       "hash": "b3c2f01d466af5d7a7a3f7aaa31f7bac7eb7234b",
       "len": 1999,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "manokhina",
         "biomarkers",
         "vermeesch",
         "pre"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "207": {
       "hash": "ae96f3b30dc5b74a1cf86a913767dbc18880e10d",
       "len": 2082,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "epigenetic"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "208": {
       "hash": "89b7c2f2c1b57b5576287ee2c13f02a69f2b2863",
       "len": 1510,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transcriptome→transcriptive",
         "proteome"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "209": {
       "hash": "4b87684f8331e206286a5f08590fa82dbc7b2354",
       "len": 1947,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "proteome"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "210": {
       "hash": "8e37e5caf28a26ad62d6a10b6d2961c02f4db533",
       "len": 2092,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glutamic",
         "trophectoderm",
         "monosomy→monosome",
         "trisomy→trilogy"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "211": {
       "hash": "70d4c3893d38ec49a87edf5de993df9298e64f22",
       "len": 3718,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trachomatis→trachomas"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "212": {
       "hash": "ff9bcd067079453879535a265252b26ac4e99ace",
       "len": 3671,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "213": {
       "hash": "c8fb597db8050843cf1a35075b09e4f53aa873f8",
       "len": 3778,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testosteron"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "214": {
       "hash": "01c1c18a134861c1981d4c23078e18d02b46ad2a",
       "len": 3061,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "spermatogenesis→spermiogenesis"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "215": {
       "hash": "fdf0d9f1fcfaf8bd0cea10e2feea32e8d0b09684",
       "len": 2929,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "petide→petite",
         "autocrine→apocrine",
         "paracrine→paraffine"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "216": {
       "hash": "ac01e6c418b75ae74c338b2f21bb55b5ca8f55b4",
       "len": 1030,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cnxuatbanyhoc",
         "gmail"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     },
     "217": {
       "hash": "db2a6fd4689b67786c772d0a586c11fac279cace",
       "len": 260,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cnxuatbanyhoc",
         "gmail"
       ],
-      "checked_at": "2026-12-02T07:53:30+00:00"
+      "checked_at": "2026-12-04T17:08:06+00:00"
     }
   }
 }

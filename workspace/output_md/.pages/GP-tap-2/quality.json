@@ -1,137 +1,152 @@
 {
   "version": 1,
-  "settings_key": "f5a85c347c746315f636af8eb5bcffe4ba1de72a9011ec17ad4eaabe00be6d8e",
+  "settings_key": "6eb51f177da40b5c0fde8c29ef51a890642c5caacbabb222149b288d1df2bd6e",
   "pages": {
     "1": {
       "hash": "3e93b9ec3b3ce9ca8a685d637f89ce8fa2e6eadd",
       "len": 184,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sachyhoc"
       ],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "2": {
       "hash": "02ded4046d2329e6a74cb0a94e28ee414538da90",
       "len": 233,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "3": {
       "hash": "45601d22f40500606fd5969bfb0eacfe46072814",
       "len": 780,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "4": {
       "hash": "a28f04831a13ce26335017315873bf85b3226db7",
       "len": 1568,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "5": {
       "hash": "71bc2c5079f116005411e2e84afd47153cf096cb",
       "len": 3010,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "6": {
       "hash": "6d52b3e711223e0caea52bbc06124d8bc93ca69b",
       "len": 3026,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "7": {
       "hash": "fb78f7e8ae4ea9db84bfc8f8e6a542b1b8726b9b",
       "len": 17,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "8": {
       "hash": "778536b89e59e3b311c559b7c1123182a3d18f66",
       "len": 950,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "9": {
       "hash": "5b27e016c1eb3803b978199d1928a2c9da065577",
       "len": 2401,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "higdgut→hindgut"
       ],
-      "checked_at": "2026-12-02T05:52:27+00:00"
+      "checked_at": "2026-12-04T17:17:45+00:00"
     },
     "10": {
       "hash": "6f01f745f629b604f13f48a91167e7c8cb30d99e",
       "len": 2665,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "mesenteric→dysenteric",
+        "mesenteric→mesentery",
         "midclavicular"
       ],
-      "checked_at": "2026-12-02T05:52:28+00:00"
+      "checked_at": "2026-12-04T17:17:47+00:00"
     },
     "11": {
       "hash": "e2af6939f0f47e85e4b32c01111c139f51fc1c11",
       "len": 1361,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:28+00:00"
+      "checked_at": "2026-12-04T17:17:47+00:00"
     },
     "12": {
       "hash": "508c5dae68430b196327bb8c491a668ff699e940",
       "len": 967,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:28+00:00"
+      "checked_at": "2026-12-04T17:17:47+00:00"
     },
     "13": {
       "hash": "dcef418b0767cd2c95c30bb50dbb37d4db2bbbee",
       "len": 1324,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oropharyngeal"
       ],
-      "checked_at": "2026-12-02T05:52:28+00:00"
+      "checked_at": "2026-12-04T17:17:48+00:00"
     },
     "14": {
       "hash": "649b3788675c1ab34e5937b082c06e39289d7757",
       "len": 2137,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "palatoglossal",
         "palatopharyngeal",
         "geniohyoid"
       ],
-      "checked_at": "2026-12-02T05:52:30+00:00"
+      "checked_at": "2026-12-04T17:17:51+00:00"
     },
     "15": {
       "hash": "f45cbeae130d76eb44d45d39831038c0f3b67a74",
       "len": 2242,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glossoepiglottic",
         "intrinsis→intrinsic",
@@ -141,313 +156,343 @@
         "styloglossus",
         "palatoglossus"
       ],
-      "checked_at": "2026-12-02T05:52:32+00:00"
+      "checked_at": "2026-12-04T17:17:56+00:00"
     },
     "16": {
       "hash": "3bf7ba19dfad47440736708e804fb09d86cdb931",
       "len": 1532,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:52:32+00:00"
+      "checked_at": "2026-12-04T17:17:57+00:00"
     },
     "17": {
       "hash": "d54377e6f372486af62e737e7014ecd1dc0a78ad",
       "len": 1855,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "submandibular"
       ],
-      "checked_at": "2026-12-02T05:52:33+00:00"
+      "checked_at": "2026-12-04T17:17:58+00:00"
     },
     "18": {
       "hash": "60329bfbfa91f402ba471e2724e633117f405dec",
       "len": 2262,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:33+00:00"
+      "checked_at": "2026-12-04T17:17:58+00:00"
     },
     "19": {
       "hash": "916609832b2af39c2094b97f48e5f880508c7398",
       "len": 1264,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "portosystemic"
       ],
-      "checked_at": "2026-12-02T05:52:33+00:00"
+      "checked_at": "2026-12-04T17:17:59+00:00"
     },
     "20": {
       "hash": "2508343d12085d9678ac424c62273e5b0a8635fc",
       "len": 1219,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:33+00:00"
+      "checked_at": "2026-12-04T17:17:59+00:00"
     },
     "21": {
       "hash": "f32dba41004d28c1afd8fac7d33688eca73094a4",
       "len": 1913,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cardia→cardiac"
       ],
-      "checked_at": "2026-12-02T05:52:33+00:00"
+      "checked_at": "2026-12-04T17:17:59+00:00"
     },
     "22": {
       "hash": "e0ca77a08fabb90df6cf4293ef9e8e872a0e76f4",
       "len": 1725,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:33+00:00"
+      "checked_at": "2026-12-04T17:17:59+00:00"
     },
     "23": {
       "hash": "8923d1a5d5fd830a19d1d68f3cc5b11428895dee",
       "len": 1642,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "fugae→fugue"
       ],
-      "checked_at": "2026-12-02T05:52:33+00:00"
+      "checked_at": "2026-12-04T17:17:59+00:00"
     },
     "24": {
       "hash": "f6ac843e4349b68c93d5a558dedd98937d016f98",
       "len": 1850,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "gastroduodenal",
         "gastroepiploic"
       ],
-      "checked_at": "2026-12-02T05:52:34+00:00"
+      "checked_at": "2026-12-04T17:18:01+00:00"
     },
     "25": {
       "hash": "94b7c7cc69e1f766327a789f0bd8f5feeb6c3418",
       "len": 1672,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prepyloric",
         "gastroepiploic",
         "gastro→castro",
         "omental→mental"
       ],
-      "checked_at": "2026-12-02T05:52:35+00:00"
+      "checked_at": "2026-12-04T17:18:02+00:00"
     },
     "26": {
       "hash": "bfedad090da6a4276b330fa5466960443b118445",
       "len": 2567,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hepatoduodenal",
         "paraesophageal"
       ],
-      "checked_at": "2026-12-02T05:52:36+00:00"
+      "checked_at": "2026-12-04T17:18:04+00:00"
     },
     "27": {
       "hash": "64320fdbc7c27f485bf35cd995ddceaf73d577b9",
       "len": 1460,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:52:36+00:00"
+      "checked_at": "2026-12-04T17:18:04+00:00"
     },
     "28": {
       "hash": "cbd59689c8697db01e5d54e0be383c54c0571701",
       "len": 2328,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intestinum→intestines",
         "tenue→tense",
         "duodenojejunal",
         "ileocecal"
       ],
-      "checked_at": "2026-12-02T05:52:37+00:00"
+      "checked_at": "2026-12-04T17:18:06+00:00"
     },
     "29": {
       "hash": "6c716b54d15f7a7d42ab86cc23baae852dc76c6d",
       "len": 1868,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "duodenojejunal",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:52:37+00:00"
+      "checked_at": "2026-12-04T17:18:06+00:00"
     },
     "30": {
       "hash": "4832dc4c1c939b322a3b211ecb4d0e487292abd8",
       "len": 1989,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:37+00:00"
+      "checked_at": "2026-12-04T17:18:06+00:00"
     },
     "31": {
       "hash": "9480a679026fb483e306a770be3d528f28fa704c",
       "len": 2289,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:37+00:00"
+      "checked_at": "2026-12-04T17:18:06+00:00"
     },
     "32": {
       "hash": "6a9aef537ef282c0daf4ef03aa5add09c50c1299",
       "len": 2448,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:37+00:00"
+      "checked_at": "2026-12-04T17:18:06+00:00"
     },
     "33": {
       "hash": "5c08989c12a6ba48312f4a78b65dd03b1aa01c0b",
       "len": 2038,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "mesenteric→dysenteric"
+        "mesenteric→mesentery"
       ],
-      "checked_at": "2026-12-02T05:52:37+00:00"
+      "checked_at": "2026-12-04T17:18:06+00:00"
     },
     "34": {
       "hash": "7c19eceaff9a6077a61d72d7185dbcc0be7f7c0f",
       "len": 1976,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pancreaticoduodenal"
       ],
-      "checked_at": "2026-12-02T05:52:38+00:00"
+      "checked_at": "2026-12-04T17:18:09+00:00"
     },
     "35": {
       "hash": "ee40df2ecae4b5b01a302573915c49c27a3ca417",
       "len": 2250,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "iliocolic",
         "cecalis→recalls",
         "appendicularis→appendicular"
       ],
-      "checked_at": "2026-12-02T05:52:39+00:00"
+      "checked_at": "2026-12-04T17:18:10+00:00"
     },
     "36": {
       "hash": "c30511b565adb424f063462fd925c18b4a7df623",
       "len": 2450,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:39+00:00"
+      "checked_at": "2026-12-04T17:18:10+00:00"
     },
     "37": {
       "hash": "6c476cc7790e7e479d58be3742998acc4643e786",
       "len": 2127,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:39+00:00"
+      "checked_at": "2026-12-04T17:18:10+00:00"
     },
     "38": {
       "hash": "a2c51d5a90baa4d2db502bcaedc1e925ff025f18",
       "len": 1174,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:52:39+00:00"
+      "checked_at": "2026-12-04T17:18:10+00:00"
     },
     "39": {
       "hash": "53e65517c1f031ce7c69d53f6b6b1febd903a094",
       "len": 650,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "skandalakis",
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:52:40+00:00"
+      "checked_at": "2026-12-04T17:18:11+00:00"
     },
     "40": {
       "hash": "2e09ff01e77f36b3e22022002e6d86303b478cf5",
       "len": 1896,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intestinum→intestines",
         "crassum→crassus"
       ],
-      "checked_at": "2026-12-02T05:52:40+00:00"
+      "checked_at": "2026-12-04T17:18:11+00:00"
     },
     "41": {
       "hash": "a7998cd6c8c0a3b32db9c26cf58ec571b1f36572",
       "len": 997,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "teniae→tenias",
+        "teniae→tenia",
         "coli→cold",
         "mesocolic→mesozoic",
         "omental→mental",
         "haustra→austria"
       ],
-      "checked_at": "2026-12-02T05:52:40+00:00"
+      "checked_at": "2026-12-04T17:18:12+00:00"
     },
     "42": {
       "hash": "7946f2e2ab15da3908b69c15bc68e011782b9048",
       "len": 1268,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "meso→mess",
         "ileocolic",
-        "mesenteric→dysenteric"
+        "mesenteric→mesentery"
       ],
-      "checked_at": "2026-12-02T05:52:41+00:00"
+      "checked_at": "2026-12-04T17:18:12+00:00"
     },
     "43": {
       "hash": "5215f23f7542aed88af45aba3b088c511450088f",
       "len": 2544,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "retroperitoneal",
         "paracolic→parabolic",
         "phrenicocolic",
         "mesocolon"
       ],
-      "checked_at": "2026-12-02T05:52:42+00:00"
+      "checked_at": "2026-12-04T17:18:15+00:00"
     },
     "44": {
       "hash": "07e973c292a6b63f9d89b7ff1afcf70a3184a8af",
       "len": 2613,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "paracolic→parabolic",
         "mesocolon",
-        "mesenteric→dysenteric"
+        "mesenteric→mesentery"
       ],
-      "checked_at": "2026-12-02T05:52:42+00:00"
+      "checked_at": "2026-12-04T17:18:15+00:00"
     },
     "45": {
       "hash": "69ea8396845607a97e5d45bff1138992296a4dc8",
       "len": 2694,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "anorectal→anorectic",
         "rectovesical",
@@ -455,51 +500,56 @@
         "rectovaginal",
         "pararectal"
       ],
-      "checked_at": "2026-12-02T05:52:44+00:00"
+      "checked_at": "2026-12-04T17:18:19+00:00"
     },
     "46": {
       "hash": "f48e1590a52fad82853a2a03eed0130609a6fd18",
       "len": 2711,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ileocecal",
         "haemorrhoidal→hemorrhoidal",
         "intersphincteric"
       ],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:20+00:00"
     },
     "47": {
       "hash": "c53753b207af25f10009398e850ddd8410bbd415",
       "len": 613,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:20+00:00"
     },
     "48": {
       "hash": "5e57467771df379feb66af6749f025431b77ee4c",
       "len": 1305,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:20+00:00"
     },
     "49": {
       "hash": "c1b02ef276562c839c2c5ea59516e0a55e269ada",
       "len": 1640,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:20+00:00"
     },
     "50": {
       "hash": "4567a3d1cdef33f4275f2564afeb3e005841df5f",
       "len": 2497,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "subphrenic",
         "hepato→heat",
@@ -508,191 +558,210 @@
         "ligamentum→ligament",
         "venosum→venom"
       ],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:22+00:00"
     },
     "51": {
       "hash": "d56482cc5bdcfc86e174d327860f8b2f1e6d1dfc",
       "len": 1959,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "venosum→venom"
       ],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:22+00:00"
     },
     "52": {
       "hash": "c160a93dc72d5f194da9b27d97155a2064573566",
       "len": 2160,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "quadrade→quadrate"
       ],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:22+00:00"
     },
     "53": {
       "hash": "b4b5fb3e40545b1827a27a5992bba93bf1e733bf",
       "len": 2380,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:22+00:00"
     },
     "54": {
       "hash": "34c676c80703ac94a88f2deb7dcf7c5391ed872f",
       "len": 695,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:22+00:00"
     },
     "55": {
       "hash": "a7a112559d02cf061db89111d921b6c7f10a88ca",
       "len": 1629,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pancreaticoduodenal"
       ],
-      "checked_at": "2026-12-02T05:52:45+00:00"
+      "checked_at": "2026-12-04T17:18:22+00:00"
     },
     "56": {
       "hash": "ce772ce8a59c553fc336a7bfbf4a3348c42f1be5",
       "len": 2541,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hepatich→hepatic",
         "interlobular→interocular",
         "cystohepatic"
       ],
-      "checked_at": "2026-12-02T05:52:46+00:00"
+      "checked_at": "2026-12-04T17:18:24+00:00"
     },
     "57": {
       "hash": "7517b7e71b948908857b2831d459987c22520fe5",
       "len": 615,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:46+00:00"
+      "checked_at": "2026-12-04T17:18:24+00:00"
     },
     "58": {
       "hash": "ac4b526211f159bf817d2a63c52058ddb22568ad",
       "len": 1946,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "edtion→edition",
         "kyung→young",
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:52:46+00:00"
+      "checked_at": "2026-12-04T17:18:24+00:00"
     },
     "59": {
       "hash": "27642566a19a2875208bb3a1e0f7763a9df2a3e8",
       "len": 1083,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "skandalkis"
       ],
-      "checked_at": "2026-12-02T05:52:47+00:00"
+      "checked_at": "2026-12-04T17:18:24+00:00"
     },
     "60": {
       "hash": "3213c6c337aada4970b788f7b7fd189bf993ac19",
       "len": 2186,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:47+00:00"
+      "checked_at": "2026-12-04T17:18:24+00:00"
     },
     "61": {
       "hash": "f55e0380ec18aadc23692eadea3c5779e507bfa7",
       "len": 1557,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hepatopancreatic",
         "skandalkis"
       ],
-      "checked_at": "2026-12-02T05:52:47+00:00"
+      "checked_at": "2026-12-04T17:18:26+00:00"
     },
     "62": {
       "hash": "d03c51cb94d12c27798a4d1de9473fc320713e5e",
       "len": 1972,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coeliac→celiac",
-        "mesenteric→dysenteric",
+        "mesenteric→mesentery",
         "pancreaticoduodenal"
       ],
-      "checked_at": "2026-12-02T05:52:47+00:00"
+      "checked_at": "2026-12-04T17:18:26+00:00"
     },
     "63": {
       "hash": "990914ac11b83d9fe61d8b976107fd3762c84fba",
       "len": 1980,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:47+00:00"
+      "checked_at": "2026-12-04T17:18:26+00:00"
     },
     "64": {
       "hash": "f27096757a3d7c116d4fd858516d884d67be93ce",
       "len": 684,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:47+00:00"
+      "checked_at": "2026-12-04T17:18:26+00:00"
     },
     "65": {
       "hash": "a8149df04178fa4b8d0cb0dbd6e10ea161e6b0a9",
       "len": 1882,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:47+00:00"
+      "checked_at": "2026-12-04T17:18:26+00:00"
     },
     "66": {
       "hash": "c4625063d3dd0b243571bd599d158f75d4cced17",
       "len": 2059,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acinar→cigar",
         "bicacbonat→bicarbonate",
         "trypsinogen",
         "somatostatin"
       ],
-      "checked_at": "2026-12-02T05:52:49+00:00"
+      "checked_at": "2026-12-04T17:18:28+00:00"
     },
     "67": {
       "hash": "56285fd79fb323b52de851a2b95862ac76386c21",
       "len": 918,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "netter→better",
         "skandalakis",
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:52:49+00:00"
+      "checked_at": "2026-12-04T17:18:28+00:00"
     },
     "68": {
       "hash": "4795b973809ba51a36ac844a3a7bb434878f5a0b",
       "len": 1597,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:49+00:00"
+      "checked_at": "2026-12-04T17:18:28+00:00"
     },
     "69": {
       "hash": "a56b2aae9305d7dd08cc366aeb7ec1940ae2fba4",
       "len": 1683,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "latarjet→learjet",
         "traite→traits",
@@ -701,21 +770,23 @@
         "cinquieme",
         "parital→partial"
       ],
-      "checked_at": "2026-12-02T05:52:49+00:00"
+      "checked_at": "2026-12-04T17:18:29+00:00"
     },
     "70": {
       "hash": "8d062b4f19a698fef04c46b0dc60af8077f92b78",
       "len": 1777,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:49+00:00"
+      "checked_at": "2026-12-04T17:18:29+00:00"
     },
     "71": {
       "hash": "b549ad651a2830d85ecf599078729cddcd3492e9",
       "len": 4050,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "excavatio→excavation",
         "rectouterina",
@@ -734,54 +805,59 @@
         "umbilicalis→umbilical",
         "medialis→medals"
       ],
-      "checked_at": "2026-12-02T05:52:55+00:00"
+      "checked_at": "2026-12-04T17:18:39+00:00"
     },
     "72": {
       "hash": "1bd628fa4598fbb0a2578843c8cd9791e036f6cc",
       "len": 1803,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:55+00:00"
+      "checked_at": "2026-12-04T17:18:39+00:00"
     },
     "73": {
       "hash": "9c407cc939ccc3beba7cd4d3a678afbb78031195",
       "len": 1689,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hepatoduodenal",
         "hepatogastric"
       ],
-      "checked_at": "2026-12-02T05:52:56+00:00"
+      "checked_at": "2026-12-04T17:18:40+00:00"
     },
     "74": {
       "hash": "fcd1e11254c0ac4c8b78a51fc9908018e3f183a3",
       "len": 2131,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vestibulum→vestibule",
         "omentalis→mentalist",
         "gastrocolic→gastronomic"
       ],
-      "checked_at": "2026-12-02T05:52:57+00:00"
+      "checked_at": "2026-12-04T17:18:42+00:00"
     },
     "75": {
       "hash": "57a7c407cf412b520b074803dc120e031e25881a",
       "len": 2152,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "omental→mental"
       ],
-      "checked_at": "2026-12-02T05:52:57+00:00"
+      "checked_at": "2026-12-04T17:18:42+00:00"
     },
     "76": {
       "hash": "a881971893e0105b70dc2f885caff0d13cc08810",
       "len": 2116,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "omental→mental",
         "vestibulum→vestibule",
@@ -790,39 +866,43 @@
         "recessus→recesses",
         "lienalis"
       ],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:44+00:00"
     },
     "77": {
       "hash": "44e4aa2e9f3e3b27ab46f9c84fe9553ae969619d",
       "len": 1167,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:44+00:00"
     },
     "78": {
       "hash": "64037fb46da70ac2e86b794aec7966b07b0d4c23",
       "len": 1211,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:44+00:00"
     },
     "79": {
       "hash": "eba4fd2c3caa9faf521c2acc021c43f6c44f09a3",
       "len": 2321,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:44+00:00"
     },
     "80": {
       "hash": "d2a2b2a403b2931f816fe3e879544512a77d8340",
       "len": 1114,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "blount→blunt",
         "latarjet→learjet",
@@ -833,148 +913,164 @@
         "turnage→tunnage",
         "vol→vow"
       ],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:44+00:00"
     },
     "81": {
       "hash": "ba2337883a5e1f2ed0d66068dbf89ba85e822daa",
       "len": 17,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:44+00:00"
     },
     "82": {
       "hash": "94e0aff1d250a698de1b9955b68e3a4f85433eef",
       "len": 2292,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ovarium→ovarian",
         "progesteron→progesterone"
       ],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:44+00:00"
     },
     "83": {
       "hash": "f804a2ca29a8eeb2cd89f414b1d3719a2b1a3753",
       "len": 2102,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mesovarium",
         "ovarium→ovarian"
       ],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "84": {
       "hash": "151af68cf7eae1c5f1ec7d5929ba41b8a0167747",
       "len": 1848,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "85": {
       "hash": "52d763ba7a4c86fced874dc26d66170e7cb39e0f",
       "len": 2244,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "86": {
       "hash": "58c0eb42527bca7723b58e35fa7022faf8dc7f80",
       "len": 2229,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "87": {
       "hash": "833c039c5ac1121b5d82375f3b92b838b9be3455",
       "len": 1200,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "88": {
       "hash": "5d4eaa1dffac2ce60d92ad2d829b7279af8481eb",
       "len": 2165,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "89": {
       "hash": "3c8c6013cf31a93318e9a0cca59a66e0b617bbeb",
       "len": 2044,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "90": {
       "hash": "e9171241c0c4c15316a3e443a576b14e98ebebbd",
       "len": 1562,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "91": {
       "hash": "9d1ae0407e8a44b1a864a194136339e28b3404e0",
       "len": 1894,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "92": {
       "hash": "1821bd6b8e039c207e9468cde4b2746274ac36bb",
       "len": 1320,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "93": {
       "hash": "2afb13910e599cba366422bdd092127a9841523c",
       "len": 2447,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "94": {
       "hash": "a9f4b74fcdf2b852bd524cac0791b9871cbc538e",
       "len": 1096,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:58+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "95": {
       "hash": "a9273ce26dbef5cd459d143c39d80abe30630cc2",
       "len": 1152,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "schaeffer→chauffer",
         "netter→better",
         "marieb→marie",
         "skandalakis"
       ],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "96": {
       "hash": "2f9c875d49395b29d14e10754530e0966b0c4d71",
       "len": 1235,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hormon→hormone",
         "testosteron→testosterone",
@@ -982,270 +1078,295 @@
         "netter→better",
         "scorum→scrum"
       ],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "97": {
       "hash": "5168e0b0fabe984152b05b243e99a02b20a1aeac",
       "len": 1876,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dartos→darts",
         "cloquet→croquet"
       ],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:45+00:00"
     },
     "98": {
       "hash": "ade36d9d4501b5b757c27e0befdbfd1e6cbfaeb4",
       "len": 1748,
       "repeat": false,
       "unclear": true,
+      "section": 0,
       "spell": [
         "hormon→hormone",
         "testosteron→testosterone",
         "epidymis→epidemic",
         "marieb→marie"
       ],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:46+00:00"
     },
     "99": {
       "hash": "d4acd10ff350c663b196345ed9cf1e323464e69b",
       "len": 1738,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pampiniformis",
         "hinman→binman"
       ],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:47+00:00"
     },
     "100": {
       "hash": "ca210f0e19366a2cf54d158cd2535dace49d6a07",
       "len": 1574,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "deferens→deferent"
       ],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:47+00:00"
     },
     "101": {
       "hash": "2490f0f97cd0e5fa14b3b24eb07443b4931a8042",
       "len": 2084,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:47+00:00"
     },
     "102": {
       "hash": "706e15e1d0316cddde667d9fb93fb8d1cffb1abd",
       "len": 875,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "marieb→marie",
         "sevicle→seville"
       ],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:47+00:00"
     },
     "103": {
       "hash": "5d1f68161d5abfd4709b098edc30b27f678e760a",
       "len": 1538,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:52:59+00:00"
+      "checked_at": "2026-12-04T17:18:47+00:00"
     },
     "104": {
       "hash": "4af1b115debef9249d060f734f1908383b3f7691",
       "len": 1343,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "johanes→johannes",
         "periurethral",
         "cavernosum→cavernous",
         "spongiosum"
       ],
-      "checked_at": "2026-12-02T05:53:01+00:00"
+      "checked_at": "2026-12-04T17:18:48+00:00"
     },
     "105": {
       "hash": "2cb0ba99b1b18e14abf7980482337ebe5629d131",
       "len": 2389,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dartos→darts"
       ],
-      "checked_at": "2026-12-02T05:53:01+00:00"
+      "checked_at": "2026-12-04T17:18:48+00:00"
     },
     "106": {
       "hash": "3deaecc387eb34391f6cb2626525fd96b2d6d086",
       "len": 1382,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "profunda→profound",
         "dorsalis→dorsal"
       ],
-      "checked_at": "2026-12-02T05:53:01+00:00"
+      "checked_at": "2026-12-04T17:18:49+00:00"
     },
     "107": {
       "hash": "dd978047eace8f542820eec19f2207657926330d",
       "len": 1478,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "skandalakis",
         "dorsalis→dorsal",
-        "ilio→olio"
+        "ilio→clio"
       ],
-      "checked_at": "2026-12-02T05:53:01+00:00"
+      "checked_at": "2026-12-04T17:18:49+00:00"
     },
     "108": {
       "hash": "52d28ffd84408bd46c87c9e55bb27847a45328cb",
       "len": 794,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "netter→better",
         "marieb→marie",
         "skandalakis"
       ],
-      "checked_at": "2026-12-02T05:53:01+00:00"
+      "checked_at": "2026-12-04T17:18:49+00:00"
     },
     "109": {
       "hash": "6e03b9967be542f41a1e572ffb6a9567affd9d42",
       "len": 22,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:01+00:00"
+      "checked_at": "2026-12-04T17:18:49+00:00"
     },
     "110": {
       "hash": "848503b31272ba60ac14fd76c1847dc5794bda2c",
       "len": 1850,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "interparietal"
       ],
-      "checked_at": "2026-12-02T05:53:01+00:00"
+      "checked_at": "2026-12-04T17:18:50+00:00"
     },
     "111": {
       "hash": "96a20bfab56c1466904f9aebda7846308f9c0664",
       "len": 1446,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "infratemporal",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:02+00:00"
+      "checked_at": "2026-12-04T17:18:51+00:00"
     },
     "112": {
       "hash": "c2c2267cd69e72d76668c8c7e9a67ab7853f9bf7",
       "len": 877,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:02+00:00"
+      "checked_at": "2026-12-04T17:18:51+00:00"
     },
     "113": {
       "hash": "a302602c36f1fedafef07a6ac71bbacfb5f3ced5",
       "len": 1495,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "superciliary",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:02+00:00"
+      "checked_at": "2026-12-04T17:18:52+00:00"
     },
     "114": {
       "hash": "0b823c1591f3b0ea8d21ba31c765fc8b2bc7ee0a",
       "len": 1570,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ethmoidal→ethmoid",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:03+00:00"
+      "checked_at": "2026-12-04T17:18:52+00:00"
     },
     "115": {
       "hash": "f7735bd6fef44acae11739faf5a7214597f5e6c5",
       "len": 1261,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "galli→gall",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:03+00:00"
+      "checked_at": "2026-12-04T17:18:52+00:00"
     },
     "116": {
       "hash": "21990fd0fe5615ff8490a251f7ed1d2aba9a5bf8",
       "len": 1739,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ethmoidal→ethmoid",
         "ethmoidalis",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:03+00:00"
+      "checked_at": "2026-12-04T17:18:53+00:00"
     },
     "117": {
       "hash": "24dd14232ae23ef3789382f0d4fb36eaf696d0a7",
       "len": 1315,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:03+00:00"
+      "checked_at": "2026-12-04T17:18:53+00:00"
     },
     "118": {
       "hash": "f92ea97125c52f3b6b51f5196de28338c61a1d13",
       "len": 1594,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sphenoidal→spheroidal",
         "petromastoid",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:03+00:00"
+      "checked_at": "2026-12-04T17:18:54+00:00"
     },
     "119": {
       "hash": "77562274cabd628c3338483c2b71757be2f8c8a7",
       "len": 1032,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:03+00:00"
+      "checked_at": "2026-12-04T17:18:54+00:00"
     },
     "120": {
       "hash": "eb0292af127a00e1aa34e21aeccf62d9962b4da0",
       "len": 358,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:03+00:00"
+      "checked_at": "2026-12-04T17:18:54+00:00"
     },
     "121": {
       "hash": "ee2ac6b63bf55d68906e5c8a5ea6ed21c3363d25",
       "len": 2074,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ghồ",
         "lacerum→sacrum",
@@ -1253,13 +1374,14 @@
         "stylomastoid",
         "tympanomastoid"
       ],
-      "checked_at": "2026-12-02T05:53:05+00:00"
+      "checked_at": "2026-12-04T17:18:56+00:00"
     },
     "122": {
       "hash": "ea8baa8ab2ad8f11edac42f9facfaab078eb588d",
       "len": 1593,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "styloid→steroid",
         "sphenoidal→spheroidal",
@@ -1269,13 +1391,14 @@
         "turcica→murcia",
         "clinoid→crinoid"
       ],
-      "checked_at": "2026-12-02T05:53:06+00:00"
+      "checked_at": "2026-12-04T17:18:58+00:00"
     },
     "123": {
       "hash": "782feed5428e39e72751f1e431da14845adc9a95",
       "len": 2169,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rotundum→roundup",
         "ovale→oval",
@@ -1285,44 +1408,48 @@
         "pterygoid",
         "pterygopalatine"
       ],
-      "checked_at": "2026-12-02T05:53:07+00:00"
+      "checked_at": "2026-12-04T17:19:00+00:00"
     },
     "124": {
       "hash": "8338d0fa50434910032742b8735f64094f552bc1",
       "len": 504,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:07+00:00"
+      "checked_at": "2026-12-04T17:19:00+00:00"
     },
     "125": {
       "hash": "85943a85e507c21ea74118c8da53f6717726af29",
       "len": 1719,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "nuchal→ducal"
       ],
-      "checked_at": "2026-12-02T05:53:07+00:00"
+      "checked_at": "2026-12-04T17:19:00+00:00"
     },
     "126": {
       "hash": "ed87e04dfe6f03d2a1db264ee0870b964bd3def8",
       "len": 999,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:07+00:00"
+      "checked_at": "2026-12-04T17:19:00+00:00"
     },
     "127": {
       "hash": "3881ac5aebbdc4c1c2308a87a257af371a6cc910",
       "len": 2111,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "infratemporal",
         "infraorbital",
@@ -1330,270 +1457,294 @@
         "zygomatic→zygotic",
         "ethmoidal→ethmoid"
       ],
-      "checked_at": "2026-12-02T05:53:08+00:00"
+      "checked_at": "2026-12-04T17:19:02+00:00"
     },
     "128": {
       "hash": "4d3e2ab7e843462cc5b595626caa7856856c6ecc",
       "len": 1109,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "ethmoidal→ethmoid",
         "conchal→conceal"
       ],
-      "checked_at": "2026-12-02T05:53:08+00:00"
+      "checked_at": "2026-12-04T17:19:02+00:00"
     },
     "129": {
       "hash": "140d81a27cf4c25bdc4e0c4aebeaebd4a682a683",
       "len": 1081,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "zygomatic→zygotic",
         "zygomaticofacial",
         "conchae→concha"
       ],
-      "checked_at": "2026-12-02T05:53:09+00:00"
+      "checked_at": "2026-12-04T17:19:03+00:00"
     },
     "130": {
       "hash": "25ee69ae23d70e92a90670e71f8dc50d0be389d5",
       "len": 1959,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nasolacrimal",
         "ethmoidal→ethmoid"
       ],
-      "checked_at": "2026-12-02T05:53:09+00:00"
+      "checked_at": "2026-12-04T17:19:04+00:00"
     },
     "131": {
       "hash": "f12d207e49eff81e0ab7a1290743d279124cb305",
       "len": 1146,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:09+00:00"
+      "checked_at": "2026-12-04T17:19:04+00:00"
     },
     "132": {
       "hash": "0efaf3d6b6b4e5489bc8537d86a66d00fbe89215",
       "len": 1319,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "submandibular",
         "diagastric→digastric",
         "lingula→lingua"
       ],
-      "checked_at": "2026-12-02T05:53:09+00:00"
+      "checked_at": "2026-12-04T17:19:04+00:00"
     },
     "133": {
       "hash": "bbbac4aa2a36a64fc825a583a5d6d850d7df9cd2",
       "len": 1466,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "coronoid→conoid",
-        "sobotta→socotra",
+        "coronoid→coracoid",
+        "sobotta→sokotra",
         "cornua→cornea",
         "temporomandibular"
       ],
-      "checked_at": "2026-12-02T05:53:10+00:00"
+      "checked_at": "2026-12-04T17:19:06+00:00"
     },
     "134": {
       "hash": "7ac482ae30951520035e70c76a02a73afbc1bc08",
       "len": 1563,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "temporomandibular",
         "sphenomandibular",
         "stylomandibular"
       ],
-      "checked_at": "2026-12-02T05:53:12+00:00"
+      "checked_at": "2026-12-04T17:19:08+00:00"
     },
     "135": {
       "hash": "e1de41116b39be68e6e3e7a6adfea6009f0580d6",
       "len": 968,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:12+00:00"
+      "checked_at": "2026-12-04T17:19:08+00:00"
     },
     "136": {
       "hash": "ff215617b06be346b30ea4fa116aaecda5e6c840",
       "len": 770,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:12+00:00"
+      "checked_at": "2026-12-04T17:19:08+00:00"
     },
     "137": {
       "hash": "e029eba7a772ab88042e3aaf6c61fcc8947d48fb",
       "len": 1203,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:12+00:00"
+      "checked_at": "2026-12-04T17:19:08+00:00"
     },
     "138": {
       "hash": "001a798ad172ecd3f649bbaae05f95052461133b",
       "len": 1296,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vetebral→vertebral",
         "intervertebral",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:12+00:00"
+      "checked_at": "2026-12-04T17:19:10+00:00"
     },
     "139": {
       "hash": "5bbd8dc8af4f4bb7924c60eb5e33fa53e6ef92c2",
       "len": 2063,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intervertebral",
         "anulus→annulus",
         "fibrosus→fibrous",
         "pulposus→purposes"
       ],
-      "checked_at": "2026-12-02T05:53:13+00:00"
+      "checked_at": "2026-12-04T17:19:10+00:00"
     },
     "140": {
       "hash": "c53a651f7bbe5dee3ccfbb775fe22cef97817c21",
       "len": 1366,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ligamenta→ligament",
         "flava→lava",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:13+00:00"
+      "checked_at": "2026-12-04T17:19:10+00:00"
     },
     "141": {
       "hash": "7dbcee18b272879ffb807d3411db1bd7153ead67",
       "len": 1706,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "supraspinous",
         "interspinous",
         "intertransverse",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:14+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "142": {
       "hash": "2ba959537fa7462f4c52bfc17bc8adf2bae6ed4f",
       "len": 1690,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:14+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "143": {
       "hash": "7d9324259fe69068389a0fb241018a9a2b98e276",
       "len": 816,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prominens→prominent",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:14+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "144": {
       "hash": "a9bfdf31fab35bfecac52ef1cc5b1370e8559e04",
       "len": 1241,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:14+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "145": {
       "hash": "2a41be0dab758cb67132a7cec4cabb866251ffb9",
       "len": 1584,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:14+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "146": {
       "hash": "2d687648563181abf2d5b8dabc5827765ec1c9f7",
       "len": 2222,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "foramina→forming"
       ],
-      "checked_at": "2026-12-02T05:53:15+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "147": {
       "hash": "d88991eede0b203174d71f2d511eac29ea94a1a2",
       "len": 447,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:15+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "148": {
       "hash": "4bd49089405723aecd4070ebde901b31de762355",
       "len": 715,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:15+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "149": {
       "hash": "4f670d7c0f00beffe249c7379c71e776b675372c",
       "len": 452,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:15+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "150": {
       "hash": "4c1fef4c1897d69b4f184cb39b1a6dc89ea01e6a",
       "len": 2080,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:15+00:00"
+      "checked_at": "2026-12-04T17:19:13+00:00"
     },
     "151": {
       "hash": "e66d8fb7dc5dbefc1b97823d1880ba1e0aca88d1",
       "len": 2105,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "orbicularis→orbicularly",
+        "orbicularis→orbicular",
         "oris→iris",
         "labii→labia",
         "inferioris→inferiors",
@@ -1611,13 +1762,14 @@
         "palpaebre→palpable",
         "procerus→process"
       ],
-      "checked_at": "2026-12-02T05:53:17+00:00"
+      "checked_at": "2026-12-04T17:19:18+00:00"
     },
     "152": {
       "hash": "c0ec2f2ab8e992cc25fd3eb13d64fbb46d5f6fb6",
       "len": 2173,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nasalis→nasal's",
         "septi→septic",
@@ -1626,13 +1778,14 @@
         "temporalis→temporal",
         "pterygoid"
       ],
-      "checked_at": "2026-12-02T05:53:20+00:00"
+      "checked_at": "2026-12-04T17:19:21+00:00"
     },
     "153": {
       "hash": "4260a28b0497b6aa55d0023a0f8c9ddcf0ce3e21",
       "len": 2515,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "suprahyoid",
         "infrahyoid",
@@ -1643,108 +1796,118 @@
         "sternothyroid",
         "thyrohyoid"
       ],
-      "checked_at": "2026-12-02T05:53:22+00:00"
+      "checked_at": "2026-12-04T17:19:26+00:00"
     },
     "154": {
       "hash": "db258b4432175793a6058dfea220126194d554eb",
       "len": 632,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:22+00:00"
+      "checked_at": "2026-12-04T17:19:26+00:00"
     },
     "155": {
       "hash": "afc8e924e3a15fa4ecf107d73c9d9cebc24cdbcb",
       "len": 1908,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sternalcleiodmastoid",
-        "scalenes→scalenus"
+        "scalenes→scalene"
       ],
-      "checked_at": "2026-12-02T05:53:23+00:00"
+      "checked_at": "2026-12-04T17:19:28+00:00"
     },
     "156": {
       "hash": "ceef7747476bafe19f83bd868962650ea20075db",
       "len": 1743,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cervicis→cervices",
         "semispinalis",
         "semispinals→semifinals"
       ],
-      "checked_at": "2026-12-02T05:53:24+00:00"
+      "checked_at": "2026-12-04T17:19:29+00:00"
     },
     "157": {
       "hash": "0358ed172aaa541739905e3a980a5b60d146495c",
       "len": 980,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:24+00:00"
+      "checked_at": "2026-12-04T17:19:29+00:00"
     },
     "158": {
       "hash": "c32474572618170d94e1ac638a3575378d19637e",
       "len": 1756,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transversus→transverses",
         "abdominis→abdominal"
       ],
-      "checked_at": "2026-12-02T05:53:24+00:00"
+      "checked_at": "2026-12-04T17:19:30+00:00"
     },
     "159": {
       "hash": "ae5eff7aaa7a40429944df622733e8d674ae33f5",
       "len": 2044,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:24+00:00"
+      "checked_at": "2026-12-04T17:19:30+00:00"
     },
     "160": {
       "hash": "be856ab7c6ee6a7fa58ad2c852b151310cbd4263",
       "len": 1178,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "quadratus→quadrates",
         "lubodrum",
         "iliacus→iliac"
       ],
-      "checked_at": "2026-12-02T05:53:24+00:00"
+      "checked_at": "2026-12-04T17:19:30+00:00"
     },
     "161": {
       "hash": "2b82d8fb7949cb29acdd0d2a546ad8a074b81feb",
       "len": 1773,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ischiocavernosus",
         "bulbosponglosus"
       ],
-      "checked_at": "2026-12-02T05:53:26+00:00"
+      "checked_at": "2026-12-04T17:19:33+00:00"
     },
     "162": {
       "hash": "b7f81c1d0e4d3cd2f9dbb276d3272cd720a6b188",
       "len": 1657,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "anococcygeal"
       ],
-      "checked_at": "2026-12-02T05:53:27+00:00"
+      "checked_at": "2026-12-04T17:19:34+00:00"
     },
     "163": {
       "hash": "68dd152a7b0f93ee16fe4e29e511c3b5b1b1610c",
       "len": 2068,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coccygeus→coccyges",
         "puborectalis",
@@ -1753,23 +1916,25 @@
         "anococcygeal",
         "ischiococcygeus"
       ],
-      "checked_at": "2026-12-02T05:53:29+00:00"
+      "checked_at": "2026-12-04T17:19:38+00:00"
     },
     "164": {
       "hash": "d519fd0dbfeec34f65695eb8b5c067e587dfbad0",
       "len": 897,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:29+00:00"
+      "checked_at": "2026-12-04T17:19:38+00:00"
     },
     "165": {
       "hash": "ff7e301bd1b78c85522ef6a01f75e60ba066e9bb",
       "len": 2155,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "spinae→spinal",
         "transversospinalis",
@@ -1778,51 +1943,56 @@
         "serratus→serrated",
         "iliocostalis",
         "longissimis",
-        "spinalis→spinal's"
+        "spinalis→spinals"
       ],
-      "checked_at": "2026-12-02T05:53:33+00:00"
+      "checked_at": "2026-12-04T17:19:44+00:00"
     },
     "166": {
       "hash": "7dda8ba2b84cb4c2550b7322d65c56ff5d504b77",
       "len": 946,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:33+00:00"
+      "checked_at": "2026-12-04T17:19:44+00:00"
     },
     "167": {
       "hash": "d8c3468c4eef6ff9041eb17b19cf50e96a3bb861",
       "len": 888,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:33+00:00"
+      "checked_at": "2026-12-04T17:19:44+00:00"
     },
     "168": {
       "hash": "1c44dd4a1ea750a4ac3cba0e6af723f81caae8e6",
       "len": 506,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:33+00:00"
+      "checked_at": "2026-12-04T17:19:44+00:00"
     },
     "169": {
       "hash": "92dffa761d6890790291bfb93f3f2c8927135521",
       "len": 936,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:33+00:00"
+      "checked_at": "2026-12-04T17:19:44+00:00"
     },
     "170": {
       "hash": "759d39adbbd110f82593e6fd9cba4e535543e194",
       "len": 2120,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "scapularis→scapulars",
         "infraspinous",
@@ -1832,275 +2002,300 @@
         "infraglenoid",
         "intertubercular"
       ],
-      "checked_at": "2026-12-02T05:53:35+00:00"
+      "checked_at": "2026-12-04T17:19:48+00:00"
     },
     "171": {
       "hash": "603075fccb6ef8427ec2bfb98f1434a25b5039a6",
       "len": 1555,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "capiculum→capitulum",
         "trochlea→trochlear",
-        "coronoid→conoid",
+        "coronoid→coracoid",
         "epicondyl→epicotyl",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:35+00:00"
+      "checked_at": "2026-12-04T17:19:49+00:00"
     },
     "172": {
       "hash": "eec3aaa77e4b99f403389083f7fa17a1f772aefc",
       "len": 637,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:35+00:00"
+      "checked_at": "2026-12-04T17:19:49+00:00"
     },
     "173": {
       "hash": "1a6222672744b09e6b4e8ba7a44a7244bc7c3a23",
       "len": 2050,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glenohumeral",
         "coracohumeral"
       ],
-      "checked_at": "2026-12-02T05:53:36+00:00"
+      "checked_at": "2026-12-04T17:19:51+00:00"
     },
     "174": {
       "hash": "14d8967c7eae1b3fa1ca499f29083997071950bb",
       "len": 2548,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "supraclavicular",
         "clavipectoral",
         "supraspinous",
         "inospinous"
       ],
-      "checked_at": "2026-12-02T05:53:38+00:00"
+      "checked_at": "2026-12-04T17:19:53+00:00"
     },
     "175": {
       "hash": "4651317591c90cf3ebbd7ebb0ddb86cf77977047",
       "len": 1939,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "serratus→serrated",
         "rhomboideus→rhomboids"
       ],
-      "checked_at": "2026-12-02T05:53:38+00:00"
+      "checked_at": "2026-12-04T17:19:54+00:00"
     },
     "176": {
       "hash": "326c191fb5c43f83bafd275644ab0018974c112b",
       "len": 1655,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "latissimus",
         "dorsi→doris"
       ],
-      "checked_at": "2026-12-02T05:53:39+00:00"
+      "checked_at": "2026-12-04T17:19:55+00:00"
     },
     "177": {
       "hash": "a99f64916216558a5e25ea6d6899ffaad402e15a",
       "len": 1640,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "thoracodorsal",
         "teres→terms",
         "supraspinatus"
       ],
-      "checked_at": "2026-12-02T05:53:40+00:00"
+      "checked_at": "2026-12-04T17:19:56+00:00"
     },
     "178": {
       "hash": "268e838ccd5f153be76add81f6a9fec9117967a3",
       "len": 1693,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "infraspinatus",
         "subscapularis→subscapular",
         "coracobrachialis"
       ],
-      "checked_at": "2026-12-02T05:53:41+00:00"
+      "checked_at": "2026-12-04T17:20:00+00:00"
     },
     "179": {
       "hash": "75862019d714c6373a5089267f3a92f75d2ef3ce",
       "len": 1246,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "brachii→brachia"
       ],
-      "checked_at": "2026-12-02T05:53:41+00:00"
+      "checked_at": "2026-12-04T17:20:00+00:00"
     },
     "180": {
       "hash": "88e2980c3908367c0a468848bbf5b0706fd7c49d",
       "len": 1738,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "brachili→brachial",
         "brachii→brachia"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:00+00:00"
     },
     "181": {
       "hash": "7d363092c51b50ce0ace22abe3f9a3e227f36eae",
       "len": 2243,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "suprascapular"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:00+00:00"
     },
     "182": {
       "hash": "6b509fc7a944ebe0a246f4ba4214a9d62ef94520",
       "len": 2275,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acromiothoracic",
         "thoracodorsal"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:01+00:00"
     },
     "183": {
       "hash": "00312b964e1566b01e4b8f2a14fb5ebd1632423f",
       "len": 2267,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "profunda→profound",
         "brachii→brachia"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:01+00:00"
     },
     "184": {
       "hash": "30d27a599ee29fa90777a1aabb45334b21ee5377",
       "len": 735,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:01+00:00"
     },
     "185": {
       "hash": "953a072ba47a4bc4a46447463518e86fd1d029ff",
       "len": 742,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:01+00:00"
     },
     "186": {
       "hash": "e224b8c1f0271ad60016f24674bb96a68556c4e4",
       "len": 1018,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:01+00:00"
     },
     "187": {
       "hash": "70f0b7b0fac14d49cd0b70b5c9b72fd2696b1b12",
       "len": 1322,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:01+00:00"
     },
     "188": {
       "hash": "735e1779fc6889481c43bc97f78c68c6011a672c",
       "len": 1874,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:42+00:00"
+      "checked_at": "2026-12-04T17:20:01+00:00"
     },
     "189": {
       "hash": "95c139f742240896b1ca6775b48985ab0a2a848c",
       "len": 1454,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "styloid→steroid",
         "interosseous",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:43+00:00"
+      "checked_at": "2026-12-04T17:20:02+00:00"
     },
     "190": {
       "hash": "ec9304f0290e3c828e1f3544a35bceb39bc12050",
       "len": 847,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "coronoid→conoid",
-        "sobotta→socotra"
+        "coronoid→coracoid",
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:43+00:00"
+      "checked_at": "2026-12-04T17:20:02+00:00"
     },
     "191": {
       "hash": "c4f99d9fcd1b78e74efe4bbba385323633e0cd3b",
       "len": 1790,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "humeroulnar",
         "humeroradial",
         "radioulnar"
       ],
-      "checked_at": "2026-12-02T05:53:44+00:00"
+      "checked_at": "2026-12-04T17:20:04+00:00"
     },
     "192": {
       "hash": "6218a1518b6347356c31302f56d47cf439beacb0",
       "len": 917,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "anular→angular",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:44+00:00"
+      "checked_at": "2026-12-04T17:20:04+00:00"
     },
     "193": {
       "hash": "3279e382c333c67dc5083ac4ec3d642e7edb3f4f",
       "len": 1002,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:44+00:00"
+      "checked_at": "2026-12-04T17:20:04+00:00"
     },
     "194": {
       "hash": "def657782b8ebcd9f91cbddd96f7754805cc4285",
       "len": 2390,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "basilic→basilica",
         "antebrachial"
       ],
-      "checked_at": "2026-12-02T05:53:44+00:00"
+      "checked_at": "2026-12-04T17:20:05+00:00"
     },
     "195": {
       "hash": "3e7a2874b4d76aa4126f80b33e8cd5fa7e560762",
       "len": 2032,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "teres→terms",
         "radialis→radials",
@@ -2111,13 +2306,14 @@
         "superficialis→superficial",
         "tendinum→tending"
       ],
-      "checked_at": "2026-12-02T05:53:46+00:00"
+      "checked_at": "2026-12-04T17:20:07+00:00"
     },
     "196": {
       "hash": "4de61d68d7662da496c244b6cc5928692545056f",
       "len": 1951,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "digitorum",
         "profundus",
@@ -2126,171 +2322,186 @@
         "quadratus→quadrates",
         "longum→long"
       ],
-      "checked_at": "2026-12-02T05:53:46+00:00"
+      "checked_at": "2026-12-04T17:20:08+00:00"
     },
     "197": {
       "hash": "4a70d8262bc83ca54dc9efcc21571e5b0d9d5afd",
       "len": 794,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:46+00:00"
+      "checked_at": "2026-12-04T17:20:08+00:00"
     },
     "198": {
       "hash": "baa3490691a340787354eeee62b472934d846d29",
       "len": 672,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:46+00:00"
+      "checked_at": "2026-12-04T17:20:08+00:00"
     },
     "199": {
       "hash": "d3afc556ac6104662e7cf8621fe2134b8c57f8ca",
       "len": 1703,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "brachioradialis",
         "radialis→radials",
         "longus→long's",
-        "brevis→brewis",
+        "brevis→breves",
         "digitorum",
         "digiti→digits",
-        "minimi→minima"
+        "minimi→minims"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "200": {
       "hash": "4ba239ac5997d4554d95706c27dd3fe186168722",
       "len": 1428,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ulnaris→ulnar",
         "anconeus→anyone's",
         "pollicis→policies",
         "longus→long's",
-        "brevis→brewis",
+        "brevis→breves",
         "indicis→indices"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "201": {
       "hash": "3e97df548722f08bc87a344af3057257d096a2a1",
       "len": 667,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "202": {
       "hash": "06a8d4c14a54fdb21a2eed63c0f40ef28001ef82",
       "len": 791,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "203": {
       "hash": "1d0b4b43ce9718ebd66cf0a7fb393fd3ea8867e9",
       "len": 2509,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "arterty→artery",
         "interosseous"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "204": {
       "hash": "26eb34ad8fab25b1535cc5b71b13ca7d97ff01e4",
       "len": 2139,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "princeps→princess",
         "pollicis→policies"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "205": {
       "hash": "faf43785099e6ad90d55d32639d47e54c1f76c4d",
       "len": 2228,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "interosseous"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "206": {
       "hash": "73f90a63a3e6e4fdede8e879f9d25ecc13259c7f",
       "len": 1032,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:10+00:00"
     },
     "207": {
       "hash": "e3427552dc9d733524777f8d9dc17589115c9399",
       "len": 1906,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "triquetrum→triquetrous",
         "pisiform→pisciform"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:11+00:00"
     },
     "208": {
       "hash": "6cecf894dd707d3b8dc41b8872dddbeb4a3f963c",
       "len": 1285,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:47+00:00"
+      "checked_at": "2026-12-04T17:20:11+00:00"
     },
     "209": {
       "hash": "8cbbbd564d86bd4cd957e826843dd9f30c4e9d6f",
       "len": 1833,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phalynx→phalanx",
         "radiocarpal",
         "interosseous",
         "intercarpal"
       ],
-      "checked_at": "2026-12-02T05:53:48+00:00"
+      "checked_at": "2026-12-04T17:20:12+00:00"
     },
     "210": {
       "hash": "46013bb3121726ea25358b3f974503680dd13995",
       "len": 1217,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "radiocarpal"
       ],
-      "checked_at": "2026-12-02T05:53:48+00:00"
+      "checked_at": "2026-12-04T17:20:12+00:00"
     },
     "211": {
       "hash": "73310783abe1e896f55656fcc71aae65c2ae9f51",
       "len": 2547,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intercarpal",
         "carpometacarpal→carpometacarpus",
@@ -2299,147 +2510,160 @@
         "interphalangeal",
         "fasciculi→fascicule"
       ],
-      "checked_at": "2026-12-02T05:53:51+00:00"
+      "checked_at": "2026-12-04T17:20:18+00:00"
     },
     "212": {
       "hash": "3c5b062b7c5bcce22be2f6bb1c6ef69e6b7cb594",
       "len": 2276,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "retinaculum→reticulum"
       ],
-      "checked_at": "2026-12-02T05:53:51+00:00"
+      "checked_at": "2026-12-04T17:20:18+00:00"
     },
     "213": {
       "hash": "7ce209850f50b0751b6827f588556f423d72cdde",
       "len": 1469,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pollicis→policies",
-        "brevis→brewis",
+        "brevis→breves",
         "opponens→opponent"
       ],
-      "checked_at": "2026-12-02T05:53:51+00:00"
+      "checked_at": "2026-12-04T17:20:18+00:00"
     },
     "214": {
       "hash": "d1575a0aa364d518958297e95b05ff7e0c3897cb",
       "len": 1196,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pollicis→policies",
         "palmaris→palmers",
-        "brevis→brewis",
+        "brevis→breves",
         "digiti→digits",
-        "minimi→minima",
+        "minimi→minims",
         "opponens→opponent"
       ],
-      "checked_at": "2026-12-02T05:53:51+00:00"
+      "checked_at": "2026-12-04T17:20:18+00:00"
     },
     "215": {
       "hash": "477991abdcdf655d3ed9025c6f9e54d941456637",
       "len": 985,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lumbrical→numerical",
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "interossei"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "216": {
       "hash": "be0ee3c0ec1e8de721390c0b52176ea892e52123",
       "len": 985,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "interossei",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "217": {
       "hash": "772b81dbd7ecceffffced835bcfaa97966f47c98",
       "len": 596,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "218": {
       "hash": "99245987f306e71163c46486446435c7abf5a197",
       "len": 2557,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "princeps→princess",
         "pollicis→policies",
         "radialis→radials",
         "indicis→indices"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "219": {
       "hash": "a07616ab36825886ab2c7d41e965602d1be3068c",
       "len": 1362,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "220": {
       "hash": "fc861b1656768f2d3626f3e7b6b9ffa6e35e9de6",
       "len": 1144,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "221": {
       "hash": "07f0afe4e4be8c46e9608a35e34bfb950a0218ee",
       "len": 2102,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "222": {
       "hash": "45e3ad580c6a890cfbee59338599179eb5ee0c49",
       "len": 2279,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:19+00:00"
     },
     "223": {
       "hash": "5821b94f6ee364cd20bab7a283742422206a0a10",
       "len": 1830,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "ischiopubic",
         "ramus→ramps",
         "obturator",
         "ischial",
         "symphysial"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "224": {
       "hash": "70f68f2d6ae4056935b578f421cfedcec8de3b78",
       "len": 2522,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "obturator",
         "pectineal",
@@ -2447,129 +2671,141 @@
         "interpubic",
         "subpubic"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "225": {
       "hash": "b6256de38e0b429cb98a1cd2e11fb6078a5e39b2",
       "len": 808,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "226": {
       "hash": "ac8b552a603b3ffe1e785dbae33e59d26ec547c9",
       "len": 2019,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sacro"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "227": {
       "hash": "221b15b44329e33cdd8058aba004ecffb098b66f",
       "len": 1837,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "faciate",
         "latae",
         "maximus"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "228": {
       "hash": "c9b9cc9b470882456faeb2e7f6f918c8582b6153",
       "len": 1541,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "piriformis",
         "obturator",
         "externus"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "229": {
       "hash": "78d1a3a24c8eb5e0ac082635b5e6776ea4e786ee",
       "len": 837,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "obturator",
         "internus",
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "gemellus"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "230": {
       "hash": "c0eea1e61f09ea9e54f1c25b587f359a30b0d414",
       "len": 1878,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "quadratus→quadrates",
         "femoris"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "231": {
       "hash": "a1ca4e5aebd31789d886e0b98bf45daea814c90d",
       "len": 1961,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "232": {
       "hash": "ccc0d2a5790771404a82c696601e27562f296c46",
       "len": 968,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "233": {
       "hash": "00fb0c85a7b21d63b7062f523a6087d795a22071",
       "len": 485,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "234": {
       "hash": "7137ef0290299880d681e3e0f00a3a9ff9eb49e1",
       "len": 2124,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intertrochanteric"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "235": {
       "hash": "17b4b86f4d9ba9053428906bb9e778c17195af57",
       "len": 2673,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trochanteric"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "236": {
       "hash": "921af0ec718940a1ba08beb0b0a521891e22c140",
       "len": 1884,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "brizon",
         "femoris",
@@ -2579,383 +2815,419 @@
         "supracondylar",
         "suprcondilar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "237": {
       "hash": "0be67e0c59687bce34f2f918fc062882057a0eae",
       "len": 1092,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intercondylar",
         "epicondyle",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "238": {
       "hash": "6b8532d487db873918fd78664f2a2e0430a38684",
       "len": 1641,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "epicondyle"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "239": {
       "hash": "c97d048dcd8c1cd4399c4f395b0146db916f3d0a",
       "len": 1936,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetabular",
         "iliofemoral",
         "pubofemoral"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "240": {
       "hash": "7070990cae94e5108422aa917530c69daeed4c31",
       "len": 1991,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ischiofemoral"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "241": {
       "hash": "836af275ef38ffbef1168efe579fc2e0bc29b95b",
       "len": 2668,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lata",
         "iliotibial",
         "intermuscular"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "242": {
       "hash": "6f7d74c4377b1e828e626c8f2e92c50b9eee9f6c",
       "len": 2748,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "saphenous"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "243": {
       "hash": "b95469b5b366402c91f93e03e6303725aa70dfff",
       "len": 1689,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "obturator"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "244": {
       "hash": "346348e84634ed3c414decf34d121585a39ae079",
       "len": 1708,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "anserinus",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "245": {
       "hash": "868a5882f797ea17e438b1f562f1b43a1f2e21d2",
       "len": 2525,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "femoris",
         "vastus",
         "medialis→medals",
         "lateralis→lateral's"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "246": {
       "hash": "bf3704d55a35ecd02fb35a7e834024a8bce52a80",
       "len": 2214,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vastus",
         "intermedius",
         "gracilis",
         "longus→long's"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "247": {
       "hash": "4941c9c7ae679fa45132862a9aadf59b0591a475",
       "len": 2423,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "brevis→brewis",
+        "brevis→breves",
         "magnus"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "248": {
       "hash": "bbf01d486dc4009f8c9f7177dabe41d76254fa19",
       "len": 2299,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pectineus",
         "obturator",
         "subsartorial",
         "semitendinosus"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "249": {
       "hash": "a87f1624341e5679966099a329c03f806294ec5d",
       "len": 1558,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "semimembranosus",
         "femoris"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "250": {
       "hash": "9af7c1caa95676d116ba5fc7b12c0b8b347c5f43",
       "len": 2229,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "251": {
       "hash": "85438178813f53926a124b33a15f427c3063fabe",
       "len": 1727,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "epigastric"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "252": {
       "hash": "995471110f24ea902333fdc5b2269f9674b33669",
       "len": 1612,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pudendal",
         "profunda→profound",
         "femoris"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "253": {
       "hash": "57d4ef25bccbf794911a2b475267e8373453c341",
       "len": 2487,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "femoris"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "254": {
       "hash": "cbef28f72caa074c9be68a00de219b7edb64bb1a",
       "len": 2437,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "genicular"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "255": {
       "hash": "3cef6a26a3ab9b94dbe6a20139cbc9627072e012",
       "len": 2161,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trochanteric"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "256": {
       "hash": "83bee2ccf822d0a46a4e47124ee110026c365f36",
       "len": 2410,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "profunda→profound",
         "femoris",
         "saphenous"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "257": {
       "hash": "6b019de1d3c6df77b3743e1a8889bba243eefba5",
       "len": 2485,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "258": {
       "hash": "05c43c3079c097963b06b7d9bdcf071e34d2f17f",
       "len": 2422,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "saphenous"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "259": {
       "hash": "8c5a025dd97ca0fee13d82fe6da519ba3d0e0e85",
       "len": 1866,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "obturator"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "260": {
       "hash": "57cf78bcc3251a2542e2ea74ae84ea7727d8ae76",
       "len": 1663,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "subsartorial"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "261": {
       "hash": "142dc6399471d5a03c2d741176a6e9b7c9c6e7ee",
       "len": 1505,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "262": {
       "hash": "cf29580b075779b24964d349045b95e6263d1ec2",
       "len": 1398,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "263": {
       "hash": "3ede8d79fe87c3a367fd4871552af733b09a1dce",
       "len": 1562,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "264": {
       "hash": "19dfd7e10b1876eca363467fccda9f5bba47093d",
       "len": 1636,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "femorotibial",
         "tibiofemoral",
         "femoropatellar",
         "patellofimoral"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "265": {
       "hash": "340f00f2478557cfdde7e1ad102086129bc867dc",
       "len": 2435,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transerve",
         "meniscofemoral",
         "mambrane",
         "suprapatellar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "266": {
       "hash": "58d934d89f5650872f0fe939faa1f05290aaa164",
       "len": 2447,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "267": {
       "hash": "6c4e254224aacedbf202f2fe9353cb5a24324cb7",
       "len": 2011,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "infrapatellar",
         "peripatellar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "268": {
       "hash": "8b30c7bad385841c5d547b9f157ac35aba05442e",
       "len": 717,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "arsac"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "269": {
       "hash": "d5c86e5304c22ca52905dd242a837bcde3f89433",
       "len": 1678,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "270": {
       "hash": "b876168975fb426ea22ae77037612424978c379c",
       "len": 1777,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "genicular",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "271": {
       "hash": "cadbac072f8dc07626850ea8d3a5a253d9b0e703",
       "len": 2324,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "genicular",
         "saphenous"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "272": {
       "hash": "b6e749ae8aa6384929ab56aa1fa7d93143508705",
       "len": 1941,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "brizon",
         "libraibri",
@@ -2966,72 +3238,78 @@
         "netter→better",
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "273": {
       "hash": "41e13f5359b618f54d19e71fee98de169bcd048a",
       "len": 1800,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intercondylar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "274": {
       "hash": "9f54f9b3f074d45501b35b8683da93591e599f2e",
       "len": 2043,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "soleal",
         "interosseous"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "275": {
       "hash": "4c6593f1ea637515506ce26a2fa5e7622e134314",
       "len": 1426,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "tibiofibular",
         "interosseous",
         "mambrane"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "276": {
       "hash": "e9a19ab91e61150426b6ccdf2cfad95da614839b",
       "len": 1971,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "saphenous",
         "calcaneal",
         "sephanous"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "277": {
       "hash": "8c0299008d45b4f85a0aa27cf7402c1b07f412dd",
       "len": 1313,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intermuscular",
         "interosseous",
         "mambrane",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "278": {
       "hash": "02f52b31f405d3d266f20cf1667dbb3c37bac205",
       "len": 1836,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tibialis",
         "hallicus",
@@ -3040,26 +3318,28 @@
         "fibularis",
         "tertius"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "279": {
       "hash": "4b0bea3e772b54819051befa457ca6365cf70d85",
       "len": 852,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fibularis",
         "longus→long's",
-        "brevis→brewis",
-        "sobotta→socotra"
+        "brevis→breves",
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "280": {
       "hash": "de39f7c4d714e19e34967546f9e64431c4a9c20e",
       "len": 1853,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tranverse",
         "intermuscular",
@@ -3073,136 +3353,149 @@
         "tibialis",
         "calcaneal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "281": {
       "hash": "cc0619939342d804d34cdc2ae4b702d529a7b3bc",
       "len": 1427,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "282": {
       "hash": "e5f954f42d677c5fc0dba56bfd5c44eeddf2ea02",
       "len": 896,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "283": {
       "hash": "97ae878bae9bf96b554fdfdd233718a430a9e49a",
       "len": 2133,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "kkhoeo"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "284": {
       "hash": "fd442e903cb4685a3a6a56f7dddc466d4c809f18",
       "len": 863,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "285": {
       "hash": "2c96ec91abb9cb569dcfac743657c1df2b7de945",
       "len": 2160,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "recurent",
         "malleolar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "286": {
       "hash": "bf43a42b7383f5b5a31b7b0535d9991d126a6585",
       "len": 2181,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "malleolar",
         "calcaneal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "287": {
       "hash": "0d22195beb5420c2881407b554f6e097c6dae736",
       "len": 886,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "288": {
       "hash": "cfadd2e7792f6c70c26e232cd6f1ae88b8daa922",
       "len": 2323,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "malleolar",
         "calcaneal",
         "peroneal",
         "footdrop"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "289": {
       "hash": "31dfce4a372041a516266523c73b2033dae7523f",
       "len": 2506,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "290": {
       "hash": "f13e6c57d3dec461fbc6d6affea23fc109c26263",
       "len": 1806,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "291": {
       "hash": "8fe799311a0be9c2e96e64b93167ef54332a884c",
       "len": 1991,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calcaneal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "292": {
       "hash": "c9835544a5fcabf3e8a781e94dfcecc7eec9363c",
       "len": 1128,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calcaneal",
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "malleolar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "293": {
       "hash": "289550ab9d08e29d9517f3be66efc16fc62e0104",
       "len": 1608,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "malleolar",
         "trochlea→trochlear",
@@ -3212,13 +3505,14 @@
         "calcaneal",
         "talar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "294": {
       "hash": "cdeb905e5886af535940c3828a5dddd686537f78",
       "len": 1808,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sustentaculum",
         "talar",
@@ -3229,45 +3523,49 @@
         "calcaneal",
         "tubecurosity"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "295": {
       "hash": "a2b38846700cd9bf8cbb6dbb193b41b3a9ea793b",
       "len": 2382,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "navicula"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "296": {
       "hash": "2feeefb7bd864e400923298570696c7cc76a97ed",
       "len": 2484,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fibularis",
         "longus→long's"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "297": {
       "hash": "42c2325ea723abdcb36be507206c23d51194fbae",
       "len": 2109,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tuberosiy",
         "talocrural"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "298": {
       "hash": "54706676a771fd27db34717363de8a2b4912e27d",
       "len": 2460,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tibiotalar",
         "tibocalcaneal",
@@ -3277,13 +3575,14 @@
         "subtalar",
         "talocalcaneal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "299": {
       "hash": "7c5918b611d51e06ec5887c9e0d6e8de30765acf",
       "len": 2521,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "talocalcaneonavicular",
         "interosseous",
@@ -3297,13 +3596,14 @@
         "plantare",
         "longum→long"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "300": {
       "hash": "e8de1474922967690593db4dbcf71bc92d332eac",
       "len": 2209,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cuneonavicular",
         "ligamenta→ligament",
@@ -3320,198 +3620,217 @@
         "interphalangeae",
         "pedis"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "301": {
       "hash": "13165664683fe3a76d5c7a6fce2f6a8db16fa43a",
       "len": 802,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "302": {
       "hash": "48ef3972e0fbb6b286a1f2744bfdd723711df0e0",
       "len": 1760,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ghót"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "303": {
       "hash": "148c2563d9fe98247207b89e10de22898c3e9554",
       "len": 2349,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "retinaculum→reticulum"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "304": {
       "hash": "fa22ae69bc17987f59ef091f3746c3593575387b",
       "len": 1209,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "305": {
       "hash": "9cf8d999b18bd77bdec2438a0e190afc13a1aab3",
       "len": 1181,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intermuscular",
         "pedis"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "306": {
       "hash": "d00cbbad534c43e08e15c6b0964c0171287c30e7",
       "len": 2007,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "saphenous",
         "cancaneal",
         "digitorium",
         "hallucis",
-        "brevis→brewis"
+        "brevis→breves"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "307": {
       "hash": "6a246e950287d70006cb334ee15490ac4baaa1c5",
       "len": 2211,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hallucis",
-        "brevis→brewis",
+        "brevis→breves",
         "digitorum"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "308": {
       "hash": "fb318234cea60d168b0154ce101fe31f86f9f2f8",
       "len": 1665,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "digiti→digits",
-        "minimi→minima",
+        "minimi→minims",
         "quadratus→quadrates",
         "plantae",
         "digitorum",
         "accessorius",
         "lumbrical→numerical"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "309": {
       "hash": "906ef30441c9e4588e1095f09bfee59792063758",
       "len": 987,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hallucis",
-        "brevis→brewis"
+        "brevis→breves"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "310": {
       "hash": "3483afa9cfd115f082e3a999c3cf7650311181ed",
       "len": 995,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "digiti→digits",
-        "minimi→minima",
-        "brevis→brewis",
+        "minimi→minims",
+        "brevis→breves",
         "interossei"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "311": {
       "hash": "0a32c50cdda07dcc56c84a8ce045da03084f713a",
       "len": 2024,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "interossei"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "312": {
       "hash": "889b5770cf8cc254537f65bbba203b394b1e1e5f",
       "len": 2239,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "313": {
       "hash": "86df07f76ed642cc2e6bcff24254d8d6354d29e3",
       "len": 2280,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "platar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "314": {
       "hash": "87d079fa59268d08adced2cf41c17543a1dbaf14",
       "len": 1117,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "315": {
       "hash": "3d88afb182af25d23cd5d5bdad6a3c8f3516b855",
       "len": 2118,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "316": {
       "hash": "912cf7934e1a6e9b1663e9b7b8a8dc4e321a0631",
       "len": 1717,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "317": {
       "hash": "f984e4f914060a6495363b350a964c7449908c89",
       "len": 413,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "318": {
       "hash": "91f2bdcae873b5d21063b9d165a94d9f7612a771",
       "len": 1099,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "319": {
       "hash": "695eece9adca5433f6e88f5a2efa75bc747c5e75",
       "len": 551,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "brizon",
         "libraibri",
@@ -3521,125 +3840,138 @@
         "schémas",
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "320": {
       "hash": "35a830fc347980849820b87d82801a00b071973c",
       "len": 18,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "321": {
       "hash": "34b75aac2f8e8566dd56e935d179ae296da38fef",
       "len": 1821,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "322": {
       "hash": "bbcf65c3104a0801965a9834714aa3000f798633",
       "len": 2448,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ramus→ramps"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "323": {
       "hash": "b1e9ada49acbf313d6627e41691c90e4b9ec4cc9",
       "len": 2763,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rami",
         "communicante",
         "preganglionic",
         "postganglionic"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "324": {
       "hash": "eafa9c0a932e32e3f20f50dbf1bb6fb27f7d5501",
       "len": 2476,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pterygopalatine",
         "corda",
         "submandibular",
         "ganlion",
-        "mesenteric→dysenteric",
+        "mesenteric→mesentery",
         "hypogastric"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "325": {
       "hash": "69923dd94e2c2c05f3394b0fb706e68bf72c096f",
       "len": 867,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "326": {
       "hash": "7e1349841046d239c01d2cbbf3e0bffa22b054e3",
       "len": 2065,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "327": {
       "hash": "330a37785f9a661db23d25d467b9152a1cdd0290",
       "len": 691,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "328": {
       "hash": "06c4be33bc65ef3cc7bb38cfdda7babfbba817a8",
       "len": 1761,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "329": {
       "hash": "6e83020f1e0bb67f4d89ba98c08d68c2dc7e8325",
       "len": 1612,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "330": {
       "hash": "9f38dfaf067775440c5c794d28824d465725dd20",
       "len": 1517,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "331": {
       "hash": "44f908965cb407bc10667522e42569112605713a",
       "len": 1531,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "332": {
       "hash": "75ec8a450a8b3dea4edd665518d1dad4fe68ee1a",
       "len": 1357,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hollinshead",
         "pansky",
@@ -3647,151 +3979,169 @@
         "humaine→humane",
         "troisième"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "333": {
       "hash": "6e0b00c8d3549c7cb2b0ce13a14501653096f4de",
       "len": 959,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "334": {
       "hash": "61ecb304f7d19a49d3db3fb093dad5231fd95113",
       "len": 1430,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "335": {
       "hash": "86f27404bd7b1b6933333943c63173282d0647e0",
       "len": 1970,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "336": {
       "hash": "36b02ceede45a27e3ca79983209739c824d67d87",
       "len": 1791,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "337": {
       "hash": "27decb6bcb12b8fb591b3e8ef16992b006715324",
       "len": 1212,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "338": {
       "hash": "0af3f50dc8deeb7cdc57588337e5c36ed7fefed2",
       "len": 2267,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "339": {
       "hash": "0a38612156b4b9bd481eb5d86140a59a94d10b31",
       "len": 1678,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "340": {
       "hash": "ae7499bf5f0be33693dffb278dafbee769027ab2",
       "len": 1461,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "341": {
       "hash": "e69318fec060883619669c3eb2dba05ddb3046e8",
       "len": 1438,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "342": {
       "hash": "76a64042a80faf89539cc71ac5202fc65446241b",
       "len": 2066,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "343": {
       "hash": "2e921eb42dea7c73531a26856e89787a340f27c9",
       "len": 1914,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "344": {
       "hash": "e19b13af4b3365bea84b34cf1ad07f934a3acec7",
       "len": 1652,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "345": {
       "hash": "0d91354995a7794e9fe218e9ccc44903e4159aae",
       "len": 1450,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "346": {
       "hash": "8aad921cb389dd3e3b5bd62dc80ed71709e55afd",
       "len": 1383,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "347": {
       "hash": "2a8e167b98bc7bbff70c84a1fae0fed73d75e03b",
       "len": 1367,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "348": {
       "hash": "2bf1462c772385b569062014da12a11788fe9aa1",
       "len": 1572,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cm²"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "349": {
       "hash": "8ac80c004e77857cf5ab5b500ee461273110e356",
       "len": 1123,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "350": {
       "hash": "b6621e03ef35e8c21864cac5956b37e87ab043fc",
       "len": 1136,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hollinshead",
         "pansky",
@@ -3799,33 +4149,36 @@
         "humaine→humane",
         "troisième"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "351": {
       "hash": "97e5d15d2fc94f8fb405a6a01748e2073a706495",
       "len": 865,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "352": {
       "hash": "9605231642705110b0046631f2a3f962821b3a8d",
       "len": 1509,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dura",
         "endosteal",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "353": {
       "hash": "358eeaf768c997d0369e627575d591ef8a3a272e",
       "len": 2077,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "falx",
         "cerebri",
@@ -3837,128 +4190,140 @@
         "infratentorial",
         "tentorial"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "354": {
       "hash": "f640c19fbc7aa5fe52976e0e11a87e779fcc39ac",
       "len": 1382,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "subarachnoid"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "355": {
       "hash": "b1a3a1e994f4300f8b993d43a92d38dc8ccdc714",
       "len": 1521,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "356": {
       "hash": "088d0d8329af760468b0911260235a11f2ed98ee",
       "len": 1937,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "357": {
       "hash": "1cdad5fb3bfe6f96f6a3103dffde0f5014a40f11",
       "len": 917,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "basalar",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "358": {
       "hash": "16306fedc05e6ce8c9d66d4954d8cf8f348a5abb",
       "len": 2340,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "opthalmic"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "359": {
       "hash": "d9764bce13506eedb8dcbdfb8764b656b4f5b917",
       "len": 825,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "360": {
       "hash": "bde5536d5353c3b2431aed6c88316650cefb098a",
       "len": 533,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "361": {
       "hash": "b7a71476bb7b02dd63e8a4350974cbe5d8cdfbbb",
       "len": 2182,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vertebrobasilar"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "362": {
       "hash": "bd735edae318a9d18a155b917303837193bd2ae9",
       "len": 1496,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "artetery",
         "callosomarginal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "363": {
       "hash": "0e1687ec0db4b43cea308bf3eb59eddfe2e36fdc",
       "len": 1929,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sylvius"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "364": {
       "hash": "e76829d8314b9aa0f349c87836a92d26e1d84a67",
       "len": 1205,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "terminalis"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "365": {
       "hash": "0abd6ab020d4af210bc5bea3ef3dfcc64165002c",
       "len": 1770,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "netter→better",
         "choroidea",
@@ -3966,203 +4331,223 @@
         "arteriosus",
         "cerebri"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "366": {
       "hash": "aa7e5a588becddfa6b01b0ad1cbede1f46b52344",
       "len": 1318,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "netter→better",
         "confluens",
         "sinuum"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "367": {
       "hash": "caa3a8a8e7458ff12fddfd49b6b8beb0de3cb526",
       "len": 1371,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transversus→transverses",
         "petrosus",
         "sphenoparietal",
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "368": {
       "hash": "a4414c2dfbfc7e92b21ba95f9fe6d51be7056ebb",
       "len": 2312,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "369": {
       "hash": "97570760c5b3f1a43b2c365bf1e9c6d35cd91c4b",
       "len": 1036,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "370": {
       "hash": "2fde73f21878025e9bba2026ad6b443ae299e39a",
       "len": 486,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "crossman",
         "netter→better"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "371": {
       "hash": "5187ed7df003dd73a0889763b0dac3cb64a41803",
       "len": 1805,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "372": {
       "hash": "d386cb425813a17f2f96eaafda14089ff8123cac",
       "len": 1890,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "373": {
       "hash": "706b0e4c9c94f0165fbe0dc8a06870eb08f57e61",
       "len": 930,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "374": {
       "hash": "258b79166b710b30fc38e1a6b4b4742addfbfe18",
       "len": 1644,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky",
         "musculocutaneous"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "375": {
       "hash": "3df8dd90f2f9d524002b9494c701e20ba0201d74",
       "len": 1127,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky",
         "axillry",
         "denta"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "376": {
       "hash": "baf4cd31f38510e9415bc63ab3257d1526413bdc",
       "len": 1209,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "377": {
       "hash": "77c8db6352000048e832a918ea47ca0e8f9dd61e",
       "len": 984,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "378": {
       "hash": "c60218009ba7f43bdc8058c6e69bd7c74073c6ba",
       "len": 1138,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "iliohypogastric",
         "pusky",
         "ilioinguinal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "379": {
       "hash": "3ceb99fa47a16301b722e94dcb88aa36fd927be0",
       "len": 2074,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "obturator"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "380": {
       "hash": "5d85596bf69e7bff3aef56dcd028af791bda5a8c",
       "len": 1092,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "381": {
       "hash": "b8c9b3d4ba68eea022e9c76aad5f086e7921796c",
       "len": 2264,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "382": {
       "hash": "5cb3e163c8a6683baafb94a9403241dd385d72cd",
       "len": 824,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky",
         "pudendal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "383": {
       "hash": "986b9de621d5a8d2390d4b1afaa8ce5701149071",
       "len": 1005,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "384": {
       "hash": "73cd7106883b80eb36db1f151bdd3465ac6b311a",
       "len": 934,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pusky"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "385": {
       "hash": "271eac6901cb410a1c21445be28c2f8d8daa3ba6",
       "len": 1073,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hollinshead",
         "pansky",
@@ -4170,195 +4555,215 @@
         "humaine→humane",
         "troisième"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "386": {
       "hash": "a31824b1946318719f61ab241ec683776ad9bf39",
       "len": 1317,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "387": {
       "hash": "e357fa6dfe4ce937f19889b8a5ce001faeeeb87d",
       "len": 1130,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "388": {
       "hash": "d671e44b746996026339c08f56bf3f53086114f3",
       "len": 1004,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vestibulocochlear"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "389": {
       "hash": "4997b3eddbf263e0f8c25d6d41fc68858805831f",
       "len": 1352,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "390": {
       "hash": "6656a150d3f8e66b703117608e127da710960533",
       "len": 1538,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "391": {
       "hash": "cc33223946f3d2d8112c742571cac69784569424",
       "len": 1500,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut",
         "trochear"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "392": {
       "hash": "6a4438ed6026c12cd678e73d388a83813882fb65",
       "len": 1940,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pterygopalatine"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "393": {
       "hash": "2c28eb48268d6805e1e8b4141fc30d2257f2a4c7",
       "len": 525,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "394": {
       "hash": "4de6d8ee873dc2ed7c20d84e4ada8d1fac4bf066",
       "len": 1130,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "395": {
       "hash": "66b3282b0077703ac4b5c38eaf49394c9360ced7",
       "len": 1670,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "submandibular"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "396": {
       "hash": "cb1068d6d09f96fd40279a3d1571ddce6c2b1d62",
       "len": 1064,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "397": {
       "hash": "e86b93b3fe7b7e97ba07d20de56ed5718ae9a74c",
       "len": 1023,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut",
         "glossopharyngeal"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "398": {
       "hash": "c630cfd464d04e7f0863e63450cfc1c3f7e90a4c",
       "len": 1563,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "399": {
       "hash": "318942b573b1ed3cc9c75fb37117ab4f8e027514",
       "len": 819,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "400": {
       "hash": "10edffcfc9175bd5791b8f1c8041ea2135d7bcfe",
       "len": 277,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "401": {
       "hash": "eb0737a4679b4042a566222a7f56637108c89630",
       "len": 294,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "402": {
       "hash": "193f3188c0e7cf3c2f752d35df856277a8847346",
       "len": 595,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "403": {
       "hash": "87517aa14653b6cbcfe2d412915c2fa68a47e29a",
       "len": 1136,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "404": {
       "hash": "e473e4d320860b4bd8de38060c5f6ea0e22add9e",
       "len": 803,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "testut"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "405": {
       "hash": "30344ab434ef8ebbeb70d24e34e78efb3e457860",
       "len": 1160,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hollinshead",
         "pansky",
@@ -4366,39 +4771,43 @@
         "humaine→humane",
         "troisième"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "406": {
       "hash": "af923f9444c26bf5a178d30b1a86e2929b1dd8e2",
       "len": 17,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "407": {
       "hash": "889f7414eac6f7b1178a3159392b2ea415515785",
       "len": 1134,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "408": {
       "hash": "8af2a9e90afdacdf0d50f66d559e175d1fefff2a",
       "len": 2096,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "409": {
       "hash": "93a7ee8d638dd9e4d8f700f5ccaeb598fa8b50f5",
       "len": 1951,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "catecholamine",
         "norepinephrin",
@@ -4409,273 +4818,300 @@
         "aldosteron",
         "glucocorticoid"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "410": {
       "hash": "97624f9dba8050807884ae6d4d5b8bc62b125d93",
       "len": 2129,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "411": {
       "hash": "c87a6c50a124dcf4ffca1014b97f219fbedc1c9c",
       "len": 730,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "412": {
       "hash": "9aee866364a4cef6eb8ec5e58dd20da476fc14a6",
       "len": 684,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "marieb→marie",
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "413": {
       "hash": "4fcd32ce8b00a90d65c13734e0988733d2f42999",
       "len": 2022,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "414": {
       "hash": "624a9508b92243ca0bea1df6bb105ac1f61efb22",
       "len": 2198,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "415": {
       "hash": "98a8a454468ff8098eea1731119f57819721cb4a",
       "len": 389,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "416": {
       "hash": "b7c670bc7b7389e82b616403e8fcbf440a687c05",
       "len": 1630,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "417": {
       "hash": "02ac483ad4fc1a36e4599435ca697859c55dd4bc",
       "len": 18,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "418": {
       "hash": "df8d749134f07c9bb04b5670ec9351aa55bf30aa",
       "len": 1916,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "419": {
       "hash": "61b80c3532a37d724a2420ee2982ef5011da31ac",
       "len": 2101,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "420": {
       "hash": "d069d2958d9565526329d040880d8bf248ca8e8c",
       "len": 2478,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "serrata"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "421": {
       "hash": "81813811fb7509f7714199c68419761de755c303",
       "len": 2664,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "macular",
         "centralis"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "422": {
       "hash": "8d0fada1ff7f8fecde8ea8c924402e1e1e42096e",
       "len": 1259,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "periorbita"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "423": {
       "hash": "edd280c4d1d12475c16e7171187fd6e1b98d970f",
       "len": 2408,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "palpebral"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "424": {
       "hash": "4d1958f815892a74a1cf96a0b4c1ddf22b3d2bc8",
       "len": 1851,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "palpebral",
         "hordeolum",
         "chalazion"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "425": {
       "hash": "352cb18f604c38453e9915147ca28d5bd1b4363f",
       "len": 2189,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy",
         "puncta",
         "nasolamicral",
         "microlit"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "426": {
       "hash": "d89e939b055f36ee787afaa2c76e839dd59b6ccf",
       "len": 1681,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "427": {
       "hash": "dcb2b2d41f1acd0db1b90934566c572ed785ff9e",
       "len": 2144,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trochlea→trochlear",
         "palpebrae",
         "superioris→superiors"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "428": {
       "hash": "4f2923184d14cc18b1ea19160316a94e32db9333",
       "len": 1114,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "429": {
       "hash": "a625fe5356b9c088d02f7e070afa211011f308e6",
       "len": 2004,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intertragus"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "430": {
       "hash": "1b3aae9497c60cce2ce2f4d66bc69b20fc409834",
       "len": 1650,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra"
+        "sobotta→sokotra"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "431": {
       "hash": "a69e3cc89cd18da21fc7b118a68c88fe6f48854a",
       "len": 1613,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "epitympanic",
         "antrium"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "432": {
       "hash": "e209bc6e7b869da3a6c020209cae93de3f511dbb",
       "len": 2097,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vestibuli",
         "chochleae"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "433": {
       "hash": "820e041adc76b3f8987635568ac3b0e44de2676e",
       "len": 2399,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "malleolar",
         "auriculotemporal",
         "oscicle"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "434": {
       "hash": "de7a2c2dad2e33b978d1c3fbce78f7f0e4b4e267",
       "len": 2107,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "stapedius",
         "pharyngotympanic"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "435": {
       "hash": "8583f0bf988be8b466ed3048a2395d97e139d34c",
       "len": 2277,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vestibulocochlear",
         "semicular"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "436": {
       "hash": "4c5f2903be421ac023b41f0d153924ddf746b163",
       "len": 2313,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "utriculosaccular",
         "ductus",
@@ -4683,25 +5119,27 @@
         "maculae",
         "endolymphatic"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "437": {
       "hash": "d091ec3702c32c923d10f1d00653b4be2a9bb95b",
       "len": 1344,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "sobotta→socotra",
+        "sobotta→sokotra",
         "hydromechanical",
         "natri"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "438": {
       "hash": "c8aaeaa0ebdae6f76b31b5f836a7fd54b2fbc854",
       "len": 2908,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri",
         "vascularis",
@@ -4712,33 +5150,36 @@
         "oxy",
         "vestibulocochlear"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "439": {
       "hash": "59368d9dbb067e617167c9aafbd034dd5a26fd7f",
       "len": 2496,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "440": {
       "hash": "32b1a265b2a1783993b8439ea5690ee3fd849fa0",
       "len": 2289,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     },
     "441": {
       "hash": "9ba12054a3f6125cc6087f685f298b44e14df4fa",
       "len": 935,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "standring→standing"
       ],
-      "checked_at": "2026-12-02T05:53:52+00:00"
+      "checked_at": "2026-12-04T17:20:20+00:00"
     }
   }
 }

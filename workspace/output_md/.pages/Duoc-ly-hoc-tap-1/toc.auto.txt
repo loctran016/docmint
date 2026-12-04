@@ -1,0 +1,39 @@
+1	Lời nói đầu	3
+1	Danh mục từ viết tắt	7
+1	**Chương 1. Đại cương**	1
+1	- Bài 1. Giới thiệu về dược lý	2
+2	*Trần Mạnh Hùng* - Bài 2. Cơ chế tác động của thuốc	7
+2	*Trần Mạnh Hùng* - Bài 3. Các yếu tố ảnh hưởng đến tác động của thuốc	23
+2	*Trần Mạnh Hùng* **Chương 2. Thuốc tác động trên hệ thần kinh thực vật**	37
+1	- Bài 4. Đại cương về hệ thần kinh thực vật	38
+2	*Huỳnh Ngọc Trinh* - Bài 5. Thuốc cường đối giao cảm	45
+2	*Huỳnh Ngọc Trinh* - Bài 6. Thuốc liệt đối giao cảm	56
+2	*Huỳnh Ngọc Trinh* - Bài 7. Thuốc chống co thắt cơ trơn hướng cơ	65
+2	*Huỳnh Ngọc Trinh* - Bài 8. Thuốc liệt hạch và thuốc giãn cơ xương	70
+2	*Huỳnh Ngọc Trinh* - Bài 9. Thuốc cường giao cảm	76
+2	*Huỳnh Ngọc Trinh* - Bài 10. Thuốc liệt giao cảm	92
+2	*Huỳnh Ngọc Trinh* **Chương 3. Thuốc tác động trên thần kinh trung ương**	101
+1	- Bài 11. Thuốc giảm đau opioid	102
+2	*Mai Huỳnh Như, Đỗ Thị Hồng Tươi, Trần Mạnh Hùng* - Bài 12. Thuốc ngủ, an thần, giải lo âu	115
+2	*Đỗ Thị Hồng Tươi* - Bài 13. Thuốc gây tê	132
+2	*Đỗ Thị Hồng Tươi* - Bài 14. Thuốc gây mê	144
+2	*Đỗ Thị Hồng Tươi* Bài 15. Thuốc trị động kinh	161
+1	Đỗ Thị Hồng Tươi Bài 16. Thuốc trị trầm cảm	182
+1	Đỗ Thị Hồng Tươi Bài 17. Thuốc trị loạn thần	197
+1	Đỗ Thị Hồng Tươi Bài 18. Thuốc kích thích thần kinh trung ương	210
+1	Đỗ Thị Hồng Tươi **Chương 4. Thuốc tác động trên hệ tiêu hóa**	221
+1	Bài 19. Thuốc điều trị viêm, loét dạ dày – tá tràng	222
+1	Nguyễn Ngọc Phúc Bài 20. Thuốc điều trị tiêu chảy	235
+1	Nguyễn Ngọc Phúc Bài 21. Thuốc nhuận tràng	245
+1	Nguyễn Ngọc Phúc Bài 22. Thuốc chống nôn	254
+1	Nguyễn Ngọc Phúc **Chương 5. Thuốc tác động trên hệ hô hấp**	263
+1	Bài 23. Thuốc trị hen phế quản	264
+1	Trần Mạnh Hùng Bài 24. Thuốc trị ho – long đàm, tiêu đàm	288
+1	Trần Mạnh Hùng **Chương 6. Thuốc tác động trên hệ miễn dịch**	299
+1	Bài 25. Thuốc giảm đau-hạ sốt-kháng viêm	300
+1	Huỳnh Ngọc Trinh Bài 26. Thuốc kháng histamin $\text{H}_1$	318
+1	Trần Mạnh Hùng **Chương 7. Vitamin và các thuốc khác**	327
+1	Bài 27. Vitamin	328
+1	Nguyễn Ngọc Phúc Bài 28. Thuốc điều trị thiếu máu	346
+1	Nguyễn Ngọc Phúc Bài 29. Thuốc trị loãng xương	354
+1	Mai Huỳnh Như, Trần Mạnh Hùng **Đáp án câu hỏi lượng giá**	373

@@ -1,0 +1,26 @@
+1	Chương 1. Thuốc tác động trên hệ tim mạch	1
+1	Bài 1. Thuốc điều trị tăng huyết áp	2
+1	*Trần Mạnh Hùng, Lương Trọng Đại* Bài 2. Thuốc điều trị suy tim	31
+1	*Trần Mạnh Hùng, Lương Trọng Đại* Bài 3. Thuốc điều trị bệnh tim thiếu máu cục bộ	52
+1	*Trần Mạnh Hùng, Lương Trọng Đại* Bài 4. Thuốc điều trị loạn nhịp tim	65
+1	*Trần Mạnh Hùng, Lương Trọng Đại* Bài 5. Thuốc điều trị rối loạn đông máu	82
+1	*Trần Mạnh Hùng, Lương Trọng Đại* Bài 6. Thuốc điều trị rối loạn lipid huyết	104
+1	*Trần Mạnh Hùng, Lương Trọng Đại* Chương 2. Hormon và thuốc tác động trên hệ nội tiết	123
+1	Bài 7. Đại cương về hormon	124
+1	*Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh* Bài 8. Hormon tuyến giáp và các thuốc kháng giáp	138
+1	*Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh* Bài 9. Hormon tuyến thượng thận và dẫn xuất tổng hợp	154
+1	*Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh* Bài 10. Hormon tuyến tụy và thuốc trị đái tháo đường	178
+1	*Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh* Bài 11. Hormon sinh dục và thuốc kháng hormon sinh dục - thuốc tránh thai	214
+1	*Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh* Chương 3. Thuốc điều trị bệnh nhiễm	249
+1	Bài 12. Đại cương kháng sinh	250
+1	*Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy* Bài 13. Kháng sinh ức chế tổng hợp thành tế bào vi khuẩn	258
+1	*Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy* Bài 14. Kháng sinh ức chế tổng hợp protein vi khuẩn	279
+1	*Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy* Bài 15. Kháng sinh tác động qua cơ chế ức chế tổng hợp acid nucleic	299
+1	Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy Bài 16. Các kháng sinh khác	311
+1	Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy Bài 17. Thuốc điều trị lao, phong	320
+1	Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy Bài 18. Thuốc điều trị nấm	339
+1	Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy Bài 19. Thuốc kháng virus	356
+1	Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy Bài 20. Thuốc điều trị bệnh sốt rét	384
+1	Trần Mạnh Hùng, Nguyễn Ngọc Phúc Bài 21. Thuốc điều trị lỵ amip	404
+1	Trần Mạnh Hùng, Nguyễn Ngọc Phúc Bài 22. Thuốc điều trị giun, sán	411
+1	Trần Mạnh Hùng, Nguyễn Ngọc Phúc Đáp án câu hỏi lượng giá	423

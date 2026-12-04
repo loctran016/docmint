@@ -1,157 +1,175 @@
 {
   "version": 1,
-  "settings_key": "f5a85c347c746315f636af8eb5bcffe4ba1de72a9011ec17ad4eaabe00be6d8e",
+  "settings_key": "6eb51f177da40b5c0fde8c29ef51a890642c5caacbabb222149b288d1df2bd6e",
   "pages": {
     "1": {
       "hash": "9f6a5e4ab72d0171c87afa2fe6eb36d7e13061d9",
       "len": 324,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "2": {
       "hash": "5cabe1479f55b4be19098ef2a3bb05bc8b497e32",
       "len": 252,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "3": {
       "hash": "ba4305e6a36d8158d65a0c945d8b753342e98f84",
       "len": 1847,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "4": {
       "hash": "02946dd6b32e2a7cede87e301ae891363ec5cd1d",
       "len": 1906,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "5": {
       "hash": "6135840185360e373a27dd1eb5a60b63eeb6f63b",
       "len": 1715,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "6": {
       "hash": "c5d28b34c2e98e80de140def2c73d41ff7eee9c1",
       "len": 813,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "7": {
       "hash": "e3e76fc556fefcd1b1af76cae3a1f22998ee9b16",
       "len": 1285,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "8": {
       "hash": "beafff4a78b6e41f74bd0a1b2c3221c0e3e8b2e8",
       "len": 3578,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vii→via"
       ],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "9": {
       "hash": "a072b99b3c6d79e48ac4f3549e1c56a16e939fc3",
       "len": 493,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "10": {
       "hash": "d785c52efe403abbb92a648f5615e772d6758372",
       "len": 19,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "11": {
       "hash": "64203f476df207b4d4c3f370c6ab5d10178c860f",
       "len": 1710,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "12": {
       "hash": "6c1a9a57270e2964364dc3087f1ac514cf861b21",
       "len": 2200,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "13": {
       "hash": "f6331f6067bbe8e4d45a17bbad4eb71b33fba6fe",
       "len": 1968,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "14": {
       "hash": "832da3991ccc20890f77aa3cdf1c506354e66457",
       "len": 2975,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "15": {
       "hash": "e5723cec470933bbf2c0098be12e49f550815b81",
       "len": 1733,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "16": {
       "hash": "51046016b7ed342a56155651d723eb2a5e5e9f8d",
       "len": 2386,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "corticoid→cricoid",
         "cocain→cocaine"
       ],
-      "checked_at": "2026-12-02T05:55:00+00:00"
+      "checked_at": "2026-12-04T17:22:27+00:00"
     },
     "17": {
       "hash": "a688731b82876b4d4a1bcec9a506f2722aeae220",
       "len": 2119,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "clorua→cloud",
         "markandu→yarkand"
       ],
-      "checked_at": "2026-12-02T05:55:01+00:00"
+      "checked_at": "2026-12-04T17:22:28+00:00"
     },
     "18": {
       "hash": "be4a6d3d9405547d22b07e97ade846f808130622",
       "len": 2566,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "polyphenol",
         "phytosterol",
@@ -159,21 +177,23 @@
         "folate→foliate",
         "magie→magic"
       ],
-      "checked_at": "2026-12-02T05:55:02+00:00"
+      "checked_at": "2026-12-04T17:22:30+00:00"
     },
     "19": {
       "hash": "59aca11eb31b516bdc681ffca75ee58677ad652b",
       "len": 469,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:02+00:00"
+      "checked_at": "2026-12-04T17:22:30+00:00"
     },
     "20": {
       "hash": "19099226dc43beca538337bff1d1b227efdcde80",
       "len": 2184,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carbohydrat→carbohydrate",
         "sofrito→frito",
@@ -185,21 +205,23 @@
         "oxy→ox",
         "polyphenol"
       ],
-      "checked_at": "2026-12-02T05:55:02+00:00"
+      "checked_at": "2026-12-04T17:22:31+00:00"
     },
     "21": {
       "hash": "c7b479fce7b51f6b766e0e378700b31a3e61fe17",
       "len": 1344,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:02+00:00"
+      "checked_at": "2026-12-04T17:22:31+00:00"
     },
     "22": {
       "hash": "8a9042c4e80cde69edd5ac79b44840d5652b90c9",
       "len": 2946,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "thiazide→thiazine",
         "calci→cali",
@@ -208,23 +230,25 @@
         "spironolactone",
         "amiloride"
       ],
-      "checked_at": "2026-12-02T05:55:03+00:00"
+      "checked_at": "2026-12-04T17:22:33+00:00"
     },
     "23": {
       "hash": "f2a69369acf421e3345055386c05435c96a23bfe",
       "len": 1479,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "thiazide→thiazine"
       ],
-      "checked_at": "2026-12-02T05:55:03+00:00"
+      "checked_at": "2026-12-04T17:22:33+00:00"
     },
     "24": {
       "hash": "4c1518f5151fd360790cc26acddb427b8de670f8",
       "len": 2356,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "spironolactone",
         "thiazide→thiazine",
@@ -234,16 +258,17 @@
         "hydrochlorthiazide",
         "chlortalidone",
         "indapamide",
-        "anhydrase→anhydrite",
+        "anhydrase→anhydride",
         "triglycéride"
       ],
-      "checked_at": "2026-12-02T05:55:07+00:00"
+      "checked_at": "2026-12-04T17:22:39+00:00"
     },
     "25": {
       "hash": "7c422e9af03b85ee6ae816a4115fd46719b9478d",
       "len": 2048,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "amiloride",
         "triamterene",
@@ -257,13 +282,14 @@
         "calci→cali",
         "dihydropyridine"
       ],
-      "checked_at": "2026-12-02T05:55:09+00:00"
+      "checked_at": "2026-12-04T17:22:43+00:00"
     },
     "26": {
       "hash": "4c454e847d297fa81248f05da66350d5dad67d48",
       "len": 2030,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "amiloride",
         "triamterene",
@@ -283,13 +309,14 @@
         "calci→cali",
         "dihydropyridine"
       ],
-      "checked_at": "2026-12-02T05:55:11+00:00"
+      "checked_at": "2026-12-04T17:22:47+00:00"
     },
     "27": {
       "hash": "fc18c7b32f89627789b6a20849b0c0d5c4fdb237",
       "len": 2474,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dihydropyridine",
         "nifedipine",
@@ -304,13 +331,14 @@
         "felodipine",
         "lacidipine"
       ],
-      "checked_at": "2026-12-02T05:55:15+00:00"
+      "checked_at": "2026-12-04T17:22:53+00:00"
     },
     "28": {
       "hash": "50035a309b3ed9792390e2c79587bfdb4c5ff5be",
       "len": 2365,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "sulfhydryl",
@@ -335,13 +363,14 @@
         "angiotensine",
         "losartan"
       ],
-      "checked_at": "2026-12-02T05:55:20+00:00"
+      "checked_at": "2026-12-04T17:23:04+00:00"
     },
     "29": {
       "hash": "73ccec26d4263e8e29c2436e55290e75b03e7231",
       "len": 2480,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "azilsartan",
         "candesartan",
@@ -353,13 +382,14 @@
         "angiotensin",
         "losartan"
       ],
-      "checked_at": "2026-12-02T05:55:22+00:00"
+      "checked_at": "2026-12-04T17:23:08+00:00"
     },
     "30": {
       "hash": "54fc33a7421ece5a20258bc93160243df40d1238",
       "len": 2215,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "propranolol",
         "atenolol",
@@ -376,13 +406,14 @@
         "thiazide→thiazine",
         "nitrendipine"
       ],
-      "checked_at": "2026-12-02T05:55:25+00:00"
+      "checked_at": "2026-12-04T17:23:14+00:00"
     },
     "31": {
       "hash": "f50583567a41e165ac705edc6799b748205beae4",
       "len": 1647,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hydralazine→hydrazine",
         "thiazide→thiazine",
@@ -395,39 +426,42 @@
         "mmol→mom",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:55:27+00:00"
+      "checked_at": "2026-12-04T17:23:16+00:00"
     },
     "32": {
       "hash": "8db9693de76430183af29833c65912ad3a3d4e9b",
       "len": 2504,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "microalbumin",
         "angiotensin",
         "methyldopa"
       ],
-      "checked_at": "2026-12-02T05:55:27+00:00"
+      "checked_at": "2026-12-04T17:23:17+00:00"
     },
     "33": {
       "hash": "57c9d92c34d78cadde3537b8705bf773897fdf22",
       "len": 2046,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "calci→cali",
         "perindopril",
         "methyldopa"
       ],
-      "checked_at": "2026-12-02T05:55:27+00:00"
+      "checked_at": "2026-12-04T17:23:17+00:00"
     },
     "34": {
       "hash": "04a73a1de0d9ef4a67d84a1703100f8a241d44e0",
       "len": 1558,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "labetalol",
         "nifedipine",
@@ -448,13 +482,14 @@
         "sofi→soft",
         "randomised→randomized"
       ],
-      "checked_at": "2026-12-02T05:55:28+00:00"
+      "checked_at": "2026-12-04T17:23:19+00:00"
     },
     "35": {
       "hash": "7c5617f37459053689a3efff849c3dfaf45a92ca",
       "len": 1635,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "estruch→struck",
         "ros→cos",
@@ -473,51 +508,56 @@
         "cefalu→befall",
         "prediabetes"
       ],
-      "checked_at": "2026-12-02T05:55:30+00:00"
+      "checked_at": "2026-12-04T17:23:22+00:00"
     },
     "36": {
       "hash": "1c08f4ea1c48916cdeea84bf3fb2262f5e504c47",
       "len": 2068,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:30+00:00"
+      "checked_at": "2026-12-04T17:23:22+00:00"
     },
     "37": {
       "hash": "fbfb3fd799aed4bafbe1652470c85b24424a079f",
       "len": 1648,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "iii→wii"
       ],
-      "checked_at": "2026-12-02T05:55:30+00:00"
+      "checked_at": "2026-12-04T17:23:22+00:00"
     },
     "38": {
       "hash": "41f3f5669eff750f14d36a99a4cdc89ef26abb67",
       "len": 1705,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dobutamine"
       ],
-      "checked_at": "2026-12-02T05:55:30+00:00"
+      "checked_at": "2026-12-04T17:23:22+00:00"
     },
     "39": {
       "hash": "0432b431fdb051ffd005ed29a23bb1f4cef6453f",
       "len": 3069,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nicotin→nicotine"
       ],
-      "checked_at": "2026-12-02T05:55:30+00:00"
+      "checked_at": "2026-12-04T17:23:22+00:00"
     },
     "40": {
       "hash": "d81ab07b488ceff588a7490c3e5192f59d6e1167",
       "len": 3310,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "statin→station",
@@ -526,13 +566,14 @@
         "ranolazine",
         "trimetazidine"
       ],
-      "checked_at": "2026-12-02T05:55:31+00:00"
+      "checked_at": "2026-12-04T17:23:25+00:00"
     },
     "41": {
       "hash": "d836e44dd5c85fac29a33f05b59538e60b96a710",
       "len": 3171,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "ranolazine",
@@ -540,13 +581,14 @@
         "ivabradine",
         "nicorandil"
       ],
-      "checked_at": "2026-12-02T05:55:31+00:00"
+      "checked_at": "2026-12-04T17:23:25+00:00"
     },
     "42": {
       "hash": "411939193095486ee0c6df07b94963616720055e",
       "len": 3381,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "isosorbide",
         "dinitrate→denitrate",
@@ -560,13 +602,14 @@
         "verapamil",
         "diltiazem"
       ],
-      "checked_at": "2026-12-02T05:55:33+00:00"
+      "checked_at": "2026-12-04T17:23:29+00:00"
     },
     "43": {
       "hash": "e8b29f9df4f82791511e9fc6b1c76c67b34d7005",
       "len": 2962,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "dihydropyridine",
@@ -576,13 +619,14 @@
         "diltiazem",
         "nifedipin"
       ],
-      "checked_at": "2026-12-02T05:55:33+00:00"
+      "checked_at": "2026-12-04T17:23:29+00:00"
     },
     "44": {
       "hash": "400851ce7c53905edcb25922fb95ab40cf8f1596",
       "len": 3146,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "amlodipin",
         "amlodipine",
@@ -592,13 +636,14 @@
         "nicorandil",
         "nicotinamide"
       ],
-      "checked_at": "2026-12-02T05:55:34+00:00"
+      "checked_at": "2026-12-04T17:23:30+00:00"
     },
     "45": {
       "hash": "a0004f2266c27ac9bff1f24a33616e823d4b3ad4",
       "len": 3403,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ranolazine",
         "calci→cali",
@@ -606,13 +651,14 @@
         "atenolol",
         "nitrat→nitrate"
       ],
-      "checked_at": "2026-12-02T05:55:34+00:00"
+      "checked_at": "2026-12-04T17:23:30+00:00"
     },
     "46": {
       "hash": "4ecf866d3c599a9656bc55bdebafe93ae330b16a",
       "len": 2138,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "allopurinol",
         "calci→cali",
@@ -624,23 +670,25 @@
         "ranolazine",
         "trimetazidine"
       ],
-      "checked_at": "2026-12-02T05:55:35+00:00"
+      "checked_at": "2026-12-04T17:23:32+00:00"
     },
     "47": {
       "hash": "738f984bf6440f6179796e9d2fc08bf79d807781",
       "len": 1681,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T05:55:35+00:00"
+      "checked_at": "2026-12-04T17:23:32+00:00"
     },
     "48": {
       "hash": "4c9a8e003a63717efc167999b07ff39c789d74a0",
       "len": 656,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "verapamil",
         "diltiazem",
@@ -650,13 +698,14 @@
         "ivabradine",
         "ranolazine"
       ],
-      "checked_at": "2026-12-02T05:55:35+00:00"
+      "checked_at": "2026-12-04T17:23:32+00:00"
     },
     "49": {
       "hash": "21a710ce80f484c4d98d0dc0cf94d9fd262eadae",
       "len": 2963,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "nondihydropyridine",
@@ -667,13 +716,14 @@
         "ranolazine",
         "trimetazidine"
       ],
-      "checked_at": "2026-12-02T05:55:36+00:00"
+      "checked_at": "2026-12-04T17:23:34+00:00"
     },
     "50": {
       "hash": "fccf0410e7ba9206217606e39c69ce2f96467464",
       "len": 3146,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "verapamil",
         "trimetazidine",
@@ -684,13 +734,14 @@
         "carvedilol",
         "nebivolol"
       ],
-      "checked_at": "2026-12-02T05:55:36+00:00"
+      "checked_at": "2026-12-04T17:23:34+00:00"
     },
     "51": {
       "hash": "bd786515c6b46f39da49b8db1a3ebcc9696c2379",
       "len": 3328,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ranolazine",
         "trimetazidine",
@@ -701,13 +752,14 @@
         "calci→cali",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T05:55:36+00:00"
+      "checked_at": "2026-12-04T17:23:34+00:00"
     },
     "52": {
       "hash": "08be3c6916283270d451b9a7e3c60eb5e9d36402",
       "len": 3099,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ivabradine",
         "ranolazine",
@@ -718,13 +770,14 @@
         "diltiazem",
         "verapamil"
       ],
-      "checked_at": "2026-12-02T05:55:36+00:00"
+      "checked_at": "2026-12-04T17:23:34+00:00"
     },
     "53": {
       "hash": "592503d83c6deeec1a538da35237bba66ea2e7e2",
       "len": 2207,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ivabradine",
         "bisoprolol",
@@ -735,13 +788,14 @@
         "imipramine",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T05:55:36+00:00"
+      "checked_at": "2026-12-04T17:23:34+00:00"
     },
     "54": {
       "hash": "f30bd724f8e0cc1fef56fa156dfaf7d6d814d5e8",
       "len": 2403,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nicorandil",
         "ranolazine",
@@ -751,13 +805,14 @@
         "cyclooxygenase",
         "thromboxane"
       ],
-      "checked_at": "2026-12-02T05:55:37+00:00"
+      "checked_at": "2026-12-04T17:23:36+00:00"
     },
     "55": {
       "hash": "489cd01218012ce26c13a1c62a4f13e5479c7988",
       "len": 2706,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clopidogrel",
         "prasugrel",
@@ -765,26 +820,28 @@
         "ticagrelor",
         "omeprazole"
       ],
-      "checked_at": "2026-12-02T05:55:39+00:00"
+      "checked_at": "2026-12-04T17:23:39+00:00"
     },
     "56": {
       "hash": "4bd3594ee144bba853ba7077551a779df95b464d",
       "len": 3161,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clopidogrel",
         "prasugrel",
         "ticagrelor",
         "apixaban"
       ],
-      "checked_at": "2026-12-02T05:55:39+00:00"
+      "checked_at": "2026-12-04T17:23:40+00:00"
     },
     "57": {
       "hash": "1c92b3c8395a24d04660f17146fe6151563a6d70",
       "len": 3453,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rivaroxaban",
         "clopidogrel",
@@ -794,13 +851,14 @@
         "prasugrel",
         "ticargrelor"
       ],
-      "checked_at": "2026-12-02T05:55:40+00:00"
+      "checked_at": "2026-12-04T17:23:42+00:00"
     },
     "58": {
       "hash": "38ca5358425be92774284a64edc8fb58e580ad6a",
       "len": 3076,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clopidogrel",
         "apixaban",
@@ -813,24 +871,26 @@
         "edoxaban",
         "dabigatran"
       ],
-      "checked_at": "2026-12-02T05:55:41+00:00"
+      "checked_at": "2026-12-04T17:23:43+00:00"
     },
     "59": {
       "hash": "f954546a2f0960749789e4a42e1d1b7cb0e0e0bd",
       "len": 2590,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rivaroxaban",
         "clopidogrel"
       ],
-      "checked_at": "2026-12-02T05:55:41+00:00"
+      "checked_at": "2026-12-04T17:23:43+00:00"
     },
     "60": {
       "hash": "dd72745e50d9ea29d5c1726d6b565225ae594deb",
       "len": 2548,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clopidogrel",
         "prasugrel",
@@ -840,26 +900,28 @@
         "edoxaban",
         "rivaroxaban"
       ],
-      "checked_at": "2026-12-02T05:55:41+00:00"
+      "checked_at": "2026-12-04T17:23:43+00:00"
     },
     "61": {
       "hash": "94e88858285585d10f6cc92b3bc3c3f203785637",
       "len": 2634,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dabigatran",
         "clopidogrel",
         "ticagrelor",
         "prasugrel"
       ],
-      "checked_at": "2026-12-02T05:55:41+00:00"
+      "checked_at": "2026-12-04T17:23:43+00:00"
     },
     "62": {
       "hash": "4abf11496ef3d787898a01fa157e81d62c3f6a41",
       "len": 2708,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clopidogrel",
         "prasugrel",
@@ -867,13 +929,14 @@
         "ticagrelor",
         "statin→station"
       ],
-      "checked_at": "2026-12-02T05:55:41+00:00"
+      "checked_at": "2026-12-04T17:23:43+00:00"
     },
     "63": {
       "hash": "0f3c769a1aeec8c50ea46fd9b8e47e13df7735ea",
       "len": 3391,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mmol→mom",
         "statin→station",
@@ -896,13 +959,14 @@
         "natriuretic",
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T05:55:45+00:00"
+      "checked_at": "2026-12-04T17:23:51+00:00"
     },
     "64": {
       "hash": "c2e82a94071d0382d45e7427859912291aa895e8",
       "len": 2147,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "valsartan",
         "sacubitril",
@@ -914,118 +978,130 @@
         "ezetimibe",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:55:46+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "65": {
       "hash": "02904a400b50b9370263266d4277639e2f86a3bd",
       "len": 3243,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:46+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "66": {
       "hash": "6f37d3f4fcfcce79e890ec78a846fd58ecb08287",
       "len": 2284,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:46+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "67": {
       "hash": "f00594c6ba7217934d89712362feb76295a74624",
       "len": 2649,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:46+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "68": {
       "hash": "de0a6877b668563ef101f69f384329e7989239ad",
       "len": 1732,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "trimetazidine",
         "clopidogrel",
         "ticagrelor"
       ],
-      "checked_at": "2026-12-02T05:55:46+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "69": {
       "hash": "4e592121da9ddb3ae0e24d0606175aafa8c2e3a7",
       "len": 974,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "elsevier→levier",
+        "elsevier→elzevir",
         "knuuti→knuth",
         "camici→comic"
       ],
-      "checked_at": "2026-12-02T05:55:47+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "70": {
       "hash": "9a0c65e35db4efed7c612be653bf34d89a2ca972",
       "len": 1720,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:47+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "71": {
       "hash": "146cf4889933bbdcf507c890c7443dc900926ce0",
       "len": 1228,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:47+00:00"
+      "checked_at": "2026-12-04T17:23:54+00:00"
     },
     "72": {
       "hash": "0a6bbc8ff46fad302f9dba4ed080a695e1bf9820",
       "len": 1592,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "troponin→tropeolin"
       ],
-      "checked_at": "2026-12-02T05:55:47+00:00"
+      "checked_at": "2026-12-04T17:23:55+00:00"
     },
     "73": {
       "hash": "e33c8bef96d342defa64a3c95c8b36e6c52f7041",
       "len": 2108,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:55:47+00:00"
+      "checked_at": "2026-12-04T17:23:55+00:00"
     },
     "74": {
       "hash": "03b7a80d43a1c7d2ca520c77199764041d6e81f4",
       "len": 1642,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "troponin→tropeolin"
       ],
-      "checked_at": "2026-12-02T05:55:47+00:00"
+      "checked_at": "2026-12-04T17:23:55+00:00"
     },
     "75": {
       "hash": "f4f3cfd905ac45d82902a2f147e0aef16eef515b",
       "len": 1894,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "troponin→tropeolin"
       ],
-      "checked_at": "2026-12-02T05:55:47+00:00"
+      "checked_at": "2026-12-04T17:23:55+00:00"
     },
     "76": {
       "hash": "c5a0d37112b78c15ed2c63682366407edfefa3ca",
       "len": 2780,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "thromboxan",
         "thyenopyridine",
@@ -1036,13 +1112,14 @@
         "fondaparinux",
         "enoxaparin"
       ],
-      "checked_at": "2026-12-02T05:55:49+00:00"
+      "checked_at": "2026-12-04T17:23:59+00:00"
     },
     "77": {
       "hash": "435b12a0bd850a8b54cf0959e93967c446c9c4a3",
       "len": 2721,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bivalirudin",
         "fondaparinux",
@@ -1052,13 +1129,14 @@
         "phosphodiesterase",
         "morphin→morphine"
       ],
-      "checked_at": "2026-12-02T05:55:50+00:00"
+      "checked_at": "2026-12-04T17:24:01+00:00"
     },
     "78": {
       "hash": "701a971a489c85336339fdd8431dac64ad7ab08c",
       "len": 3062,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "metoprolol",
         "carvedilol",
@@ -1072,25 +1150,27 @@
         "atorvastatin",
         "rosuvastatin"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:02+00:00"
     },
     "79": {
       "hash": "ba5a98c2c1b9f0419af99695fca7724b781adc20",
       "len": 2416,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "statin→station",
         "calci→cali",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:02+00:00"
     },
     "80": {
       "hash": "b9410a2738fa98ade5d654463750d8289228c11a",
       "len": 2284,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natriclorua",
         "oxy→ox",
@@ -1099,24 +1179,26 @@
         "calci→cali",
         "trimetazidine"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "81": {
       "hash": "de534d4b3abaa41f3cd5ed3d91b9c6bb67dbe077",
       "len": 2278,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enoxaparin",
         "fondaparinux"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "82": {
       "hash": "0ac84f62b3d25f1787364efa0896d5937720dae8",
       "len": 2142,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enoxaparin",
         "fondaparinux",
@@ -1124,25 +1206,27 @@
         "ticagrelor",
         "clopidogrel"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "83": {
       "hash": "2cb3f99ddd39c25842564e2fdffdd567f8b95a1e",
       "len": 2020,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ticagrelor",
         "clopidogrel",
         "prasugrel"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "84": {
       "hash": "369e25c0e7b89eec5d31fd1a924240cb77246ddd",
       "len": 1646,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bisoprolol",
         "carvedilol",
@@ -1158,31 +1242,34 @@
         "valsartan",
         "candesartan"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "85": {
       "hash": "9627af186611a0e0e27eed46d54ec1a4a1ecf771",
       "len": 2418,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mmol→mom"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "86": {
       "hash": "743034f170b7253d1c06f6b94dd50bbf221b2c0c",
       "len": 1888,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "87": {
       "hash": "59070670c1e6d485827ff1c83b51b98ab18593b4",
       "len": 2682,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "alteplase",
         "ticagrelor",
@@ -1192,13 +1279,14 @@
         "statin→station",
         "ezetimibe"
       ],
-      "checked_at": "2026-12-02T05:55:51+00:00"
+      "checked_at": "2026-12-04T17:24:03+00:00"
     },
     "88": {
       "hash": "52945f0c560555faa0b4ccc72d557b953bda9134",
       "len": 2195,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dobutamin",
         "statin→station",
@@ -1206,37 +1294,40 @@
         "digoxin→dioxin",
         "lidocain→lidocaine"
       ],
-      "checked_at": "2026-12-02T05:55:52+00:00"
+      "checked_at": "2026-12-04T17:24:04+00:00"
     },
     "89": {
       "hash": "6119bbd754156dfbe0ff73409a1765fee7b6a79f",
       "len": 2253,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mmol→mom",
         "magie→magic",
         "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T05:55:52+00:00"
+      "checked_at": "2026-12-04T17:24:04+00:00"
     },
     "90": {
       "hash": "118de10176323273ef465dea53a0e87a73645b83",
       "len": 1776,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "troponin→tropeolin",
         "ticagrelor",
         "clopidogrel"
       ],
-      "checked_at": "2026-12-02T05:55:52+00:00"
+      "checked_at": "2026-12-04T17:24:04+00:00"
     },
     "91": {
       "hash": "f4724713380aa77fb391576471e3bffe743e3b14",
       "len": 1599,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ibanez→inane",
         "agewall→gadwall",
@@ -1247,126 +1338,138 @@
         "jaffe→jaffa",
         "revascularization"
       ],
-      "checked_at": "2026-12-02T05:55:53+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "93": {
       "hash": "d7185e0dbfaaf8db1506f86c2712ca3a465c3db0",
       "len": 1824,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "holter→hotter"
       ],
-      "checked_at": "2026-12-02T05:55:53+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "94": {
       "hash": "050baed41fb68185986d66e96b88471521ea456a",
       "len": 2744,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "digoxin→dioxin",
         "amiodarone",
         "cm²"
       ],
-      "checked_at": "2026-12-02T05:55:53+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "95": {
       "hash": "9988b61bb97a82655cf98f58958e696ea53d1a20",
       "len": 1382,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cm²",
         "vahanian→bahamian",
         "mitral→mistral"
       ],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "96": {
       "hash": "9b23703a630bd91ee6c2d0f04b2156339b029615",
       "len": 1787,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "97": {
       "hash": "aefc72fcb869ca6072fe8a3f6bfd819a96f9c817",
       "len": 2528,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cm²"
       ],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "98": {
       "hash": "c30c05812b619b7fcab20644bc616884c37b5484",
       "len": 2666,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cm²"
       ],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "99": {
       "hash": "5c1ab54fc67527a2df17d73921fd94cacbe27df0",
       "len": 2524,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "amiodarone"
       ],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "100": {
       "hash": "4f7a8ecb0a7f27b513cbe9685434c4eda8883807",
       "len": 1826,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "101": {
       "hash": "43d46fd660208c018b4a1dfffc5449717b807b2d",
       "len": 1875,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:08+00:00"
     },
     "102": {
       "hash": "9523cb46e4c89be1e4cf031e38c0de9bc9dd314b",
       "len": 2421,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nitroprusside"
       ],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:09+00:00"
     },
     "103": {
       "hash": "4e2a1985d3477104d3f8641a37afdd63686d53c9",
       "len": 2759,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "digoxin→dioxin",
         "trinitrate",
         "oxy→ox",
         "cm²"
       ],
-      "checked_at": "2026-12-02T05:55:54+00:00"
+      "checked_at": "2026-12-04T17:24:10+00:00"
     },
     "104": {
       "hash": "8e12d871d9aca3b2a18b92ce4ec5d1edcd1c9c4b",
       "len": 2834,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nitroprusside",
         "hydralazine→hydrazine",
@@ -1377,53 +1480,58 @@
         "hydropiridine",
         "losartan"
       ],
-      "checked_at": "2026-12-02T05:55:55+00:00"
+      "checked_at": "2026-12-04T17:24:11+00:00"
     },
     "105": {
       "hash": "6fa445caa74f81db1763d5447f9bdd0bcff8e43f",
       "len": 3404,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:55+00:00"
+      "checked_at": "2026-12-04T17:24:11+00:00"
     },
     "106": {
       "hash": "172962711324af379e4559f2bda54dbed70a30e7",
       "len": 2255,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nitroprusside",
         "dobutamine",
         "nifedipine",
         "hydralazine→hydrazine"
       ],
-      "checked_at": "2026-12-02T05:55:55+00:00"
+      "checked_at": "2026-12-04T17:24:11+00:00"
     },
     "107": {
       "hash": "88e404e01edb7d1a46f48f928da883aab6c00871",
       "len": 1773,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:55+00:00"
+      "checked_at": "2026-12-04T17:24:11+00:00"
     },
     "108": {
       "hash": "f5a7a7a5b3898237ba689a8ef419d233c400d7bc",
       "len": 2586,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "carvedilol"
       ],
-      "checked_at": "2026-12-02T05:55:55+00:00"
+      "checked_at": "2026-12-04T17:24:11+00:00"
     },
     "109": {
       "hash": "0b134e5aa4d7d8958cdcf60ba7b938fc73202faf",
       "len": 2762,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carvedilol",
         "nebivolol",
@@ -1440,13 +1548,14 @@
         "sacubitril",
         "bradykinin"
       ],
-      "checked_at": "2026-12-02T05:55:56+00:00"
+      "checked_at": "2026-12-04T17:24:12+00:00"
     },
     "110": {
       "hash": "04ef82e153ed6a4e355c3abcd1f615a660ae894b",
       "len": 2449,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "sacubitril",
@@ -1463,13 +1572,14 @@
         "trandolapril",
         "perindopril"
       ],
-      "checked_at": "2026-12-02T05:55:56+00:00"
+      "checked_at": "2026-12-04T17:24:12+00:00"
     },
     "111": {
       "hash": "0b472d7620e270ae671c3e672991ac269718a8ff",
       "len": 1994,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "valsartan",
@@ -1491,13 +1601,14 @@
         "creatinin→creatinine",
         "ivabradine"
       ],
-      "checked_at": "2026-12-02T05:55:56+00:00"
+      "checked_at": "2026-12-04T17:24:12+00:00"
     },
     "112": {
       "hash": "30ea8e6f474e4a95e6160025e72a87964ba12813",
       "len": 1711,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lisinopril",
         "digoxin→dioxin",
@@ -1508,13 +1619,14 @@
         "acebutolol",
         "pindolol"
       ],
-      "checked_at": "2026-12-02T05:55:56+00:00"
+      "checked_at": "2026-12-04T17:24:13+00:00"
     },
     "113": {
       "hash": "2567a068093f098c4a5667a9a81c3b04caefb9e7",
       "len": 1935,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "creatinin→creatinine",
         "pharmacother",
@@ -1525,167 +1637,184 @@
         "enalapril",
         "pharmacotherapy"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "114": {
       "hash": "c5fa679e7348b5fc16e20e1053e2c693f72c15bb",
       "len": 2047,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "furosemide"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "115": {
       "hash": "684bb2e62c6df46932b4e38270d026e05f5101b5",
       "len": 2750,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cytokine→cytosine"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "116": {
       "hash": "b76ea8e586d93cb89baa072807f3483b591fd1a5",
       "len": 1679,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "117": {
       "hash": "b03890a7593782f105110ff3f1df39f12e18f5d1",
       "len": 1634,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "118": {
       "hash": "407add7de3a58b7183f336c7654a3497fb360d8a",
       "len": 2079,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "119": {
       "hash": "c83d1d4f1bdad4e0b360601ecc6428dcea108ca8",
       "len": 2443,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "troponin→tropeolin"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "120": {
       "hash": "7178c59b64a625a48f479dbdf9807b34a0e480c0",
       "len": 1594,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "121": {
       "hash": "4027c3fc2be6f9093599f6bceb0f3252c7f4182e",
       "len": 1399,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "122": {
       "hash": "1ebafdf8b5a8419f11e4ce3f3fce748307eaa9c3",
       "len": 2428,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "troponin→tropeolin",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "123": {
       "hash": "c5df4d852caa5ba353ed503a5e1eee11314b7b39",
       "len": 1559,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pneumoniae→pneumonia",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "124": {
       "hash": "8a0274a6300601f5eed9006404c2cda5c1e1f11c",
       "len": 1627,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "125": {
       "hash": "376372b2ff670e000022a0a12130f0fb95b11b5b",
       "len": 2132,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "126": {
       "hash": "7068bcfbb3f5675b336285a3231a0abd27701d78",
       "len": 2788,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "phosphodiesterase",
         "furosemide"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "127": {
       "hash": "9b7c05cb58491ebedc529975d838f6963268f155",
       "len": 2800,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dobutamin",
         "dobutamine"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "128": {
       "hash": "045ae66ab19e8da996237392eea868fb415439fb",
       "len": 3023,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "129": {
       "hash": "8ec6d04ed3fd7b215064b7e3abe58c01794a0340",
       "len": 2926,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:55:57+00:00"
+      "checked_at": "2026-12-04T17:24:15+00:00"
     },
     "130": {
       "hash": "8d08fd26824eb1b331b65a4cb1b857b184faccf5",
       "len": 2275,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "glucocorticoid",
@@ -1695,81 +1824,88 @@
         "statin→station",
         "albuterol"
       ],
-      "checked_at": "2026-12-02T05:55:59+00:00"
+      "checked_at": "2026-12-04T17:24:19+00:00"
     },
     "131": {
       "hash": "eeb11a01fba3588b33f5256436ce7556a7eea10b",
       "len": 1412,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:55:59+00:00"
+      "checked_at": "2026-12-04T17:24:19+00:00"
     },
     "132": {
       "hash": "4548eaff49008b5719e852a1739135288a40fd26",
       "len": 1894,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "orthostatic"
       ],
-      "checked_at": "2026-12-02T05:55:59+00:00"
+      "checked_at": "2026-12-04T17:24:19+00:00"
     },
     "133": {
       "hash": "1252ea85d824e55895b8500d1a9e1de409304426",
       "len": 2756,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "orthostatic",
         "vasopressin",
         "juxtaglomerular",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:56:00+00:00"
+      "checked_at": "2026-12-04T17:24:21+00:00"
     },
     "134": {
       "hash": "d30299378aaff37cebe56733cb5455c70eea8a5a",
       "len": 891,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fabrizio",
         "raffaele→raffle",
         "orthostatic"
       ],
-      "checked_at": "2026-12-02T05:56:01+00:00"
+      "checked_at": "2026-12-04T17:24:22+00:00"
     },
     "135": {
       "hash": "605421d9db67925c2acb9e713352d48d5e85e823",
       "len": 1382,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "angiotensinogen",
         "levick→device"
       ],
-      "checked_at": "2026-12-02T05:56:01+00:00"
+      "checked_at": "2026-12-04T17:24:24+00:00"
     },
     "136": {
       "hash": "1e057d60df5570361d82dc4f5ebf0eb3d48b8ced",
       "len": 2220,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "superoxyde",
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T05:56:02+00:00"
+      "checked_at": "2026-12-04T17:24:24+00:00"
     },
     "137": {
       "hash": "1ddac4245ec2d722d7589954116b8133e84a8de5",
       "len": 1667,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prazosin",
         "terazosin",
@@ -1785,29 +1921,32 @@
         "methyldopa",
         "clonidine→coniine"
       ],
-      "checked_at": "2026-12-02T05:56:03+00:00"
+      "checked_at": "2026-12-04T17:24:27+00:00"
     },
     "138": {
       "hash": "4634e1ee537028e351e02b5674dcb36c3c897991",
       "len": 1872,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:03+00:00"
+      "checked_at": "2026-12-04T17:24:27+00:00"
     },
     "139": {
       "hash": "ff03e875e49fb1cde81145a6bdac8d58c9aec7f3",
       "len": 1308,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:03+00:00"
+      "checked_at": "2026-12-04T17:24:27+00:00"
     },
     "140": {
       "hash": "ef088c6ff4d6d9c7892b6acade544a10db158583",
       "len": 2617,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "creatinin→creatinine",
         "endothelin→endothelia",
@@ -1815,25 +1954,27 @@
         "antidiuretic",
         "iodobenzylguanidine"
       ],
-      "checked_at": "2026-12-02T05:56:05+00:00"
+      "checked_at": "2026-12-04T17:24:30+00:00"
     },
     "141": {
       "hash": "c874b21c812cf920f567a73acd7b3e1ba7e6422c",
       "len": 2316,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "natri→nature",
         "mmol→mom"
       ],
-      "checked_at": "2026-12-02T05:56:05+00:00"
+      "checked_at": "2026-12-04T17:24:30+00:00"
     },
     "142": {
       "hash": "c16b3362119faddbc72d767e840287680709adb4",
       "len": 2569,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "midodrine",
         "desglymidodrine",
@@ -1845,13 +1986,14 @@
         "pyridostigmine",
         "acetylcholin→acetylcholine"
       ],
-      "checked_at": "2026-12-02T05:56:09+00:00"
+      "checked_at": "2026-12-04T17:24:38+00:00"
     },
     "143": {
       "hash": "eb7ee1b71c6d1b6e6763b8044dd332325c53d883",
       "len": 2320,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cholinergic",
         "fludrocortisone",
@@ -1865,24 +2007,26 @@
         "monoamine→monocline",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T05:56:12+00:00"
+      "checked_at": "2026-12-04T17:24:45+00:00"
     },
     "144": {
       "hash": "85ce6d5b3996639e1a7ffdcf0c9c993769043c71",
       "len": 1318,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "midorine→midline",
         "droxidopa"
       ],
-      "checked_at": "2026-12-02T05:56:12+00:00"
+      "checked_at": "2026-12-04T17:24:45+00:00"
     },
     "145": {
       "hash": "cbdbbf34a629b9f42fb929c986382bb5708aec12",
       "len": 1502,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pyridostigmine",
         "desmopressin",
@@ -1897,98 +2041,109 @@
         "costas→costs",
         "pathophysiology"
       ],
-      "checked_at": "2026-12-02T05:56:13+00:00"
+      "checked_at": "2026-12-04T17:24:48+00:00"
     },
     "146": {
       "hash": "d484fff028529ba66a4fc51a4c2711db50492267",
       "len": 1631,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "inotrope→isotope"
       ],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:48+00:00"
     },
     "147": {
       "hash": "6a49fb420820fa5066637482a7099f2f655bbee5",
       "len": 1508,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:48+00:00"
     },
     "148": {
       "hash": "1078acde2fb3e72dbaa644944420173a668a2c3e",
       "len": 1172,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:48+00:00"
     },
     "149": {
       "hash": "d628a5535afa487cc3202b20c07b69e8e09d0a92",
       "len": 1097,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:48+00:00"
     },
     "150": {
       "hash": "78812578613584fe8e550daffeb3cf871752cab0",
       "len": 1252,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:48+00:00"
     },
     "151": {
       "hash": "1a6ba7b25829965a3f5aed141c96530f55294a95",
       "len": 1637,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "niehues→nieces",
-        "pasquier→masquer"
+        "pasquier→pasquil"
       ],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:49+00:00"
     },
     "153": {
       "hash": "4a7688593939cfc39ca726f8afd16f1cf8a13c45",
       "len": 1426,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:49+00:00"
     },
     "154": {
       "hash": "558905f85218f967e647630c844bfd4f8f7d4fe8",
       "len": 1761,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:49+00:00"
     },
     "155": {
       "hash": "6e6204d9da6bc8ebf9d311e64fee121235afe115",
       "len": 2684,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:49+00:00"
     },
     "156": {
       "hash": "dcbb01d5e7c8264303f1147b23859226f432e4ff",
       "len": 1963,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:14+00:00"
+      "checked_at": "2026-12-04T17:24:49+00:00"
     },
     "157": {
       "hash": "2e910051afd89911705e58a98305257b2486f688",
       "len": 1596,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "famotidine",
         "nizatidine",
@@ -1999,13 +2154,14 @@
         "omeprazole",
         "lansoprazole"
       ],
-      "checked_at": "2026-12-02T05:56:16+00:00"
+      "checked_at": "2026-12-04T17:24:54+00:00"
     },
     "158": {
       "hash": "d38428b263d6b40557fcaf3dc696ae726793341c",
       "len": 1758,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sucralfate",
         "trisilicat",
@@ -2014,29 +2170,32 @@
         "lansoprazole",
         "pantoprazole"
       ],
-      "checked_at": "2026-12-02T05:56:17+00:00"
+      "checked_at": "2026-12-04T17:24:56+00:00"
     },
     "159": {
       "hash": "0be01348d8d2c5de07b88aca77b79d759c948a30",
       "len": 1847,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:17+00:00"
+      "checked_at": "2026-12-04T17:24:56+00:00"
     },
     "160": {
       "hash": "c3a44f68b69df39a4b470473fd9b121fa20b55aa",
       "len": 2023,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:17+00:00"
+      "checked_at": "2026-12-04T17:24:56+00:00"
     },
     "161": {
       "hash": "2ef923674dd2d3ce72d8d7ab03a465ef168b10c4",
       "len": 1769,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "helicobacter",
         "heilmannii",
@@ -2046,21 +2205,23 @@
         "spironolactone",
         "crohn→crown"
       ],
-      "checked_at": "2026-12-02T05:56:18+00:00"
+      "checked_at": "2026-12-04T17:24:58+00:00"
     },
     "162": {
       "hash": "17f1f12509912c1087122de1cba0c5350543c1e8",
       "len": 1643,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:18+00:00"
+      "checked_at": "2026-12-04T17:24:58+00:00"
     },
     "163": {
       "hash": "c9370e9dbf0ba5d4771d7e84b77549fd46abf38c",
       "len": 2038,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "khhem→them",
         "omeprazole",
@@ -2070,13 +2231,14 @@
         "rabeprazole",
         "lansoprazole"
       ],
-      "checked_at": "2026-12-02T05:56:19+00:00"
+      "checked_at": "2026-12-04T17:24:58+00:00"
     },
     "164": {
       "hash": "1f1224ea23310d483e1faa5bf6e53361336cb912",
       "len": 1480,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "esomeprazole",
         "pantoprazole",
@@ -2090,59 +2252,65 @@
         "levofloxacin",
         "subsalicylate"
       ],
-      "checked_at": "2026-12-02T05:56:21+00:00"
+      "checked_at": "2026-12-04T17:25:02+00:00"
     },
     "165": {
       "hash": "319ac43dbd9a31323f411adb01ce5e11d6048a19",
       "len": 2037,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "corticoid→cricoid",
         "crohn→crown"
       ],
-      "checked_at": "2026-12-02T05:56:21+00:00"
+      "checked_at": "2026-12-04T17:25:02+00:00"
     },
     "166": {
       "hash": "c463032c454d63ae8541fc0c91a18b40379402b4",
       "len": 1863,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "corticoid→cricoid",
         "aspririn→aspirin"
       ],
-      "checked_at": "2026-12-02T05:56:21+00:00"
+      "checked_at": "2026-12-04T17:25:02+00:00"
     },
     "167": {
       "hash": "e2c34d4ba728984b8389fa70ce82565266a7c542",
       "len": 1802,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:21+00:00"
+      "checked_at": "2026-12-04T17:25:02+00:00"
     },
     "168": {
       "hash": "57d1ac3d76173c41aae03cb4ed1724464d253d27",
       "len": 2038,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:21+00:00"
+      "checked_at": "2026-12-04T17:25:02+00:00"
     },
     "169": {
       "hash": "6a0c8566b0a3e1800a77e6d884e7f17eb0835b44",
       "len": 2316,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:21+00:00"
+      "checked_at": "2026-12-04T17:25:02+00:00"
     },
     "170": {
       "hash": "c664265467bcf2f26e92089f0b0c6fe2a8608b49",
       "len": 2008,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "levosulpiride",
         "dopamin→dopamine",
@@ -2153,62 +2321,67 @@
         "mosapride",
         "aticonamide"
       ],
-      "checked_at": "2026-12-02T05:56:24+00:00"
+      "checked_at": "2026-12-04T17:25:09+00:00"
     },
     "171": {
       "hash": "ef4ec79e91030d07bc79f1e90d987dee051bdf85",
       "len": 1708,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carbamazepine",
         "tramadol",
         "pregabalin"
       ],
-      "checked_at": "2026-12-02T05:56:25+00:00"
+      "checked_at": "2026-12-04T17:25:11+00:00"
     },
     "172": {
       "hash": "c0fe73c1f102dbcc5ab3cc73d11d31e12a065d7c",
       "len": 1123,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sucralfate",
         "ranitidine",
         "omeprazole",
         "pantoprazole"
       ],
-      "checked_at": "2026-12-02T05:56:25+00:00"
+      "checked_at": "2026-12-04T17:25:11+00:00"
     },
     "173": {
       "hash": "e60d1a5f546a2979264c7b73b8673f873e796ec5",
       "len": 2031,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "vasopressin",
         "cytokine→cytosine",
         "chemokine"
       ],
-      "checked_at": "2026-12-02T05:56:25+00:00"
+      "checked_at": "2026-12-04T17:25:12+00:00"
     },
     "174": {
       "hash": "a5ad684f5627a45f1686c6789c6a2b4bc9925858",
       "len": 1998,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rifaximin",
         "statin→station"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:12+00:00"
     },
     "175": {
       "hash": "69400db9a60d22b12b77491b6b050fed1a9b35a5",
       "len": 2008,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "spironolactone",
@@ -2217,13 +2390,14 @@
         "canrenone",
         "canrenoate"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "176": {
       "hash": "31b057fee131cba27de3990703e4e5a4039a77c0",
       "len": 1416,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "furosemide",
         "spirononactone",
@@ -2231,23 +2405,25 @@
         "natri→nature",
         "mmol→mom"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "177": {
       "hash": "51c33673001a896e067f27812a3aca76f21ab183",
       "len": 2076,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bilirubin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "178": {
       "hash": "63168a6b761d09384c378a294bc28aed4f0cac41",
       "len": 1761,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mm³",
         "cephalosporin",
@@ -2258,13 +2434,14 @@
         "vancomycin",
         "linezolid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "179": {
       "hash": "ca29e1b20fe2a4d147bef17f2ddcd6abc6641d81",
       "len": 2447,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coli",
         "enterococcus",
@@ -2278,26 +2455,28 @@
         "bilirubin",
         "creatinin→creatinine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "180": {
       "hash": "9e8e1ba01cb6e165d588dc94f93f4cc044e4c20c",
       "len": 2301,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lactulose",
         "rifaximin",
         "aspartate",
         "metronidazole"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "181": {
       "hash": "42c2ac1be767cb536a98b543d5775a1afb1bc20c",
       "len": 2116,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "gelatinase",
         "lipocalin",
@@ -2305,13 +2484,14 @@
         "midodrine",
         "octreotide"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "182": {
       "hash": "96f59f67b88131a7257c644540406b0722ff0996",
       "len": 2243,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bilirubin",
         "natri→nature",
@@ -2323,13 +2503,14 @@
         "levofloxacin",
         "lactulose"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "183": {
       "hash": "285eefc371e6626d38706e796ea8bd5cdc89c74b",
       "len": 2355,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lactulose",
         "rifaximin",
@@ -2337,13 +2518,14 @@
         "hepatocellular",
         "folic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "184": {
       "hash": "8b536205b1a752b77ad9f19a3081f0faead9ba22",
       "len": 1907,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "elearning",
         "edu",
@@ -2357,67 +2539,73 @@
         "hendrik",
         "disese"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "185": {
       "hash": "b2c792e24462cae883bf80422eeb719b22dfe099",
       "len": 1932,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "186": {
       "hash": "79b0c7ce289dae5a0598f9ad0f6932c4e301af82",
       "len": 1939,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "clorua→cloud",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "187": {
       "hash": "8c90bdaa8771d3d2c03b8735afa9c5c7a6bae6e9",
       "len": 2057,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "hct",
         "fentanyl",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "188": {
       "hash": "be7da44d5e261661abe532c5cbadbfdca84b027b",
       "len": 2262,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "hct",
         "calci→cali",
         "magie→magic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "189": {
       "hash": "af1dfe9084306381e7056a0fd5041608d01af62a",
       "len": 2194,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "190": {
       "hash": "054ecbdf6c765ea165aa77d2f176b17e652bc735",
       "len": 1253,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carbapenem",
         "quinolone",
@@ -2428,57 +2616,62 @@
         "octreotide",
         "uptodate"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "191": {
       "hash": "458ce9071cdd5bee09eae6e949d834ca694e337f",
       "len": 1070,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "uptodate",
         "yamada",
         "coli"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "192": {
       "hash": "c87d2d00047789992fe921f34a33c7cbb16b9c8f",
       "len": 1807,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "uptodate"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "193": {
       "hash": "c55f2566e8bd58cfb9aadfc1b85350eb393c36f7",
       "len": 1665,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "uptodate",
         "dopamin→dopamine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "194": {
       "hash": "19ccb25fb4d251888a653c019ba681fb4335d8e5",
       "len": 1536,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "yamada",
         "chylomicron"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "195": {
       "hash": "b2881b0c7a3af0cb32f12848f58cfbe83d786be9",
       "len": 1321,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "latic",
@@ -2486,13 +2679,14 @@
         "fenofibrate",
         "hct"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "196": {
       "hash": "3114dab49cf4ba170f749546ec817e8a7877ad3d",
       "len": 1736,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "macrolide",
         "cholinergic",
@@ -2500,7 +2694,7 @@
         "ceton",
         "steinberg",
         "sleisenger",
-        "elsevier→levier",
+        "elsevier→elzevir",
         "hana",
         "yamada",
         "willey",
@@ -2508,21 +2702,23 @@
         "editon",
         "ari"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "197": {
       "hash": "69add0af84757a53ae97b6dea4531b1fbd6b7693",
       "len": 1990,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "198": {
       "hash": "8d288dc39081c783e0924759434bf9ae1425d34e",
       "len": 2935,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "natri→nature",
@@ -2530,49 +2726,53 @@
         "hematocrit",
         "clopidogrel"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "199": {
       "hash": "9f78e42e09ea2a04e49a566e3dedec4aa3ea5de1",
       "len": 2539,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "omeprazole",
         "pantoprazole",
         "esomeprazole"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "200": {
       "hash": "cd8ceb06a18cb1d5740e0fc3eb5b60ac959b6cb5",
       "len": 1941,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hemospray",
         "nano",
         "theurapeutic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "201": {
       "hash": "612e3f118390c10ea4e671641a1abe5b5d5850e9",
       "len": 2563,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "intrahepatic",
         "portosystemic",
         "transvenous"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "202": {
       "hash": "c9d1a6854de42bc46f5912eed81e94ecaf774574",
       "len": 2081,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "octreotide",
         "intrahepatic",
@@ -2585,13 +2785,14 @@
         "ciprofloxacin",
         "lactulose"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "203": {
       "hash": "c8a29f7be3b485c237c0537a0c34fecdb19539a7",
       "len": 2366,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vasopressin",
         "somatostatin",
@@ -2600,100 +2801,109 @@
         "natri→nature",
         "variceal"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "204": {
       "hash": "a25e3223fcad12503bad74b7c7b26e10a19b4dbd",
       "len": 2256,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cyanoacrylate",
         "theurapeutic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "205": {
       "hash": "e1572503f5ff93ef209fb25676b89ba81489ee41",
       "len": 1931,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "demetriades",
         "inaba",
         "lumb",
         "eds→ends"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "206": {
       "hash": "fb947549a5f4ce2497d9b8a95bf1005f5d0e4e5d",
       "len": 2664,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "propranolol",
         "nadolol",
         "carvedilol"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "207": {
       "hash": "51d2043a38f26a8600bca8012af1252a422d379c",
       "len": 2208,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "propranolol",
         "carvedilol",
         "nadolol",
         "cyanoacrylate"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "208": {
       "hash": "fbdd61e9906170ce7e89f704fada2e3dad0df092",
       "len": 1505,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "209": {
       "hash": "92caf9819dbab7b1b503c91a2a2efb2b753daf24",
       "len": 1146,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "propranolol"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "210": {
       "hash": "16f44f92d3734667688a1b381070cdacfa392b95",
       "len": 1114,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "terlipressin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "211": {
       "hash": "3f7ced1994a7143510fb48a232766d6cd2d11456",
       "len": 1867,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clopidogrel"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "212": {
       "hash": "f1c9309b6fc654d00bac49be2cde4be72baab99e",
       "len": 1384,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "uptodate",
         "gralnek",
@@ -2702,70 +2912,77 @@
         "barkun",
         "variceal"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "213": {
       "hash": "6d44ec8211ef7aae83ab37f24e6bfc81ac7d4296",
       "len": 1358,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "214": {
       "hash": "c3d7718535fc4a40e694e15573d8d0a7271c3159",
       "len": 1363,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "iod→i'd",
         "lidocain→lidocaine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "215": {
       "hash": "b539d7bbb52b67e9c2cf01d3f10666d7140f43df",
       "len": 1778,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "216": {
       "hash": "37a989e9b56fdb3cda9d82d972598548eeceb523",
       "len": 1795,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lidocain→lidocaine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "217": {
       "hash": "563e3c8487b2e41205d6470fbfbe1aa1035a57cf",
       "len": 2264,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "218": {
       "hash": "338e1dc6363abbb725f8892c314db16550a13ab3",
       "len": 1773,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "paracentesis",
         "natri→nature",
         "catecholamine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "219": {
       "hash": "a076eaf7601ca9557f39fba8b46087c33668a83a",
       "len": 1818,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "clorua→cloud",
@@ -2778,104 +2995,114 @@
         "feldman",
         "pathophysiology"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "221": {
       "hash": "241874c1620215a4e0fb8fc98c5629536a347a41",
       "len": 17,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "222": {
       "hash": "5b35ff42506a3f8716c246f8702e835a12c111a9",
       "len": 2189,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "223": {
       "hash": "de40b8aafbd61e523a9659aa7884824611a03c1d",
       "len": 2548,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "224": {
       "hash": "785a5e566a9c250a9c6aa8876e85a13743cdd907",
       "len": 1489,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cocain→cocaine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "225": {
       "hash": "adda2e65544c2c35d43d9cfed7328e691741b11b",
       "len": 2944,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "tranexamic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "226": {
       "hash": "e34c4d03d82ea487d0175b76e7a61515fab649f2",
       "len": 2198,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "terlipressin",
         "tranexamic",
         "oxy→ox",
         "cyanoacrylate"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "227": {
       "hash": "92e3991627be0bd5782fa15395ec687c6586611e",
       "len": 2454,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "228": {
       "hash": "ed1dc67e996ce122d58e369fe21a3c1779d63d1f",
       "len": 1893,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "229": {
       "hash": "8d842007a643989c5d80b0fa7ec0a96e2ea7f466",
       "len": 1165,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "natriclorua"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "230": {
       "hash": "e83e2fdcd7dd95b13c3567a0e02c1199cc4049a7",
       "len": 2218,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cordovilla",
         "hemoptysis",
@@ -2906,21 +3133,23 @@
         "lally",
         "slade"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "231": {
       "hash": "843cb175259827ea34dd288ad0549b013c8c4b16",
       "len": 2532,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "232": {
       "hash": "2d631c1d743078b60da59c268155b3390a739a39",
       "len": 2792,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rhinovirus",
         "parainfluenza",
@@ -2934,13 +3163,14 @@
         "clavulanic",
         "cefuroxim"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "233": {
       "hash": "63efd3ca3195e83ee5c153fc2e058319df810d87",
       "len": 3082,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pneumoniae→pneumonia",
         "influenzae",
@@ -2967,13 +3197,14 @@
         "trimethoprim",
         "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "234": {
       "hash": "a00a6c7f5bfb2d261bc85ef80f90c2be73d20ef3",
       "len": 2170,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "methicillin",
         "betalactamase",
@@ -3001,13 +3232,14 @@
         "teicoplanin",
         "linezolid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "235": {
       "hash": "e441c290552e351ac46448b67b2b4c65c5c79708",
       "len": 3139,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pneumoniae→pneumonia",
         "aeruginosa",
@@ -3033,13 +3265,14 @@
         "imipenem",
         "meropenem"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "236": {
       "hash": "38889c0fb17625a193164c41b18add828b587aee",
       "len": 3221,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ceftazidime",
         "levofloxacine",
@@ -3061,24 +3294,26 @@
         "coli",
         "cefepime"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "237": {
       "hash": "1d6ce5bef0e923a3b600d1893a615e0ddec7d6dc",
       "len": 2268,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "procalcitonin",
         "influenzae"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "238": {
       "hash": "c8efa0cde0aeb29d4c25d86e1f5de11e944f27e1",
       "len": 2671,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pneumoniae→pneumonia",
         "catarrhalis",
@@ -3088,13 +3323,14 @@
         "coli",
         "aeruginosa"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "239": {
       "hash": "bbfc643512fc70174631dfe15967c306252b5a85",
       "len": 1208,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pneumoniae→pneumonia",
         "haemophilus",
@@ -3103,21 +3339,23 @@
         "catarrhalis",
         "macrolide"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "240": {
       "hash": "38eba30e734d417f573d92fc95817f53fa0a857d",
       "len": 1239,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "241": {
       "hash": "885e6f9732ed3e7e9492bb0d1adcf475c7f48d66",
       "len": 1259,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "siddiqi",
         "exacerbations",
@@ -3132,66 +3370,72 @@
         "kalil",
         "clin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "242": {
       "hash": "31d8f232321ba5916d3e7be7fee7ed30c77ede13",
       "len": 1800,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "243": {
       "hash": "7a95875cde4d5a897039bdfdb8960e9891f7b9be",
       "len": 1991,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "244": {
       "hash": "9e5f94a3048bdcdc9fde2a13d864af0514eab588",
       "len": 2254,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "methylprednisolon",
         "diphenhydramin",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "245": {
       "hash": "6cf292451130475b7070108c8564567cdbf4ffb4",
       "len": 2027,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natriclorid",
         "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "246": {
       "hash": "e2c7ebf0af33ee1ddd2e11ce95d1844cb91510cd",
       "len": 1863,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "venturi",
         "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "247": {
       "hash": "22cc2cb3a7e3d4be73142ca810751adbc7b09ffc",
       "len": 2028,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "corticoid→cricoid",
@@ -3200,13 +3444,14 @@
         "iberiotoxin",
         "muscarinic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "248": {
       "hash": "6b297d1be4a0346433ceea3ea8a5fa766ee3c261",
       "len": 1974,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cholinergic",
         "ipratropium",
@@ -3214,13 +3459,14 @@
         "fenoterol",
         "terbutalin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "249": {
       "hash": "d5adef8d25f82d3e58aa77817db955144277ea47",
       "len": 1390,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fenoterol",
         "siro",
@@ -3241,13 +3487,14 @@
         "glycopyrrolate",
         "revefenacin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "250": {
       "hash": "f02526a928b604dc3bed8929cf7967d3cb4263d7",
       "len": 1886,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "salbutamol",
         "ipratropium",
@@ -3272,13 +3519,14 @@
         "carbocysteine",
         "acetylcysteine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "251": {
       "hash": "dee8db5a4120d034a594a991af480c892bbf084c",
       "len": 1980,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "corticoid→cricoid",
         "methylprednisolone",
@@ -3287,47 +3535,51 @@
         "calci→cali",
         "prednisone"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "252": {
       "hash": "5517392493d09c3568ca6b9374a8eb85b82645d4",
       "len": 2167,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "budesonide",
         "eosinophile",
         "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "253": {
       "hash": "1602155e96d4c614a4a9b9190c6b99b4861f54d6",
       "len": 1819,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "roflumilast",
         "azithromycin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "254": {
       "hash": "a05630f43c0ef3e0d25e9c9277bef6a682f0b70e",
       "len": 2042,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "formoterol",
         "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "255": {
       "hash": "4b4e56b84a0355fa21eb8961b81e2eedb097322b",
       "len": 2969,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fenoterol",
         "albuterol",
@@ -3336,37 +3588,40 @@
         "tiotropium",
         "leukotrien"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "256": {
       "hash": "60b3bb7d09b270200285dbafb180d1895e4c8756",
       "len": 2769,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "formoterol",
         "budesonide",
         "beclometasone",
         "tiotropium"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "257": {
       "hash": "747d8769f3678fa41ee5b9f826efd89785427f6c",
       "len": 2966,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tiotropium",
         "azithromycine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "258": {
       "hash": "bb578b4ad23c9f10d7eaf7b5eccec1addfa090a7",
       "len": 1584,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "corticoid→cricoid",
         "beclometasone",
@@ -3380,251 +3635,274 @@
         "methylsolone",
         "methylprednisolone"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "259": {
       "hash": "99b9ce6c4c81aa0cb0212bb5ad02d430875c6be8",
       "len": 1582,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "methylsolone",
         "combivent"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "260": {
       "hash": "817e89145abeded6db9651f626526d1d66de0d32",
       "len": 1175,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mm³",
         "azithromycin",
         "alvar"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "261": {
       "hash": "93b79e53b5028761b8d81900169fb3a44631f28b",
       "len": 1886,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "262": {
       "hash": "473092c008fa295bbf7b339350966dc4f3489f0e",
       "len": 2160,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "pathophysiology"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "263": {
       "hash": "569758f261796cb2a9d4439d6acca751fc8482cc",
       "len": 2505,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carbamino",
         "oxy→ox",
         "khuyếch"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "264": {
       "hash": "8599be9df27a937b8723e04661edc1bdb7eb0c73",
       "len": 1844,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "pathophysiology"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "265": {
       "hash": "a8b5da8a3adc0cdd41b64a14c998da72f97ad44b",
       "len": 1994,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "266": {
       "hash": "ecfb9655bf97d516e753a015b4df50894dabe7c2",
       "len": 2588,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "amiăng",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "267": {
       "hash": "057f267ceff26329fb57bea7e159f82051ebda4e",
       "len": 2545,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "magie→magic",
         "troponin→tropeolin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "268": {
       "hash": "df77243478f81207cd37f8aaea20d8b597b4b08b",
       "len": 1959,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "corticoid→cricoid",
         "histamin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "269": {
       "hash": "aaf4035d972446aa19b0eed21527f240ebb06ccb",
       "len": 2345,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "270": {
       "hash": "b09829e5b302698f786a6b955b2dbfb5a426ea4f",
       "len": 1641,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "271": {
       "hash": "d47d7e32acb921d115f3da59f4c0ea8d670c3846",
       "len": 3299,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "272": {
       "hash": "1cec5d4374a0f1b2038c5c66a45d1fd9fee74c9d",
       "len": 2811,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "273": {
       "hash": "362be1154971a9cacbd5851ea8197454ec1e6a18",
       "len": 2379,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "274": {
       "hash": "96704fdf3a0eaf4c00511c8988a4d15558c9551c",
       "len": 3017,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "nmol"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "275": {
       "hash": "1eabdee4d223533193d82ce0ad50f5b24ec2fff3",
       "len": 1706,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "venturi"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "276": {
       "hash": "ba541dc3fce02ea3908eef840bdd4001cc4cbed4",
       "len": 2015,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "277": {
       "hash": "64cc4897f0e84c1a5d575a7effa9abc969cc79c0",
       "len": 2310,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "oxygenator"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "278": {
       "hash": "017d43001ef5b611f043342775c89730791a2503",
       "len": 1481,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "279": {
       "hash": "53b38d64ac0aa006bdb90eca1f07f26e24aae091",
       "len": 1606,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "mmol→mom"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "280": {
       "hash": "bb1335d26d8c89c208cd196c5dfe5d1f9a8c806b",
       "len": 1299,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "281": {
       "hash": "0452353e8b5a9e9139da8a6fd30e2c2662b20a11",
       "len": 1045,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
-        "elsevier→levier",
+        "elsevier→elzevir",
         "driscoll",
         "earis",
         "pathophysiology",
@@ -3633,21 +3911,23 @@
         "mosenifar",
         "eds→ends"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "282": {
       "hash": "ae784d658583d109765de379c4b3822d430a3224",
       "len": 1587,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "283": {
       "hash": "e3a626da681d8a95c7592b667b53b8cec5a296b1",
       "len": 2568,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "furosemide",
@@ -3657,13 +3937,14 @@
         "spironolactone",
         "triamterene"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "284": {
       "hash": "98411219128ca166534765554e087f200985a803",
       "len": 2594,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lactamase",
         "amoxiclav",
@@ -3683,13 +3964,14 @@
         "coli",
         "spp"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "285": {
       "hash": "52f530344a45ef895a9a9aa5663f0ed80e5cbd7f",
       "len": 1494,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "spp",
         "milleri",
@@ -3705,54 +3987,59 @@
         "aeruginosa",
         "klebsiella"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "286": {
       "hash": "2d7e159537991061fd5ba05f5e33dd21d1114a84",
       "len": 2741,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rifampin",
         "pyrazinamide",
         "ethambutol"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "287": {
       "hash": "fd37e5ac356af00f56cdeb0af625bac61f9c317a",
       "len": 3294,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bleomycin",
         "tetracyclin→tetracycline",
         "benzodiazepine",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "288": {
       "hash": "43276b31656ebad6a2ca2684592a72f6d480d314",
       "len": 2873,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "289": {
       "hash": "91f1d2d7b5335b2bc7118064dc59010cbeba3aac",
       "len": 1723,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "290": {
       "hash": "ff902eeed34d2bed7d57597911c114b8d1abb07e",
       "len": 2100,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "levofloxacin",
         "amikacin",
@@ -3760,32 +4047,35 @@
         "ceftazidim",
         "azithromycin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "291": {
       "hash": "1e89a4b6035d0cb974ea16e37517a6f7fe57eb7c",
       "len": 1797,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "292": {
       "hash": "6e2ab4b17ee8a58cbb8097fc8bad25c19ad400c5",
       "len": 1517,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "josé",
         "porcel"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "293": {
       "hash": "91e1650f63237e16d074b0efcf825da89901b79c",
       "len": 2068,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "josé",
         "altmann",
@@ -3805,137 +4095,152 @@
         "eds→ends",
         "fishman"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "294": {
       "hash": "94bfb8d0c7be5719e9041c46d024bd4470440f5a",
       "len": 1428,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "295": {
       "hash": "11dd2ae582380b0433fa6185c8e22c7a7f444847",
       "len": 1515,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "intl",
         "vyaire",
         "lidocain→lidocaine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "296": {
       "hash": "dff86c9fa57a6bf10dd47385f83ea87d8f6a308e",
       "len": 1282,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "297": {
       "hash": "e3aff5a7f7020b898b9e56bf4c468b4c40835578",
       "len": 1743,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "labo"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "298": {
       "hash": "bae39cf344a0b982b6890bd3ea873f4af1847019",
       "len": 1584,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "299": {
       "hash": "4c808cd2730a3ced4c632fe3cd4df445c2477961",
       "len": 900,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "kellum",
         "crit"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "300": {
       "hash": "bf3f81dfdc3e27918294ae417ebf0e4718a3e09d",
       "len": 1454,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "301": {
       "hash": "1f965fb5ea2049c5afa4e40837af67d23a2e82a5",
       "len": 515,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "302": {
       "hash": "aa720f1be18820e52bb63ee000ff077670e29878",
       "len": 630,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "303": {
       "hash": "b8e757fc32d314a188b69f492429b167a30ecc88",
       "len": 1921,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "304": {
       "hash": "d8ff5fcf5afeae04a7070d5e9e54790b85bb2922",
       "len": 2374,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "305": {
       "hash": "64288a513b34c46d79812b262053314c56b5f8ed",
       "len": 1866,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "306": {
       "hash": "770f632def7a051a66427a96da248cf486f2e024",
       "len": 2005,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "307": {
       "hash": "e54ef16d726befdf45af4528615841cb5b6f888c",
       "len": 1763,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "308": {
       "hash": "01f9054c6f4186dfb646b46a78c4cf6a555ea2ce",
       "len": 1899,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "salbutamol",
         "propionate",
@@ -3945,21 +4250,23 @@
         "ipratropium",
         "colisti"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "309": {
       "hash": "da9fe3f91b58facc79c2401ad0c3847501517ddd",
       "len": 1249,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "310": {
       "hash": "2466e30e66bfc586652bfa75ffe5061de8d6b774",
       "len": 1930,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "usmani",
         "ther",
@@ -3972,60 +4279,66 @@
         "nebulizers",
         "sanchis"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "312": {
       "hash": "346fe48d35f9ac540c46e16bd08d6401181135b3",
       "len": 15,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "313": {
       "hash": "4048e23d24bf3c1b7aa6dc18d4d8d92e19892859",
       "len": 2154,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "314": {
       "hash": "08c9b3c32e5531887022d856997451ac89b9d307",
       "len": 2978,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "microalbumin",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "315": {
       "hash": "25fa178ad1d50c827151843f605df60b958766fc",
       "len": 1677,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "statin→station",
         "angiotensin",
         "mmol→mom"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "316": {
       "hash": "d441aac4293e81a24c83a21023566881ae311619",
       "len": 2396,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:13+00:00"
     },
     "317": {
       "hash": "4404d40e03b3c529db7d48f9e0167c4c78ee2ea1",
       "len": 3116,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "calci→cali",
@@ -4034,13 +4347,14 @@
         "phospho→phosphor",
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "318": {
       "hash": "53639755301f9be4e61fb46221dfb0941bf69214",
       "len": 3266,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "thiazide→thiazine",
@@ -4054,13 +4368,14 @@
         "natribicarbonat",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "319": {
       "hash": "471aa260087aada9c5e89d6b2f8bb6aed1588646",
       "len": 3178,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calcitriol",
         "calci→cali",
@@ -4076,42 +4391,46 @@
         "transferrin",
         "folate→foliate"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "320": {
       "hash": "2db6dd180bb700f665f9e5833a528996eb4b99f1",
       "len": 3020,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "erythropoetin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "321": {
       "hash": "94313d77a11209b5ba17a169876e2295be95878b",
       "len": 2864,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "demopressine",
         "vaccin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "322": {
       "hash": "f96c156e36c782df6a8197596a47ff7fff5397a8",
       "len": 1985,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "323": {
       "hash": "aeea27ce2af6f8832c9430e12c0323289d18ba65",
       "len": 2118,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "perindopril",
@@ -4121,45 +4440,49 @@
         "kayexalate",
         "µmol"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "324": {
       "hash": "2dd8c6f9dfd4c291bf42aff942787dd36e61d6c2",
       "len": 1896,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ferritine",
         "transferrin",
         "erythropoietin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "325": {
       "hash": "7926626679ef6da6710549072adc547694e12fb9",
       "len": 628,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nephrology"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "326": {
       "hash": "548e9feb2e7000ecf0f3da2fca33bc86e64118b8",
       "len": 1830,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nitơ"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "327": {
       "hash": "1a1cd8b9d09ef0fbf95320d4d5d92838fb75fe1a",
       "len": 1420,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calci→cali",
         "nonsteroid",
@@ -4167,13 +4490,14 @@
         "angiotensin",
         "glomerular"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "328": {
       "hash": "9125dba838c18712551634ee4613fc5a1642a092",
       "len": 2332,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prostaglandin",
         "angiotensin",
@@ -4181,55 +4505,60 @@
         "methicilline",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "329": {
       "hash": "67d6b9cf8d0ae16751bdf1f394c0c97b962733d0",
       "len": 1560,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glomerular",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "330": {
       "hash": "000eeecb554fbb2b4d2d304d60cfe7abe70a74f1",
       "len": 2279,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "eosinophile",
         "ethylen",
         "indinavir",
         "sulfadiazine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "331": {
       "hash": "58276377fad8ee575ad18b2b694b31df8fd85358",
       "len": 2143,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "332": {
       "hash": "d3fe26695d9605a9a19519df83afa91e97d893fd",
       "len": 2118,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "333": {
       "hash": "0bb81521e9925d0fcf741c479fc99b750e24c518",
       "len": 1545,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "iod→i'd",
         "acetylcystein",
@@ -4242,25 +4571,27 @@
         "tacrolimus",
         "nonsteroid"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "334": {
       "hash": "1783029c45c700aedeea8c26d8a5ca9a683c42af",
       "len": 1814,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cryoglobulin",
         "angiotensin",
         "antobody"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "335": {
       "hash": "4ca0f09b3f3d8c309927882ab71e5bdeb91eb6d2",
       "len": 2381,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "ceton",
@@ -4269,13 +4600,14 @@
         "hormon",
         "erythropoietin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "336": {
       "hash": "90033ae5cefb138dff8d8423535dadae8952e728",
       "len": 1896,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "aminoglycoside",
         "allopurinol",
@@ -4283,13 +4615,14 @@
         "natri→nature",
         "vasopressin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "337": {
       "hash": "603e92e9bf16646296a52d91da4196da92e871b4",
       "len": 1705,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "gluconate",
         "mmol→mom",
@@ -4300,86 +4633,94 @@
         "magne→magnet",
         "nitơ"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "338": {
       "hash": "3fce0a2698f675be8caae24bdf73ac70068c67d8",
       "len": 2221,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natribicarbonate",
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "339": {
       "hash": "04b37b0269bd5746c71d6c23495ccad53b781a6c",
       "len": 1572,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "creatinin→creatinine",
         "bellomo",
         "crit",
         "rahman"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "340": {
       "hash": "5a82801fbb15e54cc730049c90db677efbcf233d",
       "len": 2307,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "asymtomatic"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "341": {
       "hash": "d583fc9883964f627b895a414c51bb8b82be2d1c",
       "len": 2231,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "342": {
       "hash": "eeaf7c5bf02b64127d4578d0e914d80ab578df60",
       "len": 3537,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "343": {
       "hash": "a5e403de657a7a26c5fc0e97b7055fdbb7d59eb6",
       "len": 2483,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coli",
         "fimbriae",
         "aerobactin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "344": {
       "hash": "052c5668649355d4d89cca95fb87c4116b389f0b",
       "len": 3049,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coli",
         "saprophyticus"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "345": {
       "hash": "f700123deb8ad37eaadddcb0c2e2946728dc4312",
       "len": 1842,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enterococci",
         "coli",
@@ -4392,26 +4733,28 @@
         "pseudomonas",
         "saprophyticus"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "346": {
       "hash": "f802bd5c7e4dc2eb771af7113c6d4fffbde71069",
       "len": 3008,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trachomatis",
         "gonorrhoeae",
         "spp",
         "vaginalis"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "347": {
       "hash": "6fe088df7cab82ed8e14cf5d491bf70cb934cffb",
       "len": 2028,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nitrofurantoin",
         "monohydrate",
@@ -4429,13 +4772,14 @@
         "ofloxacin",
         "coli"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "348": {
       "hash": "5efaaa26eece3f98a050b64b3225503195e787f7",
       "len": 3230,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fluoroquinolone",
         "fluoroquinolones",
@@ -4456,13 +4800,14 @@
         "nitrofurantoin",
         "fosfomycin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "349": {
-      "hash": "75f729d65053ce6a1dc7d7198629b4191784d48c",
-      "len": 2117,
+      "hash": "347b9c9b32a56dbcf4b65325f974a8ddff74f161",
+      "len": 2657,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lactamase",
         "sulbactam",
@@ -4491,13 +4836,14 @@
         "vancomycin",
         "methicillin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "350": {
       "hash": "46a3a912ea86013c64ac6b20190de0a4fd9c8883",
       "len": 2196,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ciprofloxacin",
         "fluoroquinolone",
@@ -4509,13 +4855,14 @@
         "enterococci",
         "carbapenem"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "351": {
       "hash": "716ac95ea5908919471cf47dd3351eb9f2b507f1",
       "len": 3002,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mirabilis",
         "spp",
@@ -4526,13 +4873,14 @@
         "methicillin",
         "vancomycin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "352": {
       "hash": "0b98926a0c4e9d05f7ca1b00a2a3ff6e8b129d41",
       "len": 3288,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coli",
         "enterococci",
@@ -4541,24 +4889,26 @@
         "mirabilis",
         "ceton"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "353": {
       "hash": "2f9214300c5fae337aa32ffd2f2c109615c82dea",
       "len": 2597,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fluoroquinolone",
         "coliform"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "354": {
       "hash": "2a4ecdb590e773f85af78c61320d120c8aa48820",
       "len": 1360,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trimethoprim",
         "sulfamethoxazole",
@@ -4574,13 +4924,14 @@
         "ceftriaxone",
         "meropenem"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "355": {
       "hash": "3037959be284f3345240c978b8c75f0b07de2c6f",
       "len": 937,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hooton",
         "nicolle",
@@ -4588,135 +4939,147 @@
         "trautner",
         "liang"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "356": {
       "hash": "869963e39f1f411116254a8b81cc7e38fcb5b2e6",
       "len": 1993,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "357": {
       "hash": "137102d5a24c3efd3d24fb0aac5af7b1425b856c",
       "len": 3057,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "creatinin→creatinine",
         "albmin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "358": {
       "hash": "bdc3cbcf99a533b2c9af296a1f3cdeaaa51211dc",
       "len": 3051,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "iod→i'd"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "359": {
       "hash": "c5f89d4106d2de7286b1cd1c5ac1813594b0d3dc",
       "len": 2258,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phospho→phosphor",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "360": {
       "hash": "1d1d2cd7bbfa9bece58305946021111aec7b7e89",
       "len": 2150,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "361": {
       "hash": "8b5111cfb0066c04325b7e8c41bae1888540fc9e",
       "len": 1632,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "insuline"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "362": {
       "hash": "2f16f90e2f37190a59bb9a08064fb605bdebdd82",
       "len": 2171,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glycated",
         "fructosamine",
         "carbamyl"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "363": {
       "hash": "f74cfce34afaa083db86ac663d6965f6d897f8d7",
       "len": 2645,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "angiotensin",
         "inflammasome"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "364": {
       "hash": "9ebcb3c58a31d2917c5df5129195c236ca1e6776",
       "len": 1877,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "insulins",
         "glucosidase"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "365": {
       "hash": "aa0cad867731d50cd0d248c729164103bceb9184",
       "len": 2689,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "canagliflozin",
         "empagliflozin",
         "dapagliflozin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "366": {
       "hash": "45147b142a704f3e2b53e9565b75ed7ef86e31bf",
       "len": 2728,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "microalbumin",
         "creatinin→creatinine",
         "natri→nature",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "367": {
       "hash": "1cddfb884ccba3a337586507c71397a15c00d030",
       "len": 2987,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "thiazide→thiazine",
         "calci→cali",
@@ -4726,115 +5089,126 @@
         "eplerenone",
         "finerenone"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "368": {
       "hash": "5d12e739f57e994fae1cbe63c074a4a676609539",
       "len": 2561,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "angiotensin",
         "creatinin→creatinine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "369": {
       "hash": "b1fa4ed1270d9af00dce17919f3dcc01b8f16256",
       "len": 1649,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "microalbumin",
         "angiotensin"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "370": {
       "hash": "a3d57dd8cee85a23e6898b14ebc083a9916fa7c7",
       "len": 1698,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fornoni",
         "najafian",
         "eds→ends",
-        "elsevier→levier",
+        "elsevier→elzevir",
         "feehally",
         "floege",
         "tonelli",
         "nephrology"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "371": {
       "hash": "3363d9780eed939480f22a095705ecb317499962",
       "len": 1390,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "372": {
       "hash": "0c85cbd1b2782365032f7c93ea71e75b1420dfbf",
       "len": 2098,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "373": {
       "hash": "a4011d1aabc978d38c301b19a740922eb7f82168",
       "len": 2553,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "catecholamine",
         "hydroxysteroids"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "374": {
       "hash": "92042b8c466209fd22aa4714317aaa28d7663ee7",
       "len": 2617,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "povidine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "375": {
       "hash": "90b0490262c6a969441d5cbc60da0e3f5b0e84d6",
       "len": 1744,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pre"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "376": {
       "hash": "c0dce404ae02034883a57837715f5ab41de83190",
       "len": 1093,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "377": {
       "hash": "9f53af340198fef0a988a8ef6c1a8bfeb75356cb",
       "len": 2464,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "378": {
       "hash": "befa257c8c7f839df40fe2ea5bec282b5af2f509",
       "len": 2054,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bilirubin",
         "oxy→ox",
@@ -4843,94 +5217,102 @@
         "urobilin",
         "trichomonas"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "379": {
       "hash": "496517999735bdbff1b4b51d19eae214af97946d",
       "len": 1549,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "380": {
       "hash": "c36b92b13fa993f1115b0930f58cc16cd4c82907",
       "len": 979,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bilirubin",
         "urobilinogen"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "381": {
       "hash": "51da10dfa73638f38342abeeb32cfc8d0aef2558",
       "len": 1887,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "allopurinol",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "382": {
       "hash": "c869dd93173c90a4863e03ba67f0145ebdefd6de",
       "len": 2021,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "ivabradine",
         "pre"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "383": {
       "hash": "be38a5b99324636a97edcb47967f0677f0011908",
       "len": 2203,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nicorandil",
         "ranolazine",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "384": {
       "hash": "72e5e354f4edf29ce793e0e62357b4e000541d7f",
       "len": 1724,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trimetazidine"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "385": {
       "hash": "5598120cc8c21fec8c7a19281588de2666fc71b6",
       "len": 1780,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vnuhp",
         "vnuhcm",
         "edu"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     },
     "386": {
       "hash": "e29bab348269bd36fa436421c15992e493abb461",
       "len": 216,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bomonnoikhoaytphcm",
         "edu"
       ],
-      "checked_at": "2026-12-02T05:56:26+00:00"
+      "checked_at": "2026-12-04T17:25:14+00:00"
     }
   }
 }

@@ -5,7 +5,7 @@ Dược lý học là môn học chuyên ngành trong đào tạo Dược sĩ. N
 Giáo trình **Dược lý học** được biên soạn căn cứ vào mục tiêu, yêu cầu đào tạo, khối lượng thời gian của môn Dược lý học trong chương trình đào tạo Dược sĩ. Giáo trình gồm 2 tập, với các chương như sau:
 
 Tập 1
-- Chương 1: Đại cương.
+# - Chương 1: Đại cương.
 - Chương 2: Thuốc tác động trên hệ thần kinh thực vật.
 - Chương 3: Thuốc tác động trên hệ thần kinh trung ương.
 - Chương 4: Thuốc tác động trên hệ tiêu hóa.
@@ -24,102 +24,106 @@ Cấu trúc của từng bài trong mỗi chương gồm: mục tiêu, nội dun
 
 Nhóm tác giả mong muốn giáo trình này sẽ giúp ích phần nào cho sinh viên và người đọc trong việc tìm hiểu và cập nhật lại kiến thức về Dược lý, góp phần vào sự nghiệp bảo vệ sức khỏe nhân dân và đồng thời cũng mong nhận được sự góp ý quý báu của các độc giả về những thiếu sót về hình thức lẫn nội dung của giáo trình.
 
-Tháng 8 năm 2024  
+Tháng 8 năm 2024
 **Các tác giả**
+
+<!-- toc:start -->
 
 # MỤC LỤC
 
-Lời nói đầu ................................................................................................................. iii
-Danh mục từ viết tắt ................................................................................................... vii
+Lời nói đầu................................................................................................................. iii
+Danh mục từ viết tắt................................................................................................... vii
 
-**Chương 1. Đại cương** .............................................................................................. 1
-- Bài 1. Giới thiệu về dược lý ................................................................................... 2
+**Chương 1. Đại cương**.............................................................................................. 1
+- Bài 1. Giới thiệu về dược lý................................................................................... 2
   *Trần Mạnh Hùng*
-- Bài 2. Cơ chế tác động của thuốc ........................................................................... 7
+- Bài 2. Cơ chế tác động của thuốc........................................................................... 7
   *Trần Mạnh Hùng*
-- Bài 3. Các yếu tố ảnh hưởng đến tác động của thuốc ............................................ 23
+- Bài 3. Các yếu tố ảnh hưởng đến tác động của thuốc............................................ 23
   *Trần Mạnh Hùng*
 
-**Chương 2. Thuốc tác động trên hệ thần kinh thực vật** .......................................... 37
-- Bài 4. Đại cương về hệ thần kinh thực vật ........................................................... 38
+**Chương 2. Thuốc tác động trên hệ thần kinh thực vật**.......................................... 37
+- Bài 4. Đại cương về hệ thần kinh thực vật........................................................... 38
   *Huỳnh Ngọc Trinh*
-- Bài 5. Thuốc cường đối giao cảm ......................................................................... 45
+- Bài 5. Thuốc cường đối giao cảm......................................................................... 45
   *Huỳnh Ngọc Trinh*
-- Bài 6. Thuốc liệt đối giao cảm ............................................................................... 56
+- Bài 6. Thuốc liệt đối giao cảm............................................................................... 56
   *Huỳnh Ngọc Trinh*
-- Bài 7. Thuốc chống co thắt cơ trơn hướng cơ ........................................................ 65
+- Bài 7. Thuốc chống co thắt cơ trơn hướng cơ........................................................ 65
   *Huỳnh Ngọc Trinh*
-- Bài 8. Thuốc liệt hạch và thuốc giãn cơ xương .................................................... 70
+- Bài 8. Thuốc liệt hạch và thuốc giãn cơ xương.................................................... 70
   *Huỳnh Ngọc Trinh*
-- Bài 9. Thuốc cường giao cảm ................................................................................ 76
+- Bài 9. Thuốc cường giao cảm................................................................................ 76
   *Huỳnh Ngọc Trinh*
-- Bài 10. Thuốc liệt giao cảm ................................................................................... 92
+- Bài 10. Thuốc liệt giao cảm................................................................................... 92
   *Huỳnh Ngọc Trinh*
 
-**Chương 3. Thuốc tác động trên thần kinh trung ương** ........................................ 101
-- Bài 11. Thuốc giảm đau opioid ............................................................................ 102
+**Chương 3. Thuốc tác động trên thần kinh trung ương**........................................ 101
+- Bài 11. Thuốc giảm đau opioid............................................................................ 102
   *Mai Huỳnh Như, Đỗ Thị Hồng Tươi, Trần Mạnh Hùng*
-- Bài 12. Thuốc ngủ, an thần, giải lo âu .................................................................. 115
+- Bài 12. Thuốc ngủ, an thần, giải lo âu.................................................................. 115
   *Đỗ Thị Hồng Tươi*
-- Bài 13. Thuốc gây tê ............................................................................................. 132
+- Bài 13. Thuốc gây tê............................................................................................. 132
   *Đỗ Thị Hồng Tươi*
-- Bài 14. Thuốc gây mê ........................................................................................... 144
+- Bài 14. Thuốc gây mê........................................................................................... 144
   *Đỗ Thị Hồng Tươi*
 
-Bài 15. Thuốc trị động kinh .................................................................................... 161
+Bài 15. Thuốc trị động kinh.................................................................................... 161
 Đỗ Thị Hồng Tươi
 
-Bài 16. Thuốc trị trầm cảm ...................................................................................... 182
+Bài 16. Thuốc trị trầm cảm...................................................................................... 182
 Đỗ Thị Hồng Tươi
 
-Bài 17. Thuốc trị loạn thần ...................................................................................... 197
+Bài 17. Thuốc trị loạn thần...................................................................................... 197
 Đỗ Thị Hồng Tươi
 
-Bài 18. Thuốc kích thích thần kinh trung ương ...................................................... 210
+Bài 18. Thuốc kích thích thần kinh trung ương...................................................... 210
 Đỗ Thị Hồng Tươi
 
-**Chương 4. Thuốc tác động trên hệ tiêu hóa** ...................................................... 221
+**Chương 4. Thuốc tác động trên hệ tiêu hóa**...................................................... 221
 
-Bài 19. Thuốc điều trị viêm, loét dạ dày – tá tràng ................................................ 222
+Bài 19. Thuốc điều trị viêm, loét dạ dày – tá tràng................................................ 222
 Nguyễn Ngọc Phúc
 
-Bài 20. Thuốc điều trị tiêu chảy .............................................................................. 235
+Bài 20. Thuốc điều trị tiêu chảy.............................................................................. 235
 Nguyễn Ngọc Phúc
 
-Bài 21. Thuốc nhuận tràng ..................................................................................... 245
+Bài 21. Thuốc nhuận tràng..................................................................................... 245
 Nguyễn Ngọc Phúc
 
-Bài 22. Thuốc chống nôn ........................................................................................ 254
+Bài 22. Thuốc chống nôn........................................................................................ 254
 Nguyễn Ngọc Phúc
 
-**Chương 5. Thuốc tác động trên hệ hô hấp** ........................................................ 263
+**Chương 5. Thuốc tác động trên hệ hô hấp**........................................................ 263
 
-Bài 23. Thuốc trị hen phế quản ................................................................................ 264
+Bài 23. Thuốc trị hen phế quản................................................................................ 264
 Trần Mạnh Hùng
 
-Bài 24. Thuốc trị ho – long đàm, tiêu đàm ............................................................. 288
+Bài 24. Thuốc trị ho – long đàm, tiêu đàm............................................................. 288
 Trần Mạnh Hùng
 
-**Chương 6. Thuốc tác động trên hệ miễn dịch** .................................................... 299
+**Chương 6. Thuốc tác động trên hệ miễn dịch**.................................................... 299
 
-Bài 25. Thuốc giảm đau-hạ sốt-kháng viêm ........................................................... 300
+Bài 25. Thuốc giảm đau-hạ sốt-kháng viêm........................................................... 300
 Huỳnh Ngọc Trinh
 
-Bài 26. Thuốc kháng histamin $\text{H}_1$ ........................................................................ 318
+Bài 26. Thuốc kháng histamin $\text{H}_1$........................................................................ 318
 Trần Mạnh Hùng
 
-**Chương 7. Vitamin và các thuốc khác** ................................................................ 327
+**Chương 7. Vitamin và các thuốc khác**................................................................ 327
 
-Bài 27. Vitamin ........................................................................................................ 328
+Bài 27. Vitamin........................................................................................................ 328
 Nguyễn Ngọc Phúc
 
-Bài 28. Thuốc điều trị thiếu máu ............................................................................. 346
+Bài 28. Thuốc điều trị thiếu máu............................................................................. 346
 Nguyễn Ngọc Phúc
 
-Bài 29. Thuốc trị loãng xương ................................................................................ 354
+Bài 29. Thuốc trị loãng xương................................................................................ 354
 Mai Huỳnh Như, Trần Mạnh Hùng
 
-**Đáp án câu hỏi lượng giá** .................................................................................... 373
+**Đáp án câu hỏi lượng giá**.................................................................................... 373
+
+<!-- toc:end -->
 
 # DANH MỤC TỪ VIẾT TẮT
 
@@ -232,7 +236,7 @@ Mai Huỳnh Như, Trần Mạnh Hùng
 | VTA | Ventral tegmental area | Vùng não thất |
 | WHO | World health organization | Tổ chức Y tế Thế giới |
 
-# Chương 1. ĐẠI CƯƠNG
+## Chương 1. ĐẠI CƯƠNG
 
 # Bài 1. GIỚI THIỆU VỀ DƯỢC LÝ
 
@@ -274,7 +278,7 @@ Theo định nghĩa chung của Cục Quản lý Thực phẩm và Dược phẩ
 
 Thuốc có thể là các thảo dược, động vật, vi sinh vật hoặc các chất hóa học, thành phần chiết xuất được phân lập từ thực vật, động vật, vi sinh vật hoặc có thể được tạo ra bằng công nghệ hóa học hay công nghệ sinh học.
 
-## 1.3. Danh pháp của thuốc
+### 1.3. Danh pháp của thuốc
 
 **Danh pháp hóa học**: mỗi thuốc có danh pháp hóa học riêng dựa trên công thức và cấu tạo hóa học. Danh pháp hóa học mô tả chính xác công thức phân tử của thuốc.
 
@@ -290,9 +294,9 @@ Ví dụ: “Panadol” là “biệt dược” chứa hoạt chất là parace
 
 “Paracetamol 500 mg STADA” là tên thương mại của paracetamol do công ty Stada sản xuất và là một dạng “generic” của Panadol.
 
-# 2. LỊCH SỬ RA ĐỜI CỦA DƯỢC LÝ
+## 2. LỊCH SỬ RA ĐỜI CỦA DƯỢC LÝ
 
-## 2.1. Lịch sử
+### 2.1. Lịch sử
 
 **Lịch sử ra đời**
 
@@ -357,19 +361,19 @@ Dược lý học phát triển vượt bậc, vì thế, các nhánh chuyên s�
    C. Thuốc chứa hoạt chất tương tự thuốc phát minh nhưng đã hết bản quyền
    D. Thuốc chứa hoạt chất là paracetamol
 5. Tên gọi nào dưới đây được xem là tên gọi chung quốc tế của thuốc:
-   A. Panadol  
+   A. Panadol
    C. Efferalgan
-   B. Paracetamol  
+   B. Paracetamol
    D. Tylenol
 6. Danh pháp hóa học là danh pháp thường được sử dụng cho các thuốc:
-   A. Đúng  
+   A. Đúng
    B. Sai
 7. Trình bày sự ra đời của "Dược lý học".
 8. Trình bày sự khác nhau giữa "Dược lực học" và "Dược động học".
 9. Giải thích mối liên quan giữa "Dược lý học" và các lĩnh vực khoa học khác.
 10. Giải thích các nhánh chuyên sâu của "Dược lý học".
 
-# Bài 2. CƠ CHẾ TÁC ĐỘNG CỦA THUỐC
+## Bài 2. CƠ CHẾ TÁC ĐỘNG CỦA THUỐC
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -388,9 +392,9 @@ Thuốc khi vào trong cơ thể có thể tác động trên nhiều đích kh�
 - Enzym.
 - Chất vận chuyển.
 
-## 1.1. Đích tác động là thụ thể
+### 1.1. Đích tác động là thụ thể
 
-### 1.1.1. Định nghĩa
+#### 1.1.1. Định nghĩa
 
 **Thụ thể (receptor)** là những phân tử protein nằm xuyên màng tế bào (một số nằm trong bào tương và nhân) có thể gắn đặc hiệu hoặc chọn lọc với một số chất nội sinh hoặc ngoại sinh (phối tử/thuốc) để tạo ra đáp ứng của tế bào. Thụ thể bao gồm ba thành phần:
 
@@ -404,7 +408,7 @@ Thuốc tác động lên đích là thụ thể thường phân thành hai nhó
 
 Hình 2.1. Thụ thể và các vị trí gắn.
 
-## 1.1.2. Chất chủ vận, chất đối kháng
+#### 1.1.2. Chất chủ vận, chất đối kháng
 
 **Chất chủ vận (agonist)** là chất có thể gắn đặc hiệu vào thụ thể và hoạt hóa thụ thể. Chất chủ vận khi hoạt hóa thụ thể có thể gây tác động trực tiếp lên tế bào bằng cách đóng hay mở kênh ion, hoặc gián tiếp qua cơ chế truyền tin vào nội bào từ đó gây hoạt hóa hay ức chế enzym, điều biến kênh ion hay tác động lên quá trình sao chép ADN.
 
@@ -421,7 +425,7 @@ Hình 2.1. Thụ thể và các vị trí gắn.
 
 Hình 2.2. Tác động của chất nội sinh (hormon, chất dẫn truyền thần kinh), chất chủ vận và chất đối kháng trên thụ thể.
 
-## 1.1.3. Tương tác giữa thuốc và thụ thể
+#### 1.1.3. Tương tác giữa thuốc và thụ thể
 
 Thuốc khi đến được thụ thể sẽ tương tác với thụ thể (gắn vào thụ thể). Khả năng gắn của thuốc vào thụ thể phụ thuộc vào ái lực gắn. Ái lực của thuốc với thụ thể được quyết định bởi nhiều yếu tố sau:
 
@@ -438,7 +442,7 @@ Bên cạnh đó, sự tương tác của thuốc với thụ thể còn tùy th
 **Hình 2.3.** Tương tác thuốc với thụ thể.
 *Các liên kết được tạo ra từ các nhóm ($-\text{NH}_3^+$, $-\text{OH}$ của phân tử thuốc với các nhóm $-\text{COOH}$, $-\text{OH}$ từ các acid amin như aspartat [Asp] và serin [Ser] trên thụ thể.*
 
-## 1.1.4. Kết quả của tương tác giữa thuốc và thụ thể
+#### 1.1.4. Kết quả của tương tác giữa thuốc và thụ thể
 
 Thuốc là chất chủ vận khi tương tác với thụ thể sẽ hoạt hóa thụ thể và gây đáp ứng tế bào. Tuy nhiên, thuốc phải hoạt hóa một số lượng thụ thể nhất định để đáp ứng tế bào tạo ra tác động có ý nghĩa về mặt sinh lý hoặc chức năng thì mới có thể xem là gây ra tác động dược lý. Khi thuốc tạo ra một tác động dược lý có ý nghĩa thì được xem là đạt ngưỡng khởi phát (liều tối thiểu gây tác động mong muốn). Khi thuốc đã tạo ra một đáp ứng tối đa thì được xem là đạt ngưỡng bão hòa. Nồng độ thuốc dưới ngưỡng khởi phát sẽ không tạo ra được tác động dược lý và nồng độ thuốc trên ngưỡng bão hòa sẽ không làm tăng thêm tác động.
 
@@ -452,7 +456,7 @@ Một phân tử khác tham gia vào tác động của thuốc chính là phân
 
 Hình 2.4. Tương tác giữa chất chủ vận, chất đối kháng với thụ thể và phân tử hiệu ứng.
 
-## 1.1.5. Hiệu quả của đáp ứng
+#### 1.1.5. Hiệu quả của đáp ứng
 
 Cường độ đáp ứng của một thuốc lệ thuộc vào nồng độ thuốc, số lượng thụ thể tham gia và số lượng phức hợp “thuốc-thụ thể” được tạo ra. Thuốc có ái lực càng cao với thụ thể thì khả năng tạo ra phức hợp “thuốc-thụ thể” càng nhiều. Tuy nhiên, hiệu quả của đáp ứng lệ thuộc vào khả năng tương tác với phân tử hiệu ứng. Nếu phức hợp thuốc-thụ thể không tương tác được với phân tử hiệu ứng thì hiệu quả của đáp ứng sẽ không xảy ra.
 
@@ -506,7 +510,7 @@ Liều gây chết 50% (Lethal dose 50% - $\text{LD}_{50}$): là liều gây ch�
 
 Chỉ số trị liệu (Therapeutic index - TI): là tỷ số giữa $\text{TD}_{50}$ và $\text{ED}_{50}$ ($\text{TD}_{50}/\text{ED}_{50}$) hoặc giữa $\text{LD}_{50}$ và $\text{ED}_{50}$ ($\text{LD}_{50}/\text{ED}_{50}$); chỉ số này càng lớn thì tính an toàn của thuốc càng cao.
 
-## 1.2. Đích tác động là kênh ion
+### 1.2. Đích tác động là kênh ion
 
 Một trong những đích tác động khác ngoài thụ thể chính là các kênh ion trên các tế bào. Sự hiện diện và vai trò quan trọng của các kênh ion trên tế bào thần kinh, tế bào cơ tim, mạch máu, tế bào cơ xương... đã giúp phát triển nhiều thuốc tác động theo cơ chế này.
 
@@ -515,7 +519,7 @@ Các nhóm thuốc tác động theo cơ chế này bao gồm:
 - Trên tim mạch: thuốc trị tăng huyết áp (chẹn kênh $\text{Ca}^{2+}$), thuốc trị loạn nhịp (chẹn kênh $\text{Na}^+$, $\text{K}^+$, $\text{Ca}^{2+}$)...
 - Trên cơ xương: thuốc giãn cơ (chẹn kênh $\text{Ca}^{2+}$)...
 
-### 1.2.1. Định nghĩa
+#### 1.2.1. Định nghĩa
 
 Kênh ion là những phân tử protein nằm xuyên màng tế bào (một số nằm trên lưới cơ tương) cho phép một số ion đặc hiệu đi qua.
 
@@ -532,7 +536,7 @@ Kênh ion có hai loại chính: kênh ion phụ thuộc điện thế và kênh
 
 **Hình 2.5.** Các loại kênh ion và cơ chế đóng mở.
 
-## 1.2.2. Đích tác động của thuốc là kênh ion
+#### 1.2.2. Đích tác động của thuốc là kênh ion
 
 Thuốc tác động trên đích là kênh ion thường bao gồm hai nhóm chính: thuốc chẹn kênh ion và thuốc điều biến kênh ion.
 
@@ -543,7 +547,7 @@ Thuốc tác động trên đích là kênh ion thường bao gồm hai nhóm ch
 
 **Hình 2.6.** Đích tác động của thuốc là kênh ion.
 
-## 1.3. Đích tác động là enzym
+### 1.3. Đích tác động là enzym
 
 Các enzym trong cơ thể cũng là một trong những đích tác động của thuốc. Nhiều thuốc kháng virus và ung thư tác động theo cơ chế ức chế enzym: thuốc ức chế protease, thuốc ức chế reverse transcriptase, thuốc ức chế tyrosine kinase, thuốc ức chế topoisomerase...
 
@@ -559,7 +563,7 @@ Thuốc tác động trên enzym có thể chia thành ba nhóm chính:
 
 **Hình 2.7.** Các ví dụ về đích tác động của thuốc là enzym.
 
-## 1.4. Đích tác động là chất vận chuyển
+### 1.4. Đích tác động là chất vận chuyển
 
 Hệ thống chất vận chuyển cũng là một đích phổ biến của thuốc. Đa số thuốc tác động trên chất vận chuyển thường thể hiện tác động ức chế. Một số trường hợp thể hiện tác động vận chuyển sai cơ chất.
 
@@ -606,13 +610,13 @@ Một số nhóm thuốc tác động qua cơ chế gắn vào thụ thể liên
 
 - Nhóm thuốc tác động trên thụ thể glutamat gắn với kênh $\text{Ca}^{2+}/\text{Na}^{+}$: glutamat là chất dẫn truyền thần kinh kích thích liên quan đến cơ chế hình thành trí nhớ và gây chết tế bào thần kinh. Thụ thể glutamat liên quan đến nhiều bệnh lý thần kinh như động kinh, Alzheimer, rối loạn trương lực cơ... Khi glutamat gắn lên vị trí gắn trên thụ thể glutamat, các kênh ion như $\text{Ca}^{2+}$, $\text{Na}^{+}$ mở ra và các ion này đi vào tế bào thần kinh gây khử cực tế bào thần kinh dẫn đến sự hoạt hóa nhiều vùng trong não. Nếu sự kích thích này kéo dài hoặc quá mức thì có thể gây chết tế bào thần kinh. Hiện nay, thụ thể này đang được nghiên cứu để phát triển các thuốc dùng trong điều trị các rối loạn liên quan đến thần kinh trung ương.
 
-## 2.2. Thụ thể gắn với protein G
+### 2.2. Thụ thể gắn với protein G
 
-### 2.2.1. Định nghĩa
+#### 2.2.1. Định nghĩa
 
 **Thụ thể gắn với protein G** (*G-protein coupled receptor*) là những thụ thể nằm trên màng tế bào mà khi một phối tử gắn vào thụ thể sẽ hoạt hóa thụ thể và protein G, từ đó truyền tín hiệu vào trong tế bào và gây ra đáp ứng tế bào.
 
-### 2.2.2. Cơ chế hoạt hóa và truyền tin
+#### 2.2.2. Cơ chế hoạt hóa và truyền tin
 
 **Protein G** nằm bên trong tế bào (protein nội bào) gồm 3 tiểu đơn vị: $\alpha$, $\beta$, $\gamma$, trong đó tiểu đơn vị $\alpha$ có nhiều loại khác nhau ($\alpha_s$, $\alpha_i$, $\alpha_q$) tùy vào loại thụ thể và phân tử hiệu ứng (*effector*). Ở trạng thái chưa hoạt hóa (phối tử chưa gắn vào thụ thể) protein G liên kết với GDP ("guanosine diphosphate").
 
@@ -629,7 +633,7 @@ Khi thuốc/phối tử gắn vào thụ thể, thụ thể sẽ được hoạt
 - PLC --> $\text{IP}_3$ --> $\text{Ca}^{2+}$
 - Đáp ứng tế bào
 
-## 2.2.3. Các nhóm thuốc tác động qua thụ thể gắn với protein G
+#### 2.2.3. Các nhóm thuốc tác động qua thụ thể gắn với protein G
 
 Một số thuốc tác động qua thụ thể gắn với protein G như thuốc cường giao cảm, thuốc cường đối giao cảm, thuốc tác động trên cơ trơn... Một số ví dụ về thuốc tác động qua thụ thể gắn với protein G được trình bày trong Bảng 2.1.
 
@@ -668,7 +672,7 @@ Thụ thể gắn với "serine/threonine kinase": đây là thụ thể của c
 
 **Hình 2.12.** Cơ chế truyền tin của thụ thể gắn với "tyrosine kinase, guanylyl cyclase".
 
-## 2.3.3. Các nhóm thuốc tác động qua thụ thể gắn với enzym
+#### 2.3.3. Các nhóm thuốc tác động qua thụ thể gắn với enzym
 
 Thụ thể gắn với "tyrosine kinase": đây là đích quan trọng của việc ra đời nhiều thuốc trị ung thư trúng đích. Thuốc tác động trên đích này gồm:
 
@@ -680,17 +684,17 @@ Thụ thể gắn với guanylyl cyclase: đây là đích của một số thu�
 
 Thụ thể gắn với serine/threonine kinase: hiện chưa có thuốc nào tác động theo cơ chế này được cấp phép lưu hành.
 
-## 2.4. Thụ thể nội bào
+### 2.4. Thụ thể nội bào
 
-### 2.4.1. Định nghĩa
+#### 2.4.1. Định nghĩa
 
 Thụ thể nội bào là những thụ thể nằm bên trong tế bào, thường là trong bào tương hoặc trong nhân tế bào. Thông thường các thuốc tác động trên thụ thể nội bào là những phân tử nhỏ kỵ nước do phải vượt qua được màng tế bào để tương tác với thụ thể.
 
-### 2.4.2. Cơ chế hoạt hóa và truyền tin
+#### 2.4.2. Cơ chế hoạt hóa và truyền tin
 
 Khi chưa tương tác với phối tử, thụ thể nội bào được giữ trong bào tương do sự liên kết với HSP (heat shock protein-protein sốc nhiệt). Khi phối tử gắn vào thụ thể, HSP tách ra và phức hợp thụ thể-phối tử sẽ di chuyển vào nhân tế bào. Phức hợp này sẽ dimer hóa và gắn lên vùng điều khiển hoạt động gen đặc hiệu trên ADN và khởi phát quá trình sao chép ADN. Phối tử tác động lên thụ thể nội bào có thể kích hoạt quá trình sao chép ADN một cách trực tiếp mà không cần thông qua các chất truyền tin nội bào. Protein được tổng hợp từ ADN gây ra đáp ứng tế bào.
 
-### 2.4.3. Các nhóm thuốc tác động qua thụ thể nội bào
+#### 2.4.3. Các nhóm thuốc tác động qua thụ thể nội bào
 
 Thuốc tác động trên đích là thụ thể nội bào bao gồm:
 
@@ -706,7 +710,7 @@ Ngoài những cơ chế tác động như trên, thuốc còn có thể tác đ
 
 Hình 2.13. Cơ chế truyền tin của thụ thể nội bào.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Protein nào dưới đây không phải là đích tác động của thuốc:
 A. Albumin
@@ -768,7 +772,7 @@ C. Tyrosine kinase
 B. Tyrosine phosphatase
 D. Guanylyl cyclase
 
-# Bài 3. CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN TÁC ĐỘNG CỦA THUỐC
+## Bài 3. CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN TÁC ĐỘNG CỦA THUỐC
 
 ## MỤC TIÊU BÀI HỌC
 1. Giải thích được các yếu tố ảnh hưởng đến tác động của thuốc.
@@ -833,7 +837,7 @@ Luyện tập thể dục thể thao có thể làm thay đổi một số thôn
 
 Luyện tập thể dục làm giảm lưu lượng máu đến gan nên có thể làm giảm thanh thải thuốc qua gan, đặc biệt các thuốc chuyển hóa chủ yếu ở gan. Bên cạnh đó lưu lượng máu tới thận giảm và tốc độ bài xuất nước tiểu giảm nên thanh thải thuốc qua thận cũng thay đổi.
 
-## 1.5. Ánh sáng mặt trời, ngày-đêm, mùa và áp suất khí quyển
+### 1.5. Ánh sáng mặt trời, ngày-đêm, mùa và áp suất khí quyển
 
 Ánh sáng mặt trời có thể ảnh hưởng đến tác động của thuốc và sự chuyển hóa thuốc trong cơ thể, vì thế có thể thay đổi đáp ứng của thuốc theo ngày-đêm, mùa.
 
@@ -843,7 +847,7 @@ Ngày và đêm cũng có thể ảnh hưởng đến hiệu quả của thuốc
 
 Áp suất khí quyển thay đổi do thay đổi độ cao cũng có thể tác động đến đáp ứng của thuốc. Áp suất khí quyển giảm kèm theo giảm lượng oxy trong không khí sẽ làm tăng tốc độ hô hấp, nhịp tim tăng vì thế cung lượng tim cũng tăng theo. Lượng hồng cầu trong máu tăng lên khi sống lâu ở vùng cao. Những yếu tố này có thể ảnh hưởng đến sự phân bố của thuốc.
 
-## 1.6. Tình trạng bệnh tật, viêm, nhiễm trùng
+### 1.6. Tình trạng bệnh tật, viêm, nhiễm trùng
 
 Tình trạng bệnh tật có thể ảnh hưởng đến đáp ứng của thuốc. Bệnh tật có thể làm thay đổi dược động học của thuốc cũng như dược lực học của thuốc và cả độc tính của thuốc.
 
@@ -853,7 +857,7 @@ Viêm là tình trạng thường gặp nhất và cũng là nguồn gốc của
 
 Tương tự như viêm, nhiễm trùng cũng làm thay đổi dược động học của thuốc do đó làm thay đổi đáp ứng của thuốc. Tình trạng nhiễm trùng gây hóa ứng động bạch cầu và tạo ra các cytokin gây viêm.
 
-## 1.7. Tình trạng đói khát, chế độ dinh dưỡng, rượu, bia
+### 1.7. Tình trạng đói khát, chế độ dinh dưỡng, rượu, bia
 
 Ở các bệnh nhân bị suy dinh dưỡng hoặc bị đói khát lâu ngày, nồng độ ptotein trong huyết thanh giảm vì thế tỷ lệ thuốc gắn với protein huyết tương giảm, tỷ lệ thuốc ở dạng tự do tăng lên nên đáp ứng của thuốc thay đổi. Đói khát, suy dinh dưỡng có thể gây sụt cân, phù, gan nhiễm mỡ, thiếu máu vì thế gây tác động đến chuyển hóa và phân bố thuốc. Tình trạng suy dinh dưỡng cũng làm teo niêm mạc đường tiêu hóa, làm giảm tưới máu ở ruột vì thế hấp thu thuốc giảm. Các hệ thống vận chuyển ở ruột cũng giảm hoạt động nên quá trình hấp thu và thanh thải qua ruột bị giảm.
 
@@ -861,13 +865,13 @@ Chế độ dinh dưỡng và thức ăn cũng gây nhiều ảnh hưởng đế
 
 Rượu, bia cũng làm thay đổi dược động học của thuốc. Việc sử dụng rượu, bia thường xuyên sẽ làm thay đổi thời gian lưu ở dạ dày và hoạt tính các CYP450 ở gan. Bia, rượu cũng làm tăng tác động ức chế thần kinh trung ương của các thuốc an thần gây ngủ, thuốc kháng histamin $H_1$, thuốc chống trầm cảm. Rượu, bia cũng làm tăng sinh khả dụng của nhiều thuốc trị đái tháo đường.
 
-## 1.8. Tình trạng căng thẳng, tâm thần, hành vi
+### 1.8. Tình trạng căng thẳng, tâm thần, hành vi
 
 Căng thẳng (stress) làm thay đổi sự phóng thích của nhiều hormon từ tuyến thượng thận, đồi thị và tuyến yên. Adrenalin và noradrenalin tác động trên các thụ thể adrenergic ở tim, mạch máu, gan, thận... làm thay đổi huyết động học và tưới máu đến các cơ quan này nên ảnh hưởng nhiều đến dược động học của thuốc. Một trong những tác động của tình trạng căng thẳng lên dược động học của thuốc là sự thay đổi chuyển hóa thuốc. Nhiều nghiên cứu chứng minh rằng tình trạng căng thẳng làm gia tăng sự biểu hiện các CYP450 và tăng hoạt tính chuyển hóa của các enzym này. Tình trạng căng thẳng cũng làm thay đổi lượng glutathion nội sinh nên cũng làm thay đổi các phản ứng chuyển hóa ở pha II. Trong chuỗi truyền tin tế bào do tình trạng căng thẳng gây ra, các cytokin gây viêm cũng được tiết ra và làm thay đổi sự biểu hiện các CYP450.
 
 Tình trạng tâm thần, thái độ/hành vi cũng có thể ảnh hưởng đến hiệu quả của thuốc điều trị. Sự thay đổi trạng thái tinh thần trong các bệnh hiểm nghèo như ung thư, HIV làm cho hiệu quả điều trị các bệnh khác có thể giảm đi. Một số liệu pháp tinh thần lại có thể làm tăng hiệu quả của liệu trình điều trị bằng thuốc. Thái độ/hành vi và mối quan hệ với bác sĩ trị liệu cũng tác động đến đáp ứng của thuốc. Một trong những thái độ/hành vi được nghiên cứu nhiều và được chứng minh là có tác động đến đáp ứng của thuốc chính là “niềm tin vào thuốc điều trị”. Bên cạnh đó, một mối quan hệ “tốt” giữa bệnh nhân và bác sĩ điều trị cũng giúp cải thiện hiệu quả lâm sàng.
 
-## 1.9. Chức năng các hệ cơ quan
+### 1.9. Chức năng các hệ cơ quan
 
 **Hệ tim mạch:** chức năng hệ tim mạch ảnh hưởng rất lớn đến đáp ứng của thuốc. Suy tim là một trong những bệnh lý ở tim ảnh hưởng rõ rệt đến dược động học của thuốc. Suy tim làm giảm tưới máu đến ruột nên ảnh hưởng đến hấp thu; giảm tưới máu đến gan và các cơ quan nên ảnh hưởng đến sự phân bố thuốc cũng như chuyển hóa thuốc; giảm tưới máu đến thận nên làm giảm đào thải qua thận. Bên cạnh đó, suy tim sung huyết làm tăng thể tích dịch ngoại bào, làm thay đổi các hormon của tuyến thượng thận và hệ renin-angiotensin-aldosteron (RAA) nên làm thay đổi thể tích phân bố của thuốc. Ngoài suy tim, xơ vữa mạch cũng tác động đến đáp ứng của thuốc. Xơ vữa mạch gây hẹp động mạch thận, làm giảm tưới máu thận nên ảnh hưởng đến thanh thải thuốc qua thận, đồng thời kích hoạt hệ RAA nên cũng làm thay đổi thể tích phân bố thuốc. Hẹp động mạch cảnh làm giảm tưới máu đến não nên giảm lượng thuốc phân bố vào não, đặc biệt các thuốc tác động đến thần kinh trung ương. Hẹp động mạch bụng và động mạch treo ở ruột cũng ảnh hưởng đến sự hấp thu thuốc cũng như chuyển hóa lần đầu ở ruột.
 
@@ -881,7 +885,7 @@ chu kỳ gan ruột, tác động đến sự nhũ hóa các thuốc tan trong l
 
 **Chức năng miễn dịch:** đáp ứng miễn dịch là nền tảng của phản ứng khác nhau trong một loạt các bệnh lý như bệnh miễn dịch, nhiễm trùng, tổn thương não, viêm và ung thư. Trong đáp ứng miễn dịch, các cytokin sẽ được phóng thích. Các cytokin sẽ tác động đến sự biểu hiện của hàng loạt các gen và protein tương ứng tham gia vào chuyển hóa và vận chuyển thuốc. Như đã trình bày trong Mục 1.6. ở trên, đặc tính dược động học và dược lực học của thuốc sẽ bị tác động do sự thay đổi biểu hiện các CYP450 và hệ thống vận chuyển thuốc.
 
-## 1.10. Tương tác thuốc
+### 1.10. Tương tác thuốc
 
 **Sơ đồ: Tương tác thuốc**
 - Tương tác thuốc --> Tương tác dược động
@@ -937,7 +941,7 @@ Dung nạp qua cơ chế thích nghi của tế bào:
 Dung nạp qua cơ chế thích nghi sinh lý:
 - Thay đổi cơ chế cân bằng bù trừ.
 
-## 2.2. Lệ thuộc thuốc
+### 2.2. Lệ thuộc thuốc
 
 ### Định nghĩa
 
@@ -987,7 +991,7 @@ Morphin thể hiện tác động giảm đau qua cơ chế hoạt hóa thụ th
 
 *Cơ chế lệ thuộc cocain:* chủ yếu là các thay đổi trên dẫn truyền các hệ monoaminergic.
 
-## 2.3. Dị ứng thuốc, quá mẫn thuốc
+### 2.3. Dị ứng thuốc, quá mẫn thuốc
 
 ### Định nghĩa
 **Dị ứng thuốc** *(Drug allergy)*: là một đáp ứng miễn dịch đặc hiệu biểu hiện cho tình trạng xảy ra phản ứng quá mẫn của thuốc. Dị ứng thuốc có thể xảy ra tức thời hoặc xảy ra chậm.
@@ -1078,7 +1082,7 @@ D. Miễn dịch nhanh
 9. Phân biệt “lạm dụng thuốc” và “dùng sai thuốc”.
 10. Giải thích cơ chế gây lệ thuộc opioid.
 
-# Chương 2.
+## Chương 2.
 THUỐC TÁC ĐỘNG
 TRÊN HỆ THẦN KINH THỰC VẬT
 
@@ -1115,7 +1119,7 @@ HỆ THẦN KINH THỰC VẬT
 **Hình 4.1.** Cấu trúc hệ thần kinh ngoại biên.
 *ACh: acetylcholin; M: muscarin; N: nicotin; Epi: epinephrin; NE: norepinephrin.*
 
-## 1.2. Sự dẫn truyền thần kinh thể dịch
+### 1.2. Sự dẫn truyền thần kinh thể dịch
 
 Một kích thích trên ngưỡng sẽ làm phát sinh điện thế hoạt động được truyền dọc theo sợi tiền hạch. Xung động thần kinh này làm phóng thích acetylcholin ở đầu tận cùng của sợi tiền hạch. Tại hạch TKTV (bao gồm hạch giao cảm và đối giao cảm), acetylcholin tương tác với các thụ thể biểu hiện trên màng tế bào của sợi hậu hạch; nếu kích thích đạt trên ngưỡng, xung động thần kinh tiếp tục lan truyền dọc theo sợi hậu hạch dẫn đến kích thích phóng thích các chất trung gian hóa học dẫn truyền thần kinh từ đầu tận cùng của sợi hậu hạch vào khe tiếp hợp (synapse).
 
@@ -1176,7 +1180,7 @@ Chất trung gian hóa học dẫn truyền thần kinh tại hậu hạch giao 
 
 **Hình 4.2.** Sơ đồ phân bố của hệ thần kinh thực vật.
 
-## 1.3. Các thụ thể của hệ TKTV
+### 1.3. Các thụ thể của hệ TKTV
 
 Tùy theo đáp ứng của các cơ quan hiệu ứng đối với sự kích thích bởi các xung lực (impulse) TKTV khi chất dẫn truyền thần kinh tương tác với các thụ thể tương ứng, người ta chia ra hệ phản ứng với adrenalin là hệ adrenergic và hệ phản ứng với acetylcholin là hệ cholinergic. Các thụ thể adrenergic và cholinergic thường biểu hiện ở màng sau tiếp hợp trên bề mặt các tế bào hiệu ứng như cơ trơn, tim, các tuyến ngoại tiết... Khi các chất dẫn truyền thần kinh tương tác với các thụ thể ở màng sau tiếp hợp sẽ gây ra các đáp ứng tương ứng của các cơ quan có thụ thể này biểu hiện. Ngoài ra, các thụ thể còn hiện diện ở màng trước tiếp hợp, tại đầu tận cùng của các sợi TKTV và đóng vai trò điều hòa nồng độ các chất dẫn truyền thần kinh tại nơi tiếp hợp thần kinh bằng cách ức chế quá trình hấp thu và kích thích quá trình tái thu hồi các chất dẫn truyền thần kinh.
 
@@ -1326,7 +1330,7 @@ B. Sai
 9. Nêu các đáp ứng của tim khi kích thích hệ giao cảm.
 10. Giải thích cơ chế tác động kích thích/ức chế gián tiếp của các thuốc tác động trên hệ thần kinh thực vật.
 
-# Bài 5. THUỐC CƯỜNG ĐỐI GIAO CẢM
+## Bài 5. THUỐC CƯỜNG ĐỐI GIAO CẢM
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -1360,7 +1364,7 @@ Acetylcholin | Methacholin | Carbachol | Bethanechol
 
 **Hình 5.1.** Công thức hóa học của acetylcholin và các ester cholin.
 
-## 2.1.1. Cơ chế tác động
+#### 2.1.1. Cơ chế tác động
 
 Acetylcholin và các chất cường đối giao cảm trực tiếp là các chất chủ vận thụ thể cholinergic, bao gồm các thụ thể muscarinic và các thụ thể nicotinic.
 
@@ -1378,7 +1382,7 @@ Sự thay đổi nồng độ AMP vòng và Ca²⁺ nội bào là yếu tố kh
 **Hình 5.2.** Sơ đồ các biến đổi do sự hoạt hóa các thụ thể cholinergic.
 AC: adenyl cyclase; cAMP: AMP vòng; DAG: diacyl glycerol; IP₃: inositol triphosphat; PIP₂: phosphatidyl inositol biphosphat; PLC: Phospholipase C.
 
-## 2.1.2. Tác động dược lý
+#### 2.1.2. Tác động dược lý
 
 ### Tác động loại muscarin
 
@@ -1428,13 +1432,13 @@ So với acetylcholin, các dẫn chất ester của acetylcholin có tác dụn
 | Carbachol | - | + | ++ | +++ | +++ |
 | Bethanechol | - | $\pm$ | ++ | +++ | - |
 
-## 2.1.3. Đặc tính dược động học
+#### 2.1.3. Đặc tính dược động học
 
 Acetylcholin tổng hợp ở dạng muối clorid tan trong nước nhưng không bền với nhiệt và môi trường kiềm. Do hấp thu kém bằng đường uống và bị phân hủy nhanh chóng bởi enzym cholinesterase, acetylcholin chỉ có tác dụng (ngắn hạn) khi dùng đường tiêm. Ngoài ra, do cấu trúc amin bậc 4 nên acetylcholin cũng không qua được hàng rào máu - não để thấm vào thần kinh trung ương.
 
 Tương tự acetylcholin, các ester cholin có cấu trúc amin bậc 4 nên hấp thu kém qua đường uống và cũng khó thấm vào thần kinh trung ương. Mặc dù ít chịu tác động thủy phân của acetylcholinesterase nhưng các ester cholin cũng có tác dụng ngắn hạn do nhanh chóng bị đào thải qua thận. Các ester cholin thường được sử dụng ở dạng clorid.
 
-## 2.1.4. Chỉ định
+#### 2.1.4. Chỉ định
 
 **Acetylcholin:** do bị phân hủy nhanh trong cơ thể nên acetylcholin hiếm khi sử dụng đường toàn thân. Acetylcholin thường dùng dạng dung dịch nhỏ mắt 1% để gây co đồng tử trong quá trình phẫu thuật.
 
@@ -1486,7 +1490,7 @@ Các chất cường đối giao cảm gián tiếp, còn gọi là các chất 
 
 Các chất kháng cholinesterase gồm 2 loại: loại ức chế cholinesterase có hồi phục, được dùng trong trị liệu và loại ức chế không hoặc rất khó hồi phục (các hợp chất phospho hữu cơ) thường chỉ sử dụng làm chất diệt côn trùng hay vũ khí hóa học.
 
-### 3.1.1. Cơ chế tác động
+#### 3.1.1. Cơ chế tác động
 
 Enzym cholinesterase kết hợp với phân tử acetylcholin ở 2 vị trí hoạt động (Hình 5.3).
 
@@ -1496,14 +1500,14 @@ Enzym cholinesterase kết hợp với phân tử acetylcholin ở 2 vị trí h
 **Sơ đồ: Phản ứng của acetylcholin và chất kháng cholinesterase (neostigmin) với enzym acetylcholinesterase**
 - Acetylcholinesterase Gắn ester Anion --> Serin --> $O = C - O - CH_2 - CH_2 - N^+ - (CH_3)_3$ (Acetylcholin)
 - Acetylcholin --> $CH_3 - C(=O) - OH$ (Acid acetic) + $HO - CH_2 - CH_2 - N^+ - (CH_3)_3$ (Cholin)
-- Acetylcholinesterase Gắn ester Anion --> Serin --> $O = C - O - (CH_3)_3N - C_6H_4 - ...$ (Neostigmin)
+- Acetylcholinesterase Gắn ester Anion --> Serin --> $O = C - O - (CH_3)_3N - C_6H_4 -...$ (Neostigmin)
 - Neostigmin --> Serin - $O - C(=O) - N(CH_3)_2$ + $HO - C_6H_4 - N^+ (CH_3)_3$ (3-Hydroxyphenyltrimethyl-ammonium)
 
 [Hình: Phản ứng của acetylcholin và chất kháng cholinesterase (neostigmin) với enzym acetylcholinesterase.]
 
 Phần gắn với vị trí anion được tách ra tạo cholin và phần gắn với vị trí serin phản ứng nhanh với nước tạo thành acid acetic. Hai vị trí phản ứng của enzym cholinesterase sau đó được giải phóng và hoạt động của enzym được phục hồi. Các chất ức chế cholinesterase do ái lực cao với vị trí gắn ester nên sau phản ứng vẫn còn liên kết với serin dẫn đến thời gian phóng thích enzym cholinesterase kéo dài.
 
-## 3.1.2. Tác động dược lý
+#### 3.1.2. Tác động dược lý
 
 Các chất kháng cholinesterase ức chế quá trình thủy phân acetylcholin bởi enzym cholinesterase dẫn đến tích lũy acetylcholin sau khi được phóng thích từ các xung lực đối giao cảm. Do đó, các chất này làm tăng cường đáp ứng với acetylcholin của các cơ quan hiệu ứng và gây ra các đáp ứng tương tự với acetylcholin. Các tác động của cơ quan hiệu ứng không xảy ra khi cắt dây thần kinh hậu hạch đối giao cảm phân phối đến cơ quan này do không có nguồn phóng thích acetylcholin nội sinh.
 
@@ -1515,13 +1519,13 @@ Các tác động dược lý của các chất kháng cholinesterase tùy thu�
 
 Ở liều điều trị, các chất kháng cholinesterase dạng amin bậc bốn hấp thu kém qua đường uống và thường chỉ có một số tác dụng ở ngoại biên do không qua được hàng rào máu não. Ngoài tác động kháng cholinesterase, các chất này cũng có tác động cường đối giao cảm trực tiếp và tác động ưu thế ở nơi tiếp hợp thần kinh – cơ. Ngược lại, các chất kháng cholinesterase có đặc tính thân dầu (amin bậc 3 hay các phospho hữu cơ) hấp thu tốt hơn khi dùng đường uống, có tác dụng ở ngoại biên và thần kinh trung ương.
 
-## 3.1.3. Đặc tính dược động học
+#### 3.1.3. Đặc tính dược động học
 
 Các chất kháng cholinesterase dạng amin bậc 3 như physostigmin được hấp thu tốt qua đường tiêu hóa, mô dưới da và niêm mạc nên khi dùng dung dịch tra mắt vẫn có thể gây ra tác dụng phụ toàn thân. Physostigmin dùng đường tiêm thủy phân nhanh trong vòng 2-3 giờ bởi các esterase huyết tương. Các amin bậc 4 (neostigmin, pyridostigmin) hấp thu kém khi uống nên liều dùng đường uống thường cao hơn nhiều so với đường tiêm (liều tiêm hiệu quả của neostigmin là 0,5-2 mg trong khi liều uống có thể từ 15-30 mg). Neostigmin và pyridostigmin cũng bị thủy phân nhanh bởi các esterase huyết tương với thời gian bán thải khoảng 1-2 giờ.
 
 Các phospho hữu cơ tan trong lipid nên được hấp thu rất nhanh qua da và niêm mạc sau khi tiếp xúc, qua phổi sau khi hít phải và qua đường tiêu hóa nếu nuốt phải. Các phospho hữu cơ bị thủy phân chủ yếu bởi esterase hồng cầu và gan thành acid phosphoric, acid phosphonic và được đào thải qua nước tiểu.
 
-## 3.1.4. Các thuốc trong nhóm
+#### 3.1.4. Các thuốc trong nhóm
 
 ### a) Các chất kháng cholinesterase có hồi phục
 
@@ -1575,7 +1579,7 @@ Dùng làm các chất diệt côn trùng thông dụng.
 
 **Tabun, Sarin, Soman**: các chất độc dùng làm vũ khí hóa học trong chiến tranh.
 
-### 3.1.5. Ngộ độc các chất kháng cholinesterase
+#### 3.1.5. Ngộ độc các chất kháng cholinesterase
 
 Tình trạng ngộ độc các chất kháng cholinesterase thể hiện qua những triệu chứng: nôn ói, khó thở, chảy nước bọt, thu hẹp đồng tử, tiêu chảy, vật vã, co giật, tim chậm, suy nhược... Việc giải độc các chất kháng cholinesterase thường cần kết hợp những chất làm tái sinh enzym cholinesterase đồng thời với atropin (Hình 5.4).
 
@@ -1591,7 +1595,7 @@ Cũng cần thực hiện rửa dạ dày, thông khí nếu bị ngạt thở v
 
 [Hình: Sơ đồ phản ứng của acetylcholinesterase với acetylcholin, các chất ức chế acetylcholinesterase (phospho hữu cơ) và pralidoxim. AC: acetylcholin; A: acid acetic; C: cholin; OP: phospho hữu cơ.]
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Chất kháng cholinesterase không được sử dụng trong trị liệu:
 A. Ambenonium
@@ -1638,7 +1642,7 @@ B. Sai
 9. Nêu chỉ định của rivastigmin.
 10. Đề xuất thuốc giải độc phospho hữu cơ.
 
-# Bài 6. THUỐC LIỆT ĐỐI GIAO CẢM
+## Bài 6. THUỐC LIỆT ĐỐI GIAO CẢM
 
 **MỤC TIÊU HỌC TẬP**
 
@@ -1695,17 +1699,17 @@ Tác động chính của atropin trên tim là làm thay đổi nhịp tim, ch�
 
 Ở liều điều trị, atropin đối kháng với tác động gây giãn mạch, hạ huyết áp của các ester cholin, nhưng khi sử dụng riêng lẻ hiệu lực trên mạch của atropin không rõ. Ở liều độc, atropin gây giãn mạch máu dưới da gây hiện tượng đỏ bừng. Đây có thể do phản ứng trung hòa quá trình tăng thân nhiệt do tác động ức chế bài tiết mồ hôi của atropin.
 
-## 2.2.2. Mắt
+#### 2.2.2. Mắt
 
 Các chất liệt đối giao cảm ức chế tác động co cơ vòng móng mắt và co cơ thể mi của acetyl cholin và các chất cường đối giao cảm nên gây giãn đồng tử và tê liệt sự điều tiết mắt nhìn gần. Ở liều điều trị đường toàn thân (0,6 mg), atropin ít tác dụng lên mắt, trong khi với mức liều này, scopolamin gây giãn đồng tử rõ rệt và mất khả năng điều tiết mắt. Khi dùng tại chỗ, thời gian tác động của atropin kéo dài 7-12 ngày và nguy hiểm đối với người bị bệnh glaucoma góc hẹp vì có thể gây tăng nhãn áp đột ngột do hẹp góc tiền phòng và mống mắt cản trở quá trình thoát thủy dịch qua hệ thống lưới bè (ống Schlemm). Do đó, các thuốc kháng muscarin khác có thời gian tác dụng ngắn hơn thường được sử dụng để gây giãn đồng tử trong thực hành nhãn khoa. Các ester cholin hay pilocarpin có thể đảo ngược tác dụng của atropin lên mắt.
 
-## 2.2.3. Hệ hô hấp
+#### 2.2.3. Hệ hô hấp
 
 Atropin và scopolamin gây giãn phế quản và giảm tiết dịch ở khí quản do ức chế trương lực đối giao cảm đến phổi. Tác động này thấy rõ ở người mắc các bệnh đường hô hấp như bệnh phổi tắc nghẽn mạn tính (Chronic obstructive pulmonary disease - COPD), hen phế quản (thường phối hợp với các thuốc chủ vận thụ thể $\beta$-adrenergic).
 
 Atropin cũng ức chế sự bài tiết dịch ở niêm mạc mũi, miệng, hầu họng và phế quản nên có thể làm khô màng nhầy đường hô hấp. Tác động này có lợi trên lâm sàng để ngăn ngừa tác động kích ứng gây tăng tiết dịch đường hô hấp của các thuốc gây mê khí như diethyl ether và thường được sử dụng trong giai đoạn tiền mê.
 
-## 2.2.4. Đường tiêu hóa
+#### 2.2.4. Đường tiêu hóa
 
 Atropin và các chất kháng muscarin ức chế hoàn toàn tác động co thắt dạ dày, ruột gây bởi các thuốc cường đối giao cảm. Tuy nhiên, atropin không ức chế hoàn toàn đáp ứng của hệ tiêu hóa bởi kích thích dây thần kinh lang thang. Điều này có thể do hệ tiêu hóa còn được điều hòa bởi hệ thần kinh ruột (đám rối Meissner) một cách độc lập với sự kiểm soát của hệ đối giao cảm và được dẫn truyền bởi các chất dẫn truyền thần kinh khác không bị ức chế bởi atropin (ví dụ 5-HT, dopamin, các peptid).
 
@@ -1715,15 +1719,15 @@ Quá trình bài tiết nước bọt rất nhạy cảm với sự ức chế c
 
 Do đó, ở mức liều cần thiết để có hiệu lực ức chế tiết dịch vị, atropin cũng gây ảnh hưởng đến quá trình bài tiết nước bọt, khả năng điều tiết mắt, phản xạ tiểu tiện và cả nhu động ruột.
 
-## 2.2.5. Các cơ trơn khác
+#### 2.2.5. Các cơ trơn khác
 
 Atropin làm giảm co thắt niệu quản, bàng quang và ngăn các cơn co thắt niệu quản do thuốc gây ra. Tác dụng này thường đi kèm với tác động giảm tiết nước bọt và nước mắt. Atropin cũng có tác động chống co thắt nhẹ túi mật và ống dẫn mật. Tuy nhiên, tác dụng này thường không đủ để khắc phục hoặc ngăn ngừa tình trạng co thắt ống mật do opioid gây ra. Tác động trên cơ trơn tử cung của atropin không rõ.
 
-## 2.2.6. Tuyến mồ hôi và thân nhiệt
+#### 2.2.6. Tuyến mồ hôi và thân nhiệt
 
 Khi dùng liều thấp, atropin và scopolamin ức chế hoạt động của tuyến mồ hôi dẫn đến da trở nên nóng và khô. Sự bài tiết mồ hôi giảm có thể gây tăng thân nhiệt nhưng chủ yếu xảy ra khi sử dụng liều cao hay nhiệt độ môi trường cao. Tuy nhiên, ở trẻ em, liều thấp atropin cũng có thể gây tăng thân nhiệt rõ (gọi là “sốt atropin”); trong trường hợp ngộ độc, thân nhiệt trẻ có thể lên đến $43^\circ\text{C}$.
 
-## 2.2.7. Thần kinh trung ương
+#### 2.2.7. Thần kinh trung ương
 
 Ở liều trị liệu, atropin ít tác động trên thần kinh trung ương, trong khi scopolamin dễ thấm qua hàng rào máu não hơn nên ở liều điều trị thường gây suy nhược thần kinh trung ương với biểu hiện buồn ngủ, mất trí nhớ, mệt mỏi, ngủ không mộng mị, kèm theo giảm giấc ngủ REM.
 
@@ -1731,11 +1735,11 @@ Khi dùng liều thấp, atropin và scopolamin ức chế hoạt động của 
 
 Ngoài ra, scopolamin cũng có hiệu quả trong việc ngăn ngừa say tàu xe, có thể do ức chế con đường dẫn truyền thần kinh từ bộ máy tiền đình ở tai trong đến trung tâm nôn ở thân não.
 
-## 2.3. Đặc tính dược động học
+### 2.3. Đặc tính dược động học
 
 Atropin và scopolamin được hấp thu nhanh qua đường tiêu hóa và cũng như qua niêm mạc khi dùng tại chỗ. Thuốc khó thấm qua da lành nhưng scopolamin lại hấp thu tương đối tốt khi dán sau gáy (dạng miếng dán vận chuyển thuốc qua da). Thời gian bán thải của atropin khoảng 4 giờ. Một nửa liều dùng bị chuyển hóa ở gan và phần còn lại được đào thải vào nước tiểu ở dạng nguyên thủy.
 
-## 2.4. Chỉ định
+### 2.4. Chỉ định
 
 Nhãn khoa: atropin dùng để kiểm tra võng mạc và đĩa thị, kiểm tra tật khúc xạ do gây giãn đồng tử và liệt điều tiết mắt. Ngoài ra, còn dùng để cố định mống mắt và cơ thể mi để ngăn chặn hoặc phá vỡ sự dính bờ đồng tử do viêm mống mắt và viêm màng bồ đào. Thường dùng dung dịch atropin sulfat 0,5-1%. Tránh sử dụng ở người bị glaucoma góc hẹp và phải thận trọng khi sử dụng ở trẻ em do nhạy cảm.
 
@@ -1749,15 +1753,15 @@ Chống nôn: scopolamin dùng để chống nôn do say tàu xe (miếng dán s
 
 Đối với hiệu lực chống co thắt cơ trơn phế quản, đường tiêu hóa, ống mật, đường tiết niệu và trong điều trị Parkinson, hiện thường sử dụng những dẫn chất bán tổng hợp/tổng hợp để có tác dụng chọn lọc hơn.
 
-## 2.5. Tác dụng không mong muốn
+### 2.5. Tác dụng không mong muốn
 
 Hầu hết tác dụng không mong muốn của các thuốc liệt đối giao cảm là hậu quả của việc ức chế các thụ thể muscarin như khô miệng, táo bón, mờ mắt, khó tiêu và suy giảm nhận thức. Các tác động bất lợi này thường ít xảy ra đối với thuốc kháng muscarin dùng đường hô hấp hoặc dùng tại chỗ trong nhãn khoa.
 
-## 2.6. Chống chỉ định
+### 2.6. Chống chỉ định
 
 Các thuốc kháng muscarin chống chỉ định ở bệnh nhân tắc nghẽn đường tiết niệu, đường tiêu hóa và người không kiểm soát được glaucoma góc hẹp hay dễ bị các cơn glaucoma góc đóng. Thuốc kháng thụ thể muscarinic cũng chống chỉ định ở bệnh nhân phì đại lành tính tuyến tiền liệt.
 
-## 2.7. Tương tác thuốc
+### 2.7. Tương tác thuốc
 
 Atropin và các thuốc kháng cholinergic khác: làm cho tác động đối kháng acetylcholin tăng cường, cả ở ngoại biên và trung ương.
 
@@ -1765,7 +1769,7 @@ Atropin và một số thuốc kháng histamin, butyrophenon, phenothiazin, thu�
 
 Atropin có thể làm giảm hấp thu thuốc khác do làm giảm nhu động dạ dày.
 
-## 2.8. Ngộ độc atropin, scopolamin
+### 2.8. Ngộ độc atropin, scopolamin
 
 Trẻ em rất nhạy cảm với atropin và các chất có cùng tác dụng kháng muscarin (như thuốc chống trầm cảm ba vòng, các thuốc chống loạn thần thế hệ 1). Nhiều trường hợp ngộ độc ở trẻ em xảy ra khi nhỏ thuốc ở mắt với mục đích điều trị. Nhiễm độc do dùng scopolamin thấm qua da cũng được ghi nhận ở trẻ em và người cao tuổi.
 
@@ -1773,11 +1777,11 @@ Các triệu chứng gây bởi liều độc của atropin bao gồm: giãn đ�
 
 Trị liệu cơ bản là sử dụng thuốc kháng cholinesterase như physostigmin tiêm tĩnh mạch chậm 1-4 mg (trẻ em 0,5-1mg). Có thể phối hợp với diazepam để chống kích thích, co giật (tránh dùng phenothiazin vì có tác động kháng muscarin) và các biện pháp điều trị hỗ trợ. Chú ý giảm sốt, đặc biệt ở trẻ em.
 
-# 3. CÁC CHÁT KHÁNG MUSCARIN BÁN TỔNG HỢP VÀ TỔNG HỢP
+## 3. CÁC CHÁT KHÁNG MUSCARIN BÁN TỔNG HỢP VÀ TỔNG HỢP
 
 Các dẫn chất bán tổng hợp và tổng hợp sử dụng trên lâm sàng không có tính chọn lọc các phân nhóm thụ thể muscarin và tác dụng không khác nhiều so với atropin. Tuy nhiên, do cấu trúc bậc 3 và bậc 4 khác nhau nên tác động dược lý và đặc tính dược động của các thuốc này thay đổi. Các dẫn chất amin bậc 3 được hấp thu nhanh khi dùng được uống hay dùng tại chỗ và thấm vào dịch não tủy nên có tác động ở ngoại biên và thần kinh trung ương. Các dẫn chất amin bậc 4 cũng thấm vào kết mạc của mắt nhưng kém hơn các amin bậc 3 và chỉ có tác dụng ở ngoại biên. Các dẫn chất amin bậc 4 như ipratropium, tiotropium và umeclidinium chỉ được sử dụng trong điều trị các bệnh lý trên đường hô hấp do các tác dụng có lợi như gây giãn cơ trơn phế quản, ít ảnh hưởng đến quá trình làm sạch niêm mạc cũng như sự bài tiết dịch nhầy phế quản.
 
-## 3.1. Dẫn chất amin bậc 4
+### 3.1. Dẫn chất amin bậc 4
 
 **Homatropin metylbromid**: chất bán tổng hợp, có hiệu lực ức chế thụ thể M yếu hơn atropin nhưng tác động liệt hạch mạnh hơn 4 lần. Có thể dùng kết hợp với một số chất để trị đau do co thắt cơ trơn đường tiêu hóa.
 
@@ -1803,7 +1807,7 @@ Umeclidinium có dạng bột hít đường miệng bằng dụng cụ chuyên 
 
 **N-butyl scopolamin**: là chất chống co thắt cơ trơn mạnh hơn atropin do hiệu lực ức chế trên hạch mạnh hơn. Tác động ức chế hệ M yếu hơn scopolamin nên ít cho tác dụng phụ trên toàn thân. Không ảnh hưởng đến thần kinh trung ương. Được sử dụng trong các chứng đau do co thắt dạ dày-ruột, túi mật, ống mật, đường tiết niệu, phụ khoa, sản khoa... Liều uống 20-60 mg.
 
-## 3.2. Dẫn chất amin bậc 3
+### 3.2. Dẫn chất amin bậc 3
 
 **Homatropin hydroclorid; Cyclopentolat hydroclorid; Tropicamid**
 
@@ -1817,13 +1821,13 @@ Dễ thấm qua thần kinh trung ương. Với hiệu lực kháng cholinergic 
 
 Các chất này có hiệu lực liệt đối giao cảm yếu nhưng có thể làm giãn cơ trơn do tác động trực tiếp lên cơ. Ở liều điều trị làm giảm co thắt cơ trơn đường tiêu hóa, ống mật, tử cung, niệu quản... mà không gây tác dụng phụ loại atropin. Dicyclomin được sử dụng chủ yếu trong hội chứng ruột kích thích gây tiêu chảy. Oxybutynin, flavoxat được dùng chuyên biệt trong các bệnh đường tiết niệu như bàng quang tăng hoạt, đái dầm.
 
-## 3.3. Các thuốc có tác động ức chế chuyên biệt receptor $\text{M}_1$
+### 3.3. Các thuốc có tác động ức chế chuyên biệt receptor $\text{M}_1$
 
 **Pirenzepin**: có hiệu lực chuyên biệt trên hệ tiêu hóa hơn những chất khác. Được dùng trong điều trị loét dạ dày ở một số nước. Thuốc rất ít tác dụng phụ kiểu atropin. Tuy có cấu trúc 3 vòng như imipramin nhưng không có tác dụng trên thần kinh trung ương vì kém tan trong lipid. Liều 100-150 mg/ngày.
 
 **Telenzepin**: cùng loại với chất trên nhưng hiệu lực mạnh hơn 4-10 lần đối với quá trình tiết acid dịch vị.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Atropin không hủy được tác động nào sau đây của acetylcholin:
    A. Bài tiết nước bọt
@@ -1871,7 +1875,7 @@ Các chất này có hiệu lực liệt đối giao cảm yếu nhưng có th�
 
 10. Nêu các chỉ định của ipratropium.
 
-# Bài 7. THUỐC CHỐNG CO THẮT CƠ TRƠN HƯỚNG CƠ
+## Bài 7. THUỐC CHỐNG CO THẮT CƠ TRƠN HƯỚNG CƠ
 
 ## MỤC TIÊU HỌC TẬP
 1. Giải thích cơ chế tác động của các thuốc chống co thắt cơ trơn hướng cơ.
@@ -1907,11 +1911,11 @@ Tác dụng chống co thắt của papaverin trực tiếp và không liên qua
 **Hình 7.1.** Cơ chế gây co thắt cơ trơn và vị trí tác động của các thuốc chống co thắt cơ trơn hướng cơ.
 *Ach: acetylcholin; cAMP: AMP vòng; cGMP: GMP vòng; IP3: inositol triphosphat; MLCK: Myosin light chain kinase; MLCP: Myosin light chain phosphatase; PDE: phosphodiesterase; PLC: Phospholipase C.*
 
-## 2.3. Đặc tính dược động học
+### 2.3. Đặc tính dược động học
 
 Papaverin dễ được hấp thu khi dùng đường uống và khởi phát tác dụng tương đối nhanh. Tỷ lệ thuốc gắn với protein huyết tương cao (khoảng 90%). Thời gian bán thải thay đổi tùy bệnh nhân, khoảng 1-2 giờ. Dạng thuốc phóng thích kéo dài có thể phóng thích liên tục papaverin trong thời gian 12 giờ. Thuốc chuyển hóa nhanh ở gan và bài tiết trong nước tiểu, chủ yếu dưới dạng liên hợp glucuronid của các chất chuyển hóa dạng phenolic.
 
-## 2.4. Chỉ định
+### 2.4. Chỉ định
 
 Papaverin được sử dụng để chống co thắt cơ trơn đường tiêu hóa, tiết niệu, ống mật.
 
@@ -1924,19 +1928,19 @@ Liều dùng đường uống 40-100 mg/lần, 2-3 lần/ngày, có thể dùng 
 
 Hiện papaverin ít được dùng trong trị liệu và được thay thế bằng các chất tổng hợp.
 
-## 2.5. Tác dụng không mong muốn
+### 2.5. Tác dụng không mong muốn
 
 Nhìn chung, papaverin có độc tính thấp khi dùng đường uống. Các tác động không mong muốn chủ yếu trên các hệ thần kinh thực vật và hệ thần kinh trung ương như rối loạn tiêu hóa, đỏ bừng mặt, nhịp tim nhanh, tăng hay hạ huyết áp, chóng mặt, ngủ gà, an thần, ngủ lịm, nhức đầu. Ngoài ra, papaverin có độc tính trên gan, có thể gây viêm gan và quá mẫn gan. Liều cao của papaverin, nhất là khi tiêm tĩnh mạch nhanh, có thể gây loạn nhịp tim và ngừng thở. Do đó, chỉ tiêm tĩnh mạch khi cần có tác dụng ngay, nhưng phải tiêm chậm trong thời gian 1-2 phút.
 
-## 2.6. Chống chỉ định
+### 2.6. Chống chỉ định
 
 Papaverin chống chỉ định ở bệnh nhân bloc nhĩ-thất hoàn toàn và cẩn thận trọng ở người có suy giảm dẫn truyền do thuốc có thể gây ngoại tâm thu thất hoặc cơn nhịp nhanh kịch phát.
 
-## 2.7. Tương tác thuốc
+### 2.7. Tương tác thuốc
 
 Papaverin có thể ức chế các thụ thể dopamin nên có thể làm giảm hiệu quả điều trị của levodopa ở người bệnh Parkinson. Do đó, tránh dùng papaverin ở bệnh nhân Parkinson, đặc biệt khi bệnh nhân đang điều trị với levodopa.
 
-# 3. CÁC THUỐC KHÁC
+## 3. CÁC THUỐC KHÁC
 
 ## Alverin
 
@@ -2003,7 +2007,7 @@ B. Sai
 9. Liệt kê các thuốc chống co thắt cơ trơn hướng cơ.
 10. Giải thích cơ chế tác động của các thuốc làm giãn cơ trơn hướng cơ.
 
-# BÀI 8. THUỐC LIỆT HẠCH VÀ THUỐC GIÃN CƠ XƯƠNG
+## BÀI 8. THUỐC LIỆT HẠCH VÀ THUỐC GIÃN CƠ XƯƠNG
 
 ## MỤC TIÊU HỌC TẬP
 
@@ -2019,15 +2023,15 @@ Thuốc liệt hạch hay thuốc ức chế hạch thần kinh thực vật là
 
 Các thuốc liệt hạch bao gồm các nhóm:
 
-Amin bậc 4: 
+Amin bậc 4:
 - Hexamethonium
 - Pentholinium
 
-Amin bậc 3: 
+Amin bậc 3:
 - Pempidin
 - Trimethaphan
 
-Amin bậc 2: 
+Amin bậc 2:
 - Mecamylamin
 
 **Bảng 8.1.** Ưu thế của hệ thần kinh thực vật trên các nơi tác động khác nhau và hiệu lực của các thuốc liệt hạch
@@ -2053,7 +2057,7 @@ Trimethaphan còn có thể gây giãn mạch theo cơ chế trực tiếp.
 
 Ngoài ra, các thuốc liệt hạch còn có các tác động ở các cơ quan khác như giãn đồng tử, rối loạn điều tiết mắt, giảm nhu động ruột, táo bón... (Bảng 8.1).
 
-## 1.3. Đặc tính dược động học
+### 1.3. Đặc tính dược động học
 
 Các chất có nhóm amin bậc 4 và sulfonium khó được hấp thu qua đường uống nên tác động không đầy đủ và khó dự đoán do khó thấm qua màng tế bào ở dạng ion hóa và dẫn đến giảm nhu động ruột.
 
@@ -2063,7 +2067,7 @@ Sau khi hấp thu, thuốc vào dịch ngoại bào và phần lớn bài tiết
 
 Mecamylamin được hấp thu tốt hơn. Tuy nhiên, thuốc cũng có khả năng gây giảm nhu động ruột, liệt ruột. Thuốc bài tiết chậm qua thận nên hiệu lực tương đối dài.
 
-## 1.4. Chỉ định
+### 1.4. Chỉ định
 
 Trước kia các thuốc liệt hạch được dùng trong điều trị tăng huyết áp mạn tính; hiện nay được thay thế bởi các thuốc khác có ưu điểm hơn. Tuy nhiên, hiệu lực hạ huyết áp còn được sử dụng trong trường hợp:
 
@@ -2076,7 +2080,7 @@ Trước kia các thuốc liệt hạch được dùng trong điều trị tăng
 - Trimethaphan (IV): 0,1-0,2 mg/kg (dung dịch 50 mg/mL) hay IV nhỏ giọt: 0,1% trong dung dịch dextrose 5% cho tác động ngắn hạn.
 - Pempidin (PO): 2,5-3 mg/ngày.
 
-## 1.5. Tác dụng không mong muốn - Độc tính
+### 1.5. Tác dụng không mong muốn - Độc tính
 
 Nhẹ: rối loạn thị giác, khô miệng, khó tiêu, táo bón, ăn mất ngon, nôn mửa. Các triệu chứng này có thể giảm khi thuốc được dùng liên tục.
 
@@ -2084,7 +2088,7 @@ Nặng: hạ huyết áp, ngất, liệt ruột, bí tiểu, liệt điều ti�
 
 ## 2. THUỐC GIÃN CƠ XƯƠNG
 
-## 2.1. Đại cương
+### 2.1. Đại cương
 
 Thuốc giãn cơ xương hay thuốc ức chế nơi tiếp hợp thần kinh-cơ là những chất ức chế sự co thắt của cơ xương bằng cách tác động trên thụ thể $\text{N}_\text{M}$ của nicotin tại nơi tiếp hợp thần kinh cơ (Bản vận động - Motor end plate). Tùy theo cơ chế tác động, các thuốc này được chia làm 2 nhóm:
 
@@ -2092,13 +2096,13 @@ Loại không khử cực (Curare): alcaloid của các loài Strychnos Nam Mỹ
 
 Loại gây khử cực: succinylcholin và decamethonium. Tuy nhiên, hiện chỉ còn succinylcholin được sử dụng trên lâm sàng.
 
-## 2.2. Cơ chế tác động
+### 2.2. Cơ chế tác động
 
 Các thuốc curare đối kháng cạnh tranh với acetylcholin trên thụ thể $\text{N}_\text{M}$ ở bản vận động, ngăn cản hiện tượng khử cực tế bào gây bởi acetylcholin, từ đó ức chế phản ứng co thắt cơ xương.
 
 Ngược lại, các thuốc giãn cơ gây khử cực là các chất chủ vận giống acetylcholin và gây mở các kênh cation ($\text{Na}^+$, $\text{K}^+$) nhưng gây khử cực kéo dài do succinylcholin không bị thủy phân bởi enzym cholinesterase, dẫn đến hiện tượng quá khử cực và gây giãn cơ, thậm chí liệt cơ.
 
-## 2.3. Tác động dược lý
+### 2.3. Tác động dược lý
 
 *Trên thần kinh trung ương:* do các thuốc ức chế nơi tiếp hợp thần kinh cơ có cấu trúc amin bậc 4 nên không qua được hàng rào máu não. Vì vậy, các thuốc này không có tác dụng trên thần kinh trung ương.
 
@@ -2108,7 +2112,7 @@ Trên bản vận động cơ xương: gây giãn đến liệt cơ. Tác độn
 
 Quá trình phóng thích histamin: các phản ứng như co thắt khí quản, hạ huyết áp, tăng tiết nước bọt, dịch đường hô hấp... được giải thích do tác động kích thích phóng thích histamin của các chất ức chế thần kinh-cơ (khi dùng đường tiêm). Tác động này rõ nhất đối với D-tubocurarin.
 
-## 2.4. Đặc tính dược động học
+### 2.4. Đặc tính dược động học
 
 Các thuốc ức chế thần kinh-cơ có cấu trúc amin bậc 4 nên khó hấp thu qua đường uống. Thuốc hấp thu hoàn toàn khi tiêm bắp và khởi phát tác động nhanh khi tiêm tĩnh mạch. Tùy từng thuốc, thời gian xuất hiện tác động giãn cơ và hiệu lực giãn cơ kéo dài khác nhau (Bảng 8.2). Thuốc bị thủy phân nhanh bởi các esterase trong huyết tương và ở gan thành các chất chuyển hóa mất hoạt tính. Đa số thuốc ức chế thần kinh-cơ được đào thải chủ yếu qua nước tiểu, một phần nhỏ đào thải qua phân.
 
@@ -2131,7 +2135,7 @@ Các thuốc ức chế thần kinh-cơ có cấu trúc amin bậc 4 nên khó h
 | Metocurin | 4 | 110 |
 | Doxacurium | 4-8 | 120 |
 
-## 2.5. Chỉ định
+### 2.5. Chỉ định
 
 Các thuốc ức chế thần kinh-cơ được chỉ định trong hỗ trợ gây mê toàn thân, tạo thuận lợi cho đặt nội khí quản, thông khí cơ học (thở máy), giãn cơ trong phẫu thuật vùng bụng hoặc phẫu thuật chỉnh hình.
 
@@ -2219,7 +2223,7 @@ CÂU HỎI LƯỢNG GIÁ
 9. Liệt kê các thuốc phối hợp trong giải độc các chất giãn cơ loại curare.
 10. Nêu tác động của thuốc liệt hạch trên các cơ quan hiệu ứng.
 
-# Bài 9. THUỐC CƯỜNG GIAO CẢM
+## Bài 9. THUỐC CƯỜNG GIAO CẢM
 
 **MỤC TIÊU HỌC TẬP**
 
@@ -2283,7 +2287,7 @@ Sự hoạt hóa các thụ thể adrenergic thông qua tương tác với các 
 
 AC: adenylcyclase; c-AMP: AMP vòng; DAG: diacyl glycerol; IP3: inositol triphosphat; PIP2: phosphatidyl inositol biphosphat; PLC: Phospholipase C.
 
-## 2.1.1. Adrenalin (epinephrin)
+#### 2.1.1. Adrenalin (epinephrin)
 
 Adrenalin là một trong các chất trung gian hóa học dẫn truyền thần kinh và được dự trữ ở đầu tận cùng của sợi hậu hạch giao cảm và một số vùng thuộc thần kinh trung ương. Adrenalin cũng là hormon chính của vùng tủy thượng thận (chiếm 80%). Trong trị liệu, adrenalin sử dụng có nguồn gốc tổng hợp.
 
@@ -2327,7 +2331,7 @@ Tác dụng của adrenalin trên các tuyến bài tiết không rõ, thường
 
 Adrenalin không có hiệu lực khi sử dụng bằng đường uống do bị chuyển hóa nhanh ở màng nhầy tiêu hóa và gan. Quá trình hấp thu của adrenalin sau khi tiêm dưới da tương đối chậm do hiện tượng co mạch tại chỗ nên thường có tác dụng chậm; Hấp thu nhanh hơn sau khi tiêm bắp. Trong trường hợp khẩn cấp, có thể tiêm tĩnh mạch adrenalin nhưng cần rất thận trọng. Khi dùng đường hít hay khí dung, adrenalin chủ yếu có tác dụng tại đường hô hấp; tuy nhiên, các phản ứng toàn thân như rối loạn nhịp tim có thể xảy ra, nhất là khi dùng nồng độ cao. Adrenalin bị chuyển hóa nhanh ở gan bởi COMT và MAO. Các sản phẩm chuyển hóa được bài tiết theo nước tiểu.
 
-## Chỉ định
+Chỉ định
 
 - Chống co thắt khí quản, có thể dùng để điều trị cơn hen cấp ở những bệnh nhân hen phế quản nặng.
 - Nâng nhanh huyết áp trong điều trị một số trường hợp sốc phản vệ, hồi phục tim ở những người bị ngưng tim đột ngột.
@@ -2348,7 +2352,7 @@ Không sử dụng adrenalin ở người đang dùng các thuốc ức chế th
 
 Adrenalin chống chỉ định ở người bị cường giáp chưa điều trị ổn định; người bị bệnh tim mạch nặng, tăng huyết áp; người bị glaucoma góc hẹp hay người có nguy cơ glaucoma góc đóng; người bị bí tiểu do tắc nghẽn.
 
-## 2.1.2. Noradrenalin (norepinephrin, levarterenol)
+#### 2.1.2. Noradrenalin (norepinephrin, levarterenol)
 
 Noradrenalin được dự trữ chủ yếu ở tận cùng sợi hậu hạch giao cảm (khoảng 80%); ngoài ra, còn có ở vùng tủy thượng thận (16-20%) và mô thần kinh. Noradrenalin là chất trung gian hóa học dẫn truyền thần kinh chính tại hậu hạch giao cảm.
 
@@ -2371,7 +2375,7 @@ Noradrenalin có thể tăng glucose huyết và các tác động khác trên q
 ## Đặc tính dược động học
 Tương tự adrenalin, noradrenalin không có hiệu quả khi dùng đường uống và được hấp thu kém khi tiêm dưới da. Noradrenalin bị chuyển hóa nhanh ở gan và các mô khác trong cơ thể bởi MAO và COMT và chỉ một lượng nhỏ được đào thải qua nước tiểu. Noradrenalin thường được dùng bằng đường tiêm truyền tĩnh mạch và cẩn thận trọng để tránh gây hoại tử do tràn ứ thuốc tại nơi tiêm.
 
-## Chỉ định
+Chỉ định
 Noradrenalin chỉ được sử dụng giới hạn trong một số trường hợp hạ huyết áp hay sốc do chấn thương, phẫu thuật với cung lượng tim bình thường hoặc cao.
 
 Có thể phối hợp để kéo dài tác dụng của thuốc tê nhưng adrenalin được ưa dùng hơn.
@@ -2387,7 +2391,7 @@ Chống chỉ định dùng noradrenalin phối hợp với thuốc tê tại ch
 ## Droxidopa
 Droxidopa là tiền chất tổng hợp của noradrenalin, được sử dụng trong điều trị hạ huyết áp tư thế ở người lớn do suy giảm chức năng hệ thần kinh thực vật hay rối loạn phản xạ bù của hệ thần kinh thực vật.
 
-## 2.1.3. Dopamin
+#### 2.1.3. Dopamin
 Dopamin là tiền chất của adrenalin và noradrenalin và là chất trung gian hóa học dẫn truyền thần kinh trung ương, đóng vai trò quan trọng trong điều hòa chuyển động của cơ thể. Ở ngoại biên, dopamin được tổng hợp trong các tế bào biểu mô của ống lượn gần và có tác dụng lợi tiểu và tăng bài tiết natri.
 
 ## Tác dụng dược lý
@@ -2426,9 +2430,9 @@ Tránh dùng phối hợp với các thuốc loại ức chế MAO.
 
 Fenoldopam là chất chủ vận thụ thể D1 ở ngoại biên và có ái lực trung bình với thụ thể $\alpha 2$-adrenergic nhưng không có ái lực đáng kể với thụ thể D2 hoặc thụ thể $\alpha 1$- hay $\beta$-adrenergic. Fenoldopam làm giãn nhiều loại mạch máu, bao gồm động mạch vành, tiểu động mạch và động mạch đến và đi ở thận và động mạch mạc treo ruột. Fenoldopam là thuốc giãn mạch tác dụng nhanh được sử dụng trong thời gian ngắn (không quá 48 giờ) để kiểm soát tình trạng tăng huyết áp nặng (như tăng huyết áp ác tính có tổn thương cơ quan đích, cấp cứu cơn tăng huyết áp). Tác dụng không mong muốn bao gồm: nhức đầu, đỏ bừng, chóng mặt, nhịp tim nhanh...
 
-## 2.2. Chất cường giao cảm tác động trên receptor $\beta$
+### 2.2. Chất cường giao cảm tác động trên receptor $\beta$
 
-### 2.2.1. Isoproterenol (isoprenalin)
+#### 2.2.1. Isoproterenol (isoprenalin)
 
 Isoproterenol (hay isoprenalin, isopropyl norepinephrin) là chất chủ vận thụ thể $\beta$ không chọn lọc và hầu như không có tác dụng với thụ thể $\alpha$.
 
@@ -2464,7 +2468,7 @@ Chỉ định điều trị hen phế quản của isoproterenol hiện được
 
 Các tác dụng không mong muốn của isoproterenol ít xảy ra hơn adrenalin như: đánh trống ngực, tim nhanh, đau đầu; hiếm xảy ra: buồn nôn, run rẩy, đau ngực, ra mồ hôi. Loạn nhịp tim cũng có thể xảy ra nhưng chỉ nghiêm trọng khi dùng liều cao isoproterenol.
 
-### 2.2.2. Dobutamin
+#### 2.2.2. Dobutamin
 
 Dobutamin là một catecholamin tổng hợp, có cấu trúc tương tự dopamin. Dobutamin kích thích trực tiếp các thụ thể $\alpha-$ và $\beta$-adrenergic và không tác động lên các thụ thể dopamin.
 
@@ -2490,7 +2494,7 @@ Huyết áp và tần số tim có thể tăng đáng kể trong khi truyền do
 
 Thận trọng đối với người bệnh rung nhĩ có nguy cơ tăng rõ rệt nhịp thất do dobutamin làm tăng dẫn truyền nhĩ – thất. Một số người bệnh có thể phát sinh ngoại tâm thu thất. Dobutamin có khả năng làm tăng mức độ nghiêm trọng của nhồi máu cơ tim do làm tăng nhu cầu oxy của cơ tim. Có thể có hiện tượng dung nạp khi tiêm truyền dobutamin kéo dài hơn 72 giờ.
 
-## 2.2.3. Các thuốc kích thích chuyên biệt thụ thể $\beta 2$
+#### 2.2.3. Các thuốc kích thích chuyên biệt thụ thể $\beta 2$
 
 Các thuốc cường giao cảm trực tiếp tác động trên thụ thể $\beta$ dùng trong điều trị hen phế quản thường kèm hiệu lực kích thích thụ thể $\beta 1$ tại tim. Các thuốc có tác động chuyên biệt trên thụ thể $\beta 2$ có thể hạn chế được các tác dụng không mong muốn này. Tuy nhiên, tính chọn lọc thụ thể chỉ tương đối và có thể mất đi do hiện tượng dung nạp khi dùng liều cao.
 
@@ -2608,7 +2612,7 @@ Ephedrin có thể gây quen thuốc nhanh (tachyphylaxis) vì làm cạn dần 
 
 Khác với adrenalin và noradrenalin, ephedrin có thể sử dụng bằng đường uống, tác động dài hơn nhưng yếu hơn và tác động trên thần kinh trung ương rõ hơn.
 
-#### Chỉ định
+Chỉ định
 Trước kia ephedrin được sử dụng điều trị cơn Stokes Adams với sự ngừng tim, trị suy nhược thần kinh, ngủ gà. Các chỉ định này đã được thay thế bằng các thuốc chuyên biệt và ít độc hơn.
 
 Ngoài ra, ephedrin và pseudoephedrin (D-isoephedrin) cũng được sử dụng trong điều trị hen suyễn, chứng viêm mũi cấp tính, viêm tai... và thường được phối hợp với các chất khác. Pseudoephedrin (hay ephedrin giả) có ưu điểm là ít gây nhịp tim nhanh, tăng huyết áp và kích thích thần kinh hơn ephedrin.
@@ -2671,7 +2675,7 @@ B. Sai
 
 10. Giải thích tác động của adrenalin trên mạch máu theo liều sử dụng và từ đó ảnh hưởng đến huyết áp như thế nào.
 
-# Bài 10. THUỐC LIỆT GIAO CẢM
+## Bài 10. THUỐC LIỆT GIAO CẢM
 
 **MỤC TIÊU HỌC TẬP**
 
@@ -2697,7 +2701,7 @@ Các thuốc kháng thụ thể $\alpha$-adrenergic có nguồn gốc thiên nhi
 
 Hiệu lực quan trọng nhất của các thuốc ức chế $\alpha$-adrenergic là trên hệ tim mạch và phát sinh do tác động ở thần kinh trung ương lẫn ngoại biên.
 
-### 2.1.1. Hiệu lực ức chế $\alpha_1$-adrenergic
+#### 2.1.1. Hiệu lực ức chế $\alpha_1$-adrenergic
 
 Ức chế thụ thể $\alpha_1$ ngăn tác động co mạch của catecholamin nội sinh nên gây giãn mạch dẫn đến hạ huyết áp do sự giảm sức cản ngoại biên. Tình trạng hạ huyết áp thường kèm theo phản xạ tim nhanh, gia tăng lưu lượng tim, và sự giữ nước trong cơ thể. Đối với thuốc ức chế cả thụ thể $\alpha_2$ thì các phản xạ trên càng rõ rệt do sự phóng thích noradrenalin từ ngọn tận cùng sợi giao cảm.
 
@@ -2706,13 +2710,13 @@ Hiệu lực ức chế thụ thể $\alpha 1$ cũng gây ức chế tác độn
 - Với noradrenalin, hiệu lực tăng huyết áp chỉ bị giảm do còn tác động trên $\beta 1$.
 - Với adrenalin, có hiện tượng đảo nghịch tác động tăng huyết áp do tác động giãn mạch gây bởi thụ thể $\beta 1$.
 
-## 2.1.2. Hiệu lực ức chế $\alpha 2$-adrenergic
+#### 2.1.2. Hiệu lực ức chế $\alpha 2$-adrenergic
 
 Ức chế thụ thể $\alpha 2$ ở đầu tận cùng sợi giao cảm làm tăng phóng thích noradrenalin, dẫn đến sự tăng hoạt thụ thể $\alpha$ và $\beta$ ở hệ tim mạch dẫn đến tăng huyết áp. Đối với thuốc ức chế đồng thời $\alpha 1$ và $\alpha 2$ thì tình trạng tăng huyết áp không xảy ra do hiệu lực co mạch ở receptor $\alpha 1$ bị ức chế.
 
 Các thuốc đối kháng thụ thể $\alpha$ có thể ức chế co thắt ở cơ vòng bàng quang, làm giảm tình trạng ứ nước tiểu. Hiệu lực trên cơ trơn khí quản không đáng kể. Nồng độ insulin tăng do tăng tiết từ tụy tạng bởi tác động ức chế thụ thể $\alpha$.
 
-## 2.1.3. Một số thuốc ức chế $\alpha$-adrenergic
+#### 2.1.3. Một số thuốc ức chế $\alpha$-adrenergic
 
 ### Phenoxybenzamin
 Là thuốc đối kháng không thuận nghịch trên thụ thể $\alpha 1$ và $\alpha 2$. Thời gian tác động có thể kéo dài trên nhiều ngày.
@@ -2744,7 +2748,7 @@ Do làm giãn cơ trơn tuyến tiền liệt, giảm trương lực bàng quang
 *Tác dụng không mong muốn – Độc tính*
 Hạ huyết áp tư thế nặng, có thể gây choáng xảy ra nhưng thường chỉ thời gian đầu, và dùng liều cao. Do đó, nên dùng liều đầu thấp (1 mg) vào buổi tối trước khi đi ngủ.
 
-## 2.2. Thuốc ức chế thụ thể $\beta$-adrenergic ($\beta$-blokers)
+### 2.2. Thuốc ức chế thụ thể $\beta$-adrenergic ($\beta$-blokers)
 
 Các chất ức chế thụ thể $\beta$-adrenergic là các chất tổng hợp có tác dụng đối kháng cạnh tranh trên thụ thể $\beta$, hay còn gọi là thuốc chẹn $\beta$ ($\beta$-blokers), có vai trò quan trọng trong điều trị các bệnh lý tim mạch, bao gồm tăng huyết áp, tim thiếu máu cục bộ, suy tim sung huyết và một số chứng rối loạn nhịp tim.
 
@@ -2761,7 +2765,7 @@ Dựa vào các đặc tính này, các chất ức chế $\beta$ được chia 
 - Thế hệ 2: thuốc chọn lọc $\beta 1$ (acebutolol, atenolol, bisoprolol, esmolol, metoprolol).
 - Thế hệ 3: thuốc không chọn lọc hay chọn lọc $\beta 1$ với các tác dụng đi kèm có lợi trên tim mạch, nhất là tác động giãn mạch bổ sung vào cơ chế ức chế $\beta$ (labetalol, carvedilol, carteolol, betaxolol, celiprolol, nebivolol).
 
-### 2.2.1. Tác động dược lý
+#### 2.2.1. Tác động dược lý
 
 *Hệ tim mạch*
 
@@ -2783,17 +2787,17 @@ Các thuốc ức chế $\beta$ đối kháng với các tác động trên quá
 
 Các thuốc ức chế $\beta$ làm hạ nhãn áp do làm giảm quá trình sản xuất thủy dịch từ cơ thể mi nên còn được sử dụng trong điều trị glaucoma góc mở. Các thuốc ức chế $\beta$ còn có tác dụng chống run (tremor) có thể do tác động trên các thụ thể $\beta2$ hay tác động trên thần kinh trung ương nên thuốc có hiệu quả tốt trong chứng run sinh lý và run vô căn. Các thuốc ức chế $\beta$ còn có tác dụng ngăn ngừa cơn đau nửa đầu do tác động lên các thụ thể $\beta$ và ức chế phản ứng co thắt của các tiểu động mạch trên vỏ não.
 
-### 2.2.2. Đặc tính dược động học
+#### 2.2.2. Đặc tính dược động học
 
 Hầu hết các thuốc ức chế $\beta$-adrenergic được hấp thu rất tốt qua đường tiêu hóa. Tuy nhiên, sinh khả dụng của mỗi thuốc còn phụ thuộc vào quá trình chuyển hóa lần đầu ở gan. Một số chất được hấp thu gần như hoàn toàn (propranolol, labetalol, metoprolol) nhưng chịu sự chuyển hóa lần đầu ở gan nên có sinh khả dụng thấp (20-40%). Ngược lại, atenolol không được hấp thu hoàn toàn (khoảng 50%) nhưng ít bị chuyển hóa ở gan nên có khả dụng sinh học cao. Phần lớn được đào thải qua thận.
 
-### 2.2.3. Chỉ định
+#### 2.2.3. Chỉ định
 
 Các bệnh lý tim mạch: tăng huyết áp, đau thắt ngực do bệnh tim thiếu máu cục bộ, bệnh động mạch vành cấp, suy tim sung huyết (một số $\beta$-blocker) và loạn nhịp tim.
 
 Ngoài ra, còn dùng trong điều trị glaucoma góc mở mạn tính hay dùng để làm giảm các triệu chứng cường giao cảm ở bệnh nhân cường giáp. Propranolol, timolol, và metoprolol dùng trong dự phòng cơn đau nửa đầu.
 
-### 2.2.4. Tác dụng không mong muốn – Độc tính
+#### 2.2.4. Tác dụng không mong muốn – Độc tính
 
 Xáo trộn giấc ngủ, suy nhược.
 
@@ -2807,7 +2811,7 @@ Che đậy phản ứng nhịp tim nhanh ở người bị hạ đường huyế
 
 Gây co thắt khí quản nặng ở người bị hen phế quản, COPD; có thể lựa chọn các thuốc ức chế chọn lọc thụ thể $\beta1$ (nếu cần) nhưng rất thận trọng.
 
-### 2.2.5. Các thuốc trong nhóm
+#### 2.2.5. Các thuốc trong nhóm
 
 *Loại ức chế không chọn lọc*
 
@@ -2849,7 +2853,7 @@ Trong điều trị tăng huyết áp, thường sử dụng reserpin ở liều
 
 Chống chỉ định với các chất ức chế MAO và bệnh nhân có tiền sử suy nhược thần kinh.
 
-## 3.2. Guanethidin
+### 3.2. Guanethidin
 
 Trước đây, thuốc này được sử dụng để trị tăng huyết áp trong các trường hợp nặng, hoặc thay thế cho reserpin và methyldopa. Khi được hấp thu trong sợi hậu hạch giao cảm, guanethidin gắn vào các túi dự trữ và ức chế sự phóng thích noradrenalin, sau đó tác động như một chất trung gian hóa học giả tạo, chiếm chỗ trong các túi dự trữ, làm suy cạn lượng chất trung gian hóa học dẫn truyền thần kinh và cũng có thể được phóng thích khi có kích thích thần kinh giao cảm.
 
@@ -2861,7 +2865,7 @@ Liều uống: liều duy nhất 25 - 50 mg/ngày, với liều khởi đầu 10
 
 Do sự xuất hiện các chất trị tăng huyết áp mới dễ dung nạp và có hiệu quả tốt hơn, việc sử dụng của reserpin và guanethidin trở nên giới hạn.
 
-## 3.3. Clonidin
+### 3.3. Clonidin
 
 Được dùng chủ yếu trong điều trị tăng huyết áp hay trong cai nghiện các chất loại morphin.
 
@@ -2873,15 +2877,15 @@ Tác dụng phụ thường gặp (50%) là khô miệng, an thần. Nhịp tim 
 
 Việc ngưng sử dụng sau một thời gian dài trị liệu có thể gây triệu chứng thiếu thuốc ở một số người.
 
-## 3.4. Guanfacin
+### 3.4. Guanfacin
 
 Tác động chuyên biệt trên thụ thể $\alpha2$ hơn so với clonidin. Độc tính nhẹ và ít xảy ra hơn clonidin. Dùng bằng đường uống. Liều khởi đầu 0,5 - 1 mg/ngày, có thể tăng dần đến 3 mg/ngày sau vài tuần.
 
-## 3.5. Guanabenz
+### 3.5. Guanabenz
 
 Có cấu trúc và hiệu lực tương tự guanfacin với tác động phụ như ở clonidin.
 
-## 3.6. Methyldopa
+### 3.6. Methyldopa
 
 Trong sợi hậu hạch giao cảm, methyldopa được chuyển hóa thành methyl noradrenalin và methyl dopamin đóng vai trò là các chất trung gian hóa học giả tạo có hiệu lực tương tự noradrenalin và được phóng thích trong điều kiện kích thích sinh lý bình thường. Các chất này tác động kích thích thụ thể $\alpha2$ gây hiệu lực hạ huyết áp.
 
@@ -2889,7 +2893,7 @@ Clonidin có thể gây suy nhược, an thần, rối loạn giấc ngủ, khô
 
 Khi phối hợp với các thuốc lợi tiểu cho hiệu lực hạ huyết áp tốt, tuy nhiên do các tác dụng phụ thường xuyên, việc sử dụng bị giới hạn. Lưu ý là việc sử dụng kéo dài (khoảng 1 năm) có thể gây thiếu máu tiêu huyết và viêm gan.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Thuốc trị tăng huyết áp nào sau đây có thể sử dụng cho người hen phế quản:
 - A. Propranolol
@@ -2941,7 +2945,7 @@ Khi phối hợp với các thuốc lợi tiểu cho hiệu lực hạ huyết �
 
 10. Giải thích tương tác giữa các thuốc ức chế thụ thể $\beta$-adrenergic với các thuốc hạ đường huyết đường uống.
 
-# Chương 3. THUỐC TÁC ĐỘNG TRÊN THẦN KINH TRUNG ƯƠNG
+## Chương 3. THUỐC TÁC ĐỘNG TRÊN THẦN KINH TRUNG ƯƠNG
 
 # Bài 11. THUỐC GIẢM ĐAU OPIOID
 
@@ -2991,7 +2995,7 @@ Bảng 11.1. Một số thuốc chủ vận và thuốc đối kháng trên th�
 
 Chú thích: +: chủ vận, -: đối kháng, P: chủ vận một phần.
 
-## 1.4. Các tín hiệu khi hoạt hóa thụ thể opioid
+### 1.4. Các tín hiệu khi hoạt hóa thụ thể opioid
 
 Mu, delta và kappa là các thụ thể gắn với protein Gi do đó khi được hoạt hóa sẽ gây các tín hiệu nội bào, gồm:
 
@@ -3037,12 +3041,12 @@ Khi sử dụng morphin và các dẫn chất của morphin, các tác động d
 
 Morphin và các dẫn chất được hấp thu dễ dàng qua đường tiêu hóa; hấp thu nhanh sau khi tiêm dưới da hoặc tiêm bắp. Mức độ qua hàng rào máu não của morphin thấp hơn codein, heroin. Thuốc gắn với protein khoảng 10-30%. Phần lớn các thuốc được chuyển hóa ở gan và liên hợp với acid glucuronic. Một phần nhỏ codein được chuyển hóa thành morphin. $T_{1/2}$ của morphin và các dẫn chất dao động trong khoảng 2-4 giờ. Thuốc được bài tiết qua thận.
 
-## 2.1.4. Chỉ định
+#### 2.1.4. Chỉ định
 
 - Giảm đau: các cơn đau từ trung bình đến nặng.
 - Trị ho khan: chủ yếu là codein.
 
-## 2.1.5. Tác dụng không mong muốn
+#### 2.1.5. Tác dụng không mong muốn
 
 Tác dụng không mong muốn phụ thuộc vào liều dùng. Dưới đây là các tác dụng không mong muốn thường gặp:
 
@@ -3053,17 +3057,17 @@ Nghiện thuốc có thể xuất hiện sau khi dùng liều điều trị 1-2 
 
 Hội chứng cai thuốc: xảy ra trong vòng vài giờ sau khi ngừng một đợt điều trị dài và đạt tới đỉnh điểm trong vòng 36-72 giờ.
 
-## 2.1.6. Tương tác thuốc
+#### 2.1.6. Tương tác thuốc
 
 - Thuốc ngủ, an thần: làm tăng tác dụng ức chế thần kinh trung ương, suy hô hấp.
 - Thuốc trị loạn thần: gây an thần, suy hô hấp, hạ huyết áp.
 - IMAO: gây tăng thân nhiệt, hội chứng serotonin.
 
-## 2.1.7. Chống chỉ định
+#### 2.1.7. Chống chỉ định
 
 Bệnh nhân mẫn cảm, suy hô hấp, suy gan nặng, trẻ sơ sinh đẻ non.
 
-## 2.1.8. Một số thuốc trong nhóm
+#### 2.1.8. Một số thuốc trong nhóm
 
 **Morphin:** sử dụng để giảm đau sau chấn thương, sau phẫu thuật, đau khi sanh (trừ sanh non), đau do ung thư, đau do nhồi máu cơ tim cấp, phù phổi cấp. Thuốc có thể sử dụng ở dạng tiêm tĩnh mạch với liều 60-80 mg/24 giờ; tiêm ngoài màng cứng: 0,015-0,15 mg/kg/ngày; tiêm dưới da hoặc tiêm bắp: 0,1-0,2 mg/kg; hoặc sử dụng dạng viên uống: 10-30 mg mỗi 4 giờ.
 
@@ -3079,27 +3083,27 @@ Bệnh nhân mẫn cảm, suy hô hấp, suy gan nặng, trẻ sơ sinh đẻ no
 
 **Oxymorphon**: giảm đau trong trường hợp đau trung bình đến nặng. Dạng dùng, liều dùng: viên uống phóng thích kéo dài: 5 mg mỗi 12 giờ. Viên nén: 10-20 mg mỗi 4-6 giờ. Tiêm bắp và tiêm dưới da: 1-1,5 mg mỗi 4 đến 6 giờ.
 
-## 2.2. Dẫn chất của piperidin và phenylpiperidin
+### 2.2. Dẫn chất của piperidin và phenylpiperidin
 
 Nhóm các dẫn chất này bao gồm meperidin (pethidin), fentanyl, sufentanil, remifentanil và loperamid.
 
-### 2.2.1. Cơ chế tác động
+#### 2.2.1. Cơ chế tác động
 
 - Hoạt hóa thụ thể $\mu$ và $\kappa$, chủ yếu ở sừng sau tủy sống.
 - Đối kháng với thụ thể NMDA của glutamat.
 
-### 2.2.2. Tác động
+#### 2.2.2. Tác động
 
 - Giảm đau.
 - Giảm co thắt cơ trơn (meperidin).
 - Giảm tiết dịch tiêu hóa (loperamid).
 - Giảm run.
 
-### 2.2.3. Đặc tính dược động học
+#### 2.2.3. Đặc tính dược động học
 
 Hấp thu tốt qua hầu hết các đường sử dụng. Fentanyl hấp thu kém qua đường tiêu hóa nhưng hấp thu tốt qua da. Thuốc được chuyển hóa ở gan và bài tiết qua thận. $T_{1/2}$ khoảng của meperidin khoảng 2-4 giờ trong khi $T_{1/2}$ của fentanyl, sufentanil khoảng 1-2 giờ và remifentanil truyền tĩnh mạch chỉ khoảng 5 phút.
 
-### 2.2.4. Chỉ định
+#### 2.2.4. Chỉ định
 
 - Giảm đau, đặc biệt trong gây mê-giảm đau: fentanyl, sufentanil, remifentanil.
 - Giảm đau ngoài màng cứng trong sản khoa và phẫu thuật.
@@ -3107,7 +3111,7 @@ Hấp thu tốt qua hầu hết các đường sử dụng. Fentanyl hấp thu k
 - Giảm đau do sỏi thận, sỏi mật: meperidin.
 - Điều trị tiêu chảy: loperamid.
 
-### 2.2.5. Tác dụng không mong muốn
+#### 2.2.5. Tác dụng không mong muốn
 
 - Tiêu hóa: buồn nôn, nôn, khô miệng.
 - Thần kinh trung ương: suy giảm hô hấp, buồn ngủ, ngất.
@@ -3115,20 +3119,20 @@ Hấp thu tốt qua hầu hết các đường sử dụng. Fentanyl hấp thu k
 - Gây suy hô hấp.
 - Gây lệ thuộc và nghiện.
 
-### 2.2.6. Tương tác thuốc
+#### 2.2.6. Tương tác thuốc
 
 - Tương tác nghiêm trọng với IMAO gây hội chứng serotonin.
 - Tương tác với thuốc an thần, thuốc chống trầm cảm ba vòng làm tăng ức chế hô hấp.
 - Thanh thải và sinh khả dụng giảm khi dùng chung với các thuốc gây cảm ứng CYP2D6, hoặc CYP3A4.
 
-### 2.2.7. Chống chỉ định
+#### 2.2.7. Chống chỉ định
 
 - Suy hô hấp, bệnh phổi tắc nghẽn mạn tính, hen phế quản.
 - Tăng áp lực nội sọ, tổn thương não, lú lẫn, kích động, co giật.
 - Đau bụng chưa rõ nguyên nhân.
 - Đang dùng hoặc đã ngừng dùng thuốc IMAO chưa quá 14 ngày.
 
-### 2.2.8. Một số thuốc trong nhóm
+#### 2.2.8. Một số thuốc trong nhóm
 
 **Meperidin**: hiệu lực giảm đau kém morphin 10 lần, thời gian tác dụng ngắn (1,5-3 giờ) hơn morphin và dễ bị dung nạp thuốc. Thường sử dụng để giảm các cơn đau cấp trong sản khoa, sỏi thận, sỏi mật (liều SC, IM: 75 mg/lần, liều uống: 25-100 mg/lần). Meperidin cũng được sử dụng để điều trị triệu chứng run sau phẫu thuật, tiêm truyền với liều 25-50 mg/lần.
 
@@ -3136,9 +3140,9 @@ Hấp thu tốt qua hầu hết các đường sử dụng. Fentanyl hấp thu k
 
 **Ramifentanil**: thường được sử dụng ở dạng tiêm truyền trong gây mê-giảm đau với liều 0,1-055 µg/kg/phút.
 
-## 2.3. Methadon và tramadol
+### 2.3. Methadon và tramadol
 
-### 2.3.1. Methadon
+#### 2.3.1. Methadon
 
 *Cơ chế tác động*
 - Hoạt hóa thụ thể $\mu$.
@@ -3169,7 +3173,7 @@ Không giống như các opioid khác, methadon có thể gây kéo dài khoản
 *Chống chỉ định*
 Quá mẫn với methadon, suy hô hấp nặng, hen phế quản nặng và liệt ruột.
 
-## 2.3.2. Tramadol
+#### 2.3.2. Tramadol
 
 *Cơ chế tác động*
 - Hoạt hóa thụ thể $\mu$ nhưng kém hơn morphin.
@@ -3191,8 +3195,8 @@ Tương tác với các thuốc chống trầm cảm nhóm SSRI và IMAO.
 _Chống chỉ định_
 Quá mẫn với tramadol và trẻ em dưới 12 tuổi.
 
-## 2.4. Thuốc chủ vận một phần trên thụ thể opioid
-### 2.4.1. Pentazocin và nalbuphin
+### 2.4. Thuốc chủ vận một phần trên thụ thể opioid
+#### 2.4.1. Pentazocin và nalbuphin
 _Cơ chế tác động_
 Chủ vận tại thụ thể $\kappa$, chủ vận một phần tại thụ thể $\mu$.
 _Tác động_
@@ -3301,17 +3305,17 @@ Hiện nay, hai thuốc đối kháng opioid trên thần kinh trung ương đư
 - Gây khởi phát các triệu chứng thiếu thuốc ở người đang sử dụng opioid.
 - Gây tăng nhu động tiêu hóa ở bệnh nhân sử dụng opioid.
 
-## 3.3. Đặc tính dược động học
+### 3.3. Đặc tính dược động học
 
 Thuốc hấp thu qua đường uống tuy nhiên phần lớn được sử dụng đường IM, IV, SC, ngoại trừ các thuốc nhóm đối kháng với thụ thể opioid ở ngoại biên như metylnaltrexon, naloxegol và naldemedin. Thuốc được chuyển hóa bởi gan (chủ yếu bằng cách liên hợp với acid glucuronic) và bài tiết qua thận.
 
-## 3.4. Chỉ định
+### 3.4. Chỉ định
 
 - Trị ngộ độc cấp tính opioid.
 - Dùng để chẩn đoán người nghiện opioid và để điều trị nghiện opioid. Điều trị củng cố sau cai nghiện opioid thành công với mục đích ngăn ngừa tái nghiện (naloxon và naltrexon).
 - Điều trị táo bón do sử dụng opioid (metylnaltrexon, naloxegol, naldemedin).
 
-## 3.5. Tác dụng không mong muốn
+### 3.5. Tác dụng không mong muốn
 
 - Trên tiêu hóa: buồn nôn, nôn,
 - Thần kinh: đau đầu, khó ngủ, lo âu, hồi hộp, dễ bị kích thích, mệt mỏi, giảm hoặc tăng khả năng hoạt động, ức chế tâm thần, hội chứng cai thuốc.
@@ -3319,11 +3323,11 @@ Thuốc hấp thu qua đường uống tuy nhiên phần lớn được sử d�
 - Cơ xương: đau cơ, khớp.
 - Da: ban da.
 
-## 3.6. Tương tác thuốc
+### 3.6. Tương tác thuốc
 
 - Không nên dùng đồng thời với disulfiram vì có khả năng làm tăng độc tính trên gan.
 
-## 3.7. Chống chỉ định
+### 3.7. Chống chỉ định
 
 - Đang dùng opioid (trừ trường hợp cấp cứu), đang có hội chứng cai thuốc cấp tính, nghiện opioid chưa cai, có hội chứng cai thuốc khi làm test thử naloxon; xét nghiệm nước tiểu dương tính với opioid.
 - Suy gan, viêm gan cấp.
@@ -3384,7 +3388,7 @@ D. Hydromorphon
 9. Giải thích cơ chế tác động của morphin.
 10. Giải thích sự khác nhau giữa morphin và pentazocin.
 
-# Bài 12. THUỐC NGỦ, AN THẦN, GIẢI LO ÂU
+## Bài 12. THUỐC NGỦ, AN THẦN, GIẢI LO ÂU
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -3419,7 +3423,7 @@ REM là giấc ngủ xuất hiện ở mức độ sâu hơn giấc ngủ bình 
 
 Giấc ngủ tốt là giấc ngủ đảm bảo đầy đủ về số lượng, chất lượng và thời gian ngủ giúp sau khi ngủ dậy cảm thấy khoan khoái, dễ chịu về thể chất và tinh thần.
 
-## 1.2. Rối loạn giấc ngủ
+### 1.2. Rối loạn giấc ngủ
 
 Mất ngủ là tình trạng khó bắt đầu giấc ngủ hoặc khó duy trì giấc ngủ hoặc bị thức giấc sớm. Nguyên nhân mất ngủ có thể do hoàn cảnh (có thai, căng thẳng, gặp biến cố, mâu thuẫn, đổi việc/chỗ ở...) hoặc do vấn đề về tâm lý (trầm cảm, lo âu, nghiện...) hoặc bệnh lý (tim mạch, hô hấp, tiêu hóa, nội tiết, thần kinh, đau...) hoặc do thuốc (thuốc chống co giật, thuốc lợi tiểu, thuốc kháng viêm steroid...) hoặc do ngủ nhiều ban ngày, tập thể dục gần giờ ngủ, dùng cà phê, rượu, nicotin, môi trường ồn ào hoặc có trẻ em khóc đêm...
 
@@ -3433,25 +3437,25 @@ Theo Viện Sức khỏe tinh thần quốc gia (National Institute of Mental He
 
 Theo tài liệu Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp của Bộ Y tế ban hành tại Quyết định số 2058/QĐ-BYT ngày 14/5/2020, rối loạn giấc ngủ có thể chia thành hai loại: rối loạn giấc ngủ do bệnh lý và do tâm lý.
 
-## 1.3. Điều trị rối loạn giấc ngủ
+### 1.3. Điều trị rối loạn giấc ngủ
 
 Rối loạn giấc ngủ có thể điều trị bằng liệu pháp không dùng thuốc (thư giãn tâm lý, vệ sinh giấc ngủ, dùng từ trường) và liệu pháp dùng thuốc điều trị rối loạn giấc ngủ. Hai nhóm liệu pháp này thường được kết hợp.
 
-### 1.3.1. Liệu pháp điều trị không dùng thuốc
+#### 1.3.1. Liệu pháp điều trị không dùng thuốc
 
-#### 1.3.1.1. Thư giãn tâm lý
+##### 1.3.1.1. Thư giãn tâm lý
 
 Tạm thời gác lại những vấn đề chưa giải quyết xong, công việc, tiền bạc, áp lực cuộc sống... trước khi vào phòng ngủ để có một giấc ngủ ngon, không vừa nằm ngủ vừa nghĩ cách giải quyết vấn đề hoặc làm việc khác. Trường hợp không ngủ được sau 10-15 phút thì nên đứng dậy và đi làm một việc khác.
 
-### 1.3.1.2. Vệ sinh giấc ngủ
+##### 1.3.1.2. Vệ sinh giấc ngủ
 
 Tạo điều kiện để dễ ngủ hơn như thức dậy đúng giờ mỗi ngày, không sử dụng chất kích thích (cà phê, trà, thuốc lá, rượu...) vào buổi chiều, tránh ngủ nhiều ban ngày, tập thể dục buổi sáng đều đặn hoặc tập thể dục nhẹ nhàng, thư giãn trước khi ngủ; tránh những kích thích làm khó ngủ như nghe nhạc quá to, đọc sách quá hay, xem phim đòi hỏi phải chú ý cao... tắm nước ấm trước khi đi ngủ khoảng 20 phút, tránh ăn quả no hoặc ăn thức ăn khó tiêu hóa gần giờ đi ngủ, chuẩn bị phòng ngủ thoáng khí, ít ánh sáng, không quá nóng hay quá lạnh...
 
-### 1.3.1.3. Dùng từ trường
+##### 1.3.1.3. Dùng từ trường
 
 Từ trường được điều chỉnh với tần số, cường độ phù hợp có thể xuyên qua các tổ chức, các mô, làm dịu các xung kích thích thần kinh, giúp người bệnh an thần, dễ ngủ.
 
-## 1.3.2. Liệu pháp dùng thuốc điều trị rối loạn giấc ngủ
+#### 1.3.2. Liệu pháp dùng thuốc điều trị rối loạn giấc ngủ
 
 **Nguyên tắc:** ưu tiên đơn trị liệu (chọn một trong những thuốc trị rối loạn giấc ngủ) với liều khởi đầu thấp và tăng dần đến khi có hiệu quả. Trường hợp thuốc đơn trị chưa hiệu quả thì sử dụng đồng thời một thuốc chống trầm cảm và một thuốc an thần. Hạn chế lạm dụng nhóm thuốc giải lo âu gây nghiện.
 
@@ -3479,11 +3483,11 @@ Những tác dụng không mong muốn này trở nên nghiêm trọng ở ngư�
 
 Người bệnh cần thăm khám chuyên khoa để chẩn đoán, tìm đúng nguyên nhân gây lo lắng, căng thẳng, mất ngủ và được hướng dẫn dùng thuốc về loại thuốc, liều lượng và thời gian sử dụng. Cần giảm liều từ từ trước khi ngưng thuốc, tình trạng mất ngủ hồi ứng ngắn hạn có thể xuất hiện trong một vài ngày sau khi ngưng thuốc.
 
-# 3. CÁC NHÓM THUỐC NGỦ, AN THẦN, GIẢI LO ÂU
+## 3. CÁC NHÓM THUỐC NGỦ, AN THẦN, GIẢI LO ÂU
 
-## 3.1. Nhóm barbiturat
+### 3.1. Nhóm barbiturat
 
-### 3.1.1. Cơ chế tác động
+#### 3.1.1. Cơ chế tác động
 
 Barbiturat gắn vào thụ thể $\text{GABA}_A$ và tăng thời gian mở kênh $\text{Cl}^-$, làm tăng tác động của GABA (acid gamma aminobutyric-chất dẫn truyền thần kinh ức chế) ở nhiều vị trí trên thần kinh trung ương, ức chế hoạt động của tế bào thần kinh. Barbiturat còn tác động trên sự dẫn truyền thần kinh của glutamat nên tác động của barbiturat ít chọn lọc hơn nhóm benzodiazepin.
 
@@ -3497,7 +3501,7 @@ Barbiturat gắn vào thụ thể $\text{GABA}_A$ và tăng thời gian mở kê
 
 Hình 12.2. Cơ chế tác động của nhóm barbiturat và benzodiazepin
 
-### 3.1.2. Tác động
+#### 3.1.2. Tác động
 
 Tùy theo loại thuốc và liều dùng, các barbiturat ức chế thần kinh trung ương dẫn đến tác động an thần nhẹ, gây ngủ hay gây mê. Ngoài tác động an thần, các barbiturat còn thể hiện tác động gây sảng khoái. Giấc ngủ do thuốc ngủ barbiturat bắt đầu khoảng 20-60 phút sau khi dùng thuốc. Barbiturat làm giảm thời gian hay số chu kỳ của giấc ngủ REM. Khi dùng lặp lại, thời gian gây ngủ giảm nhanh (giảm 50% sau 2 tuần dùng thuốc).
 
@@ -3507,7 +3511,7 @@ Barbiturat có khả năng chống co giật (phenobarbital) được dùng tron
 
 Các tác động khác: barbiturat làm hạ thân nhiệt ở liều cao, có thể làm giảm chuyển hóa, giảm tiểu tiện và gây tăng đường huyết; có thể làm tăng tác động của thuốc giảm đau.
 
-### 3.1.3. Đặc tính dược động học
+#### 3.1.3. Đặc tính dược động học
 
 Các barbiturat thường được sử dụng bằng đường uống, đôi khi tiêm bắp hoặc tiêm tĩnh mạch. Thuốc dễ hấp thu qua đường tiêu hóa, sau đó vào máu, kết hợp với protein huyết tương (người gầy nhạy cảm với thuốc hơn do lượng protein thấp) rồi phân phối vào các mô khác nhau. Nơi gắn giữ quan trọng nhất là não, gan và thận. Thuốc qua nhau thai dễ dàng.
 
@@ -3515,7 +3519,7 @@ Các barbiturat thường được sử dụng bằng đường uống, đôi kh
 
 Thiobarbiturat phân bố vào não rất nhanh do tính tan trong lipid cao, nhưng ly khai khỏi não nhanh vào trong mô mỡ, được chuyển hóa và đào thải, do đó tác động gây mê nhanh và ngắn.
 
-### 3.1.4. Chỉ định
+#### 3.1.4. Chỉ định
 
 - Trị mất ngủ: secobarbital, pentobarbital, butobarbital, amobarbital có thể được chọn tùy theo sự mất ngủ ngắn hay dài hạn.
 - Chống co giật (phenobarbital, mephobarbital) trong động kinh hay ngộ độc bởi các chất gây co giật như strychnin...
@@ -3556,15 +3560,15 @@ Pentobarbital: liều gây ngủ 100 mg/ngày, liều an thần, giải lo âu 2
 
 Secobarbital: liều gây ngủ 50-200 mg/ngày, liều an thần, giải lo âu 30-50 mg/lần x 3-4 lần.
 
-## 3.2. Nhóm Benzodiazepin
+### 3.2. Nhóm Benzodiazepin
 
-### 3.2.1. Cơ chế tác động
+#### 3.2.1. Cơ chế tác động
 
 Bình thường, khi không có benzodiazepin, các thụ thể $\text{GABA}_\text{A}$ gắn với một protein nội sinh, làm cho GABA không gắn vào thụ thể của hệ GABA-ergic, làm kênh $\text{Cl}^-$ trên tế bào thần kinh đóng. Khi có mặt benzodiazepin, benzodiazepin có ái lực với $\text{GABA}_\text{A}$ mạnh hơn protein nội sinh nên đẩy protein nội sinh ra và gắn với thụ thể $\text{GABA}_\text{A}$ làm tăng khả năng gắn GABA với thụ thể của nó và làm mở kênh $\text{Cl}^-$, $\text{Cl}^-$ đi từ ngoài vào trong tế bào thần kinh gây hiện tượng quá cực âm, giúp làm giảm kích thích màng tế bào thần kinh (Hình 12.2).
 
 Các thụ thể của benzodiazepin có nhiều trên thần kinh trung ương: vỏ não, vùng cá ngựa, thể vân, hạ khâu não, hành não, đặc biệt ở hệ thống lưới, hệ viền và tủy sống. Hiệu lực ức chế thần kinh trung ương của benzodiazepin chọn lọc và an toàn hơn các barbiturat.
 
-### 3.2.2. Tác động
+#### 3.2.2. Tác động
 
 Tác động ức chế thần kinh trung ương của nhóm benzodiazepin tùy thuộc liều dùng, có thể gây an thần, sau đó gây ngủ, gây mê đến hôn mê.
 
@@ -3576,7 +3580,7 @@ Tác động ức chế thần kinh trung ương của nhóm benzodiazepin tùy 
 - Tác động giãn cơ: một số benzodiazepin thể hiện tác động giãn cơ vân do ức chế phản xạ hậu synap. Ở liều cao, thuốc có thể ức chế dẫn truyền thần kinh-cơ. Ví dụ: ở liều gây an thần, diazepam có thể dùng điều trị bệnh co cứng, liệt não.
 - Tác động trên hệ hô hấp và hệ tim mạch: ít tác dụng trên hệ hô hấp khi dùng ở liều gây ngủ. Liều cao, thuốc ức chế trung tâm hô hấp và vận mạch, gây giãn mạch vành khi tiêm tĩnh mạch.
 
-### 3.2.3. Đặc tính dược động học
+#### 3.2.3. Đặc tính dược động học
 
 Hầu hết benzodiazepin được hấp thu nhanh, hoàn toàn qua đường uống, chuyển hóa ở gan. Một số benzodiazepin như diazepam, clorazepat, flurazepam, prazepam... được chuyển hóa thành chất nordazepam, oxazepam có hoạt tính (Hình 12.3). Benzodiazepin và chất chuyển hóa có hoạt tính kết hợp với protein huyết tương với tỷ lệ khoảng 70-90%. Nồng độ thuốc trong dịch não tủy gần tương đương nồng độ dạng tự do trong máu. Thuốc qua được nhau thai và sữa. Phần lớn benzodiazepin được đào thải qua thận, $T_{1/2}$ thay đổi tùy loại. Dựa theo $T_{1/2}$, benzodiazepin được chia thành 4 loại: loại tác động cực ngắn, $T_{1/2}$ dưới 3 giờ (midazolam, triazolam); loại tác động ngắn, $T_{1/2}$ từ 3-6 giờ; loại tác động trung bình, $T_{1/2}$ từ 6-24 giờ (estazolam, temazepam), loại tác động dài, $T_{1/2}$ trên 24 giờ (flurazepam, quazepam, diazepam).
 
@@ -3594,7 +3598,7 @@ Hầu hết benzodiazepin được hấp thu nhanh, hoàn toàn qua đường u�
 
 [Hình: Hình 12.3. Sơ đồ chuyển hóa của các benzodiazepin.]
 
-### 3.2.4. Chỉ định
+#### 3.2.4. Chỉ định
 
 - Trị mất ngủ.
 - Chống lo âu: dùng các thuốc benzodiazepin tác động trung bình hoặc dài.
@@ -3604,7 +3608,7 @@ Hầu hết benzodiazepin được hấp thu nhanh, hoàn toàn qua đường u�
 - Thuốc giãn cơ, chống co cứng cơ trong rối loạn thần kinh-cơ (diazepam), động kinh (clorazepam).
 - Kiểm soát triệu chứng cai rượu và cai thuốc an thần, gây ngủ: dùng các thuốc benzodiazepin tác động dài như clordiazepoxid, diazepam.
 
-## 3.2.5. Tác dụng không mong muốn
+#### 3.2.5. Tác dụng không mong muốn
 
 Các thuốc benzodiazepin tương đối an toàn, dung nạp tốt. Khi nồng độ trong máu cao hơn liều an thần, đạt tới liều gây ngủ, benzodiazepin có thể gây một số tác dụng không mong muốn như uể oải, đau đầu, chóng mặt, động tác không chính xác, lú lẫn, rối loạn ý nghĩ, khô miệng, đau khớp, đau ngực, giảm trí nhớ hoặc xáo trộn trí nhớ. Độc tính trên thần kinh của các thuốc nhóm benzodiazepin tăng theo tuổi. Cụ thể:
 
@@ -3614,11 +3618,11 @@ Các thuốc benzodiazepin tương đối an toàn, dung nạp tốt. Khi nồng
 - Hành vi mất ức chế: một số benzodiazepin (nitrazepam, flurazepam) có thể gây tác động nghịch lý như ác mộng, bồn chồn, lo lắng, nhịp tim nhanh, vã mồ hôi, sảng khoái, hưng phấn, kích động, dễ cáu giận, thù địch, bạo lực, ảo giác, hoang tưởng, muốn tự tử.
 - Dung nạp và lệ thuộc thuốc: benzodiazepin ít gây dung nạp và lệ thuộc thuốc. Tuy nhiên, sau một đợt dùng benzodiazepin kéo dài, có thể gây dung nạp, quen thuốc và hội chứng ngừng thuốc do cơ chế tăng chuyển hóa hoặc điều hòa giảm số lượng thụ thể của benzodiazepin trong não dẫn đến triệu chứng mất ngủ trở lại, lo lắng, bồn chồn hoặc co giật. Hầu hết benzodiazepin còn tác dụng sau 1 tháng, triazolam 2 tuần. Thuốc có $T_{1/2}$ càng ngắn càng dễ gây nghiện. Có hiện tượng dung nạp chéo giữa benzodiazepin và barbiturat, methaqualon, ethanol.
 
-### 3.2.6. Tương tác thuốc
+#### 3.2.6. Tương tác thuốc
 
 Thuốc benzodiazepin hiệp lực tác động suy nhược thần kinh với ethanol, các thuốc gây suy nhược thần kinh trung ương khác như thuốc giảm đau opioid, thuốc chống co giật, phenothiazin, kháng histamin $H_1$, thuốc hạ huyết áp, thuốc trị trầm cảm ba vòng nên tránh dùng chung với các thuốc ức chế thần kinh trung ương, rượu, thuốc ngủ, kháng histamin $H_1$.
 
-### 3.2.7. Các thuốc trong nhóm
+#### 3.2.7. Các thuốc trong nhóm
 
 **Bảng 12.1.** Các thuốc nhóm benzodiazepin
 
@@ -3673,13 +3677,13 @@ Zaleplon: tác động nhanh, $T_{1/2}$ ngắn, dùng lúc đi ngủ và giữa 
 
 Eszopiclon: ít gây nghiện và ít gây quên, có thể dùng lâu dài.
 
-### 3.3.5. Tác dụng không mong muốn
+#### 3.3.5. Tác dụng không mong muốn
 
 Buồn ngủ, chóng mặt, chứng quên, ngầy ngật, nhức đầu, nhược cơ, rối loạn tiêu hóa, khó chịu dạ dày-ruột.
 
 Zolpidem gây mộng du, zaleplon gây ảo giác, eszopiclon gây rối loạn vị giác, khô miệng.
 
-### 3.3.6. Tương tác thuốc
+#### 3.3.6. Tương tác thuốc
 
 Zolpidem, zaleplon, eszopiclon: có thể tương tác với các thuốc tác động lên CYP450 gồm thuốc ức chế CYP3A4 (ketoconazol, fluconazol...) hoặc cảm ứng CYP3A4 (rifampicin...).
 
@@ -3687,11 +3691,11 @@ Thuốc ức chế tái thu hồi serotonin ức chế chuyển hóa, làm tăng
 
 Zaleplon, eszopiclon: có thể tương tác với các thuốc như melatonin, natri oxybat, thuốc giảm đau opioid, thuốc giảm ho, chất kích thích, thuốc giảm lo âu, điều trị mất ngủ, thuốc giãn cơ, kháng histamin $\text{H}_1$.
 
-### 3.3.7. Chống chỉ định
+#### 3.3.7. Chống chỉ định
 
 Chống chỉ định trên bệnh nhân có tiền sử bị mộng du khi dùng zolpidem, zaleplon, eszopiclon và bị quá mẫn.
 
-### 3.3.8. Các thuốc trong nhóm
+#### 3.3.8. Các thuốc trong nhóm
 
 Nhóm thuốc gồm zolpidem, zaleplon, zopiclon, eszopiclon (đồng phân của zopiclon).
 
@@ -3700,9 +3704,9 @@ Nhóm thuốc gồm zolpidem, zaleplon, zopiclon, eszopiclon (đồng phân củ
 - Zapelon: liều 5-20 mg/ngày.
 - Eszopiclon: liều 1-3 mg/ngày.
 
-## 3.4. Nhóm chủ vận đối với thụ thể melatonin
+### 3.4. Nhóm chủ vận đối với thụ thể melatonin
 
-### 3.4.1. Cơ chế tác động
+#### 3.4.1. Cơ chế tác động
 
 Ramelteon là chất chủ vận tác động mạnh và chọn lọc trên thụ thể melatonin $\text{MT}_1$ và $\text{MT}_2$, ít có ái lực với thụ thể $\text{MT}_3$ trong vùng nhân trên chéo (suprachiasmatic) của vùng dưới đồi, chịu trách nhiệm đối với giấc ngủ REM (thụ thể $\text{MT}_1$), non-REM (thụ thể $\text{MT}_2$) và kiểm soát các chức năng của cơ thể theo chu kỳ ngủ-thức.
 
@@ -3715,19 +3719,19 @@ Ramelteon chọn lọc gấp 8 lần trên thụ thể $\text{MT}_1$ so với $\
 
 Hình 12.4. Cơ chế tác động của ramelteon.
 
-### 3.4.2. Tác động
+#### 3.4.2. Tác động
 
 Melatonin do tuyến tùng tiết ra để duy trì nhịp thức-ngủ sinh lý. Ramelteon tác động lên thụ thể melatonin giúp tạo giấc ngủ tự nhiên, không gây nghiện, không gây ngày ngật, mệt mỏi.
 
-### 3.4.3. Đặc tính dược động học
+#### 3.4.3. Đặc tính dược động học
 
 Sau khi uống, ramelteon được hấp thu tốt (bị giảm tốc độ nếu uống thuốc trong hoặc ngay sau bữa ăn giàu chất béo), khởi phát tác động nhanh, $T_{\max}$ trung bình 0,5-1,5 giờ. Thể tích phân bố 74 lít, tỷ lệ gắn kết với protein huyết tương khoảng 82%. Thuốc chuyển hóa lần đầu mạnh qua gan, chủ yếu là phản ứng oxy hóa bởi CYP1A2 tạo chất chuyển hóa có hoạt tính và thải trừ dưới dạng các chất chuyển hóa, đào thải qua nước tiểu (84%) và qua mật (4%), $T_{1/2}$ ngắn 1,5-2 giờ nên không gây ngày ngật, mệt mỏi vào ban ngày.
 
-### 3.4.4. Chỉ định
+#### 3.4.4. Chỉ định
 
 Điều trị chứng mất ngủ do khó đi vào giấc ngủ, làm giảm thời gian khởi đầu giấc ngủ ở bệnh nhân bị mất ngủ thoáng qua hoặc bị mất ngủ mạn tính, thời gian điều trị tối đa 35 ngày.
 
-### 3.4.5. Tác dụng không mong muốn
+#### 3.4.5. Tác dụng không mong muốn
 
 Thường gặp: chóng mặt, ngủ gà, mệt mỏi, đau đầu, rối loạn vị giác, buồn nôn, nhiễm trùng đường hô hấp trên, tiêu chảy, đau cơ, trầm cảm, rối loạn tiêu hóa, đau khớp, cúm.
 
@@ -3737,21 +3741,21 @@ Không xác định tần suất: phiền muộn, làm trầm trọng triệu ch
 
 Quá liều: tăng nồng độ prolactin ở bệnh nhân bị mất ngủ mạn tính khi dùng ramelteon liều 16 mg/ngày trong 6 tháng.
 
-### 3.4.6. Tương tác thuốc
+#### 3.4.6. Tương tác thuốc
 
 Ramelteon có thể bị tăng hoặc giảm tác dụng khi dùng chung với thuốc ức chế (fluvoxamin, ketoconazol, fluconazol...) hoặc cảm ứng CYP1A2 (rifampin...); tăng nguy cơ rối loạn tâm thần hoặc hành vi khi dùng chung với thuốc ức chế thần kinh trung ương (donepezil, doxepin), rượu, đồ uống có cồn.
 
-### 3.4.7. Chống chỉ định
+#### 3.4.7. Chống chỉ định
 
 Ramelteon chống chỉ định trên bệnh nhân quá mẫn, thận trọng đối với phụ nữ có thai.
 
-### 3.4.8. Các thuốc trong nhóm
+#### 3.4.8. Các thuốc trong nhóm
 
 Viên nén bao phim ramelteon 8 mg, liều ở người lớn tối đa là 8 mg/ngày, uống nguyên viên 1 lần/ngày trong vòng 30 phút trước khi đi ngủ.
 
-## 3.5. Một số nhóm khác
+### 3.5. Một số nhóm khác
 
-### 3.5.1. Nhóm urethan
+#### 3.5.1. Nhóm urethan
 
 Tác động: gây ngủ nhanh và cho giấc ngủ ngắn hạn.
 
@@ -3759,7 +3763,7 @@ Tác dụng không mong muốn: sốt, giảm tiểu cầu (hiếm) và phản �
 
 Các thuốc trong nhóm: hexapropymat, ethinamat.
 
-### 3.5.2. Nhóm piperidinedion
+#### 3.5.2. Nhóm piperidinedion
 
 Tác động: gây ngủ tương đối nhanh, khoảng 45 phút sau khi uống.
 
@@ -3767,7 +3771,7 @@ Tác dụng không mong muốn (ít xảy ra): có thể gây rối loạn tiêu
 
 Các thuốc trong nhóm: metylprylon, glutethimid (liều gây ngủ 250-500 mg/ngày, liều an thần, giải lo âu 125-250 mg/lần x 1-3 lần/ngày), thalidomid (không còn được sử dụng làm thuốc giảm đau, an thần, hỗ trợ giấc ngủ từ năm 1961 do gây dị tật bẩm sinh).
 
-### 3.5.3. Nhóm quinazolon
+#### 3.5.3. Nhóm quinazolon
 
 **Methaqualon**: gây ngủ sau 15-30 phút. Tác dụng không mong muốn (hiếm): buồn ngứa ở mặt và các đầu chi, chóng mặt, nhức đầu, khô miệng, bồn chồn. Liều gây ngủ 150-300 mg/ngày, liều an thần, giải lo âu 75 mg/lần x 3-4 lần/ngày.
 
@@ -3775,7 +3779,7 @@ Các thuốc trong nhóm: metylprylon, glutethimid (liều gây ngủ 250-500 mg
 
 **Meprobamat**: chống lo lắng, làm dịu thần kinh, điều trị mất ngủ, đặc biệt ở người bệnh cao tuổi. Tác dụng không mong muốn: gây hạ huyết áp, mất điều hòa vận động, dị ứng (mẩn ngứa, co thắt phế quản). Thuốc có thể gây cảm ứng enzym gan và trạng thái thiếu thuốc khi ngừng sử dụng đột ngột. Liều gây ngủ 800 mg/ngày, liều an thần, giải lo âu 400 mg/lần x 3-4 lần/ngày.
 
-## 3.5.4. Nhóm kháng histamin $H_1$
+#### 3.5.4. Nhóm kháng histamin $H_1$
 
 Tác động: thuốc có tác dụng an thần, gây ngủ.
 
@@ -3783,7 +3787,7 @@ Tác dụng không mong muốn: do tác động kháng cholin nên thuốc có t
 
 Các thuốc trong nhóm: dẫn xuất phenotiazin (promethazin, acepromazin, aceprometazin...), dẫn xuất ethanolamin (doxylamin, hiệu lực gây ngủ tương tự secobarbital, thời gian ngủ 15-30 phút). Thuốc có thể dùng riêng lẻ hoặc phối hợp với hoạt chất khác trong cùng một sản phẩm.
 
-## 3.5.5. Nhóm azapiron
+#### 3.5.5. Nhóm azapiron
 
 Tác động: giải lo âu, nhưng không có tác dụng an thần, giãn cơ và chống co giật.
 
@@ -3806,9 +3810,9 @@ Các thuốc trong nhóm: buspiron, gepiron, tandospiron điều trị ngắn h�
 - D. Lo âu, căng thẳng
 
 3. Thuốc ngủ nào sau đây thuộc nhóm barbiturat tác động dài hạn là:
-   A. Amobarbital  
+   A. Amobarbital
    C. Butabarbital
-   B. Pentobarbital  
+   B. Pentobarbital
    D. Phenobarbital
 4. Cơ chế tác động nào sau đây là của thuốc ngủ benzodiazepin:
    A. Ức chế thụ thể NMDA của glutamat
@@ -3816,23 +3820,23 @@ Các thuốc trong nhóm: buspiron, gepiron, tandospiron điều trị ngắn h�
    C. Làm tăng tác dụng của GABA trên thụ thể
    D. Khóa subtype của receptor nicotinic
 5. Thuốc ngủ nào sau đây thuộc nhóm urethan:
-   A. Hexapropymat  
+   A. Hexapropymat
    C. Glutethimid
-   B. Metylprylon  
+   B. Metylprylon
    D. Methaqualon
 6. Trong cấu trúc của thuốc tê, phần thân dầu thường là dị vòng góp phần làm tăng cường độ và thời gian tác động của thuốc:
-   A. Đúng  
+   A. Đúng
    B. Sai
 7. Thuốc ngủ nhóm benzodiazepin có tác dụng gây ngủ chọn lọc và an toàn hơn nhóm dẫn xuất barbiturat:
-   A. Đúng  
+   A. Đúng
    B. Sai
 8. Thuốc ngủ nhóm dẫn xuất barbiturat được lựa chọn đầu tay trong trường hợp mất ngủ mạn tính nhờ ưu điểm có tác dụng gây ngủ chọn lọc và an toàn:
-   A. Đúng  
+   A. Đúng
    B. Sai
 9. Trình bày cơ chế tác động của thuốc ngủ benzodiazepin.
 10. Nêu tên hoạt chất thuộc nhóm thuốc ngủ benzodiazepin có thời gian tác động ngắn dùng trong trường hợp khó ngủ.
 
-# Bài 13. THUỐC GÂY TÊ
+## Bài 13. THUỐC GÂY TÊ
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -3864,7 +3868,7 @@ Sự tăng hoạt tính của thuốc gây tê thường đi kèm với sự tă
 
 Ảnh hưởng của pH môi trường đối với hoạt tính của thuốc gây tê: thuốc gây tê là các base yếu, ở dạng không ion hóa, tan dễ trong lipid và dễ dàng thấm vào tế bào thần kinh. Tỷ lệ ion hóa phụ thuộc vào pH của môi trường ngoại bào, do đó pH môi trường ảnh hưởng đến hoạt tính của thuốc gây tê, cụ thể: pH 4-6 đến pH sinh lý (khoảng 7) thì đủ dạng base khuếch tán vào mô để có tác dụng, khi môi trường trở nên acid (ví dụ: mô bị viêm), tỷ lệ ion hóa tăng dần đến giảm hoặc mất hiệu lực của thuốc gây tê.
 
-## 1.3. Cơ chế tác động
+### 1.3. Cơ chế tác động
 
 Nhiều giả thuyết về cơ chế tác động của thuốc gây tê như thuyết enzym, thuyết Lypoit của Mayer - Overton... nhưng cơ chế được nhiều người chấp nhận hơn là thuyết ion của Eccler. Theo thuyết này, thuốc gây tê làm giảm tính thấm của màng tế bào thần kinh đối với ion $\text{Na}^+$, ngăn cản ion $\text{Na}^+$ qua màng tế bào dẫn đến ức chế hiện tượng khử cực gây ức chế sự dẫn truyền thần kinh (xung động).
 
@@ -3878,13 +3882,13 @@ Hình 13.2. Cơ chế tác động của thuốc gây tê.
 
 Ngoài ra, thuốc gây tê cũng có thể tác động thông qua cơ chế ức chế kênh calci, tăng tính thấm đối với kali và tăng tác động của GABA (acid gamma aminobutyric).
 
-## 1.4. Tác động
+### 1.4. Tác động
 
-### 1.4.1. Tác động tại chỗ
+#### 1.4.1. Tác động tại chỗ
 
 Thuốc gây tê thể hiện tác động trên tất cả các sợi thần kinh trung ương (cảm giác, vận động) và thần kinh thực vật, lần lượt từ sợi thần kinh có kích thước nhỏ đến sợi thần kinh có kích thước lớn: sợi thực vật > sợi cảm giác. Thứ tự mất cảm giác là đau, nóng, lạnh, xúc giác nông, xúc giác sâu. Sự hồi phục của các sợi thần kinh sẽ theo chiều ngược lại.
 
-### 1.4.2. Tác động toàn thân
+#### 1.4.2. Tác động toàn thân
 
 Thuốc gây tê thấm vào hệ tuần hoàn với nồng độ có tác dụng sẽ gây tác động toàn thân:
 - Tác động ức chế thần kinh trung ương, gây bồn chồn, run cơ, co giật, mất định hướng.
@@ -3899,7 +3903,7 @@ Cường độ, tiềm thời, thời gian tác động của thuốc gây tê p
 - Cách dùng: đơn trị hoặc phối hợp với thuốc co mạch làm giảm tốc độ khuếch tán, tăng thời gian tác dụng của thuốc gây tê. Ngoài ra, khi sử dụng để gây tê tại chỗ, thuốc co mạch có tác dụng hạn chế chảy máu và tai biến. Thuốc co mạch thường dùng là adrenalin (epinephrine) pha với nồng độ 1/100.000-1/200.000 (1-2 giọt trong 10 mL thuốc tê). Không dùng adrenalin trong các trường hợp: (1) bệnh tim, (2) bệnh động mạch vành, (3) gây tê các ngón tay, ngón chân.
 - Nồng độ của thuốc gây tê.
 
-## 1.5. Đặc tính dược động học
+### 1.5. Đặc tính dược động học
 
 Hấp thu: thuốc gây tê không thấm qua da lành, thuốc tổng hợp khó thấm qua niêm mạc.
 
@@ -3909,7 +3913,7 @@ Chuyển hóa: thuốc gây tê chủ yếu bị phân hủy ở gan, một ph�
 
 Thải trừ: sản phẩm phân hủy của thuốc đào thải qua thận, phổi, chỉ một tỷ lệ nhỏ (khoảng 5%) đào thải ở dạng nguyên vẹn.
 
-## 1.6. Chỉ định
+### 1.6. Chỉ định
 
 Dùng cho trường hợp phẫu thuật bị chống chỉ định với thuốc gây mê (bệnh nhân yếu có nguy cơ bị nhiều biến chứng, tiên lượng xấu khi gây mê).
 
@@ -3920,7 +3924,7 @@ Thuốc gây tê có thể được dùng để:
 
 Ngoài ra, thuốc gây tê còn có thể chỉ định trên bệnh nhân bị loạn nhịp tim.
 
-## 1.7. Tác dụng không mong muốn
+### 1.7. Tác dụng không mong muốn
 
 Trường hợp sai sót về kỹ thuật như tiêm thuốc trực tiếp vào mạch máu, tiêm quá liều, tiêm vào các khu vực nhiều mạch máu (tầng sinh môn, cổ tử cung...) hoặc thuốc gây tê ngấm vào máu (gây tê vùng hầu họng, thanh phế quản...) dẫn đến tác dụng không mong muốn hoặc tai biến. Các triệu chứng thường thể hiện rõ trên các cơ quan sau:
 
@@ -3934,14 +3938,14 @@ Thuốc gây tê nhóm ester có thể gây dị ứng với triệu chứng n�
 
 Trường hợp bị tai biến, cần ngừng tiêm thuốc, cho bệnh nhân thở oxy (tùy mức độ có thể hỗ trợ hô hấp qua mặt nạ hoặc qua ống nội khí quản). Chống co giật cho bệnh nhân bằng diazepam (pha loãng tiêm tĩnh mạch chậm), thiopental; giãn cơ ngắn (succinylcholin). Sử dụng thuốc co mạch, tăng huyết áp: ephedrin, isoprenalin... và truyền dịch, đặt nằm đầu thấp.
 
-## 1.8. Tương tác thuốc
+### 1.8. Tương tác thuốc
 
 - Để khắc phục tác dụng gây giãn mạch của thuốc gây tê (trừ cocain gây co mạch), thường phối hợp với adrenalin. Adrenalin làm co mạch, có tác dụng ngăn thấm thuốc gây tê vào tuần hoàn và kéo dài thời gian tác dụng.
 - Các thuốc làm tăng tác dụng của thuốc gây tê: thuốc giảm đau loại morphin, thuốc an thần.
 - Các thuốc dễ làm tăng độc tính của thuốc gây tê: quinidin, thuốc chẹn thụ thể $\beta\text{-adrenergic}$ (làm rối loạn dẫn truyền cơ tim).
 - Thuốc gây tê hiệp đồng với tác dụng của cura. Sulfamid đối kháng với các thuốc gây tê dẫn xuất từ acid para amino benzoic (như procain).
 
-## 1.9. Chống chỉ định
+### 1.9. Chống chỉ định
 
 - Bệnh nhân bị dị ứng với thuốc gây tê.
 - Bệnh nhân bị rối loạn dẫn truyền cơ tim.
@@ -3952,7 +3956,7 @@ Trường hợp bị tai biến, cần ngừng tiêm thuốc, cho bệnh nhân t
 - Bệnh nhân mổ trên diện tích quá rộng (phải dùng liều lớn, dễ ngộ độc).
 - Trẻ em dưới 5 tuổi.
 
-## 1.10. Thận trọng khi dùng thuốc gây tê
+### 1.10. Thận trọng khi dùng thuốc gây tê
 
 - Tùy theo tính chất dược lý, mỗi loại thuốc gây tê có liều tối đa khác nhau. Do đó, cần dùng đúng tổng liều và chọn đúng nồng độ tối ưu tùy theo lứa tuổi, tình trạng toàn
 
@@ -3961,7 +3965,7 @@ thân của bệnh nhân. Có thể giảm liều trong trường hợp chỉ c�
 - Tiêm đúng vùng cần gây tê. Không tiêm vào mạch hoặc trực tiếp vào thần kinh.
 - Ngừng thuốc nếu xảy ra bất kỳ một biểu hiện bất thường nào.
 
-## 1.11. Tiêu chuẩn của thuốc gây tê lý tưởng
+### 1.11. Tiêu chuẩn của thuốc gây tê lý tưởng
 
 - Có hiệu quả.
 - Thời gian khởi phát nhanh, tác dụng đủ dài.
@@ -3970,21 +3974,21 @@ thân của bệnh nhân. Có thể giảm liều trong trường hợp chỉ c�
 - Tương hợp với các thuốc co mạch.
 - Không kích ứng, độc tính toàn thân thấp.
 
-# 2. CÁC PHƯƠNG PHÁP GÂY TÊ
+## 2. CÁC PHƯƠNG PHÁP GÂY TÊ
 
-## 2.1. Gây tê bề mặt
+### 2.1. Gây tê bề mặt
 
 Thuốc gây tê (dạng dung dịch, bột hoặc thuốc mỡ) thể hiện tác động ở ngọn tận cùng thần kinh, được nhỏ, phun, bôi, đặt lên bề mặt niêm mạc, nơi loét, vết thương, vết phỏng... với mục đích là giảm đau, ngứa... Phương pháp này thường dùng trong các phẫu thuật mắt, tai, mũi, họng, nội soi, răng miệng.
 
-## 2.2. Gây tê xuyên thấm
+### 2.2. Gây tê xuyên thấm
 
 Còn được gọi là gây tê thâm nhiễm hoặc gây tê tiêm ngấm hoặc phương pháp Visnepxki, thực hiện bằng cách tiêm thuốc gây tê theo từng lớp tổ chức, tiêm ở một hoặc nhiều điểm (dưới da, mô dưới da) để thuốc ngấm được vào tận cùng thần kinh, làm mất cảm giác ở nơi cần phẫu thuật. Chỉ sử dụng cho trường hợp mổ nhỏ, mổ nông như nhổ răng, mổ áp xe, bướu...
 
-## 2.3. Gây tê dẫn truyền
+### 2.3. Gây tê dẫn truyền
 
 Thuốc gây tê được tiêm ở điểm gần thân neuron, gây ức chế sự dẫn truyền thần kinh, mất cảm giác ở một vùng có các nhánh thần kinh lan tỏa, gồm: (1) gây tê thân thần kinh; (2) gây tê phong bế hạch, (3) gây tê ngoài màng cứng và (4) gây tê tủy sống.
 
-### 2.3.1. Gây tê thân thần kinh
+#### 2.3.1. Gây tê thân thần kinh
 
 Thuốc gây tê được tiêm gần thân thần kinh rồi dùng garô để ngăn thuốc tê vào hệ tuần hoàn, thường được dùng trong phẫu thuật nha khoa hoặc giải phẫu chi.
 
@@ -4011,9 +4015,9 @@ Thuốc gây tê được đưa tiêm vào khoang ngoài màng cứng, ức ch�
 - Gây tê bề mặt
 - Gây tê xuyên thấm
 
-# 3. CÁC NHÓM THUỐC GÂY TÊ
+## 3. CÁC NHÓM THUỐC GÂY TÊ
 
-## 3.1. Thuốc gây tê thiên nhiên - cocain
+### 3.1. Thuốc gây tê thiên nhiên - cocain
 
 Cocain là alcaloid chiết xuất từ lá cây *Erythroxylon coca* (Nam Mỹ), thuốc gây tê duy nhất có nguồn gốc thiên nhiên, được phát hiện đầu tiên và đưa vào sử dụng.
 
@@ -4036,8 +4040,8 @@ Cocain chỉ được sử dụng trong gây tê bề mặt. Dung dịch 1-2% d�
 Độc tính cấp: các triệu chứng trên tim mạch và thần kinh: xanh tái, co giật, run rẩy, ngất do trụy tim mạch, hô hấp... Phải điều trị bằng thuốc trợ tim mạch và giãn mạch.
 Độc tính mạn: hiệu lực gây khoan khoái, tăng trí tưởng tượng và giảm cảm giác mệt mỏi của cocain dễ gây sự lạm dụng thuốc và đưa đến trạng thái nghiện thuốc (thường biểu hiện qua vẻ xanh tái và đồng tử giãn rộng).
 
-## 3.2. Thuốc tê tổng hợp
-### 3.2.1. Nhóm có nối ester
+### 3.2. Thuốc tê tổng hợp
+#### 3.2.1. Nhóm có nối ester
 
 **Tác động**
 Procain gây tê yếu, giãn mạch nhẹ, chống co thắt cơ trơn nhẹ và làm suy nhược cơ tim. Tuy nhiên, do dễ bị phân hủy và có tác dụng phụ trên hệ thần kinh trung ương nên không được dùng làm thuốc kháng rung tim.
@@ -4070,7 +4074,7 @@ Do cấu trúc hóa học, procain đối kháng với sulfamid, không dùng ch
 
 *Các thuốc trong nhóm:* cocain (ester của acid benzoic), procain, tetracain... (ester của PABA).
 
-### 3.2.2. Nhóm có nối amid
+#### 3.2.2. Nhóm có nối amid
 
 *Tác động*
 
@@ -4116,14 +4120,14 @@ Etidocain: có thời gian tác dụng dài hơn lidocain 2-3 lần, hoạt tín
 
 Ropivacain: tính chất tương tự bupivacain nhưng ít độc cho tim, ưu điểm nhờ ức chế thần kinh vận động ít hơn thần kinh cảm giác. Sử dụng để gây tê đám rối thần kinh cánh tay, gây tê ngoài màng cứng, gây tê tủy sống. Nồng độ gây tê 0,2-1%. Liều tối đa 3 mg.
 
-## 3.2.3. Nhóm có nối ete
+#### 3.2.3. Nhóm có nối ete
 
-### Tác động
+Tác động
 Pramoxin gây tê bề mặt rất tốt. Hiệu lực gây tê từ 3 - 4 giờ.
 
 Quinisocain gây tê bề mặt rất mạnh (gấp 200 lần cocain), thể hiện tác động gây tê vài phút sau khi thuốc tiếp xúc và kéo dài 2-4 giờ; độc tính gấp 2 lần cocain. Gây tê dẫn truyền yếu.
 
-### Chỉ định
+Chỉ định
 Pramoxin dùng ở dạng gel hay dung dịch trong các chứng ngứa, nứt ghẻ, bỏng ở da hay phụ khoa (điều trị triệu chứng).
 
 Quinisocain sử dụng ở dạng dung dịch hay thuốc mỡ (0,5%) trong trường hợp ngứa hậu môn, niệu đạo, đường sinh dục hay bệnh da mạn tính (chỉ điều trị triệu chứng).
@@ -4138,7 +4142,7 @@ Pramoxin: là thuốc gây tê có nối ete ở chuỗi trung gian, dẫn chấ
 
 Quinisocain: là dẫn xuất của isoquinolin với nối ete trong cấu trúc thuốc gây tê.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Phương pháp gây tê nào sau đây thường được dùng trong phẫu thuật vùng chi dưới:
    A. Gây tê bề mặt
@@ -4185,7 +4189,7 @@ Quinisocain: là dẫn xuất của isoquinolin với nối ete trong cấu trú
 9. Nêu chỉ định khác của thuốc lidocain ngoài chỉ định gây tê.
 10. Nêu tên thuốc tiền mê có tác dụng kháng rung tim.
 
-# Bài 14. THUỐC GÂY MÊ
+## Bài 14. THUỐC GÂY MÊ
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -4266,7 +4270,7 @@ Tai biến về tim mạch
 Tai biến về tiêu hóa
 - Buồn nôn, nôn (gây tắc đường hô hấp khi chất nôn tràn vào phổi).
 
-## 1.5.2. Tai biến sau khi gây mê
+#### 1.5.2. Tai biến sau khi gây mê
 Trong trường hợp sử dụng quá liều, thuốc gây mê có thể gây các tác dụng không mong muốn với mức độ nặng nhẹ tùy thuộc vào liều lượng sử dụng.
 Tai biến về hô hấp
 - Viêm đường hô hấp như viêm phổi, viêm phế quản (thường xuyên xảy ra với ete)
@@ -4282,15 +4286,15 @@ Tai biến khác
 - Thuốc kháng histamin: promethazin...
 - Thuốc hưng phấn tim: cafein, ephedrin...
 
-# 2. GÂY MÊ PHỐI HỢP
-## 2.1. Các bước tiến hành gây mê
+## 2. GÂY MÊ PHỐI HỢP
+### 2.1. Các bước tiến hành gây mê
 Để giảm thiểu lượng thuốc gây mê sử dụng và tác dụng không mong muốn của thuốc gây mê, sự gây mê thường được tiến hành qua các bước:
 - Chuẩn bị gây mê: cho bệnh nhân dùng các loại thuốc tiền mê.
 - Gây mê cơ bản (dẫn mê): tiêm thuốc gây mê tác dụng mạnh, ngắn hạn với liều nhỏ vừa đủ để làm mê thực sự.
 
 - Gây mê bổ túc (duy trì mê): duy trì mê bằng cách sử dụng ete hoặc dùng các thuốc gây mê đường hô hấp khác.
 
-## 2.2. Gây mê bằng phối hợp “an thần - giảm đau” (neuroleptanalgesia)
+### 2.2. Gây mê bằng phối hợp “an thần - giảm đau” (neuroleptanalgesia)
 
 Đây là phương pháp gây mê bằng cách phối hợp một thuốc an thần mạnh như droperidol với một thuốc giảm đau mạnh như fentanyl.
 
@@ -4300,17 +4304,17 @@ Phương pháp này được dùng trong phẫu thuật ngắn như nội soi, x
 
 Ưu điểm của phương pháp này là mạch, huyết áp và nhịp tim được ổn định trong quá trình phẫu thuật. Tuy nhiên, cần có sự thông khí tốt và sự trung hòa bằng thuốc kháng morphin (naloxon...) sau khi mổ.
 
-# 3. CÁC LOẠI THUỐC GÂY MÊ
+## 3. CÁC LOẠI THUỐC GÂY MÊ
 
-## 3.1. Thuốc gây mê dùng theo đường hô hấp
+### 3.1. Thuốc gây mê dùng theo đường hô hấp
 
-### 3.1.1. Cơ chế tác động
+#### 3.1.1. Cơ chế tác động
 
 Thuốc gây mê dùng theo đường hô hấp tác động lên một số thụ thể như $\text{N}_2\text{O}$ và xenon ức chế thụ thể N-methyl-D-aspartat (NMDA - thụ thể của glutamat, một chất dẫn truyền thần kinh kích thích tại não), một số thuốc tác động lên thụ thể ức chế tác động của chất dẫn truyền thần kinh kích thích hoặc làm tăng tính ức chế GABA của hệ thần kinh trung ương hoặc thể hiện đồng vận thụ thể GABA.
 
-### 3.1.2. Tác động
+#### 3.1.2. Tác động
 
-#### 3.1.2.1. Tác động lên hệ thần kinh trung ương
+##### 3.1.2.1. Tác động lên hệ thần kinh trung ương
 
 *Tác dụng gây mê và nồng độ tối thiểu trong phế nang (Minimum Alveolar Concentration - MAC)*
 
@@ -4332,7 +4336,7 @@ MAC của các thuốc gây mê dùng theo đường hô hấp khác nhau có t�
 
 *Tác động lên điện não đồ (EEG):* ở liều dùng trên lâm sàng, thuốc gây mê dùng theo đường hô hấp làm thay đổi đường biểu diễn EEG một cách đặc trưng và tương tự nhau. Tần số và biên độ của sóng EEG tăng ở liều dưới mức gây mê (khoảng 0,4 MAC) và giảm theo liều lượng sử dụng thuốc ở liều trên 1 MAC.
 
-### 3.1.2.2. Tác động lên hệ tuần hoàn
+##### 3.1.2.2. Tác động lên hệ tuần hoàn
 
 *Tác động lên mạch:* $N_2O$, halothan, sevofluran không thay đổi tần số tim; enfluran, isofluran, desfluran làm tăng nhịp tim.
 
@@ -4348,17 +4352,17 @@ Tác động lên tính dẫn truyền tự động: thuốc gây mê dùng theo
 
 Tác động lên tiêu thụ oxy và tưới máu cơ tim: thuốc gây mê dùng theo đường hô hấp làm giảm tiêu thụ oxy cơ tim do tác động ức chế cơ tim; làm giãn mạch vành theo thứ tự isofluran > enfluran > halothan.
 
-### 3.1.2.3. Tác động trên hệ hô hấp
+##### 3.1.2.3. Tác động trên hệ hô hấp
 
 Ảnh hưởng tới thông khí: thuốc gây mê dùng theo đường hô hấp làm giảm thể tích thông khí ($V_t$), dẫn đến ức chế hô hấp theo thứ tự enfluran > sevofluran, halothan và gây ra hiện tượng bù trừ bằng cách thở nhanh.
 
 Ảnh hưởng lên thanh-khí-phế quản: thuốc gây mê dùng theo đường hô hấp làm giảm co thắt phế quản do các phản ứng phản vệ, cường phó giao cảm hay do thuốc (trừ desfluran gây co thắt phế quản nhẹ). Ngoài ra, các thuốc này có mùi khó chịu và gây kích thích đường hô hấp theo thứ tự desfluran > isofluran > enfluran > halothan > sevofluran nên có thể gây ho, co thắt thanh quản và phế quản khi dùng để khởi mê.
 
-### 3.1.2.4. Tác động trên gan
+##### 3.1.2.4. Tác động trên gan
 
 Thuốc gây mê dùng theo đường hô hấp làm tăng lưu lượng máu động mạch gan nhưng làm giảm lưu lượng máu tĩnh mạch cửa dẫn đến giảm lưu lượng máu gan nhẹ theo thứ tự halothan > enfluran > isofluran, desfluran, sevofluran. Ngoài ra, halothan có thể gây co thắt động mạch gan nên giảm cung cấp oxy và có thể gây viêm gan hoại tử nhưng cơ chế chưa rõ ràng.
 
-### 3.1.2.5. Tác động trên thận
+##### 3.1.2.5. Tác động trên thận
 
 Ở 1 MAC, thuốc gây mê dùng theo đường hô hấp làm giảm sự tưới máu thận và sự lọc cầu thận tùy thuộc liều dùng. Thuốc gây mê bốc hơi được chuyển hóa thành fluorid có độc tính đối với cầu thận theo thứ tự enfluran, sevofluran > halothan, isofluran, desfluran nhưng không thấy trên lâm sàng.
 
@@ -4396,21 +4400,21 @@ Thải trừ: thuốc gây mê chủ yếu thải trừ qua đường thở ra. 
 
 Thuốc gây mê dùng theo đường hô hấp thường được dùng để duy trì mê trong quá trình phẫu thuật. Ngoài ra, thuốc có thể dùng để để khởi mê hoặc gây mê ngoại trú.
 
-### 3.1.5. Tác dụng không mong muốn
+#### 3.1.5. Tác dụng không mong muốn
 
 Một số thuốc gây mê dùng theo đường hô hấp có khoảng an toàn hẹp ($LD_{50}/ED_{50} = 2-3$), độc tính cao. Một số tác dụng không mong muốn gồm gây giảm hoặc mất ý thức, ức chế hoạt động điện não và thần kinh trung ương, ức chế hô hấp, suy hô hấp, có thể gây ho, co thắt phế quản, hạ huyết áp, rối loạn nhịp tim, nôn, buồn nôn sau khi tỉnh...
 
-### 3.1.6. Tương tác thuốc
+#### 3.1.6. Tương tác thuốc
 
 Thuốc gây mê dùng theo đường hô hấp có thể gây tương tác thuốc khi dùng chung với các thuốc ức chế thần kinh trung ương và một số thuốc khác, ví dụ: isofluran, sevofluran làm tăng tác dụng của thuốc giãn cơ và các thuốc mê khác, làm giảm sức bóp cơ tim khi dùng chung với thuốc chẹn beta, tăng nguy cơ rối loạn nhịp trên tâm thất khi phối hợp với adrenalin.
 
-### 3.1.7. Chống chỉ định
+#### 3.1.7. Chống chỉ định
 
 Chống chỉ định sử dụng $N_2O$ trên bệnh nhân bị chấn thương sọ não mất ý thức, tràn khí khoang màng phổi, isofluran, sevofluran trên bệnh nhân có tiền sử bản thân hoặc gia đình bị tăng thân nhiệt ác tính, nhạy cảm với halogen, rối loạn chuyển hóa porphyrin.
 
-### 3.1.8. Các thuốc trong nhóm
+#### 3.1.8. Các thuốc trong nhóm
 
-#### 3.1.8.1. Ete (dietyleter)
+##### 3.1.8.1. Ete (dietyleter)
 
 Ete là chất lỏng không màu, không tan trong nước, dễ bay hơi và cháy nổ; khi gặp không khí và ánh sáng chuyển thành peroxyd etyl $C_2H_5-O-O-C_2H_5$ rất độc, phải đựng trong lọ màu, nút kín.
 
@@ -4418,7 +4422,7 @@ Ete thể hiện tác động gây mê chậm, an toàn, giãn cơ thích hợp 
 
 Thuốc gây một số tác dụng không mong muốn như kích thích đường hô hấp, co thắt thanh quản, tăng tiết dịch ở khí quản và tiết nước bọt, gây ngạt thở trong quá trình phẫu thuật và viêm phổi sau phẫu thuật. Ở liều gây mê, ete ít ảnh hưởng đến trung khu hô hấp, làm tim đập nhanh do kích thích giao cảm; hạ huyết áp nhẹ do gây giãn mạch ngoại biên khi gây mê kéo dài. Hiện nay, ete không còn được sử dụng phổ biến trên lâm sàng.
 
-#### 3.1.8.2. Cloroform
+##### 3.1.8.2. Cloroform
 
 Cloroform là chất lỏng không màu, mùi đặc biệt, vị nồng và ngọt, không gây cháy nổ, dễ bị ánh sáng phân hủy thành phosgen $COCl_2$ rất độc nên phải bảo quản trong lọ màu, nút kín.
 
@@ -4428,7 +4432,7 @@ Thuốc có thể gây một số tác dụng không mong muốn như làm chậ
 
 Thuốc được dùng với nồng độ 0,2-1,5%, khoảng an toàn rất hẹp nên ít được sử dụng.
 
-### 3.1.8.3. Halothan
+##### 3.1.8.3. Halothan
 
 Halothan là chất lỏng bay hơi, không gây cháy nổ, không màu, mùi dễ chịu, không ổn định dưới ánh sáng nên phải đựng trong bình màu nâu có chất bảo quản thymol.
 
@@ -4440,7 +4444,7 @@ Thuốc có thể gây một số tác dụng không mong muốn như dễ kích
 
 Nồng độ sử dụng trên lâm sàng là 1-2%.
 
-### 3.1.8.4. Dinitrogen oxid (nitric oxid)
+##### 3.1.8.4. Dinitrogen oxid (nitric oxid)
 
 Khí nitric oxid ($N_2O$) không màu, không mùi, không cháy nổ.
 
@@ -4456,7 +4460,7 @@ Tương tác thuốc: $\text{N}_2\text{O}$ bất hoạt enzym methionin syntheta
 
 Thuốc chống chỉ định trên bệnh nhân bị chấn thương sọ não mất ý thức; tràn khí màng phổi. Thận trọng trong trường hợp bệnh nhân bị tắc ruột, sốc, chảy máu, thiếu oxy, suy tim, bệnh mạch vành, bệnh hồng cầu hình liềm.
 
-### 3.1.8.5. Enfluran
+##### 3.1.8.5. Enfluran
 
 Được sử dụng từ năm 1973, là chất lỏng không màu, không cháy nổ, mùi thơm.
 
@@ -4464,7 +4468,7 @@ Thuốc chống chỉ định trên bệnh nhân bị chấn thương sọ não 
 
 Tác dụng không mong muốn: khi dùng gây mê sâu, kéo dài làm suy hô hấp và tuần hoàn; có thể gây loạn nhịp tim, buồn nôn (nhẹ hơn halothan), độc gan khi sử dụng nhiều lần.
 
-### 3.1.8.6. Isofluran
+##### 3.1.8.6. Isofluran
 
 Isofluran là đồng phân của enfluran, không màu, không gây cháy nổ, được dùng từ năm 1981.
 
@@ -4516,19 +4520,19 @@ Sevofluran chống chỉ định trên bệnh nhân có tiền sử bản thân 
 
 Liều dùng: khởi mê ở trẻ em 5%, người lớn 1 - 4%, mất phản xạ nhân cầu sau 1-2 phút; duy trì mê 1-3%.
 
-## 3.2. Thuốc gây mê dùng theo đường tĩnh mạch
+### 3.2. Thuốc gây mê dùng theo đường tĩnh mạch
 
-### 3.2.1. Đặc tính dược động học
+#### 3.2.1. Đặc tính dược động học
 
 Khởi mê nhanh vì rất tan trong lipid nên qua hàng rào máu não nhanh, phân phối nhanh đến các mô có lưu lượng máu cao (não, tim, gan, thận).
 
 Thời gian tác dụng ngắn (20 - 30 phút), chuyển hóa rất chậm do tái phân phối đến các mô có lưu lượng máu thấp (mô mỡ, cơ vân) nên nồng độ trong não giảm nhanh, tác dụng gây mê chấm dứt nhanh (5 - 10 phút sau IV bolus).
 
-### 3.2.2. Chỉ định
+#### 3.2.2. Chỉ định
 
 Thuốc gây mê dùng đường tiêm tĩnh mạch được dùng để khởi mê. Propofol được dùng phổ biến hơn thiopental vì ưu điểm $T_{1/2}$ ngắn, ít gây an thần và buồn nôn. Ngoài ra, thuốc gây mê dùng đường tiêm tĩnh mạch (propofol, ketamin, midazolam) có thể dùng để duy trì mê trong các phẫu thuật ngắn, không cần thêm thuốc gây mê dùng theo đường hô hấp hoặc phối hợp để duy trì mê khi cần tác động gây ngủ và giảm đau.
 
-### 3.2.3. Các thuốc trong nhóm
+#### 3.2.3. Các thuốc trong nhóm
 
 Thuốc gây mê dùng theo đường tĩnh mạch được chia thành 4 nhóm chính:
 
@@ -4588,7 +4592,7 @@ Propofol chống chỉ định tương đối hoặc cần thận trọng trên 
 
 Liều sử dụng: liều khởi mê: người lớn 2-2,5 mg/kg, trẻ em 3-3,5 mg/kg; duy trì: người lớn dùng liều bằng 1/3 liều khởi mê hoặc 6-12 mg/kg/giờ, trẻ em 8-15 mg/kg/giờ. Chú ý: giảm liều ở bệnh nhân suy gan, suy thận, cao tuổi, suy hô hấp, suy tim và thiếu máu.
 
-## 3.2.3.4. Etomidat
+##### 3.2.3.4. Etomidat
 
 Etomidat tác động trên thần kinh trung ương: gây ngủ nhanh phụ thuộc vào liều, tốc độ tiêm và thuốc tiền mê, thời gian tác dụng ngắn. Chống co giật. Không có tác dụng giảm đau. Không làm mất tất cả các phản xạ: phản xạ ánh sáng, giác mạc, hầu, thanh quản, nuốt. Giảm áp lực nội sọ, giảm lưu lượng máu não, giảm tiêu thụ oxy tế bào não. Có thể gây cơn động kinh khi bệnh nhân có tiền sử động kinh. Trên hệ tim mạch: hạ huyết áp nhẹ hoặc vừa, nhịp tim không đổi, cung lượng tim, áp lực làm đầy tim, tiêu thụ oxy cơ tim hầu như không đổi. Tăng nhẹ lưu lượng máu mạch vành. Trên hô hấp: ức chế hô hấp ở mức độ nhẹ.
 
@@ -4604,7 +4608,7 @@ Etomidat chống chỉ định tuyệt đối trên bệnh nhân suy thượng t
 
 Liều sử dụng với phẫu thuật ngắn: khởi mê tiêm tĩnh mạch chậm 0,25-0,4 mg/kg, duy trì 0,25-1,8 mg/kg/phút. Với phẫu thuật khoảng 2 giờ: khởi mê 0,25-0,4 mg/kg; 10 phút đầu duy trì 0,1 mg/kg trong sau đó duy trì 0,01 mg/kg/phút.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Độc tính nào có thể xảy ra khi gây mê với halothan:
    A. Kích ứng đường hô hấp
@@ -4658,7 +4662,7 @@ Liều sử dụng với phẫu thuật ngắn: khởi mê tiêm tĩnh mạch ch
 
 10. Nêu ưu điểm của phương pháp gây mê phối hợp an thần-giảm đau.
 
-# Bài 15. THUỐC TRỊ ĐỘNG KINH
+## Bài 15. THUỐC TRỊ ĐỘNG KINH
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -4692,7 +4696,7 @@ Hai cơ chế chính gây phóng điện đột ngột của các tế bào th�
 
 vỏ não và kiểm soát tính thấm của tế bào với $\text{Cl}^-$, $\text{Na}^+$, $\text{K}^+$. Sự giảm giải phóng GABA làm tăng khử cực màng tế bào thần kinh, dẫn đến xuất hiện cơn động kinh.
 
-## 1.4. Phân loại
+### 1.4. Phân loại
 
 Dựa trên đặc điểm lâm sàng và điện não, có thể phân loại động kinh như sau:
 
@@ -4710,7 +4714,7 @@ Cơn cục bộ đơn giản (không mất ý thức) với triệu chứng rố
 - Động kinh mất trương lực cơ (atonic seizure) với triệu chứng như gục đầu, khuỵu chân...
 - Động kinh liên tục (status epilepticus): là một loạt những cơn động kinh nối tiếp nhau kèm theo sự mất tri giác.
 
-## 1.5. Triệu chứng của cơn động kinh
+### 1.5. Triệu chứng của cơn động kinh
 
 Cơn động kinh thường xảy ra một cách đột ngột, chỉ có một số trường hợp có triệu chứng dự báo như cảm giác kiến bò, đau ngoài da, buồn nôn.
 
@@ -4754,7 +4758,7 @@ Ngoài ra, levetiracetam gắn vào protein 2A của túi synap (SV2A) chọn l�
 
 [Hình: DTTK: dẫn truyền thần kinh, GABA: acid gamma aminobutyric, GAT-1: protein vận chuyển GABA 1 (GABA transporter 1), BZD: benzodiazepin, AMPA: acid alpha-amino-3-hydroxy-5-methylisoxazol-4-proprionic, SV2A: protein 2A của túi synap (synaptic vesicle protein 2A).]
 
-## 1.6.3. Phân loại
+#### 1.6.3. Phân loại
 
 Thuốc trị động kinh gồm thế hệ thứ nhất và thế hệ thứ hai.
 
@@ -4762,17 +4766,17 @@ Thuốc trị động kinh gồm thế hệ thứ nhất và thế hệ thứ ha
 
 - Thuốc thế hệ thứ hai (mới - ra đời sau năm 2000): lamotrigin, oxcarbazepin, tiagabin, levetiracetam, gabapentin, vigabatrin, topiramat, felbamat, zonisamid với ưu điểm dung nạp tốt hơn, ức chế enzym GABA-transaminase ít hơn nên tương tác thấp, phạm vi điều trị rộng hơn.
 
-# 2. CÁC NHÓM THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ ĐỘNG KINH
+## 2. CÁC NHÓM THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ ĐỘNG KINH
 
-## 2.1. Thuốc trị động kinh thể lớn và cục bộ phức tạp
+### 2.1. Thuốc trị động kinh thể lớn và cục bộ phức tạp
 
-### 2.1.1. Nhóm barbiturat chống co giật
+#### 2.1.1. Nhóm barbiturat chống co giật
 
 #### Cơ chế tác động
 
 Các barbiturat làm giảm sử dụng oxy ở não, ức chế hoạt động của tế bào thần kinh.
 
-#### Tác động
+Tác động
 
 Phenobarbital có hiệu lực chống chọn lọc các cơn co giật của động kinh ở những liều không gây ngủ, giúp hạn chế cơn động kinh lan tỏa, làm tăng ngưỡng động kinh.
 
@@ -4783,7 +4787,7 @@ Thuốc hấp thu tốt qua đường uống. Nếu tiêm tĩnh mạch, tác d�
 
 Phenobarbital được hydroxy hóa và liên hợp hóa ở gan, đào thải chủ yếu theo nước tiểu dưới dạng chất chuyển hóa không có hoạt tính (70%) và dạng thuốc nguyên vẹn (30%), một phần nhỏ vào mật và đào thải qua phân.
 
-## Chỉ định
+Chỉ định
 Thuốc chủ yếu được chỉ định trong cơn động kinh toàn bộ và động kinh cục bộ (cục bộ vận động hoặc cảm giác), đến nay vẫn là thuốc trị động kinh phổ biến do độc tính tương đối thấp và không đắt tiền.
 
 ## Tác dụng không mong muốn
@@ -4805,7 +4809,7 @@ Chống chỉ định trong trường hợp quá mẫn, suy hô hấp nặng (kh
 - Phenobarbital: liều khởi đầu ở người lớn là 50-100 mg/ngày, liều duy trì 100-300 mg/ngày, chia làm nhiều lần, lặp lại nếu cần cho tới tổng liều 600 mg/ngày. Cần sử dụng thuốc đều đặn và không dừng đột ngột vì có thể làm tăng các phát chứng co giật.
 - Methylphenobarbital: hiệu lực tương đương hay thấp hơn phenobarbital.
 
-## 2.1.2. Dẫn xuất desoxybarbiturat
+#### 2.1.2. Dẫn xuất desoxybarbiturat
 
 ### Cơ chế tác động
 Kiểm soát các hoạt động điện bất thường trong não xảy ra trong một cơn động kinh.
@@ -4839,7 +4843,7 @@ Primaclon: có cấu trúc gần với phenobarbital.
   + Ngày 10 trở đi: uống 250 mg, 3-4 lần/ngày, tăng lên 5-6 lần/ngày nếu cần thiết. Liều tối đa: 500 mg, 4 lần/ngày (uống 2 g/ngày).
 - Bệnh nhân đã uống thuốc chống co giật khác: uống 100-125 mg trước khi đi ngủ; sau đó tăng dần lên liều duy trì, giảm dần liều lượng của các loại thuốc khác.
 
-## 2.1.3. Dẫn xuất hydantoin
+#### 2.1.3. Dẫn xuất hydantoin
 
 **Cơ chế tác động**
 Ở liều điều trị, thuốc ức chế kênh $\text{Na}^+$ chuyển hóa làm ổn định màng tế bào thần kinh, không làm suy giảm hoạt năng của não, làm chậm sự phục hồi của kênh natri từ trạng thái nghỉ trở về trạng thái hoạt động.
@@ -4961,15 +4965,15 @@ Methosuximid, phensuximid: liều dùng ở người lớn bị động kinh, kh
 
 Ethosuximid: liều dùng ở người lớn và trẻ em trên 6 tuổi, khởi đầu với liều uống $250\text{ mg/lần x 2 lần/ngày}$; có thể tăng $250\text{ mg}$ sau khoảng 4-7 ngày; liều duy trì $20-40\text{ mg/kg/ngày}$ chia làm 2 lần; liều tối đa $1.500\text{ mg/ngày}$ chia làm 2 lần. Liều dùng ở trẻ em 3-6 tuổi, khởi đầu với liều uống $250\text{ mg/ngày}$ ($15\text{ mg/kg/ngày}$) chia làm 2 hoặc 3 lần để bệnh nhân dễ dung nạp; có thể tăng $250\text{ mg}$ sau khoảng 4-7 ngày đến liều có tác dụng; liều duy trì $15 - 40\text{ mg/kg/ngày}$ chia làm 2 lần; liều tối đa $1.000\text{ mg/ngày}$ chia làm 2 lần.
 
-## 2.3. Thuốc tác động trên nhiều thể động kinh
+### 2.3. Thuốc tác động trên nhiều thể động kinh
 
-### 2.3.1. Carbamazepin
+#### 2.3.1. Carbamazepin
 
 #### Cơ chế tác động
 
 Thuốc làm giảm tính kích thích tế bào thần kinh và chẹn synap bằng cách hạn chế tế bào thần kinh duy trì sự khởi động liên tiếp, ở tần số cao, điện thế hoạt động và bằng cách tác động ở trước synap để ức chế giải phóng chất dẫn truyền thần kinh, làm giảm dẫn truyền qua synap.
 
-#### Tác động
+Tác động
 
 Carbamazepin có tác dụng an thần, kháng cholinergic, chống trầm cảm, giãn cơ, chống loạn nhịp tim, kháng bài niệu, ức chế dẫn truyền thần kinh-cơ, giảm đau nhẹ.
 
@@ -4983,7 +4987,7 @@ Carbamazepin có tỷ lệ gắn với protein huyết tương là 75-78%, thể
 
 Carbamazepin chuyển hóa ở gan thành carbamazepin-10,11-epoxid có hoạt tính như carbamazepin và $T_{1/2}$ khoảng 10 đến 20 giờ. Carbamazepin-10,11-epoxid có trong máu với nồng độ 10-15% nồng độ carbamazepin ở người lớn và 20% ở trẻ em. Epoxid chuyển hóa thành hợp chất không có hoạt tính và đào thải vào nước tiểu. Chỉ 3% carbamazepin bài tiết không thay đổi trong nước tiểu, 15% thuốc tìm thấy trong phân dưới dạng không đổi.
 
-## Chỉ định
+Chỉ định
 
 Thuốc được dùng trị động kinh cục bộ phức tạp (động kinh tâm thần vận động, động kinh thùy thái dương), động kinh thể lớn (co cứng-co giật toàn bộ), các kiểu động kinh phức tạp hoặc động kinh cục bộ hoặc toàn bộ khác.
 
@@ -5018,13 +5022,13 @@ Thuốc chống chỉ định cho phụ nữ có thai, cho con bú, bệnh mất
 
 Không sử dụng chung hoặc trong vòng 14 ngày với thuốc ức chế monoamin oxidase (IMAO), sử dụng đồng thời với nefazodon.
 
-## 2.3.2. Oxcarbazepin
+#### 2.3.2. Oxcarbazepin
 
 ### Cơ chế tác động
 
 Oxcarbazepin giúp làm ổn định màng tế bào thần kinh đang bị kích thích, ức chế sự phóng điện lặp lại của tế bào thần kinh và giảm sự truyền xung động qua sinap bằng cách ức chế kênh natri phụ thuộc điện thế, dẫn đến ngăn cản sự lan rộng của cơn động kinh. Ngoài ra, oxcarbazepin còn hoạt hóa kênh kali và điều biến các kênh calci điện thế cao (HVA-calcium channel).
 
-### Tác động
+Tác động
 
 Oxcarbazepin có cấu trúc hóa học và tác dụng tương tự carbamazepin. Thuốc hiệu quả đối với mọi thể động kinh (động kinh thể lớn, thể tâm thần vận động, thể cục bộ), có tác dụng giãn cơ, an thần nhẹ, giảm đau do nguyên nhân thần kinh.
 
@@ -5064,7 +5068,7 @@ Thận trọng đối với bệnh nhân từng dị ứng carbamazepin, bệnh 
 
 Thận trọng khi sử dụng cho phụ nữ có thai, cho con bú, người lái xe, vận hành máy móc.
 
-## 2.3.3. Acid valproic
+#### 2.3.3. Acid valproic
 
 **Cơ chế tác động**
 
@@ -5138,7 +5142,7 @@ Thuốc được chuyển hóa bởi CYP2C19 ở gan thành các chất chuyển
 
 Thuốc được thải trừ chủ yếu qua nước tiểu. $T_{1/2}$ là 32 giờ (diazepam), 32-38 giờ (clonazepam).
 
-## Chỉ định
+Chỉ định
 
 Clonazepam, diazepam, clobazam, nitrazepam, clorazepat, tranxen được chỉ định để điều trị mọi trạng thái động kinh và co giật, nhất là động kinh cơn nhỏ điển hình hoặc không điển hình và đặc biệt tình trạng động kinh liên tục.
 
@@ -5170,7 +5174,7 @@ Clobazam: tác dụng với mọi cơn động kinh nhưng chủ yếu là độ
 
 Nitrazepam: trị co giật trong cơn động kinh ở trẻ em với liều uống 125 $\mu$g/kg, 2 lần/ngày, có thể tăng dần liều lên 250-500 $\mu$g/kg, 2 lần/ngày.
 
-## 2.5. Các thuốc trị động kinh khác
+### 2.5. Các thuốc trị động kinh khác
 
 Từ những năm 1990, một số thuốc mới được sử dụng trong điều trị bệnh động kinh bằng cách phối hợp với thuốc trị động kinh cổ điển.
 
@@ -5229,7 +5233,7 @@ Thời gian điều trị: ngưng thuốc khi không còn cơn lâm sàng và đ
 
 Kết hợp điều trị toàn diện gồm chăm sóc, quản lý bệnh nhân; quản lý sử dụng thuốc và liệu pháp tâm lý-tiếp xúc.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Thuốc nào sau đây có hiệu quả tốt đối với động kinh thể nhỏ:
 A. Phenobarbital
@@ -5275,7 +5279,7 @@ B. Sai
 
 10. Nêu các chỉ định của gabapentin.
 
-# Bài 16. THUỐC TRỊ TRẦM CẢM
+## Bài 16. THUỐC TRỊ TRẦM CẢM
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -5312,23 +5316,23 @@ Nguyên nhân của trầm cảm gồm những tương tác phức tạp giữa 
 - Trầm cảm ngoại sinh (trầm cảm tâm căn): xuất hiện sau chấn thương tâm lý (thất tình, ly dị...).
 - Trầm cảm do bệnh lý: gây ảnh hưởng trực tiếp và/hoặc gián tiếp lên hoạt động, chức năng của não. Ví dụ: tổn thương não (u não, chấn thương sọ não), bệnh nội tiết (suy giáp)...
 
-## 1.4. Cơ chế bệnh sinh
+### 1.4. Cơ chế bệnh sinh
 
 Thực tế chưa có học thuyết sinh học giải thích rõ ràng, đầy đủ cơ chế bệnh sinh của trầm cảm.
 
-### 1.4.1. Học thuyết monoamin
+#### 1.4.1. Học thuyết monoamin
 
 Đến nay, học thuyết monoamin đóng vai trò quan trọng trong bệnh trầm cảm, là cơ sở phát triển nhiều thuốc trị trầm cảm đang được sử dụng. Học thuyết monoamin đưa ra lần đầu năm 1965, theo đó trầm cảm do thiếu chất dẫn truyền thần kinh monoamin (dopamin, noradrenalin - NA, serotonin - 5HT) liên quan đến tâm trạng của người ở hệ thần kinh trung ương gây ra.
 
-### 1.4.2. Giả thuyết yếu tố dinh dưỡng thần kinh của não
+#### 1.4.2. Giả thuyết yếu tố dinh dưỡng thần kinh của não
 
 Ở người bị trầm cảm có hiện tượng giảm yếu tố dinh dưỡng thần kinh của não (brain derived neurotropic factor - BDNF). Thuốc trị trầm cảm làm tăng sản sinh tế bào thần kinh và tăng tiếp hợp “synap” ở các vùng não như hồi hải mã. Thể tích hồi hải mã giảm 5-10% ở người bị trầm cảm. Các yếu tố dinh dưỡng thần kinh của não tác động lên sự sinh sản, tăng trưởng của neuron bằng cách hoạt hóa thụ thể tyrosin kinase ở neuron và thần kinh đệm.
 
-### 1.4.3. Yếu tố nội tiết thần kinh
+#### 1.4.3. Yếu tố nội tiết thần kinh
 
 Một số bệnh nhân trầm cảm có bất thường trục vùng dưới đồi-tuyến yên, suy vỏ thượng thận (tăng tiết ACTH, tăng cortisol), suy giáp (tăng thyroxin), suy sinh dục (thiếu estrogen ở nữ và thiếu testosteron ở nam). Liệu pháp thay thế các hormon bị thiếu hụt đã cải thiện được tính khí và triệu chứng trầm cảm của bệnh nhân.
 
-## 1.5. Triệu chứng
+### 1.5. Triệu chứng
 
 Người bệnh trầm cảm thường có các cảm xúc tiêu cực (chán nản, buồn, cáu kỉnh, trống rỗng) trong ít nhất 2 tuần. Các triệu chứng của trầm cảm gồm 2 nhóm:
 
@@ -5340,11 +5344,11 @@ Bệnh trầm cảm có thể phân thành 3 mức độ: nhẹ, trung bình và
 
 Ngoài ra, trầm cảm có thể gồm rối loạn đơn cực (unipolar hay trầm cảm phản ứng, liên quan đến căng thẳng, lo lắng, chiếm tỷ lệ 75%) và rối loạn lưỡng cực (bipolar hay trầm cảm nội sinh, có tính gia đình, trầm cảm xen kẽ hưng cảm với triệu chứng nói nhiều, đòi hỏi vô lý, tăng tính tự ái, ngủ ít, mất tập trung, bốc đồng và có hành vi liều lĩnh, chiếm tỷ lệ 25%).
 
-## 1.6. Điều trị
+### 1.6. Điều trị
 
 Khoảng 80-90% bệnh nhân trầm cảm đáp ứng tốt với điều trị và đa số bệnh nhân được điều trị đều giảm nhẹ các triệu chứng.
 
-### 1.6.1. Điều trị bằng thuốc
+#### 1.6.1. Điều trị bằng thuốc
 
 Thuốc trị trầm cảm được sử dụng để làm tăng các chất dẫn truyền thần kinh (dopamin, norepinephrin, serotonin) trong não giúp hoạt hóa tâm thần vận động, cải thiện tâm trạng, tạo cảm giác hưng phấn, giảm sự chán nản. Thuốc giúp cải thiện triệu chứng trong 1-2 tuần đầu sử dụng và có kết quả rõ sau khi duy trì điều trị trong ít nhất 6 tháng.
 
@@ -5352,11 +5356,11 @@ Trường hợp các triệu chứng không hoặc ít cải thiện sau vài tu
 
 Thuốc trị trầm cảm không gây khoái cảm và kích thích, chỉ tác động trên bệnh nhân trầm cảm mà không hoặc ít tác động trên người không bị trầm cảm.
 
-### 1.6.2. Điều trị bằng liệu pháp tâm lý
+#### 1.6.2. Điều trị bằng liệu pháp tâm lý
 
 Liệu pháp tâm lý có thể đơn trị đối với trầm cảm nhẹ hoặc kết hợp với thuốc trong trị trầm cảm trung bình đến nặng. Liệu pháp này cần sự giúp đỡ của người xung quanh để hỗ trợ người bệnh thoát khỏi suy nghĩ tiêu cực bằng cách lắng nghe tâm sự của họ. Tùy thuộc mức độ trầm cảm, liệu pháp tâm lý có thể kéo dài vài tuần hoặc lâu hơn.
 
-### 1.6.3. Điều trị bằng liệu pháp sốc điện
+#### 1.6.3. Điều trị bằng liệu pháp sốc điện
 
 Liệu pháp sốc điện (electroconvulsive therapy - ECT) điều trị trầm cảm nặng không đáp ứng với các liệu pháp khác, rối loạn lưỡng cực và bệnh lý tâm thần khác. Bệnh nhân được gây mê toàn thân, sử dụng thuốc giãn cơ, sau đó, kích điện để kích thích não qua các điện cực được gắn trên đầu, gây cơn co giật có kiểm soát; thời gian 2-4 tuần với khoảng 6-12 lần điều trị.
 
@@ -5388,13 +5392,13 @@ Nguyên tắc: thuốc trị trầm cảm có hiệu quả thúc đẩy các ho�
 
 Thuốc trị trầm cảm hấp thu tốt qua đường uống, $\text{T}_{\text{max}}$ 2-3 giờ, tỷ lệ gắn protein huyết tương cao, chuyển hóa ở gan, thải trừ qua thận. Dược động học của thuốc trị trầm cảm thay đổi giữa các nhóm.
 
-## 2.2. Thời gian sử dụng
+### 2.2. Thời gian sử dụng
 
 Điều trị giai đoạn cấp: trường hợp bệnh nhân đáp ứng với thuốc, điều trị giai đoạn cấp cần tiếp tục duy trì liều lượng đang sử dụng từ 1 đến 9 tháng để đề phòng tái phát.
 
 Điều trị duy trì cho bệnh nhân có tiền sử trầm cảm hoặc trầm cảm nặng có loạn thần hoặc tiền sử gia đình có rối loạn cảm xúc, trầm cảm tái diễn. Những trường hợp này cần duy trì ít nhất 2-5 năm, nhiều trường hợp phải dùng thuốc trị trầm cảm suốt đời.
 
-## 2.3. Một số lưu ý khi sử dụng
+### 2.3. Một số lưu ý khi sử dụng
 
 Mỗi bệnh nhân có đáp ứng khác nhau với thuốc trị trầm cảm. Trường hợp xuất hiện một số tác dụng không mong muốn nghiêm trọng, cần xem xét thay đổi thuốc hoặc phương pháp điều trị.
 
@@ -5404,9 +5408,9 @@ Liều dùng tùy thuộc mỗi cá nhân, phải thăm dò liều để tìm li
 
 Không được ngừng thuốc trị trầm cảm đột ngột vì có thể xuất hiện các triệu chứng chóng mặt, đau đầu, mệt mỏi, khó chịu, kích động, tăng lo lắng, ác mộng, đau bụng, buồn nôn, nôn, thay đổi tâm trạng và có thể làm tình trạng trầm cảm nặng hơn.
 
-# 3. CÁC NHÓM THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ TRẦM CẢM
+## 3. CÁC NHÓM THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ TRẦM CẢM
 
-## 3.1. Thuốc trị trầm cảm 3 vòng (tricyclic antidepressants - TCA)
+### 3.1. Thuốc trị trầm cảm 3 vòng (tricyclic antidepressants - TCA)
 
 ### Cơ chế tác động
 
@@ -5414,7 +5418,7 @@ Thuốc trị trầm cảm 3 vòng (TCA) ngăn tái thu hồi serotonin, noradre
 
 Ngoài ra, TCA có thể đối kháng trên các thụ thể của muscarinic $\text{M}_1$, histamin $\text{H}_1$, alpha-adrenergic.
 
-### Tác động
+Tác động
 
 Trên người bình thường: liều điều trị gây buồn ngủ, hạ huyết áp, khô miệng, rối loạn tri giác...
 
@@ -5576,20 +5580,20 @@ Người hơn 60 tuổi, có bệnh gan (viêm gan, vàng da, suy gan), tim mạ
 | **Ức chế không chuyên biệt MAO-A và MAO-B** | | | |
 | Isocarboxalid | Trầm cảm | Mất ngủ, bồn chồn, hạ huyết áp thế đứng, tăng cân, rối loạn chức năng sinh dục | 30-60 mg/ngày |
 
-## 3.4. Thuốc ức chế tái thu hồi serotonin-norepinephrin (SNRI)
+### 3.4. Thuốc ức chế tái thu hồi serotonin-norepinephrin (SNRI)
 
 ### Cơ chế tác động
 
 SNRI ức chế protein vận chuyển các chất dẫn truyền thần kinh serotonin, norepinephrin tiền synap, ức chế tái thu hồi, giúp tăng nồng độ serotonin, norepinephrin trong não, làm tăng kích thích các thụ thể hậu synap, giảm triệu chứng trầm cảm.
 
-### Tác động
+Tác động
 
 SNRI hiệu quả trong điều trị trầm cảm, rối loạn lo âu lan tỏa, tổn thương thần kinh do đái tháo đường, đau cơ xơ hóa. SNRI ít hoặc không tác động đối với thụ thể $\alpha 1$-adrenergic, cholinergic, dopaminergic, histaminergic nên ít gây tác dụng không mong muốn hơn nhóm TCA.
 
 Đặc tính dược động học
 SNRI được hấp thu tốt qua đường uống. Thức ăn làm giảm tốc độ nhưng không giảm mức độ hấp thu. Dùng thuốc với thức ăn làm giảm tác dụng không mong muốn phổ biến là buồn nôn. Tỷ lệ gắn với protein huyết tương thấp (trừ duloxetin), thanh thải chủ yếu qua thận (trừ duloxetin thải trừ qua gan).
 
-## Chỉ định
+Chỉ định
 SNRI được chỉ định cho bệnh nhân trầm cảm nặng, rối loạn lo âu.
 
 ## Các thuốc trong nhóm
@@ -5716,7 +5720,7 @@ B. Hỗ trợ cai rượu
 C. Hỗ trợ cai sữa
 D. Hỗ trợ cai thuốc lá
 
-# Bài 17. THUỐC TRỊ LOẠN THẦN
+## Bài 17. THUỐC TRỊ LOẠN THẦN
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -5740,7 +5744,7 @@ Yếu tố môi trường: là những yếu tố bên ngoài như căng thẳng
 
 Yếu tố tâm lý: người chỉ tập trung vào các hành vi, suy nghĩ tiêu cực, khả năng đối phó với căng thẳng, tình huống khó khăn kém hoặc bị sang chấn tâm lý do trải qua các sự kiện tiêu cực trong quá khứ làm tăng nguy cơ mắc bệnh rối loạn tâm thần.
 
-## 1.3. Triệu chứng
+### 1.3. Triệu chứng
 
 Rối loạn tâm thần có nhiều dạng với triệu chứng khác nhau, trong đó một số biểu hiện chung gồm:
 
@@ -5762,11 +5766,11 @@ Tâm thần phân liệt là bệnh rối loạn tâm thần nặng, mạn tính
 - Triệu chứng ức chế: trơ về cảm xúc, thu mình, cách ly với môi trường, xã hội, mất khoái cảm, lờ đi các hoạt động thường nhật, suy giảm hoạt động nhận thức, mất hứng thú với bên ngoài (không muốn làm việc...), mất ý chí, vô cảm.
 - Rối loạn lời nói, hành vi, dễ bị kích động, gây hấn, rối loạn khả năng tư duy, suy nghĩ (nói chuyện khó hiểu, nói lung tung...).
 
-## 1.4. Cơ chế bệnh sinh
+### 1.4. Cơ chế bệnh sinh
 
 Ở bệnh nhân tâm thần phân liệt ghi nhận sự thay đổi cấu trúc não (giãn rộng não thất, lớp vỏ não mỏng, giảm kích thước của hồi hải mã phía trước và các vùng não khác), thay đổi trong hóa học thần kinh, đặc biệt là thay đổi hoạt động truyền dẫn dopamin, glutamat và một số yếu tố di truyền.
 
-# Giả thuyết dopamin trong bệnh tâm thần phân liệt
+## Giả thuyết dopamin trong bệnh tâm thần phân liệt
 
 Dopamin là chất dẫn truyền thần kinh có vai trò trong vận động, học tập, động lực, sự hài lòng, tưởng thưởng. Có 5 thụ thể dopamin chia thành 2 nhóm là D1 (gồm D1, D5) và D2 (gồm D2, D3, D4). Trong đường dẫn truyền khoái cảm của não bộ, tăng phóng thích dopamin sẽ gây cảm giác hạnh phúc. Có hai hướng dẫn truyền dopamin trong não bộ, gồm:
 
@@ -5788,11 +5792,11 @@ e. Con đường dopamin đồi thị: tế bào thần kinh dopamin ở nhiều
 
 Ngoài ra, sự tăng glutamat ở VTA dẫn đến tăng kích thích tế bào thần kinh ở VTA, làm giảm giải phóng dopamin trên con đường thân não-vỏ não (mesocortical) gây triệu chứng ức chế.
 
-## 1.5. Điều trị
+### 1.5. Điều trị
 
 Rối loạn tâm thần được điều trị bằng cách kết hợp các phương pháp khác nhau với 3 mục tiêu: giảm các triệu chứng cấp tính (điều trị nội trú, sử dụng thuốc), ổn định triệu chứng rối loạn tâm thần, tái thích ứng và giúp bệnh nhân bổ sung các kỹ năng do khiếm khuyết tâm thần bằng cách liệu pháp tâm lý, liệu pháp lao động...
 
-### 1.5.1. Hóa liệu pháp
+#### 1.5.1. Hóa liệu pháp
 
 Hóa liệu pháp sử dụng các loại thuốc trị loạn thần, có thể phối hợp với các thuốc khác như thuốc trị trầm cảm, thuốc chống lo âu, thuốc ổn định tâm trạng, thuốc trị động kinh, Parkinson... giúp cải thiện triệu chứng và nâng cao chất lượng sống cho người bệnh.
 
@@ -5846,7 +5850,7 @@ Thuốc trị loạn thần tác động vào các quá trình hoạt động t�
 - Đối kháng thụ thể 5-HT$_{1\text{C}}$ gây tăng cân.
 - Đối kháng thụ thể cholinergic hay muscarinic gây khô miệng, nhìn mờ, táo bón, bí tiểu và giúp làm giảm hội chứng ngoại tháp.
 
-## 2.2. Tác động
+### 2.2. Tác động
 
 Trên thần kinh trung ương: làm giảm cảm xúc, giảm khả năng sáng tạo, phản ứng chậm với các kích thích bên ngoài và gây buồn ngủ. Bệnh nhân ít bị kích động, bồn chồn, giảm hành vi gây hấn, bốc đồng, ảo giác, hoang tưởng. Ở liều cao, thuốc gây chứng bất động giữ nguyên tư thế.
 
@@ -5856,24 +5860,24 @@ Trên tim mạch: phenothiazin (clopromazin, thioridazin) gây hạ huyết áp 
 
 Trên nội tiết: nhóm điển hình gây tăng tiết prolactin do ức chế thụ thể dopamin D$_2$ dẫn đến chảy sữa, vú to ở nam, giảm nồng độ gonadotropin, estrogen, progesteron gây mất kinh ở nữ.
 
-## 2.3. Phân loại
+### 2.3. Phân loại
 
 Thuốc trị loạn thần gồm 2 nhóm:
 
-### 2.3.1. Thuốc trị loạn thần điển hình (thế hệ 1, cổ điển)
+#### 2.3.1. Thuốc trị loạn thần điển hình (thế hệ 1, cổ điển)
 
 Tác động đối kháng chọn lọc trên thụ thể D$_2$ mạnh, đối kháng thụ thể 5-HT$_{2\text{A}}$ yếu: gây tăng tiết prolactin. Có thể phân loại theo mức độ tác động thấp (clopromazin, thioridazin), trung bình (trifluorazin, loxapin), cao (haloperidol, fluphenazin) hoặc theo cấu trúc hóa học gồm:
 
 - Nhóm phenothiazin: tác dụng êm dịu, chống kích động gồm: clopromazin, thioridazin, trifluorazin, perphenazin, fluphenazin.
 - Nhóm không phenothiazin: reserpin (ít dùng), dẫn xuất butyrophenon ưu thế tác dụng chống loạn thần gồm haloperidol, opiran, orap... dẫn xuất thioxanthen (thiothixen), dẫn xuất benzamid tác dụng giải ức chế gồm sulpirid... dẫn xuất trị loạn thần tác dụng kéo dài gồm moditen, modecat, piportil.
 
-### 2.3.2. Thuốc trị loạn thần không điển hình (thế hệ 2, nhóm mới)
+#### 2.3.2. Thuốc trị loạn thần không điển hình (thế hệ 2, nhóm mới)
 
 Nhóm không điển hình tác động chọn lọc trên thụ thể D$_2$ trung bình, đối kháng thụ thể 5-HT$_{2\text{A}}$ mạnh. Do đó, thuốc tác dụng tốt trên triệu chứng kích thích và tất cả triệu chứng ức chế của tâm thần phân liệt, ít/không gây tác dụng phụ ngoại tháp ở liều điều trị, không tăng tiết prolactin. Tuy nhiên, thuốc có thể gây hội chứng chuyển hóa (tăng cân, béo phì, rối loạn lipid máu...).
 
 Gồm: clozapin, risperidon, olanzapin, quetiapin, ziprasidon, paliperidon, aripiprazol.
 
-## 2.4. Đặc tính dược động học
+### 2.4. Đặc tính dược động học
 
 Đa số thuốc trị loạn thần được hấp thu tốt, dễ dàng qua đường tiêu hóa nhưng không hoàn toàn. Một số thuốc bị chuyển hóa qua gan lần đầu nên sinh khả dụng thấp (clopromazin, thioridazin 25-30% trong khi haloperidol 65%, olanzapin 80%). Khi tiêm bắp, sinh khả dụng của thuốc có thể tăng 4-5 lần, do đó, có thể dùng đường tiêm để khởi phát tác dụng nhanh.
 
@@ -5881,13 +5885,13 @@ Hầu hết thuốc tan nhiều trong lipid và tỷ lệ gắn với protein hu
 
 Thuốc được chuyển hóa hoàn toàn ở gan nhờ phản ứng oxy hóa xúc tác bởi CYP2D6, CYP1A2, CYP3A4 tạo thành chất có hoạt tính được thải trừ chủ yếu qua nước tiểu.
 
-## 2.5. Chỉ định
+### 2.5. Chỉ định
 
 Các thuốc trị loạn thần điều trị tất cả trạng thái loạn thần như tâm thần phân liệt (hoang tưởng, ảo giác...), cơn lo sợ cấp, cơn mê sảng, cơn thao cuồng (haloperidol), hội chứng Tourette (haloperidol). Ngoài ra, thuốc trị loạn thần có thể chỉ định trị buồn nôn, nôn (doperidol, clorpromazin), nấc cục không dứt (clorpromazin), gây mê (droperidol phối hợp fentanyl).
 
 Các thuốc trị loạn thần thế hệ mới được dùng để điều trị những triệu chứng ức chế của bệnh tâm thần phân liệt, một số biểu hiện rối loạn cảm xúc (quetiapin, olanzapin...), một số rối loạn dạng cơ thể (sulpirid...).
 
-## 2.6. Tác dụng không mong muốn
+### 2.6. Tác dụng không mong muốn
 
 Thuốc trị loạn thần có thể gây các tác dụng không mong muốn phổ biến trên hệ thần kinh tự động gồm giảm hoặc mất thích nghi, khô miệng, táo bón, khó tiểu (do tác động đối kháng thụ thể muscarinic), hạ huyết áp tư thế, bất lực, mất khả năng xuất tinh (do đối kháng thể $\alpha1\text{- adrenergic}$), triệu chứng ngoại tháp (giống Parkinson), loạn trương lực cơ cấp tính, bồn chồn ngồi không yên, rối loạn vận động muộn (do siêu nhạy cảm với thụ thể dopamin), mê sảng (do đối kháng thụ thể muscarinic).
 
@@ -5899,17 +5903,17 @@ Thuốc có thể gây tác dụng không mong muốn nguy hiểm, hiếm xảy 
 
 Trong quá trình điều trị, cần thực hiện xét nghiệm huyết học, chức năng gan để phát hiện giảm bạch cầu, viêm gan nhiễm độc.
 
-## 2.7. Tương tác thuốc
+### 2.7. Tương tác thuốc
 
 Thuốc trị loạn thần hiệp lực với thuốc có tác dụng an thần, thuốc hạ áp kháng $\alpha$-adrenergic, kháng cholinergic. Ngoài ra, có thể tương tác với thuốc trị loạn thần khác hoặc thuốc ức chế $\text{CYP}$. Ở liều điều trị, thuốc ít ảnh hưởng đến chuyển hóa của thuốc khác.
 
-## 2.8. Chống chỉ định
+### 2.8. Chống chỉ định
 
 Thuốc trị loạn thần chống chỉ định trong trường hợp: dị ứng thuốc, bệnh tim mạch, bệnh về máu, suy gan, suy thận nặng, tăng nhãn áp góc đóng, phì đại tuyến tiền liệt.
 
 Cần thận trọng khi sử dụng trên bệnh nhân là người cao tuổi, có bệnh tim mạch, bệnh thần kinh nặng, cấp tính, hôn mê do ngộ độc, suy chức năng gan thận.
 
-## 2.9. Dạng sử dụng
+### 2.9. Dạng sử dụng
 
 Đường uống: có $T_{1/2}$ khoảng 15-30 giờ nên khởi đầu với liều tối thiểu, 1 lần/trước khi đi ngủ.
 
@@ -5917,7 +5921,7 @@ Dùng đường tiêm bắp trong cơn loạn thần, điên cuồng, mê sảng
 
 Dạng depot: tiêm bắp, tác động kéo dài 3-6 tuần như haloperidol depot 300 mg/mỗi 4 tuần, fluphenazin depot 50 mg/tuần, aripiprazol depot 400 mg/tháng, paliperidon depot 150 mg/tháng hoặc 525 mg/mỗi 3 tháng, pipotiazin depot 200 mg/mỗi 4 tuần.
 
-## 2.10. Nguyên tắc sử dụng
+### 2.10. Nguyên tắc sử dụng
 
 Xác định đầy đủ các triệu chứng cần điều trị, chỉ định phù hợp.
 
@@ -5933,7 +5937,7 @@ Thuốc chủ yếu dùng theo đường uống. Chỉ tiêm bắp khi bệnh nh
 
 Trường hợp bệnh nhân bị đề kháng, chuyển sang dùng clozapin và theo dõi huyết đồ trong 18 tuần đầu tiên, mỗi tuần một lần.
 
-## 2.11. Các thuốc trong nhóm
+### 2.11. Các thuốc trong nhóm
 
 **Bảng 17.1. Các thuốc trị rối loạn tâm thần**
 
@@ -6022,7 +6026,7 @@ B. Sai
 9. Giải thích tại sao thuốc đối kháng dopamin D2 gây hội chứng ngoại tháp.
 10. Giải thích tại sao thuốc đối kháng dopamin D2 gây vú to, tiết sữa, rối loạn kinh nguyệt.
 
-# Bài 18. THUỐC KÍCH THÍCH THẦN KINH TRUNG ƯƠNG
+## Bài 18. THUỐC KÍCH THÍCH THẦN KINH TRUNG ƯƠNG
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -6062,7 +6066,7 @@ Rối loạn thần kinh thực vật: rối loạn mạch, huyết áp, cảm g
 
 Triệu chứng tâm thần: rối loạn cảm xúc, dễ xúc động, cáu gắt, bực bội, hồi hộp, lo lắng, chú ý kém, giảm sút trí nhớ... từ đó ngại giao tiếp, cảm giác bị cô lập và muốn ở một mình, có thể dẫn đến trầm cảm, lo âu và tự sát.
 
-## 1.4. Điều trị
+### 1.4. Điều trị
 
 Suy nhược thần kinh có thể được điều trị bằng các cách sau:
 
@@ -6072,17 +6076,17 @@ Liệu pháp tâm lý: giúp giải tỏa những vướng mắc trong cuộc s�
 
 Duy trì thói quen ăn uống, sinh hoạt lành mạnh: hỗ trợ cải thiện tình trạng suy nhược thần kinh.
 
-# 2. THUỐC KÍCH THÍCH THẦN KINH TRUNG ƯƠNG
+## 2. THUỐC KÍCH THÍCH THẦN KINH TRUNG ƯƠNG
 
-## 2.1. Định nghĩa
+### 2.1. Định nghĩa
 
 Thuốc kích thích thần kinh trung ương gây hưng phấn, hồi phục các chức năng do hệ thần kinh trung ương bị ức chế.
 
-## 2.2. Đặc điểm chung
+### 2.2. Đặc điểm chung
 
 Các thuốc kích thích thần kinh trung ương ảnh hưởng lên hệ thần kinh giao cảm, kích thích làm tăng nhịp tim, tăng mức tiêu thụ oxy của cơ tim. Thuốc thường có tác dụng ngắn nên dùng chủ yếu cho suy hô hấp, suy tuần hoàn cấp vừa và nhẹ. Ở liều cao, thuốc có thể gây co giật tùy cơ thể của người bệnh.
 
-## 2.3. Phân loại
+### 2.3. Phân loại
 
 Thuốc kích thích thần kinh trung ương gồm các nhóm sau:
 
@@ -6096,7 +6100,7 @@ Thuốc kích thích tâm thần kinh: tăng vận động, hoạt động trí 
 
 Thuốc trị trầm cảm: tăng lượng chất dẫn truyền thần kinh ở khe synap.
 
-## 2.4. Chỉ định
+### 2.4. Chỉ định
 
 Trị mệt mỏi, suy nhược cơ thể (strychnin).
 
@@ -6110,13 +6114,13 @@ Trị chứng béo phì do ức chế trung tâm thèm ăn (fenfluramin HCl, dex
 
 Trị trầm cảm (fluoxetin, venlaxetin, paroxetin, sertralin...).
 
-# 3. CÁC NHÓM THUỐC KÍCH THÍCH THẦN KINH TRUNG ƯƠNG
+## 3. CÁC NHÓM THUỐC KÍCH THÍCH THẦN KINH TRUNG ƯƠNG
 
-## 3.1. Nhóm tác động ưu tiên trên vỏ não
+### 3.1. Nhóm tác động ưu tiên trên vỏ não
 
 Thuốc tác động làm tăng tính vận động tự nhiên, chống sự mệt mỏi, gây sảng khoái và đối kháng với barbiturat, gồm 2 nhóm chính: nhóm amphetamin và nhóm xanthin.
 
-### 3.1.1. Nhóm amphetamin
+#### 3.1.1. Nhóm amphetamin
 
 **Cơ chế tác động**
 
@@ -6165,7 +6169,7 @@ Các thuốc trong nhóm
 Amphetamin: là chất tiêu biểu của nhóm, được sử dụng bằng đường uống.
 Methylphenidat: có cấu trúc gần với amphetamin, kích thích thần kinh trung ương ở mức độ trung bình, liều cao gây co giật.
 
-### 3.1.2. Nhóm dẫn xuất xanthin
+#### 3.1.2. Nhóm dẫn xuất xanthin
 
 Nhóm xanthin kích thích ưu tiên trên não và hành não. Do đó, ngoài hiệu lực hưng phấn thần kinh còn kích thích hô hấp, tim mạch. Đây là các alcaloid có nhân purin với 3 chất dùng trong trị liệu là cafein, theophyllin và theobromin.
 
@@ -6186,7 +6190,7 @@ Dẫn chất xanthin ức chế cạnh tranh với enzym phosphodiesterase, ngă
 **Hình 18.2.** Cơ chế tác động của xanthin.
 *AC: Adenylcyclase, PDE: phosphodiesterase.*
 
-#### Tác động
+Tác động
 
 Trên hệ thần kinh trung ương: cafein kích thích mạnh nhất, kém nhất là theobromin. Trên vỏ não, làm tăng hoạt năng trí tuệ, giảm cảm giác mệt mỏi, buồn ngủ đồng thời làm tăng hưng phấn vỏ não, tăng nhận cảm của các giác quan giúp tăng khả năng làm việc, làm việc minh mẫn hơn; ở liều cao, cafein và theophyllin gây kích thích, lo lắng, mất ngủ... và ở liều độc có thể gây cơn co giật. Dùng liên tục trong thời gian kéo dài thì sau giai đoạn hưng phấn sẽ đến giai đoạn ức chế, cơ thể lờ đờ, mệt mỏi. Trên hành não, xanthin kích thích trung khu hô hấp, vận mạch và điều hòa nhịp tim.
 
@@ -6224,9 +6228,9 @@ Mẫn cảm, bệnh nhân suy mạch vành, nhồi máu cơ tim, nhịp tim nhan
 - **Theophylin**: chống co thắt cơ trơn khí quản (hen suyễn), ống mật, niệu quản (đau bụng do gan thận); giãn nở mạch vành... (trong chứng thiểu năng tim nhẹ) với liều 0,1-0,5 g, thường được phối hợp với etylendiamin (aminophylin).
 - **Theobromin**: lợi tiểu, hỗ trợ cho các thuốc trị tăng huyết áp.
 
-## 3.2. Nhóm tác động ưu tiên trên hành não
+### 3.2. Nhóm tác động ưu tiên trên hành não
 
-### 3.2.1. Niketamid
+#### 3.2.1. Niketamid
 
 **Cơ chế tác động**
 
@@ -6267,7 +6271,7 @@ Thuốc chống chỉ định ở bệnh nhân bị dị ứng, quá mẫn, ti�
 **Liều dùng**
 Có thể dùng đường uống (10-20 giọt/lần x 2-3 lần/ngày) tiêm dưới da, tiêm bắp, tiêm tĩnh mạch (0,5-1 g/ngày).
 
-## 3.2.2. Pentylentetrazol (Pentetrazol)
+#### 3.2.2. Pentylentetrazol (Pentetrazol)
 
 **Tác động**
 Pentylentetrazol kích thích trung tâm hô hấp và tuần hoàn ở hành não. Tác động không chuyên biệt nên hiện không còn được sử dụng như chất phục hồi hô hấp, tim mạch. Tác dụng thể hiện rõ khi trung tâm hô hấp, tuần hoàn bị ức chế. Thuốc kích thích làm thở nhanh, thở sâu, tăng hoạt động của tim, tăng huyết áp. Không tác dụng trực tiếp lên tim mạch. Liều cao gây co giật.
@@ -6280,7 +6284,7 @@ Pentylentetrazol được chỉ định trợ tim mạch, trợ hô hấp khi tr
 **Liều dùng**
 Uống, tiêm bắp: 0,1-0,2 g mỗi 24 giờ; tiêm tĩnh mạch 2-5 mL dung dịch 10%.
 
-## 3.2.3. Bemegrid
+#### 3.2.3. Bemegrid
 
 **Tác động**
 Bemegrid là chất tổng hợp, cấu trúc tương tự barbiturat nhưng có tác dụng đối kháng với barbiturat. Thuốc kích thích trực tiếp trung tâm hô hấp, tuần hoàn ở hành não, làm tăng nhịp tim, tăng huyết áp, tăng biên độ và tần số hô hấp.
@@ -6300,13 +6304,13 @@ Liều dùng
 Điều trị viêm dây thần kinh: 0,025-0,05 g trong 24 giờ.
 Điều trị ngộ độc barbiturat: 0,05 g/lần, dùng nhiều lần trong ngày.
 
-## 3.2.4. Camphor
+#### 3.2.4. Camphor
 
 Camphor kích thích trung tâm hô hấp, vận mạch ở hành não do gắn vào kênh calci, natri, làm mở kênh gây khử cực dẫn đến kích thích tế bào thần kinh (Hình 18.3), làm tăng sức co bóp của tim, tăng huyết áp. Ngoài ra, thuốc còn giãn mạch da, giảm đau nên dùng kích thích hô hấp, tuần hoàn khi bị suy yếu và dùng ngoài để giảm đau.
 
-## 3.3. Nhóm tác động ưu tiên trên tủy sống (strychnin)
+### 3.3. Nhóm tác động ưu tiên trên tủy sống (strychnin)
 
-### 3.3.1. Cơ chế tác động
+#### 3.3.1. Cơ chế tác động
 
 Ở liều điều trị, strychnin đối kháng cạnh tranh và chọn lọc với glycin qua thụ thể của glycin ở tủy sống. Ở liều cao, strychnin tác động lên thụ thể của glycin ở não.
 
@@ -6314,7 +6318,7 @@ Camphor kích thích trung tâm hô hấp, vận mạch ở hành não do gắn 
 
 Hình 18.4. Cơ chế tác động của strychnin.
 
-## 3.3.2. Tác động
+#### 3.3.2. Tác động
 
 Strychnin là alcaloid của hạt Mã tiền (*Strychnos nux vomica*), tiêu biểu cho các chất kích thích tủy sống.
 
@@ -6324,17 +6328,17 @@ Strychnin là alcaloid của hạt Mã tiền (*Strychnos nux vomica*), tiêu bi
 
 Ở liều độc, strychnin làm tăng tính cảm ứng quá độ và sau đó gây các cơn co giật có tính chất phản xạ vì có nguồn gốc tủy sống và xuất hiện khi có một kích thích bên ngoài như sự đụng chạm, tiếng động, ánh sáng... Triệu chứng co giật giống bệnh uốn ván: đầu ngả ra sau, trục thân uốn cong, tứ chi duỗi, hàm nghiến chặt... Nếu cơn co giật kéo dài, cơ lồng ngực không hoạt động được, bệnh nhân sẽ chết do ngưng thở. Vì vậy, khi bị ngộ độc strychnin, xử lý bằng cách đưa bệnh nhân vào buồng tối để tránh kích thích, sử dụng các thuốc ức chế cơn co giật như ether, thuốc ngủ.
 
-## 3.3.3. Chỉ định
+#### 3.3.3. Chỉ định
 
 Thuốc được dùng điều trị chứng suy nhược cơ, liệt cơ vòng trong ngộ độc barbituric, mệt mỏi, mới ốm dậy, ăn kém ngon, yếu cơ thắt, liệt dương.
 
 Tuy nhiên, do độc tính cao, ngày nay strychnin chỉ còn dùng trong thực nghiệm.
 
-## 3.3.4. Chống chỉ định
+#### 3.3.4. Chống chỉ định
 
 Thuốc chống chỉ định ở bệnh nhân tăng huyết áp, động kinh, viêm gan.
 
-## 3.3.5. Liều dùng
+#### 3.3.5. Liều dùng
 
 Uống 1 mL/lần x 2-3 lần/ngày; tiêm dưới da 1 mg/lần, 2 mg/ngày.
 
@@ -6381,7 +6385,7 @@ D. Tăng huyết áp
 9. Trình bày cơ chế tác động của strychnin và giải thích tác động gây tử vong khi sử dụng liều độc.
 10. Trình bày những chỉ định được cơ quan quản lý thuốc (FDA, EMA) phê duyệt của các thuốc kích thích thần kinh như camphor, bemegrid, niketamid và cafein.
 
-# Chương 4.
+## Chương 4.
 THUỐC TÁC ĐỘNG
 TRÊN HỆ TIÊU HÓA
 
@@ -6462,7 +6466,7 @@ Các thuốc $\text{H}_2\text{RA}$ được phân bố khắp cơ thể (ngoại
 
 \* $\text{EC}_{50}$: nồng độ cần thiết để đạt $50\%$ hiệu quả.
 
-## Chỉ định
+Chỉ định
 
 Chỉ định trong điều trị loét tá tràng tiến triển, loét dạ dày lành tính tiến triển. Bệnh trào ngược dạ dày-thực quản, hội chứng tăng tiết acid dịch vị Zollinger-Ellison. Điều trị duy trì loét tá tràng để làm giảm tái phát sau khi vết loét đã lành. Làm giảm các triệu chứng rối loạn tiêu hóa do thừa acid như ợ nóng, ợ chua, khó tiêu.
 
@@ -6489,7 +6493,7 @@ Mẫn cảm với thành phần của thuốc.
 | Famotidin | 20 mg x 2 lần/ngày<br>40 mg trước khi ngủ | 20-40 mg trước khi ngủ |
 | Nizatidin | 150 mg x 2 lần/ngày<br>300 mg trước khi ngủ | 150-300 trước khi ngủ |
 
-## 2.1.2. Thuốc ức chế bơm proton (PPI)
+#### 2.1.2. Thuốc ức chế bơm proton (PPI)
 
 ### Cơ chế tác động
 
@@ -6513,7 +6517,7 @@ PPI thường là dẫn chất của benzimidazol ở dạng tiền dược. Tro
 
 Thuốc ức chế bơm $\text{H}^+/\text{K}^+$-ATPase kém bền trong môi trường acid dịch vị, nên được bào chế dưới dạng viên bao tan trong ruột và hấp thu nhanh chóng ở ruột non. Sự có mặt của thức ăn trong lòng dạ dày kích thích sản sinh acid trong bơm $\text{H}^+/\text{K}^+$-ATPase, tạo môi trường có pH acid để chuyển dạng tiền dược của PPI thành dạng có hoạt tính, vì vậy nên dùng PPI trước ăn 30 phút. Các PPI có tỷ lệ gắn kết với protein huyết tương cao và được chuyển hóa qua các CYP ở gan, đặc biệt là CYP2C19 thành các chất chuyển hóa không có hoạt tính, thải trừ qua phân và nước tiểu. Mức độ chuyển hóa của các PPI qua CYP2C19 là khác nhau và được xếp theo thứ tự chuyển hóa từ nhiều đến ít như sau: omeprazol/esomeprazol > pantoprazol > lansoprazol > rabeprazol. Cần giảm liều đối với esomeprazol và lansoprazol ở bệnh nhân suy gan.
 
-## Chỉ định
+Chỉ định
 
 Điều trị chứng loét dạ dày, tá tràng tiến triển, hội chứng trào ngược dạ dày thực quản (GERD) có hoặc không có viêm thực quản, loét hoặc trầy xước; chỉ định trong xử trí xuất huyết đường tiêu hóa cao không do vỡ giãn tĩnh mạch thực quản; điều trị hội chứng Zollinger-Elison; phối hợp với các kháng sinh trong điều trị loét dạ dày-tá tràng do vi khuẩn *Helicobacter pylori*.
 
@@ -6542,7 +6546,7 @@ Bảng 19.3. Liều dùng của thuốc ức chế bơm proton trong điều tr�
 | Rabeprazol | Viên nén | 20 mg x 4 tuần<br>Duy trì 20 mg | 20-40 mg x 4-8 tuần<br>Duy trì 20-40 mg |
 | Pantoprazol | Viên bao phim<br>Bột pha tiêm | 40 mg x 4 tuần<br>Duy trì 20 mg | 40 mg x 4-8 tuần<br>Duy trì 40 mg |
 
-## 2.1.3. Thuốc cạnh tranh $K^+$
+#### 2.1.3. Thuốc cạnh tranh $K^+$
 
 ### Cơ chế tác động
 
@@ -6552,7 +6556,7 @@ Ngăn dòng $K^+$ trao đổi với $H^+$ tại bơm proton, từ đó ức ch�
 
 Hấp thu tốt qua đường uống. Tỷ lệ gắn kết với protein huyết tương cao (85-88%), chuyển hóa qua hệ CYP3A4. Thải trừ qua phân và nước tiểu.
 
-### Chỉ định
+Chỉ định
 
 Điều trị viêm loét dạ dày-tá tràng, trào ngược dạ dày thực quản và phối hợp với các thuốc khác trong điều trị *H. pylori*.
 
@@ -6571,7 +6575,7 @@ Vonoprazan chống chỉ định các trường hợp quá mẫn với thành ph
 Các thuốc trong nhóm
 Vonoprazan: viên nén 20 mg.
 
-## 2.1.4. Nhóm trung hòa acid dịch vị
+#### 2.1.4. Nhóm trung hòa acid dịch vị
 
 Thuốc trung hòa acid (antacid) được sử dụng riêng lẻ hoặc kết hợp với các thuốc khác để điều trị viêm, loét dạ dày-tá tràng, bao gồm các thuốc: magie hydroxid, nhôm hydroxid, hỗn hợp nhôm và magie, calci carbonat.
 
@@ -6583,7 +6587,7 @@ Các thuốc antacid có bản chất là những base yếu nên phản ứng t
 
 Các hoạt chất chứa $\text{Al}^{3+}$, $\text{Mg}^{2+}$, $\text{Ca}^{2+}$ thường kém hấp thu, trung hòa acid dịch vị tại dạ dày và sau đó thải chủ yếu qua phân. Thuốc antacid đi qua dạ dày rỗng đến ruột trong khoảng 30 phút. Khi dùng thuốc trung hòa acid có sự hiện diện của thức ăn, pH dạ dày có thể nâng lên đến 5 trong khoảng 1 giờ giúp kéo dài tác động trung hòa của thuốc trong khoảng 2-3 giờ.
 
-### Chỉ định
+Chỉ định
 
 Dự phòng, điều trị loét và xuất huyết dạ dày-tá tràng do stress; Làm giảm các triệu chứng không tiêu do dư acid như ợ nóng, chứng rối loạn tiêu hóa (gây cảm giác nóng hoặc khó tiêu) hoặc triệu chứng của bệnh trào ngược dạ dày thực quản (GERD).
 
@@ -6609,9 +6613,9 @@ Các thuốc trong nhóm
 | Nhôm hydroxyd 200 mg, magie carbonat 100 mg, calci carbonat 50 mg | Viên nén | Trẻ em trên 6 tuổi: 1 viên/lần, ngày 3 lần<br>Người lớn: 1-2 viên/lần, ngày 3 lần |
 | Nhôm phosphat 2,476 g | Hỗn dịch | 1-2 gói/lần, ngày 2-3 lần |
 
-## 2.2. Thuốc bảo vệ niêm mạc dạ dày
+### 2.2. Thuốc bảo vệ niêm mạc dạ dày
 
-### 2.2.1. Các dẫn chất prostaglandin
+#### 2.2.1. Các dẫn chất prostaglandin
 
 *Cơ chế tác động*
 
@@ -6648,7 +6652,7 @@ Misoprostol chống chỉ định ở người mang thai do nguy cơ gây sẩy 
 
 Viên nén 100, 200 µg.
 
-## 2.2.2. Sucralfat
+#### 2.2.2. Sucralfat
 
 ### Cơ chế tác động
 
@@ -6665,7 +6669,7 @@ Sucralfat là ester của saccharose với phức hợp giữa sulfat và nhôm 
 ### Đặc tính dược động học
 Sucralfat khởi phát tác động trong vòng 1 giờ sau khi uống và kéo dài khoảng 6 giờ. Sucralfat hấp thu rất ít qua đường tiêu hóa và thải trừ chủ yếu qua phân. Dưới 5% thuốc được hấp thu và thải trừ qua nước tiểu dưới dạng không đổi.
 
-### Chỉ định
+Chỉ định
 Sucralfat dùng trong điều trị ngắn hạn, ngăn ngừa loét, sự tái phát loét hoặc loét trầm trọng hơn; Viêm loét miệng, thực quản; Dự phòng xuất huyết dạ dày do stress khi bệnh nhân đang có vết loét.
 
 ### Tác dụng không mong muốn
@@ -6682,9 +6686,9 @@ Mẫn cảm với sucralfat.
 ### Các dạng chế phẩm
 Viên nén: 1 g/viên; Hỗn dịch: 0,5 g và 1 g/5 mL.
 
-## 2.2.3. Bismuth subsalicylat và colloidal bismuth subcitrat
+#### 2.2.3. Bismuth subsalicylat và colloidal bismuth subcitrat
 
-### Tác động
+Tác động
 Tác động bảo vệ niêm mạc dạ dày: ức chế tác động của pepsin, tăng tiết chất nhầy, tăng sinh tổng hợp prostaglandin và liên kết với protein tại ổ loét để tạo hàng rào ngăn cản sự khuếch tán trở lại của ion $H^+$.
 
 Bismuth khi dùng đơn lẻ không có hiệu lực diệt khuẩn, khi được sử dụng với ít nhất 2 kháng sinh khác sẽ giúp tăng cường khả năng diệt *H. pylori*.
@@ -6718,7 +6722,7 @@ Bismuth sucitrat: viên nén 120 mg.
 
 Bismuth subsalicylat: viên nén 262,5 mg; hỗn dịch 525 mg/15 mL.
 
-## 2.2. Phác đồ điều trị *Helicobacter pylori*
+### 2.2. Phác đồ điều trị *Helicobacter pylori*
 
 *H. pylori* là vi khuẩn gram âm được tìm thấy ở giữa lớp chất nhầy và bề mặt tế bào niêm mạc dạ dày. Mặc dù *H. pylori* không phải là vi khuẩn ưa acid nhưng do vi khuẩn có khả năng tiết urease, enzym giúp phân giải ure trong dạ dày tạo thành lớp ammoniac mang tính kiềm bao quanh vi khuẩn, giúp vi khuẩn có thể tồn tại được trong môi trường acid của dạ dày. Vi khuẩn này là một trong những nguyên nhân chính gây viêm, loét dạ dày-tá tràng. Việc tiêu diệt *H. pylori* là chỉ định ưu tiên trong điều trị viêm, loét dạ dày tá tràng để loại bỏ nguyên nhân gây bệnh đồng thời thúc đẩy chữa lành vết loét và giảm nguy cơ tái phát.
 
@@ -6746,7 +6750,7 @@ Các phác đồ điều trị *H. pylori* được trình bày trong Bảng 19.
 
 \* *Liều PPI khuyến nghị*: omeprazol 20 mg, esomeprazol 40 mg, rabeprazol 30 mg, lansoprazol 30 mg, pantoprazol 40 mg.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Nội dung nào dưới đây đúng khi nói về PPI:
 A. Thời gian bán thải dài
@@ -6784,7 +6788,7 @@ D. Tác dụng phụ thường gặp là táo bón
 9. Phân tích việc lựa chọn kháng sinh cho từng phác đồ trong điều trị *H. pylori*.
 10. Giải thích cơ chế tác động của thuốc ức chế bơm proton.
 
-# Bài 20. THUỐC ĐIỀU TRỊ TIÊU CHẢY
+## Bài 20. THUỐC ĐIỀU TRỊ TIÊU CHẢY
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -6845,12 +6849,12 @@ Khi pha dung dịch oresol để bù nước và điện giải, cần lưu ý p
 
 Các opioid được sử dụng trong điều trị tiêu chảy tác động theo một số cơ chế khác nhau, chủ yếu là thông qua các thụ thể opioid ở đám rối thần kinh ruột, tế bào biểu mô và cơ để làm giảm nhu động ruột. Các thuốc này bao gồm: difenoxin, diphenoxylat, loperamid. Các thuốc này cho tác động trên thụ thể muy của opioid ngoại biên làm giảm nhu động ruột, giảm tiết dịch đường tiêu hóa và tăng trương lực cơ vòng hậu môn. Ngoài ra, thuốc còn có tác dụng làm giảm sự mất nước và điện giải, tăng độ đặc và giảm khối lượng phân do thuốc làm kéo dài thời gian vận chuyển qua ruột, từ đó làm tăng tái hấp thu dịch và chất điện giải trong lòng ruột.
 
-## 2.2.1. Loperamid
+#### 2.2.1. Loperamid
 
 ### Đặc tính dược động học
 Loperamid cho tác dụng ngay sau khi uống, với nồng độ đỉnh trong huyết tương đạt được trong vòng 3-5 giờ. Chuyển hóa qua gan và thời gian bán thải khoảng 11 giờ.
 
-### Chỉ định
+Chỉ định
 Loperamid được sử dụng trong điều trị ngắn ngày tiêu chảy cấp không đặc hiệu ở người lớn (trên 18 tuổi) và tiêu chảy mạn tính do viêm đại tràng. Tổ chức Y tế Thế giới khuyến cáo không dùng các thuốc ức chế nhu động ruột cho tiêu chảy cấp ở trẻ em dưới 12 tuổi (Anh) hoặc dưới 15 tuổi (Pháp).
 
 ### Liều dùng:
@@ -6873,7 +6877,7 @@ Viên nang cứng 2 mg, viên nén 2 mg.
 
 Dung dịch uống: 1 mg/5 mL, lọ 5, 10, 60, 90, 120 mL; 1 mg/7,5 mL, lọ 60, 120, 360 mL.
 
-## 2.2.2. Diphenoxylat và diphenoxin
+#### 2.2.2. Diphenoxylat và diphenoxin
 
 Diphenoxylat là dẫn xuất meperidin. Diphenoxin là acid diphenoxylic, chất chuyển hóa có hoạt tính với thời gian tác động dài hơn diphenoxylat. Cả 2 thuốc này đều có khả năng gây nghiện nên các chế phẩm trên thị trường đều là dạng phối hợp với atropin để ngăn chặn tình trạng lạm dụng thuốc.
 
@@ -6916,15 +6920,15 @@ Dung dịch: mỗi 5 mL chứa 2,5 mg diphenoxylat hydroclorid và 0,025 mg atro
 
 Viên nén phối hợp diphenoxin hydroclorid 1 mg và atropin sulfat 0,025 mg.
 
-## 2.3. Các thuốc hấp phụ
+### 2.3. Các thuốc hấp phụ
 
-### 2.3.1. Kaolin và pectin
+#### 2.3.1. Kaolin và pectin
 
 Hỗn hợp kaolin và pectin được dùng làm chất hấp phụ trong điều trị tiêu chảy. Các thuốc này không được hấp thu, chỉ ở trong lòng ruột và hấp phụ vi khuẩn, độc tố, các chất kích thích và các chất khác giúp làm giảm đau niêm mạc ruột. Pectin làm giảm pH trong lòng ruột và làm giảm đau niêm mạc bị kích thích. Thuốc cũng được dùng để làm giảm tạm thời các cơn tiêu chảy mạn tính cho đến khi xác định được nguyên nhân gây bệnh và bắt đầu điều trị theo nguyên nhân gây bệnh. Kaolin và pectin có thể làm cản trở sự hấp thu digoxin hoặc các thuốc khác từ lớp niêm mạc ruột nếu dùng cùng lúc.
 
 *Liều dùng:* người lớn và trẻ em trên 12 tuổi 26,2 g/lần, tối đa 262 g/ngày.
 
-## 2.3.2. Attapulgit
+#### 2.3.2. Attapulgit
 
 Attapulgit là hydrat nhôm magie silicat thiên nhiên, thành phần chủ yếu của một loại đất sét vô cơ. Attapulgit hoạt hóa là atapulgit được đốt nóng để gia tăng hấp phụ. Attapulgit được dùng làm chất hấp phụ trong điều trị tiêu chảy, có tác dụng bao phủ mạnh, bảo vệ niêm mạc bằng cách tạo thành một màng đồng đều trên bề mặt niêm mạc và được cho là có khả năng hấp phụ nhiều vi khuẩn, độc tố và làm giảm mất nước. Ngoài ra, attapulgit còn có tính chất cầm máu tại chỗ do tác dụng hoạt hóa các yếu tố V và XII của quá trình đông máu. Thuốc được dùng để điều trị tiêu chảy trong trường hợp bệnh đại tràng cấp và mạn có kèm tăng nhu động ruột. Chống chỉ định trong trường hợp tiêu chảy cấp ở trẻ em, quá mẫn với thuốc.
 
@@ -6937,7 +6941,7 @@ Attapulgit là hydrat nhôm magie silicat thiên nhiên, thành phần chủ y�
 
 Viên nén 600, 630, 750 mg; gói bột 3 g atapulgit hoạt hóa; hỗn dịch uống: 600 mg/15 mL; 750 mg/15 mL.
 
-## 2.3.3. Dioctahedral smectit
+#### 2.3.3. Dioctahedral smectit
 
 Dioctahedral smectit (diosmectit) là hỗn hợp nhôm và magie silicat thiên nhiên, có tác dụng bao phủ niêm mạc đường tiêu hóa. Thuốc gắn với glycoprotein của dịch nhầy nên làm tăng khả năng đề kháng của lớp dịch nhầy với các tác nhân kích thích niêm mạc ruột. Thuốc không hấp thu qua màng ruột, đào thải qua phân. Thuốc được chỉ định cho các trường hợp tiêu chảy cấp và mạn ở người lớn và trẻ em.
 
@@ -6946,9 +6950,9 @@ Dioctahedral smectit (diosmectit) là hỗn hợp nhôm và magie silicat thiên
 - Người lớn: gói hỗn dịch 3 g/lần, 3-6 gói/ngày.
 - Trẻ em từ 1-3 tuổi: 1-3 gói hỗn dịch 3 g/ngày.
 
-## 2.4. Các thuốc điều trị tiêu chảy cơ chế khác
+### 2.4. Các thuốc điều trị tiêu chảy cơ chế khác
 
-## 2.4.1. Racecadotril
+#### 2.4.1. Racecadotril
 
 ### Cơ chế tác động
 
@@ -6971,7 +6975,7 @@ Hình 20.1. Cơ chế tác động của racecadotril.
 ## Đặc tính dược động học
 Racecadotril hấp thu nhanh qua đường uống và thủy phân nhanh thành chất chuyển hóa có hoạt tính là thiorphan. 90% thiorphan liên kết với protein huyết tương. Thải trừ chủ yếu qua nước tiểu.
 
-## Chỉ định
+Chỉ định
 Racecadotril được chỉ định điều trị ngắn hạn tiêu chảy cấp và có thể sử dụng cho trẻ em từ 3 tháng tuổi.
 
 ## Liều dùng:
@@ -6992,7 +6996,7 @@ Mẫn cảm với thành phần của thuốc; bệnh nhân tiêu chảy kèm s�
 
 Gói bột 10 mg pha dung dịch uống; gói cốm 3 g pha dung dịch uống; viên nang cứng 100 mg.
 
-## 2.4.2. Octreotid
+#### 2.4.2. Octreotid
 
 ### Cơ chế tác động
 
@@ -7002,7 +7006,7 @@ Octreotid là một octapeptid tổng hợp có cấu trúc và tác động dư
 
 Octreotid được dùng tiêm dưới da hoặc tiêm tĩnh mạch và nhanh chóng đạt được nồng độ đỉnh trong huyết tương. Thuốc được chuyển hóa ở gan và thải trừ qua nước tiểu.
 
-### Chỉ định
+Chỉ định
 
 Dùng trong điều trị tiêu chảy nặng do các khối u carcinoid và khối u tiết peptid vận mạch ruột (Vasoactive intestinal peptid - VIP) trong lòng ruột và tuyến tụy. Tiêu chảy dai dẳng ở bệnh nhân AIDS.
 
@@ -7026,20 +7030,20 @@ Mẫn cảm với thành phần của thuốc.
 
 Ống tiêm hoặc lọ dung dịch 50, 100, 200, 500, 1.000 µg/mL để tiêm dưới da, tiêm tĩnh mạch hoặc truyền tĩnh mạch; lọ thuốc bột 10, 20, 30 mg kèm lọ 2 mL dung môi pha hỗn hợp tiêm.
 
-### 2.4.3. Bismuth subsalicylat
+#### 2.4.3. Bismuth subsalicylat
 
 Bismuth subsalicylat được chứng minh có hiệu quả trong điều trị tiêu chảy ở khách du lịch và viêm dạ dày ruột cấp tính, mặc dù cơ chế chưa được biết rõ. Bismuth subsalicylat được bào chế dưới dạng hỗn dịch hoặc viên nén với 30 mL hỗn dịch hoặc 1 viên nén chứa khoảng 262 mg bismuth và 262 mg salicylat. Để kiểm soát tiêu chảy, dùng liều lặp lại mỗi 30-60 phút, sử dụng tối đa 8 lần/ngày.
 
-### 2.4.4. Men vi sinh
+#### 2.4.4. Men vi sinh
 
 Hệ vi khuẩn đường ruột là một phần không thể thiếu để đảm bảo duy trì tính toàn vẹn và chức năng của hệ tiêu hóa. Các vi khuẩn lên men thức ăn chưa được tiêu hóa và tham gia tổng hợp một số vitamin. Những thay đổi trong sự cân bằng hoặc thành phần của hệ vi khuẩn đường ruột có thể dẫn đến tiêu chảy. Các yếu tố làm thay đổi hệ vi khuẩn đường ruột là kháng sinh, tuổi tác và chế độ dinh dưỡng. Các chế phẩm men vi sinh chứa nhiều chủng khác nhau đã cho thấy hiệu quả đối với tình trạng tiêu chảy cấp, tiêu chảy do kháng sinh và tiêu chảy do nhiễm trùng. Các chủng vi khuẩn thường được sử dụng là *Lactobacillus* sp., *Bifidobacterium*, *Streptococcus faecalis*, *Enterococcus* sp. và *Saccharomyces boulardii*.
 
-### 2.4.5. Crofelemer
+#### 2.4.5. Crofelemer
 
 #### Cơ chế tác động
 Ức chế kênh $Cl^-$ trên tế bào hấp thu ở niêm mạc ruột non, từ đó làm giảm mất nước liên quan đến việc tiết $Cl^-$ vào lòng ruột.
 
-#### Chỉ định
+Chỉ định
 Crofelemer được sử dụng trong điều trị tiêu chảy cho bệnh nhân HIV/AIDS khi điều trị với thuốc kháng virus. Crofelemer được dùng đường uống với liều 125 mg x 2 lần/ngày cho người lớn. Cần loại trừ trường hợp tiêu chảy do nhiễm trùng trước khi dùng crofelemer.
 
 #### Tác dụng không mong muốn
@@ -7051,7 +7055,7 @@ Mẫn cảm với thành phần của thuốc.
 #### Các dạng chế phẩm
 Viên nén phóng thích kéo dài 125 mg.
 
-## 2.5. Kháng sinh dùng trong điều trị tiêu chảy
+### 2.5. Kháng sinh dùng trong điều trị tiêu chảy
 
 Kháng sinh được sử dụng trong những trường hợp tiêu chảy do nhiễm khuẩn và cần được sử dụng một cách thận trọng và nhiễm khuẩn là 1 nguyên nhân trong số các nguyên nhân gây tiêu chảy. Do đó, cần chẩn đoán xác định đúng nguyên nhân trước khi sử dụng kháng sinh. Mỗi loại kháng sinh sẽ đặc hiệu cho từng tác nhân gây bệnh khác nhau và trong một số trường hợp, kháng sinh làm nặng thêm tình trạng bệnh.
 
@@ -7101,7 +7105,7 @@ Kháng sinh được sử dụng trong những trường hợp tiêu chảy do n
 9. Giải thích cơ chế tác động của các chủng vi sinh như *Lactobacillus*, *Bifidobacterium*.
 10. Trình bày cơ chế tác động của octreotid trong điều trị tiêu chảy.
 
-# Bài 21. THUỐC NHUẬN TRÀNG
+## Bài 21. THUỐC NHUẬN TRÀNG
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -7171,7 +7175,7 @@ Bảng 21.1. Một số thuốc nhuận tràng tạo khối
 | Methylcellulose | 1 muỗng canh (2 gram chất xơ) hoặc 4 viên nhỏ (500 mg chất xơ/viên) x 3 lần/ngày | 12 – 72 giờ |
 | Polycarbophil | 1-4 viên nén (500 mg chất xơ/viên)/ngày | 24 – 48 giờ |
 
-## 2.2. Thuốc nhuận tràng thẩm thấu
+### 2.2. Thuốc nhuận tràng thẩm thấu
 
 Các thuốc nhuận tràng thẩm thấu bao gồm: glycerin, sorbitol, lactulose, hỗn hợp dung dịch muối (muối magie), polyethylen glycol (PEG) và các chất điện giải.
 
@@ -7179,7 +7183,7 @@ Các thuốc nhuận tràng thẩm thấu bao gồm: glycerin, sorbitol, lactulo
 
 Các thuốc nhuận tràng thẩm thấu hoạt động bằng cách trộn lẫn với khối phân ở ruột già, tạo nên môi trường có áp suất thẩm thấu cao, từ đó kéo nước vào trong lòng ruột giúp tăng thể tích khối phân, tăng nhu động ruột, góp phần đẩy khối phân ra ngoài.
 
-### 2.2.1. Hỗn hợp dung dịch muối
+#### 2.2.1. Hỗn hợp dung dịch muối
 
 Hỗn hợp dung dịch muối là các hoạt chất magie sulfat, magie citrat, magie hydroxyd.
 
@@ -7225,7 +7229,7 @@ Docusat được sử dụng bằng đường uống hoặc đặt trực tràng
 
 Dầu khoáng hấp thu ít qua đường uống ở dạng không nhũ hóa và cho tác động ngay tại lòng đại tràng. Ở dạng nhũ hóa, thuốc hấp thu qua ống tiêu hóa khoảng 50% và phân bố đến nhiều mô, cơ quan khác gây ra tác động bất lợi. Dầu khoáng chuyển hóa ở gan và thải trừ qua phân.
 
-## Chỉ định
+Chỉ định
 Thuốc nhuận tràng làm mềm phân được lựa chọn điều trị táo bón trong các trường hợp sau: người mắc bệnh trĩ, nứt hậu môn hoặc tránh gắng sức khi đi đại tiện sau nhồi máu cơ tim. Hỗ trợ làm sạch ruột trước khi tiến hành X quang ổ bụng. Riêng đối với dầu khoáng, do một số tác động bất lợi nguy hiểm nên dầu khoáng được khuyến cáo sử dụng không quá 1 tuần.
 
 ## Tác dụng không mong muốn
@@ -7246,7 +7250,7 @@ Bảng 21.3. Một số muối docusat dùng trong nhuận tràng
 | Docusat natri | 100 mg x 2 lần/ngày | 24 – 72 giờ |
 | Docusat calci | 240 mg x 1 lần/ngày | 24 – 72 giờ |
 
-## 2.4. Thuốc nhuận tràng kích thích
+### 2.4. Thuốc nhuận tràng kích thích
 Thuốc nhuận tràng kích thích gồm các nhóm sau:
 - Diphenylmethan: bisacodyl, natri picosulfat.
 
@@ -7257,7 +7261,7 @@ Thuốc nhuận tràng kích thích gồm các nhóm sau:
 
 Các thuốc này gây kích thích nhu động ruột bằng cách gây kích ứng niêm mạc ruột hoặc kích thích đầu mút thần kinh của cơ trơn ruột, chủ yếu là ở đại tràng. Riêng dầu thầu dầu còn làm tăng nhu động ruột non (Hình 21.2).
 
-[Hình: 
+[Hình:
 - Kích thích niêm mạc ruột
 - Nước, Các chất điện giải
 - $\uparrow$ Thể tích phân
@@ -7296,9 +7300,9 @@ Chống chỉ định bisacodyl cho trẻ em < 10 tuổi.
 | Viên 10 mg đặt trực tràng 1 lần/ngày | 15 – 60 phút |
 | Senna | 1 – 2 viên 1 lần/ngày hoặc chia 2 lần/ngày | 6 – 12 giờ |
 
-## 2.5. Các thuốc khác
+### 2.5. Các thuốc khác
 
-### 2.5.1. Lubiproston
+#### 2.5.1. Lubiproston
 
 *Cơ chế tác động*
 Lubiproston là một chất tương tự prostaglandin, chúng gắn vào thụ thể $\text{EP}_4$ ở niêm mạc ruột, hoạt hóa AMP vòng dẫn đến tăng bài tiết dịch giàu $\text{Cl}^-$ vào lòng ruột, giúp cải thiện độ đặc của khối phân và làm tăng nhu động ruột.
@@ -7315,7 +7319,7 @@ Buồn nôn (khoảng 30% bệnh nhân), đau đầu, tiêu chảy, khó thở.
 *Chống chỉ định*
 Quá mẫn với thành phần của thuốc; bệnh nhân tắc nghẽn cơ học đường tiêu hóa.
 
-### 2.5.2. Linaclotid
+#### 2.5.2. Linaclotid
 
 *Cơ chế tác động*
 Linaclotid là một chuỗi peptid gồm 14 acid amin, thuốc tạo ra tác động bằng cách gắn với thụ thể GC-C (thụ thể guanylyl cyclase trên tế bào niêm mạc ruột) trên bề mặt tế bào niêm mạc ruột, hoạt hóa cGMP làm tăng bài tiết $\text{Cl}^-$, bicarbonat và chất lỏng vào lòng ruột.
@@ -7332,7 +7336,7 @@ Tác dụng phụ thường gặp là tiêu chảy, đầy hơi, đau bụng và
 Chống chỉ định
 Trẻ em dưới 2 tuổi, bệnh nhân tắc nghẽn cơ học đường tiêu hóa.
 
-## 2.5.3. Plecanatid
+#### 2.5.3. Plecanatid
 
 Plecanatid là một chuỗi peptid gồm 16 acid amin, cơ chế tác động tương tự linaclotid, được chỉ định để điều trị táo bón vô căn mạn tính ở người lớn; tác dụng không mong muốn thường gặp nhất là tiêu chảy và chống chỉ định ở trẻ em dưới 6 tuổi.
 
@@ -7380,7 +7384,7 @@ D. Plecanatid
 9. Giải thích tại sao thuốc nhuận tràng bị chống chỉ định trong trường hợp đau bụng không rõ nguyên nhân.
 10. Trình bày cơ chế tác động của linaclotid.
 
-# Bài 22. THUỐC CHỐNG NÔN
+## Bài 22. THUỐC CHỐNG NÔN
 
 ## MỤC TIÊU HỌC TẬP
 1. Phân loại các nhóm thuốc chống nôn và cho ví dụ về thuốc ở mỗi nhóm.
@@ -7412,7 +7416,7 @@ Hình 22.1. Vị trí tác động của các thuốc chống nôn.
 D2: Thụ thể dopamin $D_2$; M: thụ thể muscarinic; $5\text{HT}_3$: thụ thể $5\text{HT}_3$;
 NK1: thụ thể neurokinin, $\text{H}_1$: thụ thể histamin.
 
-## 2.1. Thuốc kháng thụ thể $5\text{HT}_3$
+### 2.1. Thuốc kháng thụ thể $5\text{HT}_3$
 
 Các thuốc kháng thụ thể $5\text{HT}_3$ đang được sử dụng bao gồm ondansetron, granisetron, dolasetron, tropisetron (thế hệ I) và palonosetron (thế hệ II). Trong đó, palonosetron có ái lực với thụ thể $5\text{HT}_3$ cao hơn, thời gian bán thải dài hơn và được chứng minh hiệu quả chống nôn cao hơn so với các thuốc thuộc thế hệ I.
 
@@ -7424,7 +7428,7 @@ Các thuốc đối kháng thụ thể $5\text{HT}_3$ ngăn chặn serotonin g�
 
 Hấp thu tốt qua đường tiêu hóa, có tác động nhanh. Ondansetron chuyển hóa mạnh qua enzym $\text{CYP1A2}$, $\text{CYP2D6}$ và $\text{CYP3A4}$, $T_{1/2} = 3-6$ giờ. Granisetron chuyển hóa chủ yếu ở gan bởi CYP3A, $T_{1/2} = 6-9$ giờ. Dolasetron là thuốc ở dạng tiền dược, được chuyển hóa bởi carbonyl reductase trong huyết tương thành chất chuyển hóa có hoạt tính là hydrodolasetron, $T_{1/2} = 6-8$ giờ. Palonosetron được chuyển hóa chủ yếu bởi CYP2D6 và bài tiết ở dạng không đổi qua nước tiểu. $T_{1/2}$ sau khi tiêm tĩnh mạch là khoảng 40 giờ ở người trưởng thành. Tác dụng chống nôn của các thuốc thuộc nhóm kháng thụ thể $5\text{HT}_3$ có thể duy trì thời gian dài sau khi thuốc được đào thải hoàn toàn nên được sử dụng 1 lần/ngày.
 
-## Chỉ định
+Chỉ định
 
 Các thuốc đối kháng thụ thể $5\text{HT}_3$ được sử dụng đơn trị hoặc phối hợp với glucocorticoid (thường là dexamethason) để phòng ngừa và điều trị nôn trong quá trình hóa trị, xạ trị.
 
@@ -7493,12 +7497,12 @@ Metoclopramid chống chỉ định ở những bệnh nhân u tế bào ưa cro
 Các dạng chế phẩm
 Viên nén 5, 10 mg; siro 5 mg/5 mL; ống tiêm 5 mg/mL; Viên đặt trực tràng 5, 10 mg.
 
-## 2.2.2. Domperidon
+#### 2.2.2. Domperidon
 
 ### Đặc tính dược động học
 Sinh khả dụng đường uống và đường đặt trực tràng thấp, sinh khả dụng đường tiêm bắp đạt khoảng 90%. Tỷ lệ gắn kết với protein huyết tương cao (khoảng 91-93%), ít qua hàng rào máu não và nhau thai. Đào thải qua phân và nước tiểu dưới dạng chất chuyển hóa.
 
-### Chỉ định
+Chỉ định
 Được sử dụng điều trị buồn nôn và nôn nặng do hóa trị liệu, đồng thời cũng có tác động trên các triệu chứng buồn nôn, nôn nguyên nhân từ đường tiêu hóa.
 
 ### Liều dùng:
@@ -7521,11 +7525,11 @@ Quá mẫn với thành phần của thuốc, rối loạn dẫn truyền tim ho
 
 Viên nén 10 mg; hỗn dịch uống 30 mg/30 mL; thuốc đạn 30 mg; ống tiêm 10 mg/2 mL; cốm sủi 10 mg/gói.
 
-## 2.3. Thuốc kháng histamin $\text{H}_1$
+### 2.3. Thuốc kháng histamin $\text{H}_1$
 
 Các thuốc kháng histamin $\text{H}_1$ được sử dụng chống nôn gồm cyclizin, meclizin, promethazin và diphehydramin. Thuốc tác động lên sợi thần kinh hướng tâm vùng tiền đình và vùng thân não. Chủ yếu sử dụng cho các trường hợp say tàu xe và nôn sau phẫu thuật (Xem thêm bài Thuốc kháng histamin $\text{H}_1$).
 
-## 2.4. Thuốc kháng thụ thể neurokinin
+### 2.4. Thuốc kháng thụ thể neurokinin
 
 Thụ thể $\text{NK}_1$ ở vùng CTZ và NTS được kích hoạt bởi chất P (được phóng thích trong quá trình hóa trị liệu) và các chất kích thích khác đóng vai trò gây ra nôn, vì vậy các chất đối kháng chọn lọc thụ thể neurokinin đã được phát triển để làm thuốc chống nôn, gồm các thuốc: aprepitant và rolapitant.
 
@@ -7539,7 +7543,7 @@ Aprepitant được hấp thu tốt qua đường uống, qua được hàng rà
 
 Sau một liều uống duy nhất 180 mg, rolapitant được hấp thu tốt, đạt nồng độ đỉnh trong huyết tương sau 4 giờ và $\text{T}_{1/2}$ vào khoảng 180 giờ. Rolapitant là thuốc ở dạng tiền dược, chuyển hóa qua CYP3A4 thành dạng có hoạt tính, M19 (C4-pyrrolidin hydroxylat rolapitant). M19 có $\text{T}_{1/2}$ khoảng 158 giờ. Rolapitant thải trừ chủ yếu qua đường gan/mật.
 
-### Chỉ định
+Chỉ định
 
 Aprepitant được dùng phối hợp với các thuốc chống nôn khác để dự phòng chứng buồn nôn, nôn cấp và nôn muộn từ trung bình đến nặng ở người lớn và thanh thiếu niên trên 12 tuổi liên quan đến hóa trị liệu. Ngoài ra, aprepitant còn được chỉ định trong dự phòng buồn nôn và nôn sau phẫu thuật ở người lớn.
 
@@ -7566,7 +7570,7 @@ Các thuốc trong nhóm
 | | Bột pha hỗn dịch uống 125 mg | Trẻ em 6 tháng - 12 tuổi: 2-3 mg/kg, tối đa 125 mg |
 | Rolapitant | Viên nén 90 mg | Liều duy nhất 180 mg |
 
-## 2.5. Nhóm cannabinoid
+### 2.5. Nhóm cannabinoid
 
 Nhóm cannabinoid gồm 2 thuốc là dronabinol và nabilon. Dronabinol ($\Delta$-9-tetrahydrocannabinol) là một hợp chất tự nhiên được chiết xuất từ cây Cần sa (*Cannabis sativa*), hoặc cũng có thể tổng hợp dronabinol từ những nguyên liệu hóa học, còn nabilon là một cannabinoid tổng hợp.
 
@@ -7603,11 +7607,11 @@ Quá mẫn với thành phần của thuốc; Dronabinol chống chỉ định v
 | Dronabinol | Viên nang 2,5; 5; 10 mg | Chán ăn ở bệnh nhân HIV/AIDS: 2,5-5 mg/lần x 2 lần/ngày<br>Buồn nôn và nôn trong hóa trị liệu: 2,5-5 $mg/m^2$ trong 1-3 giờ trước và 2-4 giờ sau hóa trị liệu. |
 | Nabilon | Viên nang 0,25; 1 mg | 1-2 mg/lần x 2 lần/ngày, tối đa 6 mg/ngày |
 
-## 2.6. Thuốc kháng thụ thể muscarin
+### 2.6. Thuốc kháng thụ thể muscarin
 
 Hyoscin (scopolamin) được sử dụng chủ yếu để phòng ngừa và điều trị chứng say tàu xe, có thể sử dụng bằng đường uống hoặc miếng dán thấm qua da, tác dụng phụ thường gặp bao gồm khô miệng, mờ mắt. Buồn ngủ cũng có thể xảy ra, nhưng tác động gây buồn ngủ ít hơn thuốc kháng histamin $\text{H}_1$ do ít qua được hàng rào máu não (xem thêm ở bài Thần kinh thực vật).
 
-## 2.7. Các thuốc chống nôn khác
+### 2.7. Các thuốc chống nôn khác
 
 Pyridoxin (vitamin $\text{B}_6$) cải thiện tình trạng buồn nôn trong thai kỳ ở mức độ nhẹ đến trung bình và hiệu quả chống nôn được tăng cường khi dùng cùng với doxylamin (thuốc kháng histamin $\text{H}_1$). Tác dụng phụ chính của phối hợp này bao gồm buồn ngủ, khô miệng, chóng mặt và táo bón.
 
@@ -7646,7 +7650,7 @@ Liều cao của thuốc glucocorticoid (đặc biệt là dexamethason) cũng c
 9. Trình bày cơ chế chống nôn của scopolamin.
 10. Trình bày các dạng bào chế sử dụng đường uống của nhóm đối kháng thụ thể $5\text{-HT}_3$.
 
-# Chương 5.
+## Chương 5.
 THUỐC TÁC ĐỘNG
 TRÊN HỆ HÔ HẤP
 
@@ -7675,7 +7679,7 @@ TRÊN HỆ HÔ HẤP
 - Hen phế quản dai dẳng: thường gặp ở bệnh nhân hen lâu năm, thông khí bị hạn chế và đáp ứng kém với thuốc điều trị do thành khí đạo đã thay đổi (dày lên).
 - Hen phế quản kèm béo phì: một số bệnh nhân hen kèm béo phì có biểu hiện triệu chứng hô hấp nặng hơn, viêm dai dẳng hơn và đáp ứng với thuốc điều trị kém hơn dạng hen thông thường.
 
-## 1.2. Cơ chế bệnh sinh
+### 1.2. Cơ chế bệnh sinh
 
 *Cơ chế bệnh sinh*
 
@@ -7810,11 +7814,11 @@ Các thuốc này được thêm vào điều trị chính nếu triệu chứng
 - Thuốc lymphopoietin từ mô đệm tuyến ức (Anti-TSLP - Anti Thymic Stromal Lymphopoietin): tezepelumab...
 - Corticosteroid uống (OCS): prednison, prednisolon...
 
-## 2.3. Các dạng bào chế của thuốc điều trị hen phế quản
+### 2.3. Các dạng bào chế của thuốc điều trị hen phế quản
 
 Đa số các thuốc điều trị hen được sử dụng ở dạng hít có tác động tại chỗ, ít hấp thu vào tuần hoàn. Chỉ có dạng khí dung và dạng uống có thể hấp thu vào tuần hoàn. Việc sử dụng các thuốc có tác động tại chỗ giúp giảm tác động bất lợi khi sử dụng thuốc dài hạn.
 
-### 2.3.1. Ống hút phân liều (MDI – Metered-dose inhaler)
+#### 2.3.1. Ống hút phân liều (MDI – Metered-dose inhaler)
 
 Đây là thiết bị phân phối thuốc tiện dụng và hiệu quả. Thiết bị này gồm 1 bình chứa bằng nhôm hoặc thép không gỉ, một van phân liều cho phép phân phối thuốc theo liều lượng chính xác được định trước và một vòi hít để giúp bệnh nhân hít thuốc vào phế quản. Khi sử dụng cho trẻ em, có thể dùng thêm một dụng cụ bổ sung là một buồng đệm (spacer).
 
@@ -7822,19 +7826,19 @@ Các thuốc này được thêm vào điều trị chính nếu triệu chứng
 
 Khi sử dụng MDI, chỉ khoảng 2-10% thuốc đến được phế quản và thể hiện tác động giãn phế quản tại chỗ, hầu như không hấp thu vào máu, vì thế làm giảm thiểu tác động bất lợi của thuốc khi hấp thu vào tuần hoàn.
 
-## 2.3.2. Ống hít bột khô (DPI – Dry-powder inhaler)
+#### 2.3.2. Ống hít bột khô (DPI – Dry-powder inhaler)
 
 Đây cũng là thiết bị phân phối thuốc tiện dụng và hiệu quả. Thiết bị này có cấu trúc tương tự như MDI nhưng hoạt chất sẽ ở dạng bột siêu mịn và không cần khí nén.
 
 PDI cũng giúp thuốc có tác động tại chỗ nên ít gây tác động bất lợi. Tuy nhiên, khi hít có thể gây ho, sặc và một số dạng thuốc có pH thấp (pH < 5,5) nên có thể ảnh hưởng đến răng.
 
-## 2.3.3. Máy khí dung (Nebulizer)
+#### 2.3.3. Máy khí dung (Nebulizer)
 
 Đây là thiết bị phân phối thuốc ở dạng phun hơi, tiện dụng và hiệu quả khi bệnh nhân chuyển biến nặng hoặc không thể hít thuốc vào ở dạng MDI hoặc DPI do hô hấp kém. Thiết bị này gồm một mặt nạ hít, một bộ chuyển thuốc thành dạng sương mù (khí nén, siêu âm, nhiệt...). Thuốc dùng cho thiết bị này thường phải ở dạng dung dịch hòa tan. Thiết bị này không thể mang theo bên mình cho bệnh nhân hen như các dạng MDI và DPI.
 
-# 2.4. Các nhóm thuốc điều trị hen phế quản
+## 2.4. Các nhóm thuốc điều trị hen phế quản
 
-## 2.4.1. Thuốc chủ vận $\beta_2$-adrenergic
+#### 2.4.1. Thuốc chủ vận $\beta_2$-adrenergic
 
 Thuốc chủ vận $\beta_2$-adrenergic được chia làm 2 nhóm:
 
@@ -7882,7 +7886,7 @@ Các thuốc chủ vận $\beta_2$-adrenergic gây các tác động sau:
 
 Các thuốc chủ vận $\beta_2$-adrenergic thường sử dụng ở dạng MDI, DPI tác động tại chỗ nên ít hấp thu vào máu vì thế hạn chế được các tác động bất lợi của thuốc. Dạng dung dịch dùng cho khí dung hoặc dạng uống sử dụng khi hô hấp kém hoặc cơn hen chuyển biến nặng có thể hấp thu vào máu. Thuốc cũng có thể được sử dụng ở dạng tiêm tĩnh mạch dùng trong cấp cứu cơn hen cấp.
 
-## Chỉ định
+Chỉ định
 
 Trong chương hô hấp này, chỉ định của các thuốc chủ vận $\beta_2$ adrenergic được khu trú trong các trường hợp sau:
 
@@ -7932,7 +7936,7 @@ Trong chương hô hấp này, chỉ định của các thuốc chủ vận $\be
 - Hạ $\text{K}^+$ huyết (PO, IV).
 - Sử dụng đơn độc LABA trong kiểm soát hen.
 
-## 2.4.2. Thuốc kháng viêm corticosteroid
+#### 2.4.2. Thuốc kháng viêm corticosteroid
 
 Corticosteroid dạng hít (ICS) là một trong những thuốc quan trọng trong kiểm soát hen và cả trong phối hợp cắt cơn hen. Một số trường hợp hen chuyển biến nặng hoặc đáp ứng kém với ICS, có thể sử dụng dạng uống trong thời gian ngắn để tăng cường đáp ứng. Trong trường hợp cấp cứu, dạng tiêm tĩnh mạch cũng được sử dụng.
 
@@ -8031,7 +8035,7 @@ Các thuốc trong nhóm
 | Fluticason propionat (MDI tiêu chuẩn) | 50 (4 tuổi trở lên) |
 | Mometason furoat (DPI/MDI tiêu chuẩn) | 100 (5 tuổi trở lên) |
 
-### 2.4.3. Thuốc đối kháng trên thụ thể muscarinic
+#### 2.4.3. Thuốc đối kháng trên thụ thể muscarinic
 
 Thuốc đối kháng trên thụ thể muscarinic (M) không phải là thuốc chính sử dụng trong điều trị hen phế quản. Các thuốc này được chia làm 2 nhóm: nhóm tác dụng ngắn (SAMA – short acting muscarinic antagonist): có hiệu quả làm giãn phế quản kéo dài từ 6-8 giờ và nhóm tác dụng kéo dài (LAMA - long acting muscarinic antagonist): có hiệu quả làm giãn phế quản kéo dài 24 giờ. Đây là nhóm thuốc hỗ trợ trong điều trị hen khi ICS và SABA/LABA chưa kiểm soát đủ.
 
@@ -8098,7 +8102,7 @@ Chống chỉ định
 - Glaucoma góc hẹp.
 - Bí tiểu.
 
-## 2.4.4. Thuốc kháng leukotrien
+#### 2.4.4. Thuốc kháng leukotrien
 
 Thuốc kháng leukotrien là nhóm thuốc trước đây sử dụng cho đối tượng trẻ em bị hen phế quản, tuy nhiên hiện nay chỉ còn montelukast là thuốc được khuyến cáo điều trị bổ sung trong hen ở đối tượng này. Các thuốc nhóm cromon (cromolyn, nedocromil) sử dụng chủ yếu cho dự phòng hen do dị ứng hoặc gắng sức, trong khi zileuton, pranlukast và zafirlukast ít được nghiên cứu sử dụng trên đối tượng hen là trẻ em và trẻ nhỏ. Các thuốc kháng leukotrien sử dụng ở dạng uống, tác động toàn thân, không có dạng tác động tại chỗ.
 - Nhóm cromon: gồm cromolyn và nedocromil.
@@ -8173,7 +8177,7 @@ _Các thuốc trong nhóm_
 | Pranlukast | Viên nang: 225 mg x 2 lần/ngày (từ 12 tuổi)<br>Cốm: 3,5-5 mg/kg x 2 lần/ngày (6-11 tuổi) |
 | Zileuton | Viên nén IR: 600 mg x 4 lần/ngày, ER: 1.200 mg x 2 lần/ngày ($\ge 12$ tuổi) |
 
-## 2.4.5. Kháng thể kháng IgE
+#### 2.4.5. Kháng thể kháng IgE
 
 Kháng thể kháng IgE hiện đang được sử dụng trong điều trị hen là omalizumab. Đây là kháng thể đơn dòng tái tổ hợp từ $\text{IgG}_1$ của người do đó có ái lực cao trên các thụ thể Fc-epsilon-R ($\text{Fc}\epsilon\text{R}$) có trên tế bào mast, bạch cầu eosin và bạch cầu basophil, vì thế có vai trò rất quan trọng trong các phản ứng dị ứng. Trong hen phế quản do dị ứng, omalizumab có vai trò hỗ trợ trong kiểm soát hen mức độ vừa-nặng.
 
@@ -8224,7 +8228,7 @@ Quá mẫn với thuốc hoặc thành phần của thuốc.
 
 Hiện chỉ có omalizumab được sử dụng. Liều sử dụng là 150-375 mg SC mỗi 2-4 tuần cho trẻ từ 6 tuổi và người lớn. Liều sử dụng tùy thuộc lượng IgE trong máu và thể trọng.
 
-## 2.4.6. Thuốc kháng interleukin
+#### 2.4.6. Thuốc kháng interleukin
 
 Đây là nhóm kháng thể đơn dòng có tác động kháng lại IL-4, IL-5 hoặc thụ thể của IL-4, IL-5. IL-4 được sản xuất ra từ các tế bào nhánh, bạch cầu basophil, tế bào mast sẽ hoạt hóa đại thực bào và bạch cầu eosin, IL-4 cũng hoạt hóa lympho B sản xuất ra IgE do đó IL-4 có vai trò quan trọng trong phản ứng viêm và dị ứng ở khí đạo. Trong khi đó, IL-5 có tác động hoạt hóa bạch cầu basophil và bạch cầu eosin gây tiết một loạt các cytokin gây viêm như IL-2, IL-3, IL-4, IL-5, IL-6, IL-8, IL-10, IL-12, IL-13, IL-16, IL-18, TGF-$\alpha/\beta$, INF-$\gamma$. Thuốc kháng interleukin sẽ làm giảm tác động của các cytokin và phản ứng viêm.
 
@@ -8278,7 +8282,7 @@ Các thuốc trong nhóm
 | Mepolizumab <br>(bút tiêm/bơm tiêm đóng sẵn 100 mg/mL), ống bột pha tiêm 100 mg/ống | 6-11 tuổi: 40 mg SC mỗi 4 tuần <br>Từ 12 tuổi, người lớn: 100 mg SC mỗi 4 tuần |
 | Reslizumab <br>(dung dịch tiêm 100 mg/10 mL) | Từ 18 tuổi: 3 mg/kg truyền IV trong 20-50 phút mỗi 4 tuần |
 
-## 2.4.7. Thuốc kháng lymphopoietin mô đệm tuyến ức
+#### 2.4.7. Thuốc kháng lymphopoietin mô đệm tuyến ức
 
 Đây cũng là nhóm kháng thể đơn dòng có tác động kháng lại sự kích hoạt các tế bào tham gia vào phản ứng viêm và giảm sản xuất các chất trung gian gây viêm. Hiện nhóm này chỉ có một thuốc đang sử dụng là tezepelumab.
 
@@ -8316,39 +8320,39 @@ Hiện chỉ có tezepelumab được sử dụng ở dạng bút tiêm, bơm ti
 ## CÂU HỎI LƯỢNG GIÁ
 
 1. Thuốc nào dưới đây không thuộc nhóm chủ vận $\beta_2$-adrenergic dùng cắt cơn hen:
-A. Salbutamol  
-C. Levalbuterol  
-B. Salmeterol  
-D. Terbutalin  
+A. Salbutamol
+C. Levalbuterol
+B. Salmeterol
+D. Terbutalin
 2. LABA nào có thể phối hợp với ICS để cắt cơn hen:
-A. Formoterol  
-C. Indacaterol  
-B. Bambuterol  
-D. Olodaterol  
+A. Formoterol
+C. Indacaterol
+B. Bambuterol
+D. Olodaterol
 3. Corticosteroid ức chế biểu hiện các gen gây viêm qua cơ chế:
-A. Hoạt hóa histon acetyltransferase  
-C. Hoạt hóa histon deacetylase-2  
-B. Hoạt hóa protein kinase A  
-D. Hoạt hóa phosphodiesterase  
+A. Hoạt hóa histon acetyltransferase
+C. Hoạt hóa histon deacetylase-2
+B. Hoạt hóa protein kinase A
+D. Hoạt hóa phosphodiesterase
 4. ICS không thể hiện tác động nào sau đây:
-A. Gây giãn phế quản  
-C. Tăng hiệu quả của albuterol  
-B. Giảm viêm  
-D. Giảm tiết dịch phế quản  
+A. Gây giãn phế quản
+C. Tăng hiệu quả của albuterol
+B. Giảm viêm
+D. Giảm tiết dịch phế quản
 5. Corticosteroid nào không thuộc nhóm ICS sử dụng trong điều trị hen:
-A. Budesonid  
-C. Fluticason  
-B. Mometason  
-D. Prednisolon  
+A. Budesonid
+C. Fluticason
+B. Mometason
+D. Prednisolon
 6. Phối hợp ICS/LAMA/LABA nào trong ống hít MDI sử dụng cho hen mức độ nặng:
-A. Budesonid/ipratropium/salbutamol  
-C. Mometason/glycopyrronium/indacaterol  
-B. Ciclesonid/tiotropium/bambuterol  
-D. Hydrocortison/umeclidinium/formoterol  
+A. Budesonid/ipratropium/salbutamol
+C. Mometason/glycopyrronium/indacaterol
+B. Ciclesonid/tiotropium/bambuterol
+D. Hydrocortison/umeclidinium/formoterol
 7. Montelukast tác động chính trên thụ thể nào sau đây trong bệnh lý hen:
-A. $\text{BLT}_1$  
-C. $\text{BLT}_2$  
-B. $\text{Cys-LT}_2$  
+A. $\text{BLT}_1$
+C. $\text{BLT}_2$
+B. $\text{Cys-LT}_2$
 D. $\text{Cys-LT}_1$
 
 8. Thuốc nào dưới đây có tác động kháng thụ thể IL5R$\alpha$:
@@ -8367,7 +8371,7 @@ B. Điều trị hen mức độ vừa
 C. Điều trị bổ sung cho hen mức độ nặng
 D. Dự phòng hen
 
-# Bài 24. THUỐC TRỊ HO – LONG ĐÀM, TIÊU ĐÀM
+## Bài 24. THUỐC TRỊ HO – LONG ĐÀM, TIÊU ĐÀM
 
 **MỤC TIÊU HỌC TẬP**
 
@@ -8393,7 +8397,7 @@ Có hai loại cơn ho: ho khan và ho có đàm
 - Ho khan (dry cough), ho không đàm (non-productive cough) thường là do viêm nhiễm đường hô hấp hay do những kích thích ở đường hô hấp. Loại ho này không có tính chất bảo vệ và làm cho bệnh nhân mệt nhọc, mất ngủ vì thế cần chỉ định thuốc trị ho.
 - Ho có đàm (wet cough, productive cough) thường có tác dụng tống đàm và dịch tiết hô hấp ra ngoài. Đây là dạng ho có tính chất bảo vệ, đặc biệt trong các trường hợp viêm khí-phế quản hay viêm phế quản-phổi, do đó không nên sử dụng thuốc ức chế phản xạ ho mà nên sử dụng thuốc long đàm hay tiêu đàm.
 
-## 1.2. Nguyên nhân gây ho
+### 1.2. Nguyên nhân gây ho
 
 Phần lớn các cơn ho là do nhiễm virus (cúm) hay nhiễm khuẩn đường hô hấp (viêm phế quản, lao...). Tuy nhiên, một số trường hợp ho là do hồi lưu dạ dày-thực quản, bệnh tai giữa hoặc do thuốc trị liệu (thuốc ức chế men chuyển). Các nguyên nhân gây ho được trình bày ở bảng dưới đây:
 
@@ -8428,15 +8432,15 @@ Kích thích ho ở đường hô hấp (hóa chất, $H^+$, viêm, dị vật, 
 
 **Hình 24.1.** Sinh lý bệnh của ho và các nhóm thuốc làm giảm ho.
 
-## 2.1. Thuốc làm giảm sự hoạt hóa các thụ thể ho
+### 2.1. Thuốc làm giảm sự hoạt hóa các thụ thể ho
 
 Những thuốc này tác động trực tiếp trên các thụ thể ho và làm giảm tính nhạy cảm của các thụ thể này với các tác nhân kích thích.
 
-### 2.1.1. Cơ chế tác động
+#### 2.1.1. Cơ chế tác động
 
 Các thuốc này (tinh dầu, thuốc tê) làm giảm sự hoạt hóa thụ thể ho TRPV-1 trên biểu mô đường hô hấp nên giảm dẫn truyền gây ho (Hình 24.1).
 
-### 2.1.2. Tác động
+#### 2.1.2. Tác động
 
 - Gây tê nhẹ: các tinh dầu
 - Kháng khuẩn, kháng viêm nhẹ: tinh dầu
@@ -8488,39 +8492,39 @@ Các tinh dầu làm tăng tác động của codein; các thuốc tê làm tăn
 - Thường dùng trong giảm phản xạ ho khi nội soi, gắp dị vật, tổn thương đường hô hấp.
 - Liều dùng tối đa không quá $300\text{ mg}$.
 
-## 2.2. Thuốc ức chế trung tâm ho
+### 2.2. Thuốc ức chế trung tâm ho
 
 Phần lớn các thuốc này là dẫn chất của morphin với tên gọi chung là các opioid.
 
-### 2.2.1. Cơ chế tác động
+#### 2.2.1. Cơ chế tác động
 
 Các thuốc này phong bế thụ thể opioid ở trung tâm ho, cột sống nên ức chế dần truyền kích thích gây ho và phản xạ ho (Hình 24.1).
 
-### 2.2.2. Tác động
+#### 2.2.2. Tác động
 
 - Ức chế phản xạ ho.
 - Ức chế nhu mao hô hấp nên gây khó tống đàm ra ngoài.
 - Ức chế hô hấp.
 - Ức chế nhu động ruột nên gây táo bón.
 
-### 2.2.3. Đặc tính dược động học
+#### 2.2.3. Đặc tính dược động học
 
 Xem bài thuốc giảm đau opioid.
 
-### 2.2.4. Chỉ định
+#### 2.2.4. Chỉ định
 
 - Ho khan, ho do kích ứng.
 - Thường hay phối hợp với terpin để làm tăng tiết dịch, giảm kích thích gây ho.
 
-### 2.2.5. Tác động bất lợi
+#### 2.2.5. Tác động bất lợi
 
 Gây đặc đàm, táo bón và gây suy hô hấp ở người có bệnh hen phế quản, COPD.
 
-### 2.2.6. Tương tác thuốc
+#### 2.2.6. Tương tác thuốc
 
 Xem bài thuốc giảm đau opioid.
 
-### 2.2.7. Chống chỉ định
+#### 2.2.7. Chống chỉ định
 
 - Suy hô hấp.
 - Hen phế quản.
@@ -8551,45 +8555,45 @@ Xem bài thuốc giảm đau opioid.
 **Benzoat**
 - Ức chế ho ở trung tâm lẫn ngoại biên với liều 100 mg × 3 lần/ngày.
 
-## 2.3. Thuốc kháng histamin $\text{H}_1$
+### 2.3. Thuốc kháng histamin $\text{H}_1$
 
 Một số thuốc kháng histamin $\text{H}_1$ được sử dụng như thuốc ho và an thần, đặc biệt thường sử dụng ở dạng sirô cho các cơn ho về đêm ở trẻ em. Tuy nhiên, phần lớn các thuốc này đều có tác dụng kháng cholinergic vì thế làm cho đàm đặc hơn nên tránh sử dụng cho các trường hợp ho có đàm. Chlorpheniramin, alimemazin hay promethazin thường hay được sử dụng.
 
-### 2.3.1. Cơ chế tác động
+#### 2.3.1. Cơ chế tác động
 
 Làm giảm hoạt hóa thụ thể thích ứng chậm (SAR) trên cơ trơn đường hô hấp (Hình 24.1).
 
-### 2.3.2. Tác động
+#### 2.3.2. Tác động
 
 - Ức chế ho.
 
 - An thần, gây ngủ.
 - Giảm tiết dịch hô hấp.
 
-### 2.3.3. Đặc tính dược động học
+#### 2.3.3. Đặc tính dược động học
 
 Xem bài thuốc kháng histamin $\text{H}_1$.
 
-### 2.3.4. Chỉ định
+#### 2.3.4. Chỉ định
 
 - Ho khan, ho do dị ứng.
 - Ho ở trẻ em.
 - Không khuyến cáo sử dụng cho trẻ em < 2 tuổi.
 
-### 2.3.5. Tác động bất lợi
+#### 2.3.5. Tác động bất lợi
 
 Gây đặc đàm, buồn ngủ, an thần và khô miệng.
 
-### 2.3.6. Tương tác thuốc
+#### 2.3.6. Tương tác thuốc
 
 Xem bài thuốc kháng histamin $\text{H}_1$.
 
-### 2.3.7. Chống chỉ định
+#### 2.3.7. Chống chỉ định
 
 - Suy hô hấp.
 - Mẫn cảm với thành phần của thuốc.
 
-### 2.3.8. Các thuốc trong nhóm
+#### 2.3.8. Các thuốc trong nhóm
 
 **Bảng 24.2.** Một số thuốc kháng histamin $\text{H}_1$ sử dụng như thuốc giảm ho
 
@@ -8602,7 +8606,7 @@ Xem bài thuốc kháng histamin $\text{H}_1$.
 | Promethazin | 4-6 giờ | Sirô | 20-25 mg<br>trẻ em > 5-10 mg |
 | Diphenhydramin | 12 giờ | Viên nén, sirô | 25 mg $\times$ 3 lần/ngày<br>Trẻ em > 1 tuổi: 1/4 – 1/2 liều người lớn |
 
-## 2.4. Thuốc làm giãn cơ trơn phế quản
+### 2.4. Thuốc làm giãn cơ trơn phế quản
 
 Các thuốc này được sử dụng chủ yếu cho các cơn ho do hen phế quản, COPD. (Xem bài Thuốc trị hen phế quản).
 
@@ -8675,7 +8679,7 @@ Dẫn chất của benzylamin (ambroxol, bromhexin: tiền chất của ambroxol
 
 Các dẫn chất cystein và benzylamin hấp thu nhanh qua đường uống, tuy nhiên sinh khả dụng của các dẫn chất cystein thấp (< 10%), trong khi dẫn chất benzylamin cao hơn (70%). Thuốc đạt nồng độ đỉnh sau 2-3 giờ, tích tụ nhiều trong mô phổi và dịch tiết phế quản, ngoài ra thuốc còn làm tăng nồng độ của một số kháng sinh (amoxicillin, macrolid, cephalosporin) trong dịch đường hô hấp. Phần lớn thuốc được đào thải qua thận.
 
-## 2.6.4. Chỉ định
+#### 2.6.4. Chỉ định
 
 - Ho có đàm.
 - Viêm phế quản-phổi.
@@ -8683,21 +8687,21 @@ Các dẫn chất cystein và benzylamin hấp thu nhanh qua đường uống, t
 - Giải độc trong trường hợp ngộ độc paracetamol (N-acetylcystein).
 - Giảm độc tính của thuốc trị ung thư ifosfamid (mesna).
 
-## 2.6.5. Tác động bất lợi
+#### 2.6.5. Tác động bất lợi
 
 Có thể gây kích ứng đường tiêu hóa (gây kích ứng dạ dày), buồn nôn, nôn mửa, tiêu chảy.
 
-## 2.6.6. Tương tác thuốc
+#### 2.6.6. Tương tác thuốc
 
 Không có tương tác thuốc ở mức độ cảnh báo khi sử dụng chung với các thuốc khác.
 
-## 2.6.7. Chống chỉ định - thận trọng
+#### 2.6.7. Chống chỉ định - thận trọng
 
 - Mẫn cảm với thuốc hoặc các thành phần của thuốc.
 - Thận trọng trong các trường hợp loét dạ dày-tá tràng.
 - Thận trọng khi sử dụng cho phụ nữ có thai, cho con bú.
 
-## 2.6.8. Các thuốc trong nhóm
+#### 2.6.8. Các thuốc trong nhóm
 
 Bảng 24.3. Một số thuốc tiêu đàm nhóm cổ điển
 
@@ -8710,7 +8714,7 @@ Bảng 24.3. Một số thuốc tiêu đàm nhóm cổ điển
 | Ambroxol | Viên nén, viên nang, sirô | Người lớn và trẻ em > 10 tuổi: 30 mg x 3 lần/ngày<br>5-10 tuổi: 15 mg x 3 lần/ngày<br>2-5 tuổi: 7,5 mg x 3 lần/ngày<br>< 2 tuổi: 2,5 mg x 2 lần/ngày |
 | Bromhexin | Viên nén, sirô | Người lớn và trẻ em > 12 tuổi: 8 mg x 3 lần/ngày<br>6-12 tuổi: 4 mg x 3 lần/ngày<br>2-6 tuổi: 2 mg x 2 lần/ngày<br>< 2 tuổi: 1 mg x 3 lần/ngày |
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Đặc tính nào dưới đây không thuộc về codein:
    A. Ức chế hô hấp
@@ -8748,7 +8752,7 @@ Bảng 24.3. Một số thuốc tiêu đàm nhóm cổ điển
 9. Giải thích tại sao một số thuốc kháng histamin $\text{H}_1$ có tác dụng trị ho.
 10. So sánh đặc tính dược lý giữa N-acetylcystein với bromhexin.
 
-# Chương 6. THUỐC TÁC ĐỘNG TRÊN HỆ MIỄN DỊCH
+## Chương 6. THUỐC TÁC ĐỘNG TRÊN HỆ MIỄN DỊCH
 
 # Bài 25. THUỐC GIẢM ĐAU - HẠ SỐT - KHÁNG VIÊM
 
@@ -8791,7 +8795,7 @@ Quá trình viêm được mô tả bằng hiện tượng thoát mạch của c
 - Cyclooxygenase 1 (COX1) / Cyclooxygenase 2 (COX2) --> COX1 --> Thromboxan: $TxA_2$: Kết tập tiểu cầu
 - Tác động ức chế (chú thích cho nét gạch ngang mũi tên)
 
-# 2. CÁC THUỐC GIẢM ĐAU-HẠ SỐT-KHÁNG VIÊM NHÓM NSAID
+## 2. CÁC THUỐC GIẢM ĐAU-HẠ SỐT-KHÁNG VIÊM NHÓM NSAID
 
 Các thuốc giảm đau-hạ sốt-kháng viêm NSAID được chia thành 2 nhóm chính theo cơ chế tác động: nhóm thuốc kinh điển ức chế COX không chọn lọc (ức chế đồng thời COX1 và COX2) như aspirin, indomethacin, ibuprofen, ketoprofen, diclofenac... và nhóm thuốc ức chế chọn lọc COX2 như celecoxib, valdecoxib, rofecoxib...
 
@@ -8811,11 +8815,11 @@ Tính chọn lọc COX của NSAID được phân loại dựa vào tỷ lệ $\
 
 Ngoài ra, NSAID còn được phân loại theo cấu trúc, bao gồm dẫn chất của acid salicylic, dẫn chất của acid acetic, dẫn chất của acid propionic, dẫn chất acid fenamic, các oxicam (acid enolic) và các thuốc chọn lọc COX2 có cấu trúc sulfonamid hay sulfon. Đây cũng là cách phân loại thường được sử dụng; các thuốc NSAID cụ thể trong bài cũng sẽ trình bày theo phân loại này.
 
-## 2.1. Cơ chế tác động
+### 2.1. Cơ chế tác động
 
 Tác động giảm đau-hạ sốt-kháng viêm của NSAID chủ yếu do ức chế enzym COX1 và COX2, từ đó ức chế quá trình tổng hợp PG. COX1 được biểu hiện ở hầu hết tế bào, đóng vai trò chính trong tổng hợp PG đảm bảo cho các chức năng sinh lý của các cơ quan. Ngược lại, COX2 được tạo ra bởi các cytokin, các chất thúc đẩy khối u và xúc tác quá trình tổng hợp các PG trong viêm và cả trong ung thư. Tuy nhiên, trong điều kiện sinh lý bình thường, cả hai enzym này đều góp phần điều hòa quá trình tổng hợp PG và cân bằng nội môi. Khi NSAID ức chế không chọn lọc quá trình tổng hợp PG gây viêm và PG giúp cân bằng nội môi có thể có thể gây ra các tác dụng không mong muốn của nhóm thuốc này. Ví dụ, ức chế COX1 là nguyên nhân chính gây ra loét dạ dày hay tình trạng xuất huyết vì enzym COX1 xúc tác quá trình tổng hợp PG bảo vệ tế bào niêm mạc dạ dày cũng như tạo thành thromboxan A2 (TxA2) ở tiểu cầu, giúp kết tập tiểu cầu và co mạch máu tại vị trí tổn thương. Tương tự, các PG tạo thành nhờ sự xúc tác của enzym COX2 đóng vai trò quan trọng trong việc điều hòa huyết áp, tăng tưới máu cho thận và ức chế quá trình đông máu. Do đó, khi ức chế COX2 có thể gây ra hoặc làm trầm trọng thêm tình trạng tăng huyết áp, tăng nguy cơ suy thận cấp và suy tim cấp ở người bệnh có tiền sử bệnh thận và/hoặc tim và làm tăng nguy cơ huyết khối.
 
-## 2.2. Đặc tính dược động học
+### 2.2. Đặc tính dược động học
 
 Các NSAID được hấp thu nhanh và đạt nồng độ đỉnh trong huyết tương trong vòng 2-3 giờ sau khi uống. Thức ăn hay antacid khi dùng cùng lúc có thể làm chậm hấp thu và giảm sinh khả dụng của thuốc. Một số thuốc (diclofenac, nabumeton) chịu chuyển hóa lần đầu qua gan.
 
@@ -8823,7 +8827,7 @@ Các NSAID được hấp thu nhanh và đạt nồng độ đỉnh trong huyế
 
 NSAID được chuyển hóa qua gan, thường trải qua quá trình oxy hóa hay hydroxyl hóa và liên hợp với glucoronid hay các chất khác. NSAID và các chất chuyển hóa được thải trừ chủ yếu qua thận. Thời gian bán thải thay đổi đáng kể giữa các NSAID. Ibuprofen, diclofenac và acetaminophen có $T_{1/2}$ khoảng 1-4 giờ, trong khi piroxicam có $T_{1/2}$ khoảng 50 giờ ở trạng thái ổn định. Naproxen có $T_{1/2}$ dao động từ 9 đến 25 giờ. Sự đa hình của các enzym chuyển hóa chính cũng như những thay đổi của hệ tạp khuẩn đường ruột có thể làm thay đổi quá trình chuyển hóa và đào thải của các NSAID.
 
-## 2.3. Chỉ định
+### 2.3. Chỉ định
 
 Các NSAID được sử dụng chủ yếu để giảm đau, hạ sốt và kháng viêm (ngoại lệ: paracetamol chỉ dùng để giảm đau, hạ sốt).
 
@@ -8839,7 +8843,7 @@ Các NSAID được sử dụng chủ yếu để giảm đau, hạ sốt và kh
 
 Ngoài ra, NSAID còn được dùng để cải thiện tác dụng phụ đỏ bừng mặt của niacin khi dùng liều cao (aspirin), hội chứng Bartter (indomethacin kết hợp bổ sung kali và spironolacton).
 
-## 2.4. Tác dụng không mong muốn
+### 2.4. Tác dụng không mong muốn
 
 Tiêu hóa: đau bụng, buồn nôn, tiêu chảy, ợ hơi, viêm loét thực quản, viêm loét dạ dày, xuất huyết, phân đen...
 
@@ -8859,7 +8863,7 @@ Phụ nữ mang thai: kéo dài thời gian mang thai, ức chế chuyển dạ,
 
 Phản ứng quá mẫn: phù mạch, co thắt phế quản nghiêm trọng, nổi mề đay, đỏ bừng, hạ huyết áp, sốc phản vệ...
 
-## 2.5. Tương tác thuốc
+### 2.5. Tương tác thuốc
 
 NSAID làm giảm hiệu quả của thuốc ức chế men chuyển do ngăn quá trình tổng hợp các PG gây giãn mạch và bài tiết natri. Dùng đồng thời NSAID và thuốc ức chế men chuyển có thể gây tăng kali máu, dẫn đến loạn nhịp tim, nhất là ở người cao tuổi và ở những bệnh nhân tăng huyết áp, đái tháo đường hoặc bệnh tim thiếu máu cục bộ.
 
@@ -8871,7 +8875,7 @@ NSAID cạnh tranh tại vị trí gắn trên protein huyết tương với war
 
 Bệnh nhân dùng lithium cần được theo dõi vì NSAID làm giảm bài tiết lithium qua thận nên có thể dẫn đến độc tính do tăng tích lũy thuốc.
 
-## 2.6. Chống chỉ định
+### 2.6. Chống chỉ định
 
 - Người có tiền sử dị ứng với aspirin hay các NSAID khác, nhất là các trường hợp dị ứng gây co thắt phế quản.
 - Người quá mẫn với một trong các thuốc NSAID (hen, viêm mũi, mày đay sau khi dùng aspirin).
@@ -8880,9 +8884,9 @@ Bệnh nhân dùng lithium cần được theo dõi vì NSAID làm giảm bài t
 - Suy thận nặng (mức lọc cầu thận dưới 30 mL/phút).
 - Suy tim.
 
-## 2.7. Các thuốc NSAID ức chế COX không chọn lọc
+### 2.7. Các thuốc NSAID ức chế COX không chọn lọc
 
-### 2.7.1. Dẫn chất của acid salicylic
+#### 2.7.1. Dẫn chất của acid salicylic
 
 Bao gồm: aspirin (hay acid acetyl salicylic), diflunisal, acid salicylic, methyl salicylat. Trong các thuốc này, aspirin là NSAID được sử dụng phổ biến nhất để giảm đau, hạ sốt và kháng viêm.
 
@@ -8936,7 +8940,7 @@ Tăng nguy cơ xuất huyết khi dùng chung với warfarin.
 
 - Metyl salicylat: dùng ở dạng dầu xoa bóp.
 
-## 2.7.2. Dẫn chất của acid acetic
+#### 2.7.2. Dẫn chất của acid acetic
 
 Bao gồm: indomethacin, diclofenac, sulindac, etodolac, tolmetin, ketorolac, nabumeton. Đặc tính dược động và dược lực của các thuốc trong nhóm này tương đối thay đổi tùy theo từng thuốc trong nhóm, trong đó indomethacin và diclofenac là các thuốc thường sử dụng.
 
@@ -8950,7 +8954,7 @@ Indomethacin ức chế COX không chọn lọc, có tác dụng giảm đau, h�
 
 Indomethacin hấp thu tốt khi dùng đường uống và đạt nồng độ đỉnh sau 1-2 giờ. Nồng độ của thuốc trong hoạt dịch bằng với nồng độ trong huyết tương trong vòng 5 giờ sau khi dùng. Indomethacin và các chất chuyển hóa có chu kỳ gan-ruột nên thời gian bán thải thay đổi, trung bình khoảng 2,5 giờ. Khoảng 60% liều dùng được đào thải chủ yếu qua nước tiểu, phần còn lại thải qua phân.
 
-#### Chỉ định
+Chỉ định
 
 - Giảm đau sau phẫu thuật, đau nửa đầu kịch phát, đau bụng kinh. Liều thông thường ở người lớn 25 mg/lần, 2-3 lần/ngày.
 - Điều trị cơn gout cấp. Liều dùng 50 mg/lần, 3 lần/ngày. Tránh dùng phối hợp với aspirin.
@@ -9022,7 +9026,7 @@ Diclofenac có thể làm tăng nồng độ lithi, digoxin trong máu dẫn đ�
 
 - Nabumeton: NSAID dạng tiền dược, chuyển hóa lần đầu qua gan khoảng 35% thành chất chuyển hóa có hoạt tính. Thuốc đạt nồng độ tối đa sau khoảng 3 giờ, $T_{1/2}$ khoảng 19-26 giờ, có thể kéo dài từ 22-38 giờ ở người cao tuổi. Nabumeton dùng trong điều trị viêm khớp dạng thấp và viêm xương khớp. Liều thông thường 500-1.000 mg, 1-2 lần/ngày, tối đa 2.000 mg/ngày.
 
-## 2.7.3. Dẫn chất của acid propionic
+#### 2.7.3. Dẫn chất của acid propionic
 
 Bao gồm: ibuprofen, naproxen, flurbiprofen, fenoprofen, ketoprofen, trong đó ibuprofen được sử dụng phổ biến nhất. Nhìn chung, các NSAID trong nhóm này tương đối an toàn, ít tác dụng phụ trên đường tiêu hóa.
 
@@ -9104,7 +9108,7 @@ Các NSAID thuộc nhóm fenamat (acid mefenamic, acid flufenamic, meclofenamat)
 
 2.7.5. Dẫn chất acid enolic (Oxicam)
 
-Ưu điểm chính của nhóm oxicam là $T_{1/2}$ dài nên có thể sử dụng $1$ lần duy nhất trong ngày. Piroxicam là chất ức chế COX không chọn lọc có $T_{1/2}$ dài nhất trong các NSAID. Tuy nhiên, do khởi phát tác động chậm nên piroxicam không sử dụng trong điều trị các cơn đau cấp tính nhưng có thể sử dụng trong cơn gout cấp. Meloxicam ức chế ưu tiên COX2 với tỷ lệ chọn lọc xấp xỉ với celecoxib (Bảng 25.1).
+Ưu điểm chính của nhóm oxicam là $T_{1/2}$ dài nên có thể sử dụng 1 lần duy nhất trong ngày. Piroxicam là chất ức chế COX không chọn lọc có $T_{1/2}$ dài nhất trong các NSAID. Tuy nhiên, do khởi phát tác động chậm nên piroxicam không sử dụng trong điều trị các cơn đau cấp tính nhưng có thể sử dụng trong cơn gout cấp. Meloxicam ức chế ưu tiên COX2 với tỷ lệ chọn lọc xấp xỉ với celecoxib (Bảng 25.1).
 
 Piroxicam
 
@@ -9157,7 +9161,7 @@ Chủ yếu các tác dụng phụ đường tiêu hóa như đau vùng thượn
 *Tương tác thuốc*
 Cholestyramin gắn với meloxicam ở đường tiêu hóa làm giảm hấp thu, tăng thải trừ meloxicam.
 
-## 2.8. Các thuốc NSAID ức chế chọn lọc COX2
+### 2.8. Các thuốc NSAID ức chế chọn lọc COX2
 
 Các thuốc ức chế chọn lọc COX2 nhen hạn chế tác dụng phụ trên đường tiêu hóa so với các thuốc ức chế không chọn lọc. Tuy nhiên, trên thực tế, các thuốc NSAID chọn lọc COX2 vẫn chưa chứng minh hiệu quả cải thiện rõ tác dụng phụ này trên lâm sàng. Ngoài ra, một số thuốc đã bị thu hồi (rofecoxib, valdecoxib và lumiracoxib) do các biến chứng tim mạch. Do đó, tránh dùng NSAID chọn lọc COX2 ở những bệnh nhân mắc bệnh tim mạch hoặc bệnh mạch máu não. Hiện chỉ có 2 thuốc NSAID ức chế chọn lọc COX2 là celecoxib và etoricoxib được sử dụng.
 
@@ -9219,7 +9223,7 @@ Paracetamol có tác dụng giảm đau và hạ sốt tốt nhưng tác động
 
 Paracetamol được hấp thu tốt qua đường tiêu hóa. Nồng độ tối đa trong máu đạt sau 30-60 phút. Paracetamol gắn với protein huyết tương với tỷ lệ thay đổi nhưng ít hơn so với các NSAID. Phần lớn thuốc chuyển hóa ở gan dưới dạng liên hợp glucuronic hay sulfat và bài tiết vào nước tiểu. Một phần nhỏ (2-3%) được N-hydroxyl hóa bởi cytochrom P450 ở gan thành N-acetyl-p-benzoquinoneimin (NAPQI) là chất độc với gan; tuy nhiên ở liều dùng bình thường của paracetamol, NAPQI sẽ bị khử độc tính bởi glutathion nhờ liên kết với nhóm sulfhydryl. Khi uống liều cao paracetamol, NAPQI được tạo thành nhiều đến cạn kiệt glutathion của gan; trong tình trạng đó, phản ứng của nó với nhóm sulfhydryl của protein gan tăng lên, có thể dẫn đến hoại tử gan.
 
-#### Chỉ định
+Chỉ định
 
 Paracetamol dùng trong điều trị các chứng đau và sốt từ nhẹ đến vừa. Paracetamol không có tác dụng trị thấp khớp. Liều thông thường cho người lớn và trẻ em trên 11 tuổi là 325-650 mg, mỗi 4 - 6 giờ nếu cần thiết, nhưng không quá 4 g một ngày; trẻ em từ 2-11 tuổi: 10-15 mg/kg/lần, không quá 5 lần/ngày.
 
@@ -9263,7 +9267,7 @@ Liều thông thường: 800 mg/ngày, chia 3-4 lần đối với đau cấp t�
 
 Tác dụng không mong muốn bao gồm dị ứng: ngứa, phù nề, có thể dẫn đến sốc tim mạch...
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. NSAID nào sau đây có thời gian bán thải dài nhất:
    A. Aspirin
@@ -9311,7 +9315,7 @@ Tác dụng không mong muốn bao gồm dị ứng: ngứa, phù nề, có th�
 
 10. Liệt kê các NSAID có tác động chọn lọc COX2.
 
-# Bài 26. THUỐC KHÁNG HISTAMIN $H_1$
+## Bài 26. THUỐC KHÁNG HISTAMIN $H_1$
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -9341,9 +9345,9 @@ Bảng 26.1. Các loại phản ứng dị ứng
 
 Dị ứng thuốc hay phản ứng quá mẫn với thuốc bao gồm những phản ứng có hại xảy ra khi sử dụng thuốc ở liều dùng để dự phòng, chẩn đoán hay điều trị. Dị ứng thuốc có thể tiên đoán trước (týp A) hoặc không thể tiên đoán trước (týp B). Các dạng dị ứng thuốc có thể tiên đoán trước chiếm khoảng 5-10% trong khi dạng không tiên đoán chiếm khoảng 20-25% và trên lâm sàng, dị ứng thuốc được chia làm 2 loại: loại tức thời (khởi phát sau 1-6 giờ) và loại khởi phát chậm.
 
-## 1.2. Histamin
+### 1.2. Histamin
 
-### 1.2.1. Nguồn gốc
+#### 1.2.1. Nguồn gốc
 
 Histamin hiện diện trong nhiều mô của cơ thể như gan, da, phổi, phế quản, niêm mạc tiêu hóa, ở các mô này histamin được tạo thành do phản ứng khử carboxyl từ histidin. Nơi dự trữ chính của histamin trong phần lớn các mô là tế bào mast (dưỡng bào) và trong máu là bạch cầu ưa kiềm (basophil). Các tế bào này tổng hợp histamin và chứa trong các hạt dự trữ cùng với heparin. Histamin được phóng thích khỏi nơi dự trữ bởi nhiều yếu tố khác nhau, thường là do phản ứng kháng nguyên-kháng thể.
 
@@ -9351,7 +9355,7 @@ Histamin hiện diện trong nhiều mô của cơ thể như gan, da, phổi, p
 
 **Hình 26.1.** Tổng hợp và dự trữ histamin trong tế bào mast.
 
-### 1.2.2. Tác động của histamin
+#### 1.2.2. Tác động của histamin
 
 Histamin có vai trò quan trọng trong các phản ứng dị ứng của cơ thể. Ngoài ra, histamin còn điều hòa sự tiết acid ở dạ dày và dẫn truyền thần kinh ở não.
 
@@ -9406,13 +9410,13 @@ Bảng 26.2. Các thế hệ thuốc kháng histamin $\text{H}_1$
 | **Tên thuốc**<br>Clorpheniramin, clemastin, dexchlorpheniramin, ketotifen, alimemazin, dimenhydrin, hydroxyzin, doxylamin... | **Tên thuốc**<br>Bilastin, cetirizin, loratadin, ebastin, rupatadin... | **Tên thuốc**<br>Levocetirizin, desloratadin, fexofenadin |
 | **Đặc tính**<br>Vượt qua hàng rào máu não<br>Ức chế thần kinh trung ương<br>Gây buồn ngủ<br>Kháng cholinergic, serotonergic, chẹn kênh $\text{Ca}^{2+}$ | **Đặc tính**<br>Không vượt qua hàng rào máu não<br>Không ức chế thần kinh trung ương<br>Không gây buồn ngủ<br>Không kháng cholinergic, serotonergic | **Đặc tính**<br>Như thế hệ 2 nhưng khởi phát tác động nhanh hơn, ít tác động không mong muốn hơn và hiệu quả cao hơn |
 
-## 2.1. Cơ chế tác động
+### 2.1. Cơ chế tác động
 
 [Hình: Cơ chế tác động của histamin và thuốc kháng histamin $\text{H}_1$]
 
 Histamin gắn vào thụ thể sẽ kích hoạt protein G gồm 3 tiểu đơn vị $\alpha$ (Gs), $\beta$ và $\gamma$ từ đó hoạt hóa phospholipase C (PLC) qua thụ thể $\text{H}_1$ hoặc adenylyl cyclase (AC) qua thụ thể $\text{H}_{2,3,4}$ và gây ra các đáp ứng trên mô đích. Thuốc kháng histamin $\text{H}_1$ đối kháng cạnh tranh với histamin trên thụ thể $\text{H}_1$ và ngăn chặn các tác động của histamin.
 
-## 2.2. Tác động
+### 2.2. Tác động
 
 Thuốc kháng histamin $\text{H}_1$ thể hiện các tác động sau đây:
 
@@ -9440,11 +9444,11 @@ Tác động ức chế thần kinh cảm giác
 
 Các thuốc kháng histamin $\text{H}_1$ có tác động ức chế thần kinh cảm giác nên làm giảm các kích thích như ngứa, đau.
 
-## 2.3. Đặc tính dược động học
+### 2.3. Đặc tính dược động học
 
 Các thuốc kháng histamin $\text{H}_1$ đều hấp thu dễ dàng qua đường uống, bị chuyển hóa ở gan. Thời gian tác dụng ngắn, thường từ 4-6 giờ nhưng cũng có 1 số thuốc có tác dụng kéo dài như hydroxyzin (6-24 giờ) hoặc các thuốc kháng histamin $\text{H}_1$ thế hệ 2 (12-24 giờ) và sau đó được thải trừ vào nước tiểu ở dạng chuyển hóa.
 
-## 2.4. Chỉ định
+### 2.4. Chỉ định
 
 Các thuốc kháng histamin $\text{H}_1$ được sử dụng trong các trường hợp sau:
 
@@ -9457,17 +9461,17 @@ Các thuốc kháng histamin $\text{H}_1$ được sử dụng trong các trư�
 - An thần, gây ngủ (một số thuốc thế hệ 1).
 - Phản ứng phản vệ.
 
-## 2.5. Tác động không mong muốn
+### 2.5. Tác động không mong muốn
 
 Các tác động không mong muốn thường chỉ nhẹ và mất khi ngưng dùng thuốc, bao gồm buồn ngủ (thuốc thế hệ 1), ù tai, mệt mỏi, chóng mặt, hoa mắt, mất ngủ, táo bón...
 
-## 2.6. Tương tác thuốc
+### 2.6. Tương tác thuốc
 
 Các thuốc thế hệ 1 có thể làm tăng tác động ức chế thần kinh trung ương của thuốc mê, thuốc ngủ, thuốc chống trầm cảm và thuốc liệt đối giao cảm.
 
 Ngoại trừ các trường hợp terfenadin, astemizol tương tác với các thuốc ức chế CYP450 (ketoconazol, erythromycin...) gây kéo dài khoảng QT, hầu hết các thuốc thế hệ 2 hiện nay không gây tương tác thuốc dạng này.
 
-## 2.7. Chống chỉ định
+### 2.7. Chống chỉ định
 
 - Quá mẫn với thuốc hoặc thành phần của thuốc.
 - Chống chỉ định tương đối ở bệnh nhân có kéo dài khoảng QT.
@@ -9476,7 +9480,7 @@ Ngoại trừ các trường hợp terfenadin, astemizol tương tác với các
 - Thận trọng khi sử dụng cho đối tượng đang vận hành máy móc, phương tiện giao thông.
 - Thận trọng khi sử dụng cho bệnh nhân có bệnh tim-mạch.
 
-## 2.8. Các thuốc trong nhóm
+### 2.8. Các thuốc trong nhóm
 
 Bảng 26.3. Các thuốc kháng histamin $H_1$ thế hệ 1
 
@@ -9560,7 +9564,7 @@ B. Sai
 9. Trình bày sự khác nhau giữa loratadin và desloratadin.
 10. Kéo dài khoảng QT là gì, những thuốc kháng histamin nào gây tác động này và đã ngưng lưu hành.
 
-# Chương 7.
+## Chương 7.
 VITAMIN VÀ CÁC THUỐC KHÁC
 
 # Bài 27. VITAMIN
@@ -9730,7 +9734,7 @@ Các trường hợp loét dạ dày tiến triển, xuất huyết động mạ
 
 Dạng thuốc và hàm lượng của vitamin $\text{B}_3$ được trình bày trong Bảng 27.3.
 
-## 2.4. Vitamin $\text{B}_6$ (pyridoxin)
+### 2.4. Vitamin $\text{B}_6$ (pyridoxin)
 
 Vitamin $\text{B}_6$ tồn tại ở 3 dạng: pyridoxin, pyridoxal và pyridoxamin, chủ yếu gắn với protein trong thức ăn. Pyridoxin đặc biệt có trong thực vật, pyridoxal và pyridoxamin chủ yếu có trong mô động vật. Pyridoxin có nhiều trong thịt gà, heo và bê, kế đến là trong cá, quả hạch, bánh mì, bắp, hạt ngũ cốc, có ít trong rau cải, trái cây.
 
@@ -9791,7 +9795,7 @@ Dùng chung acid folic và cotrimoxazol có thể làm giảm tác dụng điề
 
 Dạng thuốc và hàm lượng của vitamin B9 được trình bày trong Bảng 27.3.
 
-## 2.6. Vitamin $B_{12}$ (cyanocobalamin, hydroxocobalamin)
+### 2.6. Vitamin $B_{12}$ (cyanocobalamin, hydroxocobalamin)
 
 Vitamin $B_{12}$ có chủ yếu ở động vật, đặc biệt ở các cơ quan gan, thận, tim, não, ngoài ra còn có trong cá, trứng, các sản phẩm từ sữa. Các thức ăn từ thực vật không có vitamin $B_{12}$. Ngoài ra, vitamin $B_{12}$ còn được tổng hợp từ vi khuẩn đường ruột.
 
@@ -9886,9 +9890,9 @@ Dạng thuốc và hàm lượng của vitamin C được trình bày trong Bả
 | | Viên sủi bọt | 1.000 mg | |
 | | Thuốc tiêm | 100 mg/mL, 222 mg/mL,<br>250 mg/mL, 500 mg/mL | |
 
-# 3. VITAMIN TAN TRONG DẦU
+## 3. VITAMIN TAN TRONG DẦU
 
-## 3.1. Vitamin a (retinol)
+### 3.1. Vitamin a (retinol)
 
 Vitamin A có trong dầu gan cá thu, bơ, sữa, lòng đỏ trứng. Ở thực vật có tiền vitamin A là caroten trong củ cà rốt, bầu, bí, gấc, cà chua. Thừa vitamin A gây ngứa, viêm da, da tróc vẩy, rối loạn phát triển tóc, nứt môi, nhức đầu, chán ăn, mệt mỏi, bồn chồn, xuất huyết, dị tật bào thai. Thiếu vitamin A sẽ làm da dễ bị khô, tróc vảy, niêm mạc dễ bị nhiễm trùng và ảnh hưởng đến thị lực, biếng ăn kèm chậm lớn.
 
@@ -9952,7 +9956,7 @@ Vitamin D dạng hoạt động ($1,25(\text{OH})_2\text{-vitamin D}$) di chuy�
 Calbindin-D 9k: protein liên kết với $\text{Ca}^{2+}$ trong tế bào chất, hiện diện ở nhiều mô trong cơ thể;
 NCX: kênh trao đổi $\text{Na}^+/\text{Ca}^{2+}$.]
 
-## Tác động
+Tác động
 
 Vitamin D có tác động duy trì nồng độ $\text{Ca}^{2+}$ và $\text{P}^{3+}$ hằng định trong máu bằng cách làm tăng hấp thu $\text{Ca}^{2+}$ từ tá tràng và hồng tràng, tăng hấp thu $\text{P}^{3+}$ từ hồng tràng và hồi tràng; đồng thời làm giảm phóng thích hormon PTH từ tuyến cận giáp.
 
@@ -9975,7 +9979,7 @@ Nên tránh dùng đồng thời vitamin D và glycosid trợ tim vì làm tăng
 Chống chỉ định với người bệnh sỏi thận kèm calci niệu, cường cận giáp tiên phát.
 Dạng thuốc và hàm lượng của vitamin D được trình bày trong Bảng 27.3.
 
-## 3.3. Vitamin E (tocoferol)
+### 3.3. Vitamin E (tocoferol)
 
 Vitamin E có nhiều trong dầu thực vật như mầm lúa mì, dầu hướng dương, dầu hạt bông và ngũ cốc. Vitamin E là chất chống oxy hóa mạnh nên lượng vitamin E trong thức ăn dễ bị mất đi trong quá trình nấu nướng và bảo quản. Tình trạng thiếu vitamin E rất hiếm xảy ra, chỉ gặp ở những bệnh nhân mắc 1 số bệnh di truyền ngăn cản việc duy trì nồng độ vitamin E bình thường trong máu hoặc ở trẻ sinh thiếu tháng. Thiếu vitamin E nghiêm trọng có thể xuất hiện các triệu chứng trên thần kinh như mất thăng bằng và rối loạn vận động, tổn thương dây thần kinh cảm giác, yếu cơ, tổn thương võng mạc. Tình trạng thừa vitamin E có thể xảy ra nếu sử dụng liều trên 200 mg/ngày trong thời gian dài. Triệu chứng thừa bao gồm rối loạn tiêu hóa, suy nhược, mệt mỏi.
 
@@ -9987,7 +9991,7 @@ Vitamin E hoạt động như chất kháng viêm thông qua việc ức chế p
 - Vitamin E --> ROS --> [Hình: Ti thể] --> Chống oxy hóa
 - Vitamin E --> ROS --> [Hình: Tế bào thần kinh] --> Bảo vệ thần kinh
 
-## Tác động
+Tác động
 
 Vitamin E cho tác động như chất chống oxy hóa. Vitamin E chống oxy hóa các acid béo chưa bão hòa (thành phần của màng tế bào, phospholipid và lipoprotein huyết tương), vitamin A và vitamin C.
 
@@ -9995,7 +9999,7 @@ Vitamin E cho tác động như chất chống oxy hóa. Vitamin E chống oxy h
 
 Hấp thu qua ruột giống như các vitamin tan trong dầu khác, sự hấp thu này cần dịch tụy và mật, do đó rất dễ thiếu vitamin E nếu có bệnh đường ruột. Vitamin E đi vào tuần hoàn bằng hệ bạch huyết, dự trữ chủ yếu ở gan, mô mỡ và cơ. Ngoài ra, còn có ở tinh hoàn, buồng trứng, hồng cầu, tiểu cầu, tuyến thượng thận và tuyến yên. Khoảng 20-40% liều uống của vitamin E được hấp thu, phần còn lại đào thải vào phân.
 
-## Chỉ định
+Chỉ định
 
 Phòng và điều trị thiếu vitamin E trong một số trường hợp như trẻ em bị xơ nang tuyến tụy, kém hấp thu mỡ, trẻ sơ sinh thiếu tháng hoặc chế độ ăn thiếu vitamin E.
 
@@ -10029,7 +10033,7 @@ Vitamin K chủ yếu cần cho cơ chế đông máu. Vitamin K cần thiết c
 
 Vitamin K được hấp thu 40-70% chủ yếu ở hồi tràng và hồng tràng. Sự hấp thu vitamin K cần mật, dịch tụy và gia tăng với thức ăn có mỡ. Vitamin K được vận chuyển bởi chylomicron theo hệ bạch huyết. Vitamin $\text{K}_3$ và các dẫn xuất tan trong nước hấp thu không cần muối mật. Tích trữ ở gan, bài tiết qua mật vào phân (30-40%) và nước tiểu (15%). Gan chứa khoảng 10% phylloquinon và 90% menaquinon khác.
 
-## Chỉ định
+Chỉ định
 
 - Phòng ngừa và điều trị tình trạng thiếu vitamin K, đặc biệt là ở trẻ sơ sinh.
 - Đối kháng tác động của warfarin trong trường hợp quá liều warfarin.
@@ -10069,7 +10073,7 @@ Dạng thuốc và hàm lượng của vitamin K được trình bày trong Bả
 | **Vitamin K**<br>(Phytomenadion,<br>pytonadion) | Viên nén, viên bao<br>đường | 2; 5; 10 mg | Người lớn: 2,5-25<br>mg/ngày |
 | Dung dịch tiêm | 1 mg/0,5 mL, 5<br>mg/1 mL, 10 mg/1<br>mL, 20 mg/1 mL | Trẻ em: 400 µ-1<br>mg/ngày |
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Vitamin là những (1)... mà phần lớn cơ thể (2)....
 A. (1) chất hữu cơ; (2) cơ thể không tổng hợp được
@@ -10081,7 +10085,7 @@ D. (1) chất vô cơ; (2) cơ thể tổng hợp được
 A. (1) vitamin B1 (2) vitamin C C. (1) vitamin B6 (2) vitamin D
 B. (1) vitamin E (2) vitamin K D. (1) vitamin C (2) vitamin E
 
-3. Sắc tố thị giác rhodopsin được tổng hợp từ (1) ... và được tạo thành ở (1)...
+3. Sắc tố thị giác rhodopsin được tổng hợp từ (1)... và được tạo thành ở (1)...
 A. (1) retinol (2) tế bào nón C. (1) retinol (2) tế bào que
 B. (1) retinal (2) tế bào nón D. (2) retinal (2) tế bào que
 
@@ -10107,7 +10111,7 @@ A. Đúng B. Sai
 
 10. Nêu cơ chế tác động đông máu của vitamin K.
 
-# Bài 28. THUỐC ĐIỀU TRỊ THIẾU MÁU
+## Bài 28. THUỐC ĐIỀU TRỊ THIẾU MÁU
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -10176,7 +10180,7 @@ Thải trừ: sắt thải trừ chủ yếu qua phân, một phần rất nhỏ
 
 Các chế phẩm sắt đường tiêm (sắt-dextran, sắt-sucrose) được hấp thu qua hệ bạch huyết, máu mà không liên kết với transferrin, được bắt giữ bởi các tế bào lưới nội mô (reticuloendothelial cell), nơi sắt được phóng thích và cung cấp cho hồng cầu để tổng hợp haem.
 
-## Chỉ định
+Chỉ định
 
 Điều trị tình trạng thiếu hụt sắt, thiếu máu do thiếu sắt và thiếu máu thứ phát ở người trưởng thành trong các trường hợp mất máu mạn tính, phụ nữ mang thai và cho con bú.
 
@@ -10220,7 +10224,7 @@ Một số dạng chế phẩm sắt được trình bày trong Bảng 28.1.
 | Sắt sucrose | 20 mg/mL | Dung dịch tiêm, <br>bột pha tiêm | |
 | Sắt natri gluconat | 12,5 mg/mL | Dung dịch tiêm | |
 
-## 2.2. Vitamin nhóm B
+### 2.2. Vitamin nhóm B
 
 Hai vitamin nhóm B có tác động trong bệnh lý thiếu máu là vitamin $B_9$ (acid folic) và vitamin $B_{12}$ (cobalamin). Thiếu vitamin $B_{12}$ và/hoặc thiếu vitamin $B_9$ có thể dẫn đến tình trạng thiếu máu hồng cầu to.
 
@@ -10249,7 +10253,7 @@ Vitamin $B_{12}$ đường uống được hấp thu ở hồi tràng sau khi li
 
 Vitamin $B_9$ ở dạng monoglutamat được hấp thu tốt qua đường uống ở tá tràng và hỗng tràng, phân bố rộng rãi ở các mô, dự trữ chủ yếu ở gan, dạng folat bài tiết qua nước tiểu, phân và dễ bị phân hủy trong quá trình chuyển hóa. Đồng thời, lượng dự trữ trong cơ thể tương đối thấp (5-20 mg), nên bệnh lý thiếu máu hồng cầu to có thể xảy ra trong vòng 1-6 tháng đối với bệnh nhân thiếu vitamin $B_9$.
 
-## Chỉ định
+Chỉ định
 
 - Phòng và điều trị thiếu máu hồng cầu to.
 
@@ -10283,7 +10287,7 @@ Vitamin B12 chống chỉ định đối với bệnh nhân có u ác tính do l
 
 - Dung dịch tiêm 5 mg/mL (dưới dạng muối natri folat).
 
-## 2.3. Erythropoietin
+### 2.3. Erythropoietin
 
 Erythropoietin là một hormon quan trọng trong quá trình sản xuất hồng cầu. Hormon này được sản xuất bởi thận để đáp ứng với tình trạng thiếu oxy trong mô. Trên thị trường, erythropoietin được sản xuất bằng kỹ thuật tái tổ hợp DNA với các chế phẩm: epoetin $\alpha$, $\beta$; darbepoetin $\alpha$. Tất cả các erythropoietin tái tổ hợp hay còn gọi là epoetin đều chứa 165 acid amin và hoàn toàn giống về trình tự acid amin, chuỗi oligosacharid với erythropoietin nội sinh.
 
@@ -10375,7 +10379,7 @@ B. Sai
 9. Nêu cơ chế tác động của erythropoietin.
 10. Nêu các dạng chế phẩm sắt đường uống.
 
-# Bài 29. THUỐC TRỊ LOÃNG XƯƠNG
+## Bài 29. THUỐC TRỊ LOÃNG XƯƠNG
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -10403,7 +10407,7 @@ Loãng xương có thể được phân loại thành 2 dạng là nguyên phát
 
 - Loãng xương thứ phát chiếm khoảng 5%, do bệnh toàn thân hoặc sử dụng lâu dài các loại thuốc như glucocorticoid hoặc phenytoin.
 
-## 1.3. Nguyên nhân gây loãng xương
+### 1.3. Nguyên nhân gây loãng xương
 
 Khối lượng xương của người bị ảnh hưởng bởi chế độ ăn (calci, sữa...), yếu tố di truyền, hormon giới tính và hoạt động thể dục. Có nhiều nguyên nhân gây loãng xương: bệnh về gen, rối loạn nội tiết, bệnh về khớp và miễn dịch... (Bảng 29.1). Loãng xương ở phụ nữ mãn kinh liên quan đến khởi phát mãn kinh sớm, tuổi và sự thiếu hụt estrogen. Ở nam, loãng xương nguyên phát có liên quan đến bài tiết steroid giới tính (thiểu năng sinh dục), hormon GH và tuyến cận giáp.
 
@@ -10440,7 +10444,7 @@ Có một số nhóm thuốc đang được sử dụng để phòng ngừa và 
 - Estrogen và SERM.
 - Calcitonin và một số thuốc khác: denosumab, hydrochlorothiazid, strontiumranelat...
 
-## 2.1. Calci
+### 2.1. Calci
 
 Chế độ ăn đầy đủ calci là cần thiết cho việc phòng ngừa và điều trị loãng xương, hầu hết trong mọi phác đồ điều trị loãng xương cần bổ sung thêm calci theo nhu cầu của bệnh nhân. Nếu chế độ ăn không cung cấp đầy đủ thì phải cung cấp thêm dưới dạng uống.
 
@@ -10485,7 +10489,7 @@ Chống chỉ định
 | Calci lactat, calci carbonat, calci phosphat, calci citrat... | - Ngừa loãng xương do thuốc hoặc do sinh lý, bệnh lý | 1-1,5 g calci nguyên tố/ngày, đường uống. |
 | Calci gluconat | - Ngừa loãng xương do thuốc hoặc do sinh lý, bệnh lý | 1-1,5 g calci nguyên tố/ngày, đường uống; 50-100 mg calci gluconat/phút, đường tiêm tĩnh mạch.<br>120-240 mg/kg thể trọng trong 1 giờ, đường tiêm truyền tĩnh mạch. |
 
-## 2.2. Vitamin D
+### 2.2. Vitamin D
 
 Vitamin D dùng để chỉ một nhóm các hợp chất sterol có cấu trúc tương tự, có hoạt tính phòng ngừa hoặc điều trị bệnh về xương. Các hợp chất đó bao gồm: ergocalciferol (vitamin $\text{D}_2$), colecalciferol (vitamin $\text{D}_3$; tên chung quốc tế: colecalciferol), alfacalcidol (1 alpha hydroxycolecalciferol), calcifediol (25-hydroxycolecalciferol), calcitriol (1 alpha, 25- dihydroxycolecalciferol) và dihydrotachysterol. Các chất này, ở dạng hoạt động của chúng (1,25-dihydroxyergocalciferol, 1,25-dihydroxycolecalciferol và 25-hydroxydihydrotachysterol), cùng với hormon tuyến cận giáp và calcitonin điều hòa nồng độ calci trong huyết thanh. Vitamin D được xem là một hormon hơn là một loại vitamin, đóng vai trò tích cực trong cân bằng [$\text{Ca}^{2+}$] trong huyết thanh.
 
@@ -10518,7 +10522,7 @@ Khi có sự thiếu hụt dinh dưỡng về vitamin D, calci hoặc photpho tr
 
 Calcitriol điều khiển hoạt động của $1\alpha$-hydroxylase bằng một hiệu ứng phản hồi âm bao gồm tác động trực tiếp lên thận, cũng như ức chế tiết hormon tuyến cận giáp (parathyroid hormon - PTH). Calcitriol kích thích hấp thu calci trong ruột non, từ đó giúp tạo điều kiện cho việc khoáng hóa xương gián tiếp. Calcitriol tăng cường tổng hợp FGF23 (yếu tố tăng trưởng nguyên bào sợi 23) (4), tham gia vào quá trình chuyển hóa và điều hòa phosphat và vitamin D. PTH và calcitriol hoạt động độc lập để tăng cường quá trình hấp thụ calci trong xương.
 
-## Tác động
+Tác động
 
 Calcitriol tăng cường sự hấp thu và giữ lại $[\text{Ca}^{2+}]$ và photpho, từ đó giúp duy trì nồng độ bình thường của $[\text{Ca}^{2+}]$ và photpho trong huyết thanh. Calcitriol tạo điều kiện cho sự hấp thu $[\text{Ca}^{2+}]$ và photpho trong ruột non, tương tác với PTH để tăng cường sự di chuyển chúng từ xương và giảm bài tiết chúng qua thận.
 
@@ -10534,7 +10538,7 @@ Chuyển hóa: được hydroxyl hóa ở gan và được tiếp tục hydroxyl
 
 Thải trừ: các hợp chất vitamin D và các chất chuyển hóa chủ yếu đào thải qua mật và phân, chỉ một lượng nhỏ qua nước tiểu. Một ít qua tuần hoàn ruột gan nhưng không đáng kể.
 
-## Chỉ định
+Chỉ định
 
 - Còi xương hoặc nhuyễn xương do dinh dưỡng.
 - Giảm phosphat huyết (còi xương kháng vitamin D).
@@ -10574,7 +10578,7 @@ Vitamin D dùng chung với các glycosid trợ tim gây tăng độc tính do t
 - Tăng calci máu do bất cứ nguyên nhân nào, sỏi thận kèm tăng calci niệu.
 - Cường cận giáp nguyên phát.
 
-## 2.3. Nhóm bisphosphonat
+### 2.3. Nhóm bisphosphonat
 
 Bisphosphonat có cấu trúc tương tự như pyrophosphat tự nhiên và được chia thành hai nhóm: bisphosphonat chứa nitrogen và bisphosphonat không chứa nitrogen. Bisphosphonat chứa nitrogen bao gồm alendronat, risedronat, ibandronat, pamidronat và acid zoledronic. Bisphosphonat không chứa nitrogen bao gồm etidronat, clodronat và tiludronat.
 
@@ -10638,7 +10642,7 @@ Rối loạn tiêu hóa như loét dạ dày và viêm thực quản, tiêu ch�
 | | Zoledronat | - Bệnh ác tính tiến triển liên quan đến xương, bệnh Paget<br>- Điều trị loãng xương (sau mãn kinh hoặc ở nam giới) | 4-5 mg, truyền TM đơn liều<br>5 mg, truyền TM, mỗi lần 1 năm. |
 | | Ibandronat | - Bệnh nhân mắc bệnh ung thư vú đã lan đến xương.<br>- Điều trị loãng xương sau mãn kinh | - Tiêm tĩnh mạch, mỗi 3-4 tuần<br>- 2,5 mg/ngày hoặc 150 mg/lần/tháng dùng đường uống<br>- Tiêm tĩnh mạch, mỗi 3 tháng |
 
-## 2.4. Hormon tuyến cận giáp (parathyroid hormon - PTH)
+### 2.4. Hormon tuyến cận giáp (parathyroid hormon - PTH)
 
 PTH là một hormon sản xuất và tiết ra từ tuyến cận giáp (dưới dạng chuỗi polypeptid chứa 84 acid amin). PTH chủ yếu đóng vai trò trong việc duy trì cân bằng calci và phosphat trong máu bằng cách tác động lên quá trình hấp thu calci từ xương và thúc đẩy việc tiết calci vào máu. PTH cũng có vai trò trong kiểm soát nồng độ calci máu thông qua ảnh hưởng đến quá trình hấp thu calci từ thức ăn qua đường tiêu hóa và tái hấp thu calci từ niệu đạo.
 
@@ -10656,7 +10660,7 @@ Abaloparatid làm tăng chỉ số tạo xương, cụ thể là procollagen tý
 
 Các thuốc trong nhóm PTH hiện có 3 thuốc: teriparatid (PTH1-34), abaloparatid (PTHrP(1-34)) và rhPTH(1-84) nhưng rhPTH(1-84) không dùng trong điều trị loãng xương.
 
-### 2.4.1. Teriparatid (PTH1-34)
+#### 2.4.1. Teriparatid (PTH1-34)
 
 **Đặc tính dược động học**
 
@@ -10683,12 +10687,12 @@ Các thuốc sau đây bị tăng nồng độ khi dùng chung với teriparatid
 **Chống chỉ định**
 Paget của xương, tăng alkalin phosphatase (ALP hay phosphatase kiềm) không rõ nguyên nhân.
 
-## 2.4.2. Abaloparatid (PTHrP(1-34))
+#### 2.4.2. Abaloparatid (PTHrP(1-34))
 
 ### Đặc tính dược động học
 Sinh khả dụng tuyệt đối của thuốc là 36% và đạt Tmax khoảng 0,51 giờ sau tiêm dưới da. Thuốc gắn với protein huyết tương 70%, thể tích bố khoảng 50 L. Cơ chế chuyển hóa của thuốc chưa rõ và $T_{1/2}$ khoảng 1,7 giờ, thải trừ qua thận.
 
-### Chỉ định
+Chỉ định
 Điều trị loãng xương ở phụ nữ sau mãn kinh có nguy cơ gãy xương cao và có tiền sử gãy xương do loãng xương.
 
 ### Liều dùng, đường dùng
@@ -10703,7 +10707,7 @@ Chưa có nghiên cứu về tương tác thuốc rõ ràng.
 ### Chống chỉ định
 Mẫn cảm với thuốc hoặc thành phần của thuốc.
 
-## 2.5. Estrogen
+### 2.5. Estrogen
 
 Tình trạng sau mãn kinh hoặc thiếu hormon nữ (estrogen) ở bất kỳ độ tuổi nào đều tăng đáng kể nguy cơ loãng xương và gãy xương của bệnh nhân. Liệu pháp dùng hormon thay thế có tác dụng trong việc duy trì xương và bảo vệ khỏi gãy xương do loãng xương sau mãn kinh.
 
@@ -10761,7 +10765,7 @@ Estradiol valerat: dung dịch dầu 10 mg/mL, 20 mg/mL, 40 mg/mL để tiêm b�
 Ethinyl estradiol: viên nén 0,02 mg, 0,05 mg, 0,5 mg.
 Estrogen liên hợp: hỗn hợp natri estron sulfat và natri equilin sulfat.
 
-## 2.6. Tác nhân điều biến thụ thể estrogen chọn lọc (SERM)
+### 2.6. Tác nhân điều biến thụ thể estrogen chọn lọc (SERM)
 
 Các chất điều biến thụ thể hormon (estrogen) chọn lọc, gọi tắt là SERM, là các hợp chất có tác động chọn lọc đối với mô. Tác dụng của những loại thuốc này là tạo ra tác động estrogen có lợi trong một số mô cụ thể (ví dụ xương, não và gan) trong thời kỳ sau mãn kinh, nhưng lại có hoạt động đối kháng trong các mô như vú và niêm mạc tử cung, nơi mà các tác động estrogen (ví dụ gây ung thư) có thể có hại. Hiện tại, các loại thuốc được phê duyệt tại Hoa Kỳ thuộc loại này bao gồm tamoxifen, raloxifen, toremifen và lasofoxifen. Tamoxifen, toremifen dùng trong điều trị ung thư vú có tác động tích cực lên xương. Trong đó raloxifen (đã được chấp thuận bởi FDA) và lasofoxifen (chưa được chấp thuận bởi FDA) dùng trong điều trị loãng xương.
 
@@ -10777,7 +10781,7 @@ Lasofoxifen tác động đến thụ thể estrogen (ER) ở toàn bộ cơ th�
 
 Các thuốc trong nhóm SERM:
 
-## 2.6.1. Raloxifen
+#### 2.6.1. Raloxifen
 
 **Đặc tính dược động học**
 
@@ -10810,12 +10814,12 @@ Cần thận trọng nếu sử dụng đồng thời raloxifen với các thu�
 
 - Chảy máu tử cung không rõ nguyên nhân, ung thư nội mạc tử cung, ung thư vú.
 
-## 2.6.2. Lasofoxifen
+#### 2.6.2. Lasofoxifen
 
 ### Đặc tính dược động học
 Thuốc đạt $C_{max}$ khoảng 6-7,3 giờ, gắn kết với protein huyết tương khoảng 99%, phân bố chủ yếu vào mô. Thuốc chuyển hóa qua CYP3A5 và CYP2D6 sau đó thải trừ qua phân và thận ở dạng các chất chuyển hóa.
 
-### Chỉ định
+Chỉ định
 Điều trị loãng xương sau mãn kinh (chưa được chấp thuận bởi FDA).
 
 ### Liều dùng, đường dùng
@@ -10833,7 +10837,7 @@ Tăng nguy cơ huyết khối tĩnh mạch, bốc hỏa, co thắt cơ và chả
 - Phụ nữ bị chảy máu tử cung không rõ nguyên nhân.
 - Không được sử dụng cho phụ nữ có khả năng mang thai, phụ nữ đang mang thai hoặc đang cho con bú.
 
-## 2.7. Calcitonin
+### 2.7. Calcitonin
 
 Calcitonin là một hormon giảm calci, các tác động của nó thường đối lập với PTH (hormon tăng calci). Calcitonin là chất ức chế mạnh nhất đối với quá trình hấp thu xương và giúp bảo vệ hệ xương trong những giai đoạn như giai đoạn phát triển, thai kỳ và cho con bú. Nồng độ calcitonin trong huyết tương thấp, thường là dưới 15 pg/mL cho nam và 10 pg/mL cho nữ.
 
@@ -10882,7 +10886,7 @@ Chống chỉ định
 | Tăng calci huyết do di căn xương, ung thư, đa u tủy xương | Calcitonin cá hồi: IM hoặc SC, liều ban đầu 4 đvqt/kg, 12 giờ một lần; nếu cần sau một hoặc hai ngày có thể tăng liều tới 8 đvqt/kg, 12 giờ một lần, cho tới tối đa 8 đvqt/kg, 6 giờ một lần sau hai ngày nữa. |
 | Liều của calcitonin cá hồi được biểu thị bằng đơn vị quốc tế (đvqt). Liều của calcitonin người được biểu thị bằng mg. |
 
-## 2.8. Một số loại thuốc khác
+### 2.8. Một số loại thuốc khác
 
 Ngoài ra, còn một số loại thuốc khác cùng được chỉ định trong điều trị loãng xương.
 
@@ -10894,7 +10898,7 @@ Ngoài ra, còn một số loại thuốc khác cùng được chỉ định tro
 | Hydrochlorothiazid | Giảm đào thải Ca<sup>2+</sup> qua nước tiểu. | - Điều trị loãng xương. | Uống 25 mg, 1-2 lần/ngày |
 | Strontiumranelat | Ức chế hoạt động hủy xương, tăng mật độ tạo xương. | - Ngừa loãng xương sau mãn kinh; ngừa và điều trị loãng xương do dùng corticoid. | Dùng đường uống 2 g/ngày. |
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Thuốc nào sau đây thuộc nhóm biphosphonat:
    A. Strontiumranelat
@@ -10936,7 +10940,7 @@ Ngoài ra, còn một số loại thuốc khác cùng được chỉ định tro
 
 10. Giải thích vai trò của estrogen và thuốc nhóm SERM trong điều trị loãng xương.
 
-# ĐÁP ÁN CÂU HỎI LƯỢNG GIÁ
+## ĐÁP ÁN CÂU HỎI LƯỢNG GIÁ
 
 ## Chương 1
 
@@ -10990,69 +10994,69 @@ Ngoài ra, còn một số loại thuốc khác cùng được chỉ định tro
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | A | A | C | D | D | A | A | | Tự luận | |
 
-# Bài 9. Thuốc cường giao cảm
+## Bài 9. Thuốc cường giao cảm
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | B | B | C | A | C | A | B | B | Tự luận |
 
-# Bài 10. Thuốc liệt giao cảm
+## Bài 10. Thuốc liệt giao cảm
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | B | C | B | A | D | C | C | A | Tự luận |
 
-# Chương 3
+## Chương 3
 
-# Bài 11. Thuốc giảm đau opioid
+## Bài 11. Thuốc giảm đau opioid
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | B | B | B | C | C | A | A | B | Tự luận |
 
-# Bài 12. Thuốc ngủ, an thần, giải lo âu
+## Bài 12. Thuốc ngủ, an thần, giải lo âu
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | C | A | D | C | A | A | A | B | Tự luận |
 
-# Bài 13. Thuốc gây tê
+## Bài 13. Thuốc gây tê
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | B | D | A | A | A | A | A | B | Tự luận |
 
-# Bài 14. Thuốc gây mê
+## Bài 14. Thuốc gây mê
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | B | A | C | A | C | A | B | A | Tự luận |
 
-# Bài 15. Thuốc trị động kinh
+## Bài 15. Thuốc trị động kinh
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | C | D | A | C | C | B | A | | Tự luận | |
 
-# Bài 16. Thuốc trị trầm cảm
+## Bài 16. Thuốc trị trầm cảm
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | B | C | B | A | D | B | A | A | C | D |
 
-# Bài 17. Thuốc trị loạn thần
+## Bài 17. Thuốc trị loạn thần
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | C | C | D | A | B | A | B | | Tự luận | |
 
-# Bài 18. Thuốc kích thích thần kinh trung ương
+## Bài 18. Thuốc kích thích thần kinh trung ương
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | C | A | B | D | A | C | Tự luận | | | |
 
-# Chương 4
+## Chương 4
 
 ## Bài 19. Thuốc điều trị viêm loét dạ dày - tá tràng
 
@@ -11078,7 +11082,7 @@ Ngoài ra, còn một số loại thuốc khác cùng được chỉ định tro
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | D | D | C | D | Tự luận | | | | | |
 
-# Chương 5
+## Chương 5
 
 ## Bài 23. Thuốc trị hen phế quản
 
@@ -11092,7 +11096,7 @@ Ngoài ra, còn một số loại thuốc khác cùng được chỉ định tro
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | D | A | D | C | D | Tự luận | | | | |
 
-# Chương 6
+## Chương 6
 
 ## Bài 25. Thuốc kháng histamin $\text{H}_1$
 
@@ -11100,13 +11104,13 @@ Ngoài ra, còn một số loại thuốc khác cùng được chỉ định tro
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | C | B | D | B | C | B | Tự luận | | | |
 
-# Bài 26. Thuốc giảm đau, hạ sốt, kháng viêm
+## Bài 26. Thuốc giảm đau, hạ sốt, kháng viêm
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Đáp án | B | D | A | B | C | B | A | A | Tự luận |
 
-# Chương 7
+## Chương 7
 
 ## Bài 27. Vitamin
 

@@ -1,4 +1,4 @@
-# LỜI NÓI ĐẦU
+## LỜI NÓI ĐẦU
 
 Dược lý học là môn học chuyên ngành trong đào tạo Dược sĩ. Những kiến thức về Dược lý sẽ là nền tảng lý luận để giúp người Dược sĩ áp dụng trong việc phân tích, lựa chọn và hướng dẫn sử dụng thuốc cho người bệnh. Cùng với sự phát triển nhanh chóng của các ngành khoa học khác, kiến thức về ngành Dược ngày càng gia tăng và kiến thức về Dược lý cũng đã thay đổi và mở rộng. Giáo trình Dược lý này, tuy không thể đề cập đến hết tất cả những nhóm thuốc hiện đang lưu hành, nhưng những nội dung căn bản về Dược lý trong giáo trình là hành trang không thể thiếu của người Dược sĩ trong tương lai.
 
@@ -25,62 +25,66 @@ Nhóm tác giả mong muốn giáo trình này sẽ giúp ích phần nào cho s
 Tháng 10 năm 2025
 **Các tác giả**
 
+<!-- toc:start -->
+
 # MỤC LỤC
 
-Chương 1. Thuốc tác động trên hệ tim mạch .............................................................. 1
-Bài 1. Thuốc điều trị tăng huyết áp ............................................................................ 2
+Chương 1. Thuốc tác động trên hệ tim mạch.............................................................. 1
+Bài 1. Thuốc điều trị tăng huyết áp............................................................................ 2
 *Trần Mạnh Hùng, Lương Trọng Đại*
-Bài 2. Thuốc điều trị suy tim ................................................................................... 31
+Bài 2. Thuốc điều trị suy tim................................................................................... 31
 *Trần Mạnh Hùng, Lương Trọng Đại*
-Bài 3. Thuốc điều trị bệnh tim thiếu máu cục bộ ........................................................ 52
+Bài 3. Thuốc điều trị bệnh tim thiếu máu cục bộ........................................................ 52
 *Trần Mạnh Hùng, Lương Trọng Đại*
-Bài 4. Thuốc điều trị loạn nhịp tim ........................................................................... 65
+Bài 4. Thuốc điều trị loạn nhịp tim........................................................................... 65
 *Trần Mạnh Hùng, Lương Trọng Đại*
-Bài 5. Thuốc điều trị rối loạn đông máu .................................................................... 82
+Bài 5. Thuốc điều trị rối loạn đông máu.................................................................... 82
 *Trần Mạnh Hùng, Lương Trọng Đại*
-Bài 6. Thuốc điều trị rối loạn lipid huyết ................................................................. 104
+Bài 6. Thuốc điều trị rối loạn lipid huyết................................................................. 104
 *Trần Mạnh Hùng, Lương Trọng Đại*
 
-Chương 2. Hormon và thuốc tác động trên hệ nội tiết ............................................. 123
-Bài 7. Đại cương về hormon .................................................................................. 124
+Chương 2. Hormon và thuốc tác động trên hệ nội tiết............................................. 123
+Bài 7. Đại cương về hormon.................................................................................. 124
 *Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh*
-Bài 8. Hormon tuyến giáp và các thuốc kháng giáp ................................................ 138
+Bài 8. Hormon tuyến giáp và các thuốc kháng giáp................................................ 138
 *Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh*
-Bài 9. Hormon tuyến thượng thận và dẫn xuất tổng hợp .......................................... 154
+Bài 9. Hormon tuyến thượng thận và dẫn xuất tổng hợp.......................................... 154
 *Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh*
-Bài 10. Hormon tuyến tụy và thuốc trị đái tháo đường ............................................ 178
+Bài 10. Hormon tuyến tụy và thuốc trị đái tháo đường............................................ 178
 *Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh*
-Bài 11. Hormon sinh dục và thuốc kháng hormon sinh dục - thuốc tránh thai ............ 214
+Bài 11. Hormon sinh dục và thuốc kháng hormon sinh dục - thuốc tránh thai............ 214
 *Đỗ Thị Hồng Tươi, Lưu Thị Phương Anh*
 
-Chương 3. Thuốc điều trị bệnh nhiễm ..................................................................... 249
-Bài 12. Đại cương kháng sinh ................................................................................ 250
+Chương 3. Thuốc điều trị bệnh nhiễm..................................................................... 249
+Bài 12. Đại cương kháng sinh................................................................................ 250
 *Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy*
-Bài 13. Kháng sinh ức chế tổng hợp thành tế bào vi khuẩn ...................................... 258
+Bài 13. Kháng sinh ức chế tổng hợp thành tế bào vi khuẩn...................................... 258
 *Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy*
-Bài 14. Kháng sinh ức chế tổng hợp protein vi khuẩn ............................................... 279
+Bài 14. Kháng sinh ức chế tổng hợp protein vi khuẩn............................................... 279
 *Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy*
 
 Bài 15. Kháng sinh tác động qua cơ chế ức chế tổng hợp acid nucleic.......................... 299
 Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy
-Bài 16. Các kháng sinh khác ............................................................................................ 311
+Bài 16. Các kháng sinh khác............................................................................................ 311
 Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy
-Bài 17. Thuốc điều trị lao, phong ...................................................................................... 320
+Bài 17. Thuốc điều trị lao, phong...................................................................................... 320
 Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy
 Bài 18. Thuốc điều trị nấm................................................................................................. 339
 Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy
-Bài 19. Thuốc kháng virus ................................................................................................ 356
+Bài 19. Thuốc kháng virus................................................................................................ 356
 Huỳnh Ngọc Trinh, Nguyễn Đỗ Hoàng Vy
-Bài 20. Thuốc điều trị bệnh sốt rét .................................................................................... 384
+Bài 20. Thuốc điều trị bệnh sốt rét.................................................................................... 384
 Trần Mạnh Hùng, Nguyễn Ngọc Phúc
 Bài 21. Thuốc điều trị lỵ amip............................................................................................. 404
 Trần Mạnh Hùng, Nguyễn Ngọc Phúc
-Bài 22. Thuốc điều trị giun, sán ......................................................................................... 411
+Bài 22. Thuốc điều trị giun, sán......................................................................................... 411
 Trần Mạnh Hùng, Nguyễn Ngọc Phúc
 
-Đáp án câu hỏi lượng giá ................................................................................................... 423
+Đáp án câu hỏi lượng giá................................................................................................... 423
 
-# DANH MỤC TỪ VIẾT TẮT
+<!-- toc:end -->
+
+## DANH MỤC TỪ VIẾT TẮT
 
 | Chữ viết tắt | Tiếng Anh | Tiếng Việt |
 | :--- | :--- | :--- |
@@ -262,8 +266,8 @@ Trần Mạnh Hùng, Nguyễn Ngọc Phúc
 | VZV | Varicella zoster Virus | Virus Varicella zoster |
 | WHO | World Health Organization | Tổ chức Y tế Thế giới |
 
-# Chương 1.
-THUỐC TÁC ĐỘNG TRÊN HỆ TIM MẠCH
+## Chương 1.
+# THUỐC TÁC ĐỘNG TRÊN HỆ TIM MẠCH
 
 # Bài 1. THUỐC ĐIỀU TRỊ TĂNG HUYẾT ÁP
 
@@ -326,13 +330,13 @@ Theo Hiệp hội Tim mạch châu Âu (*European Society of Cardiology* - ESC) 
 | **Huyết áp tăng** | 120/70- < 140/90 | 120/70- < 135/85 | 120/70- < 135/85 | 115/65- < 130/80 | 110/60- < 120/70 |
 | **Tăng huyết áp** | $\geq$ 140/90 | $\geq$ 135/85 | $\geq$ 135/85 | $\geq$ 130/80 | $\geq$ 120/70 |
 
-## 1.2. Nguyên nhân - cơ chế bệnh sinh
+### 1.2. Nguyên nhân - cơ chế bệnh sinh
 
 Hầu hết các trường hợp (90%) tăng huyết áp không xác định được nguyên nhân và được gọi là tăng huyết áp nguyên phát (vô căn), 10% còn lại có thể xác định được nguyên nhân và được gọi là tăng huyết áp thứ phát.
 
 Có hai yếu tố chính ảnh hưởng đến huyết áp: sức cản ngoại vi và cung lượng tim. Hai yếu tố này được điều hòa bởi thận (cân bằng thể tích và natri), hệ thần kinh giao cảm, hệ thống renin-angiotensin-aldosteron (hệ RAA) và mạch máu. Do đó, khi có rối loạn điều hòa các hệ thống trên thì huyết áp sẽ mất kiểm soát. Ngoài ra, môi trường (ô nhiễm không khí và tiếng ồn), căng thẳng, chế độ sinh hoạt và di truyền cũng ảnh hưởng đến huyết áp cơ thể.
 
-## 1.3. Cơ chế điều hòa huyết áp
+### 1.3. Cơ chế điều hòa huyết áp
 
 **Cơ chế thần kinh:** các áp thụ quan (*baroreceptor*) ở xoang động mạch cảnh và quai động mạch chủ có vai trò cảm nhận sự thay đổi huyết áp. Khi huyết áp tăng, tín hiệu truyền qua áp thụ quan sẽ kích hoạt dây thần kinh phế vị đến tim và giảm hoạt tính của thần kinh giao cảm nên gây giãn mạch máu, giảm nhịp tim và hạ huyết áp. Ngược lại, khi huyết áp giảm, tín hiệu truyền qua áp thụ quan sẽ giảm hoạt hóa dây thần kinh IX và X vào trung tâm vận mạch, do đó giảm hoạt tính dây thần kinh phế vị đến tim và tăng hoạt tính của thần kinh giao cảm, làm tăng sức co bóp cơ tim, tăng nhịp tim, co mạch và gây tăng huyết áp (Hình 1.2A).
 
@@ -384,11 +388,11 @@ Có rất nhiều nhóm thuốc có tác động làm giảm huyết áp (Hình 
 
 **Hình 1.3.** Các nhóm thuốc có tác động làm giảm huyết áp và vị trí tác động
 
-## 2.1. Thuốc lợi tiểu
+### 2.1. Thuốc lợi tiểu
 
 ### Sinh lý thận
 
-Chức năng chính của thận là lọc máu và bài tiết chất dư thừa trong cơ thể. Thận giữ vai trò quan trọng trong điều hòa muối-nước và cân bằng acid-base. Mỗi phút hai thận lọc được khoảng $120\text{ mL}$ máu để tạo ra khoảng $1\text{ mL}$ nước tiểu. Đơn vị cơ bản của thận là “Nephron”, mỗi thận có khoảng $1$ triệu nephron. Nephron đảm nhiệm chức năng lọc và mỗi nephron gồm:
+Chức năng chính của thận là lọc máu và bài tiết chất dư thừa trong cơ thể. Thận giữ vai trò quan trọng trong điều hòa muối-nước và cân bằng acid-base. Mỗi phút hai thận lọc được khoảng $120\text{ mL}$ máu để tạo ra khoảng $1\text{ mL}$ nước tiểu. Đơn vị cơ bản của thận là “Nephron”, mỗi thận có khoảng 1 triệu nephron. Nephron đảm nhiệm chức năng lọc và mỗi nephron gồm:
 
 - Bộ lọc cầu thận: trong đó có khoang Bowman gồm hệ thống mao mạch lọc.
 - Ống thận: gồm ống lượn gần, quai Henle, ống lượn xa và ống thu (ống góp).
@@ -462,7 +466,7 @@ Thường được chỉ định trong điều trị glaucom.
 - **Dorzolamid**: nhỏ mắt, 1 giọt dung dịch $2\% \times 3$ lần/ngày.
 - **Dichlorphenamid**: PO 50 mg $\times$ 2 lần/ngày.
 
-## 2.1.2. Thuốc lợi tiểu thẩm thấu
+#### 2.1.2. Thuốc lợi tiểu thẩm thấu
 
 ### Cơ chế tác động
 Thuốc được lọc dễ dàng qua cầu thận, không bị tái hấp thu ở ống thận nên làm tăng áp suất thẩm thấu của dịch lọc. Vị trí tác động chủ yếu nằm ở ống lượn gần và nhánh xuống của quai Henle, tác dụng cuối cùng là tăng thải trừ nước (Hình 1.6).
@@ -500,7 +504,7 @@ Hiện nay chỉ sử dụng chủ yếu mannitol.
 - **Mannitol**: phù não và tăng áp lực nội nhãn, 0,25-2 g/kg (dung dịch 5%-10%-15%-20%-25%) truyền tĩnh mạch trong 30-60 phút.
 - **Glycerol**: giảm áp lực nội sọ (ít sử dụng trên lâm sàng), uống với liều 1,5 g/kg/ngày, chia làm 6 lần hoặc 1 g/kg/lần, cách 6 giờ uống 1 lần. Glycerol chủ yếu dùng tại chỗ để giảm phù nề giác mạc và trị táo bón.
 
-## 2.1.3. Thuốc lợi tiểu thiazid - tương tự thiazid
+#### 2.1.3. Thuốc lợi tiểu thiazid - tương tự thiazid
 Là một trong những nhóm thuốc được khuyến cáo sử dụng hàng đầu trong các hướng dẫn điều trị tăng huyết áp.
 
 Cơ chế tác động
@@ -549,7 +553,7 @@ Liều dùng của một số thuốc điển hình trong nhóm được trình 
 | Chlorthalidon | 12,5-25 mg x 1 lần/ngày |
 | Indapamid | 1,25-5 mg x 1 lần/ngày |
 
-## 2.1.4. Thuốc lợi tiểu quai
+#### 2.1.4. Thuốc lợi tiểu quai
 
 Đây là nhóm thuốc lợi tiểu có tác động mạnh, nhanh, ngắn hạn. Vì thời gian tác động ngắn nên không được sử dụng rộng rãi như nhóm thiazid, chỉ sử dụng trong xử trí cơn tăng huyết áp hoặc trường hợp suy thận mà thiazid không hiệu quả.
 
@@ -593,7 +597,7 @@ Hạ $K^+$ nặng, hạ $Na^+$ nặng, mất thể tích tuần hoàn, vô niệ
 | Torsemid | 5-10 mg x 1 lần/ngày |
 | Acid ethracrynic | 25 mg/ngày-100 mg (chia 2-3 lần/ngày) |
 
-## 2.1.5. Thuốc lợi tiểu tiết kiệm $K^+$
+#### 2.1.5. Thuốc lợi tiểu tiết kiệm $K^+$
 
 Thuốc lợi tiểu tiết kiệm $K^+$ tác động chủ yếu ở ống thu (ống góp). Dựa vào cơ chế, nhóm thuốc này được phân thành: nhóm kháng aldosteron và nhóm chẹn kênh $Na^+$. Trong điều trị tăng huyết áp và phù, thuốc lợi tiểu tiết kiệm $K^+$ được phối hợp với thuốc lợi tiểu thiazid và thuốc lợi tiểu quai nhằm tăng hiệu quả điều trị và hạn chế hạ $K^+$ huyết.
 
@@ -670,9 +674,9 @@ Suy thận, tăng $\text{K}^+$ huyết, gout (triamteren).
 | Amilorid | Uống: 5-10 mg (1-2 lần/ngày) |
 | Triamteren | Uống: 50-100 mg (1-2 lần/ngày) |
 
-## 2.2. Thuốc liệt giao cảm
+### 2.2. Thuốc liệt giao cảm
 
-### 2.2.1. Thuốc tác động ở trung ương
+#### 2.2.1. Thuốc tác động ở trung ương
 
 *Cơ chế tác động*
 
@@ -714,7 +718,7 @@ Làm tăng tác động ức chế thần kinh trung ương khi sử dụng chun
 | Moxonidin | 0,2-0,6 mg mỗi ngày |
 | Rilmenidin | 1 mg $\times$ 1-2 lần mỗi ngày |
 
-## 2.2.2. Thuốc chẹn thụ thể $\alpha_1$-adrenergic
+#### 2.2.2. Thuốc chẹn thụ thể $\alpha_1$-adrenergic
 
 ### Cơ chế tác động
 
@@ -758,7 +762,7 @@ Bảng 1.6. Một số thuốc chẹn thụ thể $\alpha_1$-adrenergic điển 
 | Urapidil | IV: 25 mg/20s | 9-60 mg/h |
 | Phentolamin | IV: 1-5 mg | - |
 
-## 2.2.3. Thuốc chẹn thụ thể $\beta$-adrenergic
+#### 2.2.3. Thuốc chẹn thụ thể $\beta$-adrenergic
 
 ### Cơ chế tác động
 
@@ -783,7 +787,7 @@ Vai trò của thuốc chẹn thụ thể $\beta$-adrenergic trong điều trị
 | Carvedilol | 6,25 mg $\times$ 2 lần/ngày | 12,5-50 mg |
 | Labetalol | 100 mg $\times$ 2 lần/ngày | 200-1.200 mg |
 
-## 2.3. Thuốc chẹn kênh $\text{Ca}^{2+}$
+### 2.3. Thuốc chẹn kênh $\text{Ca}^{2+}$
 
 ### Cơ chế tác động
 Chẹn kênh $\text{Ca}^{2+}$ týp L ở cơ trơn động mạch và cơ tim nên làm giảm $\text{Ca}^{2+}$ nội bào vì thế ngăn chặn sự co thắt cơ trơn mạch máu và cơ tim (Hình 1.12).
@@ -838,9 +842,9 @@ Bệnh nút xoang, nghẽn nhĩ-thất độ 2-3 (ngoại trừ dùng máy tạo
 
 Vai trò của thuốc chẹn kênh $Ca^{2+}$ trong điều trị tăng huyết áp: hầu hết các khuyến cáo điều trị đều đưa nhóm thuốc chẹn kênh $Ca^{2+}$ vào một trong những nhóm thuốc lựa chọn hàng đầu, đặc biệt đối với những bệnh nhân có kèm theo bệnh tim thiếu máu cục bộ, bệnh nhân cao tuổi tăng huyết áp tâm thu đơn độc. Các thuốc có $T_{1/2}$ ngắn (nifedipin, nicardipin) ít được khuyến cáo sử dụng do gây nhịp nhanh phản xạ và hoạt hóa hệ RAA; một vài trường hợp thuốc gây khởi phát cơn đau thắt ngực và hiện nay không còn vai trò trong điều trị tăng huyết áp, kể cả trong tăng huyết áp khẩn cấp. Các thuốc có $T_{1/2}$ dài (amlodipin, felodipin...) ít gây tác dụng không mong muốn và dung nạp tốt hơn.
 
-## 2.4. Thuốc tác động trên hệ renin-angiotensin-aldosteron
+### 2.4. Thuốc tác động trên hệ renin-angiotensin-aldosteron
 
-### 2.4.1. Thuốc ức chế men chuyển (ACEi)
+#### 2.4.1. Thuốc ức chế men chuyển (ACEi)
 
 *Cơ chế tác động*
 
@@ -894,7 +898,7 @@ Hẹp động mạch thận 2 bên, phụ nữ có thai, vô niệu, suy thận 
 
 Vai trò của ACEi trong điều trị tăng huyết áp: ACEi là một trong những nhóm thuốc được chọn lựa hàng đầu trong điều trị tăng huyết áp. Thuốc làm giảm sức cản mạch ngoại biên, giảm cả huyết áp tâm thu lẫn tâm trương. Tuy nhiên thuốc không hiệu lực trên các trường hợp tăng huyết áp do cường aldosteron, hoạt tính renin thấp (người gốc Phi). Baroreceptor ít bị ảnh hưởng, vì thế ít tác động đến huyết áp khi thay đổi tư thế hoặc vận động. Thuốc gây giãn động mạch cầu thận nên làm giảm áp lực lọc ở cầu thận, do đó ngăn ngừa tiến triển tổn thương thận. Đây là nhóm thuốc được ưu tiên chỉ định cho bệnh nhân tăng huyết áp kèm đái tháo đường.
 
-## 2.4.2. Thuốc đối kháng với angiotensin II tại thụ thể $AT_1$ (ARB)
+#### 2.4.2. Thuốc đối kháng với angiotensin II tại thụ thể $AT_1$ (ARB)
 
 ### Cơ chế tác động
 
@@ -909,7 +913,7 @@ Vai trò của ACEi trong điều trị tăng huyết áp: ACEi là một trong 
 
 [Hình: Hình 1.14. Cơ chế tác động của thuốc đối kháng angiotensin II]
 
-### Tác động
+Tác động
 
 Ngoài tác động gây giãn mạch máu, thuốc còn làm giảm hoạt tính giao cảm, ức chế tăng trưởng tế bào và ức chế lưu giữ muối nước.
 
@@ -917,7 +921,7 @@ Ngoài tác động gây giãn mạch máu, thuốc còn làm giảm hoạt tín
 
 Đa số các thuốc được hấp thu qua đường uống nhưng sinh khả dụng thấp ($<50\%$, ngoại trừ irbesartan có sinh khả dụng $70\%$), $T_{1/2}$ dài (ngoại trừ losartan và candesartan). Thuốc chuyển hóa mạnh ở gan và bài tiết chủ yếu qua đường tiêu hóa, do đó ít cần chỉnh liều hơn trong suy thận.
 
-### Chỉ định
+Chỉ định
 
 Tương tự ACEi hoặc được dùng để thay thế ACEi khi bệnh nhân không dung nạp.
 
@@ -946,7 +950,7 @@ Phụ nữ có thai ba tháng giữa và ba tháng cuối của thai kỳ, phố
 | Olmesartan | 10 mg × 1 lần | 10-40 mg |
 | Azilsartan | 40 mg × 1 lần | 40-80 mg |
 
-## 2.4.3. Thuốc kháng renin
+#### 2.4.3. Thuốc kháng renin
 
 *Thế hệ 1*: analkiren, remikiren; các thuốc này không lưu hành và không đưa vào danh mục điều trị tăng huyết áp.
 
@@ -978,9 +982,9 @@ Khi dùng chung với NSAID, đặc biệt ở bệnh nhân cao tuổi, giảm t
 _Chống chỉ định_
 Phụ nữ có thai, phối hợp với ACEi hoặc ARB ở bệnh nhân đái tháo đường.
 
-## 2.5. Thuốc giãn mạch
+### 2.5. Thuốc giãn mạch
 
-### 2.5.1. Hydralazin
+#### 2.5.1. Hydralazin
 
 _Cơ chế tác động_
 Chưa được hiểu rõ nhưng thuốc ức chế sự tích lũy calci trong bào tương của tế bào cơ trơn mạch máu.
@@ -1003,18 +1007,18 @@ NSAID có thể làm giảm hiệu lực của hydralazin. Hydralazin làm tăng
 Chống chỉ định
 Bệnh tim thiếu máu cục bộ, bệnh thấp tim.
 
-## 2.5.2. Minoxidil
+#### 2.5.2. Minoxidil
 
 ### Cơ chế tác động
 Gây quá khử cực do mở kênh $\text{K}^+$ trên màng tế bào cơ trơn mạch máu do đó gây giãn cơ trơn mạch máu.
 
-### Tác động
+Tác động
 Thuốc gây giãn động mạch, ít gây giãn tĩnh mạch, làm giám sức cản mạch ngoại biên do đó làm giám huyết áp. Thuốc khởi phát tác động khoảng 30-60 phút sau khi uống và kéo dài tác động trong 4-8 giờ.
 
 ### Đặc tính dược động học
 Hấp thu tốt qua đường uống (sinh khả dụng 90%), hầu như không gắn với protein huyết tương, chuyển hóa chủ yếu qua phản ứng glucuronid hóa, đào thải qua thận với $\text{T}_{1/2}$ khoảng 4 giờ.
 
-### Chỉ định
+Chỉ định
 Tăng huyết áp kháng trị, dùng thay cho hydralazin trong trường hợp suy thận không đáp ứng với hydralazin. Đây là thuốc giãn mạch rất hiệu quả khi dùng đường uống với liều khởi đầu 2,5 mg/ngày và tối đa 100 mg/ngày.
 
 ### Tác dụng không mong muốn
@@ -1026,12 +1030,12 @@ Làm tăng tác động giãn mạch của hydralazin, nitrat, sildenafil...
 ### Chống chỉ định
 U tủy thượng thận.
 
-## 2.5.3. Diazoxid
+#### 2.5.3. Diazoxid
 
 ### Cơ chế tác động
 Gây quá khử cực do mở kênh $\text{K}^+$ trên màng tế bào cơ trơn mạch máu do đó làm giãn cơ trơn mạch máu.
 
-### Tác động
+Tác động
 Làm giám mạch máu gây hạ huyết áp nhanh mạnh và kéo dài (4-12 giờ).
 
 Đặc tính dược động học
@@ -1049,7 +1053,7 @@ Tăng tác động lảm giảm huyết áp của ACEi, chẹn kênh $\text{Ca}^
 **Chống chỉ định**
 Hẹp động mạch chủ, u tủy thượng thận, thông động-tĩnh mạch.
 
-## 2.5.4. Natri nitroprusiat
+#### 2.5.4. Natri nitroprusiat
 
 **Cơ chế tác động**
 Gây phóng thích NO làm tăng guanosin monophosphat vòng (*Cyclic Guanosine Monophosphat* - cGMP) nên gây giãn mạch.
@@ -1080,7 +1084,7 @@ D. Táo bón
 9. Trình bày phân độ tăng huyết áp?
 10. Trình bày cơ chế điều hòa huyết áp trong cơ thể?
 
-# Bài 2. THUỐC ĐIỀU TRỊ SUY TIM
+## Bài 2. THUỐC ĐIỀU TRỊ SUY TIM
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -1126,7 +1130,7 @@ Các cơ chế bù trừ khi cung lượng tim giảm gồm:
 
 Các cơ chế bù trừ này rất hữu ích cho tim trong giai đoạn đầu, nhằm duy trì đủ cung lượng tim. Tuy nhiên, khi các cơ chế bù trừ này bị hoạt hóa quá mức sẽ làm cho tình trạng suy tim tiến triển và gây nên tình trạng suy tim sung huyết trên lâm sàng.
 
-## 1.3. Phân loại suy tim
+### 1.3. Phân loại suy tim
 
 Phân loại suy tim đóng vai trò quan trọng trong thực hành lâm sàng giúp đánh giá mức độ nặng và định hướng điều trị cho bệnh nhân. Hiện nay, suy tim được phân loại theo ba cách được trình bày sau đây, trong đó phân loại dựa trên phân suất tống máu được sử dụng làm cơ sở chính trong các khuyến cáo điều trị.
 
@@ -1171,7 +1175,7 @@ Bảng 2.3. Phân loại suy tim theo AHA
 
 Các nhóm thuốc được sử dụng trong điều trị suy tim mạn: thuốc lợi tiểu, ACEi, thuốc chẹn thụ thể $\beta_1$-adrenergic, glycosid tim... và thuốc sử dụng trong cơn suy tim cấp gồm: nhóm giãn mạch, dẫn chất bipyridin và chất tương tự peptid thải natri...
 
-## 2.1. Glycosid tim
+### 2.1. Glycosid tim
 
 Các glycosid tim là nhóm thuốc có nhân steroid vòng gồm một phần đường và một phần aglycon. Các glycosid tim có trong Dương địa hoàng *Digitalis purpurea* (digitoxin, gitoxin, gitaloxin), Sừng trâu *Strophantus sp.* (ouabain, D-strophanthin), Trúc đào (*oleandrin*), Thông thiên (thevetin A và B)...
 
@@ -1228,7 +1232,7 @@ Một số thuốc điển hình
 - **Digoxin**: liều uống thông thường 62,5-250 µg/ngày. Khi tiêm tĩnh mạch chậm, cần tiêm ít nhất trong 5 phút hoặc truyền tĩnh mạch trong 10-20 phút để tránh nguy cơ gây co mạch toàn thân và mạch vành. Đối với truyền tĩnh mạch, pha loãng trong dịch truyền glucose 5% hoặc natri clorid 0,9% đến nồng độ không quá 62,5 µg/mL, truyền tĩnh mạch ngắt quãng, trong ít nhất 2 giờ.
 - **Ouabain**: khởi phát tác dụng sau khi tiêm tĩnh mạch 3-10 phút nên thường dùng trị suy tim cấp. Liều IV thường sử dụng là 250 µg. Thuốc này hiện nay ít dùng vì có nhiều thuốc hiệu quả hơn.
 
-## 2.2. Thuốc ức chế men chuyển
+### 2.2. Thuốc ức chế men chuyển
 
 Đây là nhóm thuốc hàng đầu được ưu tiên lựa chọn trong phác đồ điều trị suy tim. Thuốc được chứng minh là làm giảm tỷ lệ tử vong và cải thiện các triệu chứng suy tim. Khuyến cáo sử dụng ACEi cho bệnh nhân suy tim HFrEF, trừ khi có chống chỉ định hoặc không dung nạp.
 
@@ -1278,7 +1282,7 @@ Bảng 2.4. Thuốc ức chế men chuyển và liều lượng sử dụng tron
 
 \* Chỉnh liều ở bệnh nhân suy thận, kiểm tra chức năng thận, $K^+$ trước và trong khi sử dụng
 
-## 2.3. Thuốc đối kháng angiotensin II trên thụ thể $AT_1$
+### 2.3. Thuốc đối kháng angiotensin II trên thụ thể $AT_1$
 
 Đây là nhóm thuốc thay thế ACEi nếu bệnh nhân không dung nạp được tác dụng không mong muốn gây ho hoặc gây phù mạch.
 
@@ -1312,7 +1316,7 @@ Xem bài thuốc trị tăng huyết áp.
 
 * Chỉnh liều ở bệnh nhân suy thận
 
-## 2.4. Thuốc chẹn thụ thể $\beta_1$-adrenergic
+### 2.4. Thuốc chẹn thụ thể $\beta_1$-adrenergic
 
 Đây là nhóm thuốc cơ bản trong điều trị suy tim. Thuốc giúp cải thiện phân suất tống máu, tăng dung nạp với gắng sức. Hiệu quả cải thiện chức năng thất trái thường được ghi nhận sau 2-3 tháng điều trị nhưng ngừa loạn nhịp và đột tử có thể sớm hơn. Nên khởi đầu bằng liều thấp để tránh nguy cơ tụt huyết áp, giảm nhịp tim. FDA của Mỹ chỉ chấp thuận 3 thuốc là bisoprolol, carvedilol, metoprolol succinat được chỉ định trong điều trị suy tim. Ngoài ra, nebivolol cũng được châu Âu khuyến cáo sử dụng trong điều trị suy tim.
 
@@ -1351,7 +1355,7 @@ Xem bài thuốc trị tăng huyết áp.
 | Metoprolol succinat | 12,5-25 mg $\times$ 1 lần/ngày | 200 mg $\times$ 1 lần/ngày |
 | Nebivolol | 1,25 mg $\times$ 1 lần/ngày | 10 mg $\times$ 1 lần/ngày |
 
-## 2.5. Thuốc lợi tiểu
+### 2.5. Thuốc lợi tiểu
 
 Khuyến cáo sử dụng thuốc lợi tiểu cho bệnh nhân suy tim có triệu chứng sung huyết (sung huyết phổi hoặc phù ngoại vi). Thuốc lợi tiểu gây hoạt hóa hệ RAA ở bệnh nhân suy tim nhẹ, vì vậy nên kết hợp lợi tiểu với ACEi hoặc ARB.
 
@@ -1403,7 +1407,7 @@ Xem bài thuốc trị tăng huyết áp.
 | Spironolacton | 25 mg × 1 lần/ngày | 50 mg × 1 lần/ngày |
 | Finerenon | 10 mg × 1 lần/ngày | 20-40 mg × 1 lần/ngày |
 
-## 2.6. Thuốc ức chế SGLT2 (SGLT2i)
+### 2.6. Thuốc ức chế SGLT2 (SGLT2i)
 
 ### Cơ chế tác động
 
@@ -1442,7 +1446,7 @@ Bảng 2.8. SGLT2i sử dụng trong suy tim
 | Empagliflozin | 10 mg × 1 lần/ngày | 10 mg × 1 lần/ngày |
 | Sotagliflozin | 200 mg × 1 lần/ngày | 400 mg × 1 lần/ngày |
 
-## 2.7. Thuốc ức chế neprilysin phối hợp valsartan (ARNI)
+### 2.7. Thuốc ức chế neprilysin phối hợp valsartan (ARNI)
 
 ARNI (*Angiotensin Receptor-Neprilysin Inhibitor*) là phối hợp giữa thuốc ức chế neprilysin (hiện chỉ có sacubitril) và ARB (valsartan). Đây là nhóm thuốc mới được khuyến cáo sử dụng trong điều trị HFrEF.
 
@@ -1497,7 +1501,7 @@ Làm mất hoạt tính của aliskiren, làm tăng tác động và độc tín
 
 Sử dụng đồng thời với thuốc ức chế men chuyển, phụ nữ có thai.
 
-## 2.8. Thuốc ức chế kênh $\text{I}_\text{f}$
+### 2.8. Thuốc ức chế kênh $\text{I}_\text{f}$
 
 Thuốc thuộc nhóm này hiện chỉ có ivabradin. Đây là nhóm thuốc mới, thường được sử dụng trong điều trị loạn nhịp tim nhưng cũng được chỉ định trong điều trị suy tim.
 
@@ -1527,12 +1531,12 @@ Thuốc ức chế CYP3A4 làm tăng nồng độ và độc tính của ivabrad
 ## Chống chỉ định
 Suy tim mất bù cấp, huyết áp < 90/50 mmHg, nghẽn nhĩ thất độ III, nhịp tim < 60 nhịp/phút, sử dụng đồng thời với thuốc ức chế mạnh CYP3A4, phụ nữ có thai, nhồi máu cơ tim cấp, suy gan nặng.
 
-## 2.9. Hydralazin/isosorbid dinitrat
+### 2.9. Hydralazin/isosorbid dinitrat
 
 ### Cơ chế tác động
 Hydralazin là thuốc giãn động mạch trực tiếp, làm giảm sức cản mạch máu ngoại vi, từ đó giảm hậu tải cho tim. Isosorbid dinitrat là thuốc giãn tĩnh mạch, giúp giảm tiền tải, đồng thời cũng có tác dụng giãn mạch vành. Sự phối hợp này giúp giảm áp lực lên thất trái, cải thiện chức năng tim và triệu chứng suy tim.
 
-### Tác động
+Tác động
 Giảm áp lực động mạch, giảm hậu tải và tiền tải, tăng cung lượng tim, cải thiện triệu chứng suy tim, đặc biệt ở bệnh nhân suy tim mạn phân suất tống máu giảm.
 
 ### Đặc tính dược động học
@@ -1553,7 +1557,7 @@ Cần chú ý phối hợp với các thuốc hạ huyết áp khác để trán
 
 Dị ứng với thành phần thuốc.
 
-## 2.10. Vericiguat
+### 2.10. Vericiguat
 
 *Cơ chế tác động*
 
@@ -1647,7 +1651,7 @@ Bệnh van tim (nghẽn van động mạch chủ hoặc van động mạch phổ
 
 Milrinon lactat: dung dịch tiêm truyền 20 mg/80 mL, 40 mg/200 mL trong dextrose 5%, tiêm liều nạp 50 $\mu$g/kg trong 10 phút sau đó truyền tĩnh mạch liều 0,375-0,75 $\mu$g/kg/phút, tổng liều ban đầu và liều duy trì: 1,13 mg/kg/ngày.
 
-## 3.2. Dopamin, dobutamin
+### 3.2. Dopamin, dobutamin
 
 **Cơ chế tác động**
 
@@ -1819,7 +1823,7 @@ D. Ivabradin
 9. Trình bày cơ chế bù trừ trong suy tim?
 10. Nêu vai trò của thuốc lợi tiểu trong suy tim mạn và suy tim cấp?
 
-# Bài 3. THUỐC ĐIỀU TRỊ BỆNH TIM THIẾU MÁU CỤC BỘ
+## Bài 3. THUỐC ĐIỀU TRỊ BỆNH TIM THIẾU MÁU CỤC BỘ
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -1864,9 +1868,9 @@ Nguyên nhân chủ yếu là do sự cung cấp oxy của mạch vành không �
 
 NMCT (Nhồi máu cơ tim), INOCA (Ischemia with Non-Obstructive Coronary Arteries), MINOCA (Myocardial Infarction with Non-Obstructive Coronary Arteries)
 
-# 2. CÁC THUỐC TRỊ BỆNH TIM THIẾU MÁU CỤC BỘ
+## 2. CÁC THUỐC TRỊ BỆNH TIM THIẾU MÁU CỤC BỘ
 
-## 2.1. Các dẫn chất nitrat hữu cơ
+### 2.1. Các dẫn chất nitrat hữu cơ
 
 Cấu trúc hóa học:
 
@@ -1882,7 +1886,7 @@ Các nitrat hữu cơ dưới tác động của enzym chuyển hóa (aldehyd de
 
 **Hình 3.3. Cơ chế tác động của các dẫn chất nitrat hữu cơ**
 
-## Tác động
+Tác động
 - Giãn tiểu động mạch và tĩnh mạch nhưng ưu thế trên tĩnh mạch. Sự giãn tĩnh mạch làm giảm tiền tải nên góp phần giảm tiêu thụ oxy của cơ tim.
 - Tăng lưu lượng mạch vành, cải thiện tưới máu ở vùng cơ tim thiếu máu.
 - Ức chế kết tập tiểu cầu.
@@ -1890,7 +1894,7 @@ Các nitrat hữu cơ dưới tác động của enzym chuyển hóa (aldehyd de
 ## Đặc tính dược động học
 Nitroglycerin và isosorbid dinitrat khi uống bị chuyển hóa bởi enzym reductase ở gan thành nitrat vô cơ và bài tiết qua thận nên sinh khả dụng đường uống thấp và thường được sử dụng đường ngậm dưới lưỡi để tránh chuyển hóa lần đầu ở gan và cho tác dụng trị liệu nhanh. Isosorbid mononitrat không bị chuyển hóa lần đầu ở gan nên có thể sử dụng đường uống. Amyl nitrit là chất lỏng dễ bay hơi, mùi khó chịu nên ít được sử dụng và thường sử dụng ở dạng khí dung.
 
-## Chỉ định
+Chỉ định
 - Đau thắt ngực, nhồi máu cơ tim. Tác dụng chống đau thắt ngực có thể kéo dài đến 12 giờ.
 - Cơn tăng huyết áp cấp cứu do u tủy thượng thận, hẹp động mạch thận hay lóc động mạch chủ.
 - Suy tim: cơn suy tim cấp hoặc suy tim mạn tính nghiêm trọng.
@@ -1930,13 +1934,13 @@ Làm giảm huyết áp trầm trọng khi sử dụng chung với thuốc đi�
 
 *SR (Sustained-release): phóng thích kéo dài*
 
-## 2.2. Thuốc chẹn kênh $\text{Ca}^{2+}$
+### 2.2. Thuốc chẹn kênh $\text{Ca}^{2+}$
 
 ### Cơ chế tác động
 
 Chẹn kênh $\text{Ca}^{2+}$ lệ thuộc điện thế ở màng tế bào đã khử cực vì thế ngăn chặn sự mở kênh $\text{Ca}^{2+}$ sau giai đoạn khử cực. Sự giảm mạnh dòng $\text{Ca}^{2+}$ qua màng tế bào sẽ gây giãn cơ trơn mạch máu, giảm sức co bóp cơ tim (xem bài thuốc trị tăng huyết áp).
 
-### Tác động
+Tác động
 
 - Tác động trên tế bào cơ tim: verapamil, diltiazem ức chế trực tiếp sức co bóp và dẫn truyền ở cơ tim trong khi các thuốc nhóm DHP như nifedipin, amlodipin... có rất ít tác động này; nhóm DHP (đặc biệt loại có $T_{1/2}$ ngắn) có thể gây phản xạ tim nhanh (do làm giảm huyết áp) nên có thể làm nặng hơn tình trạng đau thắt ngực.
 - Trên mạch: ít tác động trên tiền tải, trong đau thắt ngực, tác động của thuốc chẹn kênh $\text{Ca}^{2+}$ gồm: giảm nhu cầu oxy của tế bào cơ tim do làm giảm hậu tải, giảm nhịp tim và sức co bóp cơ tim (nhóm non-DHP) và cải thiện phân phối oxy đến vùng cơ tim thiếu máu do làm giãn mạch vành và giảm nhịp tim.
@@ -1944,7 +1948,7 @@ Chẹn kênh $\text{Ca}^{2+}$ lệ thuộc điện thế ở màng tế bào đ�
 ## Đặc tính dược động
 Xem bài thuốc trị tăng huyết áp.
 
-## Chỉ định
+Chỉ định
 Trị đau thắt ngực, có hiệu quả với mọi dạng đau thắt ngực, đặc biệt hiệu quả với đau thắt ngực Prinzmetal nhờ làm giãn mạch vành. Các thuốc chẹn kênh $Ca^{2+}$ hầu như không có hiệu quả trong nhồi máu cơ tim.
 
 ## Tác dụng không mong muốn
@@ -1960,19 +1964,19 @@ Suy tim, nghẽn nhĩ thất độ 2-3, tụt huyết áp nặng, sốc tim, ph�
 Diltiazem dạng tác dụng dài SR, XR: uống 180-360 mg/ngày.
 Verapamil dạng SR, ER: uống 240-480 mg/ngày.
 
-## 2.3. Thuốc chẹn thụ thể $\beta$-adrenergic
+### 2.3. Thuốc chẹn thụ thể $\beta$-adrenergic
 
 ### Cơ chế tác động
 Thuốc chẹn thụ thể $\beta$-adrenergic đối kháng cạnh tranh với epinerphrin, norepinephrin trên thụ thể $\beta_1$ ở tim, do đó làm giảm nhịp tim, giảm sức co bóp cơ tim và giảm nhu cầu oxy của cơ tim. Thuốc làm kéo dài thời gian tâm trương nên tăng tưới máu động mạch vành, làm tăng cung cấp oxy cơ tim. Ngoài ra, thuốc cũng làm giảm tái cấu trúc cơ tim do giảm sức căng thành thất trái (xem bài thuốc trị tăng huyết áp).
 
-### Tác động
+Tác động
 - Làm giảm tiêu thụ oxy của cơ tim khi nghỉ ngơi lẫn khi gắng sức do làm giảm sức co bóp cơ tim, giảm nhịp tim và giảm huyết áp tâm thu.
 - Làm giảm mức độ trầm trọng và tần suất xảy ra cơn đau thắt ngực khi gắng sức và cải thiện tỷ lệ sống cho bệnh nhân sau nhồi máu cơ tim.
 
 ### Đặc tính dược động
 Xem bài thuốc trị tăng huyết áp.
 
-### Chỉ định
+Chỉ định
 - Hiệu quả với mọi dạng đau thắt ngực, ngoại trừ đau thắt ngực Prinzmetal. Propranolol, timolol, nadolol, metoprolol là những thuốc có tác dụng bảo vệ tim và thường hay được chỉ định.
 
 - Đối với bệnh nhân nhồi máu cơ tim, các thuốc chẹn thụ thể $\beta$-adrenergic (loại không có hoạt tính giao cảm nội tại) cần được chỉ định ngay để hạn chế tử vong và tiếp tục sử dụng vô thời hạn nếu dung nạp tốt.
@@ -1989,7 +1993,7 @@ Xem bài thuốc trị tăng huyết áp.
 
 Xem bài thuốc trị tăng huyết áp.
 
-## 2.4. Ranolazin
+### 2.4. Ranolazin
 
 ### Cơ chế tác động
 
@@ -2006,7 +2010,7 @@ Xem bài thuốc trị tăng huyết áp.
 
 **Hình 3.4. Cơ chế tác động của ranolazin**
 
-### Tác động
+Tác động
 
 Giảm sức căng của thất do đó cải thiện lưu lượng mạch vành, đặc biệt vùng trong tim nhưng không tác động đến nhịp tim và huyết áp động mạch (khác thuốc chẹn thụ thể $\beta$-adrenergic, thuốc chẹn kênh $\text{Ca}^{2+}$).
 
@@ -2031,7 +2035,7 @@ Thuốc ức chế $\text{CYP3A4}$ có thể làm tăng nồng độ ranolazin t
 
 Thuốc có thể gây kéo dài khoảng QT vì thế chống chỉ định ở bệnh nhân có kéo dài khoảng QT, phối hợp với các thuốc gây ức chế $\text{CYP3A4}$.
 
-## 2.5. Trimetazidin
+### 2.5. Trimetazidin
 
 **Cơ chế tác động**
 
@@ -2070,7 +2074,7 @@ Thuốc gây tương tác với các thuốc ức chế MAO.
 
 Chống chỉ định sử dụng nếu bệnh nhân bị bệnh Parkinson hoặc suy thận với GFR $< 30$ mL/phút.
 
-## 2.6. Nicorandil
+### 2.6. Nicorandil
 
 *Cơ chế tác động*
 
@@ -2114,13 +2118,13 @@ Corticosteroid, NSAID: loét đường tiêu hóa.
 
 Quá mẫn với nicorandil, sốc, hạ huyết áp nặng, hoặc rối loạn chức năng thất trái với áp lực đổ đầy thất trái thấp hoặc mất bù tim; sử dụng đồng thời với thuốc ức chế PDE5 và kích thích sGC do có thể dẫn đến hạ huyết áp nghiêm trọng; phù phổi cấp.
 
-## 2.7. Ivabradin
+### 2.7. Ivabradin
 
 Ivabradin có tác động làm giảm nhịp tim, từ đó giúp giảm nhu cầu oxy của cơ tim và kiểm soát triệu chứng đau thắt ngực (xem bài thuốc trị suy tim).
 
 Cân nhắc sử dụng ivabradin khi bệnh nhân không dung nạp với thuốc chẹn thụ thể $\beta$-adrenergic và/hoặc thuốc chẹn kênh $Ca^{2+}$ hoặc khi các triệu chứng đau thắt ngực chưa được kiểm soát. Không nên dùng chung ivabradin với thuốc chẹn kênh $Ca^{2+}$ nhóm non-DHP (verapamil, diltiazem).
 
-## 2.8. Thuốc tiêu sợi huyết
+### 2.8. Thuốc tiêu sợi huyết
 
 Plasmin là một chất nội sinh có tác dụng phân hủy fibrin của huyết khối. Thuốc làm tan huyết khối (như tenecteplase, alteplase, reteplase...) sẽ hoạt hóa plasminogen thành plasmin, từ đó giúp tiêu huyết khối và tái tưới máu mạch vành (xem bài thuốc điều trị rối loạn đông máu).
 
@@ -2128,13 +2132,13 @@ Thuốc được khuyến cáo sử dụng cho bệnh nhân được chẩn đo�
 
 Trong trường hợp sử dụng thuốc làm tan huyết khối thất bại hoặc khi xuất hiện tái tắc nghẽn hay tái nhồi máu cơ tim ST chênh lên, bệnh nhân cần được chụp mạch vành và can thiệp PCI ngay. Thuốc chống kết tập tiểu cầu như aspirin và clopidogrel được khuyến cáo sử dụng phối hợp giúp giảm nguy cơ biến cố tim mạch và tử vong. Ngoài ra, thuốc chống đông đường tiêm như enoxaparin cũng được khuyến cáo phối hợp đồng thời đến khi được tái tưới máu (nếu có) hoặc trong thời gian bệnh nhân nằm viện (tối đa 8 ngày).
 
-## 2.9. Thuốc chống đông
+### 2.9. Thuốc chống đông
 
 Thuốc chống đông ức chế sự hình thành cục máu đông, từ đó ngăn chặn hình thành huyết khối, giúp phòng ngừa tắc nghẽn trong lòng mạch (xem bài Thuốc điều trị rối loạn đông máu).
 
 Nếu bệnh nhân có chỉ định dùng thuốc chống đông đường uống dài hạn (thường do rung nhĩ), liệu pháp bộ ba (*Triple Antithrombotic Therapy* - TAT) gồm thuốc chống đông đường uống + aspirin + clopidogrel được khuyến cáo trong tối đa 1 tuần sau đợt cấp/PCI. Bệnh nhân sẽ chuyển sang liệu pháp chống huyết khối đôi (*Dual Antithrombotic Therapy* - DAT) trong tối đa 12 tháng (6 tháng nếu bệnh nhân không có nguy cơ thiếu máu cục bộ cao) và đơn trị với thuốc chống đông đường uống sau đó.
 
-## 2.10. Thuốc chống kết tập tiểu cầu
+### 2.10. Thuốc chống kết tập tiểu cầu
 
 Thuốc chống kết tập tiểu cầu ức chế sự hoạt hóa tiểu cầu, làm ngăn chặn hình thành huyết khối, từ đó giúp phòng ngừa các biến cố tim mạch (xem bài Thuốc điều trị rối loạn đông máu).
 
@@ -2227,7 +2231,7 @@ Nếu phối hợp chẹn kênh $Ca^{2+}$ và nitrat không kiểm soát đượ
 9. Trình bày cơ chế tác động của nhóm nitrat hữu cơ?
 10. Trình bày cơ chế tác động của nhóm chẹn kênh calci?
 
-# Bài 4. THUỐC ĐIỀU TRỊ LOẠN NHỊP TIM
+## Bài 4. THUỐC ĐIỀU TRỊ LOẠN NHỊP TIM
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -2260,7 +2264,7 @@ Tim co bóp một cách đều đặn để tống máu vào các động mạch
 
 - Dẫn truyền ở tim: kích thích xuất phát từ nút xoang, dẫn truyền xuống 2 nhĩ, sau đó đến nút nhĩ-thất; tiếp tục theo bó His đến mạng Purkinje để kích thích 2 thất.
 
-## 1.3. Đặc tính sinh lý cơ bản của cơ tim
+### 1.3. Đặc tính sinh lý cơ bản của cơ tim
 
 Tính hưng phấn: tế bào ở nút xoang phát sinh xung động; xung động được dẫn truyền đến nút nhĩ thất và mạng sợi Purkinje. Đáp ứng với xung động này chính là sự co thắt của tế bào cơ ở nhĩ và thất làm cho tim co bóp.
 
@@ -2374,16 +2378,16 @@ Bảng 4.1. Phân loại các thuốc trị loạn nhịp tim
 | VI | Chẹn connexin (Cx) giảm kết nối giữa các tế bào và sự lan truyền điện thế hoạt động (Cx40: tâm nhĩ, nút nhĩ thất; Cx43: tâm nhĩ, tâm thất; Cx45: nút xoang, nút nhĩ thất và các bó dẫn truyền) | Giảm dẫn truyền trong tâm thất và tâm nhĩ, giảm dẫn truyền qua đường phụ, giảm dẫn truyền nút nhĩ-thất | Đang nghiên cứu |
 | VII | ACEi, ARB, omega-3, statin tác động lên sự tái cấu trúc tim (viêm, xơ hóa, phì đại) và thay đổi điện sinh lý | Làm giảm các biến đổi tái cấu trúc tim và thay đổi điện sinh lý | Captopril, ramipril... <br> Losartan, candesartan... <br> Acid eicosapentaenoic (EPA), <br> Acid docosahexaenoic (DHA), <br> Acid docosapentaenoic (DPA) <br> Rosuvastatin... |
 
-## 2.1. Nhóm 0: thuốc chẹn kênh HCN
+### 2.1. Nhóm 0: thuốc chẹn kênh HCN
 
 Ivabradin chẹn kênh HCN (kênh $I_f$) ở nút xoang gây giảm dòng $\text{Na}^+$ đi vào tế bào, từ đó giảm tần số phát xung của nút xoang, vì thế có tác động điều hòa nhịp tim. Dù không phải chỉ định chính, thuốc có thể được sử dụng để điều trị nhịp nhanh xoang.
 
-## 2.2. Nhóm I: thuốc chẹn kênh $\text{Na}^+$
+### 2.2. Nhóm I: thuốc chẹn kênh $\text{Na}^+$
 
 ### Cơ chế tác động
 Nhóm I bao gồm các thuốc ức chế dòng $\text{Na}^+$ nhanh đi vào tế bào cơ tim, đặc biệt ở pha 0 của điện thế hoạt động, qua đó làm giảm tốc độ khử cực, tăng ngưỡng khử cực, giảm hình thành điện thế hoạt động, làm chậm dẫn truyền và kéo dài thời kỳ trơ hiệu quả.
 
-### Tác động
+Tác động
 - Giảm phát nhịp lạc chỗ ở nhĩ, thất.
 - Giảm nhịp nhanh trở lại.
 - Kéo dài thời kỳ trơ.
@@ -2391,7 +2395,7 @@ Nhóm I bao gồm các thuốc ức chế dòng $\text{Na}^+$ nhanh đi vào t�
 ### Đặc tính dược động học
 Nhóm Ia và Ic thường có $T_{1/2}$ dài, gắn protein huyết tương cao. Nhóm Ib (như lidocain) có $T_{1/2}$ ngắn, chủ yếu dùng đường tiêm. Nhóm Id (ranolazin) có sinh khả dụng tốt qua đường uống, $T_{1/2}$ trung bình ($\sim 7$ giờ).
 
-### Chỉ định
+Chỉ định
 Do làm tăng nhịp xoang và tăng dẫn truyền nhĩ-thất nên cần phải phối hợp với thuốc chẹn thụ thể $\beta$-adrenergic hoặc chẹn kênh $\text{Ca}^{2+}$.
 
 - Nhóm Ia thường được chỉ định trong loạn nhịp nhanh thất và trên thất.
@@ -2429,7 +2433,7 @@ Suy tim mất bù, nhồi máu cơ tim gần đây (đặc biệt nhóm Ic), ngh
 | **Nhóm Id** | | | |
 | Ranolazin | PO: 500 mg $\times$ 2 lần/ngày | Có thể tăng lên 1.000 mg $\times$ 2 lần/ngày nếu dung nạp tốt | Buồn nôn, chóng mặt, táo bón, kéo dài QT |
 
-## 2.3. Nhóm II: thuốc tác động lên hệ thần kinh tự chủ
+### 2.3. Nhóm II: thuốc tác động lên hệ thần kinh tự chủ
 
 ### Nhóm IIa: thuốc chẹn thụ thể $\beta$-adrenergic
 
@@ -2437,7 +2441,7 @@ Suy tim mất bù, nhồi máu cơ tim gần đây (đặc biệt nhóm Ic), ngh
 
 Chẹn thụ thể $\beta$-adrenergic trên tim nên làm giảm cAMP.
 
-#### Tác động
+Tác động
 
 - Trên tim: giảm nhịp xoang, giảm tốc độ dẫn truyền do đó ức chế cơ chế “nhịp nhanh trở lại”, giảm tạo nhịp bất thường, tăng thời gian hồi phục thế hoạt động, tăng thời gian trơ.
 - Trên màng tế bào: có hoạt tính ổn định màng.
@@ -2563,7 +2567,7 @@ Bảng 4.3. Thuốc trị loạn nhịp tim nhóm II
 | **Nhóm IIe** | | |
 | Adenosin | Hoạt hóa kênh K⁺, ức chế kênh Ca²⁺ | Nhịp nhanh thất, trên thất<br>IV: khởi đầu 6 mg bolus nhanh, có thể tăng lên 12 mg |
 
-## 2.4. Nhóm III: thuốc chẹn kênh $K^+$
+### 2.4. Nhóm III: thuốc chẹn kênh $K^+$
 
 ### Nhóm IIIa: thuốc chẹn kênh $K^+$ phụ thuộc điện thế
 
@@ -2571,12 +2575,12 @@ Bảng 4.3. Thuốc trị loạn nhịp tim nhóm II
 
 Chẹn kênh $K^+$ phụ thuộc điện thế, đặc biệt là các kênh $I_{Kr}$ ($Kv11.1$), $I_{Ks}$ ($Kv7.1$), $I_{Kur}$ ($Kv1.5$), và $I_{to1}$ ($Kv1.4/Kv4.2$) trong tế bào cơ nhĩ, thất, Purkinje. Kết quả là kéo dài thời gian trơ.
 
-#### Tác động
+Tác động
 
 - Kéo dài thời gian trơ.
 - Amiodaron còn làm chậm nhịp xoang và dẫn truyền nhĩ-thất.
 
-#### Chỉ định
+Chỉ định
 
 Rung nhĩ, cuồng nhĩ, nhịp nhanh thất, rối loạn nhịp liên quan hội chứng Wolff-Parkinson-White, ngoại tâm thu thất, rung thất.
 
@@ -2662,7 +2666,7 @@ Nhóm IVc, IVd, IVe hiện chưa có thuốc nào lưu hành, đang trong quá t
 | Bepridil | PO: 200 mg/ngày | Có thể tăng lên 400 mg/ngày | Kéo dài QT, nguy cơ xoắn đỉnh, loạn nhịp thất, chóng mặt, buồn nôn |
 | **Nhóm IVb (Flecainid, propafenon - xem nhóm Ic)** | | | |
 
-## 2.6. Các thuốc trị loạn nhịp tim khác
+### 2.6. Các thuốc trị loạn nhịp tim khác
 
 Ngoài những nhóm kể trên, nhóm V, VI hiện cũng đang trong quá trình nghiên cứu: *N*-(p-amylcinnamoyl) anthranilic acid và carbenoxolon. Nhóm VII trong phân loại gồm những nhóm thuốc sau: ACEi, ARB, omega-3 và statin.
 
@@ -2724,7 +2728,7 @@ $\text{K}^+$: tạo thế nghỉ và ổn định màng được sử dụng tro
 
 10. Trình bày phân loại các nhóm trị loạn nhịp tim?
 
-# Bài 5. THUỐC ĐIỀU TRỊ RỐI LOẠN ĐÔNG MÁU
+## Bài 5. THUỐC ĐIỀU TRỊ RỐI LOẠN ĐÔNG MÁU
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -2805,9 +2809,9 @@ Chỉ số nhạy cảm quốc tế $\text{ISI}$ (*International Sensitivity Ind
 
 aPTT (*Activated Partial Thromboplastin Time*): thời gian hoạt hóa một phần thromboplastin, là chỉ số để theo dõi rối loạn cầm máu nhằm đo thời gian tạo thành khối fibrin sau khi cho $\text{Ca}^{2+}$, phospholipid và các hạt tích điện âm vào huyết tương được chống đông bằng citrat. Bình thường $\text{aPTT} = 25-35$ giây, $\text{aPTT}$ kéo dài khi thiếu các yếu tố đông máu thuộc chu trình nội sinh (kininogen, prekallikrein, yếu tố $\text{VIII}$, $\text{IX}$, $\text{XI}$ và $\text{XII}$) hay chu trình đông máu chung (yếu tố $\text{V}$, $\text{X}$, prothrombin) và fibrinogen. Trong thực hành lâm sàng, $\text{aPTT}$ được dùng để theo dõi tác dụng chống đông của heparin.
 
-# 2. CÁC THUỐC TÁC ĐỘNG LÊN QUÁ TRÌNH ĐÔNG MÁU
-## 2.1. Thuốc chống đông máu
-### 2.1.1. Thuốc chống đông dạng tiêm
+## 2. CÁC THUỐC TÁC ĐỘNG LÊN QUÁ TRÌNH ĐÔNG MÁU
+### 2.1. Thuốc chống đông máu
+#### 2.1.1. Thuốc chống đông dạng tiêm
 
 **Heparin**
 
@@ -2884,7 +2888,7 @@ Các thuốc chống đông đường tiêm khác
 
 năng thận hoặc phổi sau khi ghép tế bào gốc tạo máu. Liều dùng thường là 6,25 mg/kg truyền tĩnh mạch mỗi 6 giờ (tổng liều 25 mg/kg/ngày) trong ít nhất 21 ngày. Không dùng đồng thời với các thuốc chống đông máu toàn thân hoặc thuốc ly giải fibrin do làm tăng nguy cơ chảy máu.
 
-## 2.1.2. Thuốc chống đông đường uống
+#### 2.1.2. Thuốc chống đông đường uống
 
 ### Warfarin
 
@@ -2901,7 +2905,7 @@ Warfarin là dẫn chất của 4-hydroxycoumarin, có tác dụng đối kháng
 
 [Hình: Hình 5.4. Cơ chế tác động của warfarin qua ức chế vitamin K epoxid reductase]
 
-#### Tác động
+Tác động
 
 Ở liều điều trị, warfarin làm giảm từ 3-50% tổng lượng các yếu tố đông máu. Tác động ức chế của warfarin xảy ra chậm (sau khoảng 1,5-3 ngày) vì thế cần sử dụng đồng thời các thuốc chống đông dạng tiêm tác dụng nhanh như heparin hay heparin trọng lượng thấp. Warfarin được sử dụng ở dạng hỗn hợp đồng phân R và S trong đó dạng R có hoạt tính yếu và dạng S có hoạt tính mạnh.
 
@@ -2909,7 +2913,7 @@ Warfarin là dẫn chất của 4-hydroxycoumarin, có tác dụng đối kháng
 
 Warfarin được hấp thu hoàn toàn sau khi uống, tiêm hay đặt trực tràng, đạt nồng độ đỉnh sau 2-8 giờ và gắn đến 99% vào protein huyết tương. Warfarin được chuyển hóa ở gan và đào thải qua nước tiểu và phân với $T_{1/2}$ khoảng 25-60 giờ, thời gian tác động của warfarin kéo dài từ 2-5 ngày.
 
-## Chỉ định
+Chỉ định
 
 Warfarin được sử dụng để ngừa sự tiến triển hay tái phát huyết khối tĩnh mạch sâu hay tắc mạch phổi, kể cả ở bệnh nhân phẫu thuật chỉnh hình hay sản phụ khoa, ngừa nghẽn mạch trong nhồi máu cơ tim cấp, sử dụng van tim nhân tạo, rung nhĩ mạn.
 
@@ -2999,7 +3003,7 @@ Chảy máu, rối loạn tiêu hóa, tăng men gan, dabigatran có thể gây v
 
 *Andexanet alfa* là một protein tái tổ hợp như một yếu tố Xa nhưng không có hoạt tính đông máu, có khả năng gắn và trung hòa các thuốc ức chế yếu tố Xa như rivaroxaban và apixaban. Thuốc được sử dụng để đảo ngược tác dụng chống đông trong các tình huống cấp cứu chảy máu nặng do 2 thuốc này gây ra.
 
-## 2.2. Thuốc tiêu sợi huyết (thuốc ly giải fibrin)
+### 2.2. Thuốc tiêu sợi huyết (thuốc ly giải fibrin)
 
 Thuốc làm tan huyết khối được sử dụng để phân hủy huyết khối và làm thông mạch máu bị tắc nghẽn. Thuốc thường được chỉ định trong điều trị nhồi máu cơ tim cấp, đột quỵ thiếu máu não cấp và các trường hợp tắc nghẽn mạch phổi hoặc huyết khối động mạch ngoại biên hay huyết khối tĩnh mạch xa. Các thuốc này bao gồm:
 
@@ -3050,7 +3054,7 @@ Defibrotid, thuốc chống đông (warfarin, apixaban...) làm tăng nguy cơ x
 *Chống chỉ định*
 Bệnh nhân có tiền quá mẫn thuốc, xuất huyết, tiền sử đột quỵ, phình mạch và vừa có phẫu thuật nội sọ.
 
-## 2.3. Thuốc chống kết tập tiểu cầu
+### 2.3. Thuốc chống kết tập tiểu cầu
 
 Các tiểu cầu là các tế bào đầu tiên kết tập tại vị trí bị tổn thương trên mạch máu để tạo nút cầm máu và tiểu cầu cũng là một tác nhân quan trọng trong sinh lý bệnh huyết khối động mạch như nhồi máu cơ tim cấp, đột quỵ và huyết khối mạch ngoại biên.
 
@@ -3083,7 +3087,7 @@ AMP: adenosin monophosphat
 PAR1: thụ thể hoạt hóa protease 1
 PDE: phosphodiesterase]
 
-## 2.3.1. Aspirin
+#### 2.3.1. Aspirin
 
 Là thuốc chống kết tập tiểu cầu được sử dụng rộng rãi nhất.
 *Cơ chế tác động*
@@ -3113,7 +3117,7 @@ Chống chỉ định
 
 Chống chỉ định sử dụng aspirin ở bệnh nhân có tiền sử dị ứng với aspirin, đặc biệt các trường hợp gây co thắt phế quản và bệnh nhân có tiền sử loét dạ dày-tá tràng.
 
-## 2.3.2. Thuốc đối kháng thụ thể $\text{P2Y}_{12}$ (thuốc đối kháng thụ thể ADP)
+#### 2.3.2. Thuốc đối kháng thụ thể $\text{P2Y}_{12}$ (thuốc đối kháng thụ thể ADP)
 
 **Thuốc đối kháng thụ thể $\text{P2Y}_{12}$ không thuận nghịch: nhóm thienopyridin**
 
@@ -3271,7 +3275,7 @@ D. Ức chế ADP
 
 10. Trình bày cơ chế của các nhóm thuốc kết tập tiểu cầu?
 
-# Bài 6. THUỐC ĐIỀU TRỊ RỐI LOẠN LIPID HUYẾT
+## Bài 6. THUỐC ĐIỀU TRỊ RỐI LOẠN LIPID HUYẾT
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -3311,7 +3315,7 @@ Bảng 6.1. Phân loại chỉ số lipid huyết
 | 200-499 | Cao |
 | $\ge 500$ | Rất cao |
 
-## 1.2. Lipoprotein và sự vận chuyển lipid trong máu
+### 1.2. Lipoprotein và sự vận chuyển lipid trong máu
 
 Lipoprotein là những phần tử có dạng hình cầu với phần lõi là các lipid kỵ nước (chứa triglycerid, cholesterol ester), được bao quanh bởi một lớp vỏ ưa nước (chứa phospholipid, cholesterol ở dạng tự do và các apolipoprotein). Lipoprotein có nhiệm vụ vận chuyển cholesterol, triglycerid và những tiểu phân lipid khác đi khắp cơ thể để cung cấp lipid cho hoạt động của tế bào.
 
@@ -3326,7 +3330,7 @@ Bảng 6.2. Đặc tính của các lipoprotein
 | HDL | 7-20 | 1,063-1,210 | apoA, apoC, apoE | Tổng hợp ở gan và ruột |
 | Lp(a) | 20-30 | 1,05-1,09 | apoB100, apo(a) | Tổng hợp ở gan |
 
-## 1.3. Các biến chứng do rối loạn lipid huyết
+### 1.3. Các biến chứng do rối loạn lipid huyết
 
 Rối loạn lipid huyết là nguyên nhân chính gây xơ vữa động mạch. Xơ vữa động mạch xảy ra ở màng trong của các động mạch lớn và vừa (có đường kính ngoài từ 3 mm trở lên). Thành phần chính của mảng xơ vữa là lipid và các sợi mô liên kết. LDL là yếu tố chính gây xơ vữa động mạch do LDL chứa nhiều cholesterol và kích thước của LDL đủ nhỏ để thấm qua lớp tế bào nội mô, gây tích lũy lipid trên thành mạch. Ngoài LDL, lipoprotein (a) cũng là yếu tố nguy cơ gây xơ vữa động mạch.
 
@@ -3334,7 +3338,7 @@ Ngược lại với LDL, HDL lại là yếu tố ngăn ngừa quá trình xơ 
 
 Xơ vữa động mạch có thể gây các biến chứng như nhồi máu cơ tim, đột quỵ và bệnh động mạch ngoại biên. Đây là những nguyên nhân gây tỷ lệ tử vong cao do biến cố tim mạch.
 
-## 1.4. Chuyển hóa lipid huyết
+### 1.4. Chuyển hóa lipid huyết
 
 Sự chuyển hóa lipid trong cơ thể được diễn ra theo 2 chu trình: chu trình ngoại sinh và chu trình nội sinh.
 
@@ -3346,9 +3350,9 @@ Cholesterol và triglycerid trong thức ăn sau khi được hấp thu ở đư
 
 Cholesterol và các triglycerid mới được tổng hợp ở gan sẽ được vận chuyển dưới dạng VLDL đến mô mỡ và cơ. Ở những nơi này, triglycerid sẽ được thủy phân để tạo ra acid béo cung cấp cho mô mỡ và cơ như ở chu trình ngoại sinh. Trong quá trình này, VLDL sẽ có kích thước giảm dần để chuyển thành IDL và LDL, nhưng thành phần cholesterol ester vẫn còn nguyên vẹn. IDL sau đó sẽ được các tế bào gan tiếp nhận, LDL tiếp tục vận chuyển cholesterol đến các tế bào và là nguồn cung cấp cholesterol chính cho các tế bào tổng hợp các hormon steroid, acid mật và màng tế bào. Ngoài ra, cholesterol tự do ở VLDL, IDL và LDL sẽ được ester hóa với các acid béo rồi chuyển vào HDL nhờ tác động của một protein vận chuyển CETP (*Cholesterol Ester Transfer Protein*).
 
-# 2. NGUYÊN NHÂN GÂY RỐI LOẠN LIPID HUYẾT
+## 2. NGUYÊN NHÂN GÂY RỐI LOẠN LIPID HUYẾT
 
-## 2.1. Rối loạn lipid huyết tiên phát
+### 2.1. Rối loạn lipid huyết tiên phát
 
 Thường là do đột biến các gen mã hóa cho các apolipoprotein hay LDL-R. Các trường hợp này thường có nồng độ LDL trong máu tăng rất cao kèm theo các biểu hiện như u vàng, xơ vữa động mạch (Bảng 6.3).
 
@@ -3383,7 +3387,7 @@ Rối loạn lipid huyết thứ phát thường do hậu quả của các bện
 
 Theo khuyến cáo của VNHA 2024, việc điều trị rối loạn lipid huyết chủ yếu nhắm đến kiểm soát cholesterol (đặc biệt là LDL-C), triglycerid và luôn luôn thực hiện song hành 2 biện pháp: không dùng thuốc và dùng thuốc. Bệnh nhân cần được đánh giá các yếu tố nguy cơ tim mạch để phân tầng và xác định mục tiêu điều trị. Về lối sống, bệnh nhân được khuyến cáo không tiếp xúc với khói thuốc ở bất kỳ dạng nào và cần có chế độ ăn lành mạnh: giảm chất béo bão hòa, sử dụng sản phẩm từ ngũ cốc nguyên hạt, rau, trái cây và cá. Ngoài ra, tập thể dục (150 phút/tuần), kiểm soát cân nặng, huyết áp và đái tháo đường cũng được khuyến cáo kèm theo trong kiểm soát rối loạn lipid huyết. Dưới đây là các nhóm thuốc có tác động kiểm soát lipid huyết.
 
-## 3.1. Thuốc ức chế HMG-CoA reductase (nhóm statin)
+### 3.1. Thuốc ức chế HMG-CoA reductase (nhóm statin)
 
 HMG-CoA reductase (3-Hydroxy-3-Methylglutaryl-Coenzym A reductase) là một enzym chịu trách nhiệm xúc tác cho phản ứng sinh tổng hợp cholesterol ở gan, được mô tả theo Hình 6.1.
 
@@ -3395,7 +3399,7 @@ Các thuốc nhóm statin có cấu trúc tương tự HMG-CoA, vì thế ức c
 
 **Hình 6.1.** Cơ chế tác động của statin lên quá trình tổng hợp cholesterol
 
-### Tác động
+Tác động
 
 Các statin có thể làm giảm nồng độ LDL từ 20-60% và triglycerid từ 10-40%; ngoài ra statin còn có tác dụng làm tăng HDL từ 5-15%. Chế độ trị liệu bằng statin cũng làm giảm tỷ lệ tử vong do bệnh mạch vành, giảm nguy cơ gây bệnh tim mạch, xơ vữa động mạch.
 
@@ -3403,7 +3407,7 @@ Các statin có thể làm giảm nồng độ LDL từ 20-60% và triglycerid t
 
 Hấp thu tương đối tốt qua đường tiêu hóa, phần lớn chuyển hóa lần đầu ở gan, đạt nồng độ đỉnh trong máu sau 2-4 giờ, đào thải qua gan, thận.
 
-### Chỉ định
+Chỉ định
 
 - Rối loạn lipid huyết: bổ sung cho chế độ ăn kiêng và các liệu pháp không dùng thuốc khác (như tập thể dục, giảm cân) trong bệnh lý tăng cholesterol huyết tiên phát hoặc rối loạn lipid huyết hỗn hợp; bệnh nhi từ 10 đến 17 tuổi bị tăng cholesterol huyết gia đình kiểu dị hợp tử (*Heterozygous Familial Hypercholesterolemia* - HeFH) nhằm làm giảm lượng cholesterol toàn phần, LDL-cholesterol và ApoB; rối loạn beta lipoprotein máu nguyên phát; người lớn có tăng triglycerid.
 
@@ -3454,7 +3458,7 @@ Bảng 6.6. Phân loại statin theo cường độ tác động
 
 Chú thích: liều in nghiêng biểu thị các liều statin đã được sử dụng trong các thử nghiệm lâm sàng ngẫu nhiên có đối chứng, chứng minh hiệu quả làm giảm các biến cố tim mạch chính.
 
-## 3.2. Nhựa gắn với acid mật (resin)
+### 3.2. Nhựa gắn với acid mật (resin)
 
 Các resin là những nhựa trao đổi ion có bản chất polymer, ít được hấp thu sau khi uống. Hiện nay có 3 chất được sử dụng rộng rãi nhất trong điều trị rối loạn lipid huyết là cholestyramin, colestipol và colesevelam.
 
@@ -3494,7 +3498,7 @@ Cản trở sự hấp thu của nhiều thuốc khác như digoxin, warfarin, k
 
 Nồng độ triglycerid huyết cao hơn $400\text{ mg/dL}$, tắc mật, tiền sử viêm tụy do tăng triglycerid huyết, tiền sử tắc ruột.
 
-## 3.3. Dẫn xuất acid fibric (fibrat)
+### 3.3. Dẫn xuất acid fibric (fibrat)
 
 **Cơ chế tác động**
 
@@ -3554,7 +3558,7 @@ Thuốc điển hình trong nhóm
 - Ciprofibrat: liều hàng ngày 100 mg/ngày.
 - Pemafibrat: liều 0,1-0,2 mg x 2 lần/ngày.
 
-## 3.4. Acid nicotinic (Niacin)
+### 3.4. Acid nicotinic (Niacin)
 
 Cơ chế tác động
 
@@ -3567,7 +3571,7 @@ Niacin làm giảm phóng thích acid béo tự do từ mô mỡ và giảm tổ
 
 Hình 6.4. Cơ chế tác động của niacin
 
-### Tác động
+Tác động
 
 Ở liều điều trị, niacin làm giảm nhanh chóng VLDL (20-80%) sau vài ngày, làm giảm LDL (10-15%) chậm hơn sau vài tuần. Khi phối hợp niacin với các resin, tác dụng làm giảm LDL có thể đạt từ 40-60% và khi phối hợp niacin với resin và statin, tác dụng làm giảm LDL có thể đạt trên 70%.
 
@@ -3575,7 +3579,7 @@ Hình 6.4. Cơ chế tác động của niacin
 
 Niacin được hấp thu dễ dàng qua đường uống và đạt nồng độ đỉnh trong máu sau khoảng 1 giờ, $T_{1/2}$ khoảng 1 giờ.
 
-### Chỉ định
+Chỉ định
 
 Hỗ trợ trị liệu cho statin và fibrat trong điều trị rối loạn lipid huyết. Liều tối đa là 2 g/ngày đối với dạng phóng thích kéo dài và 6 g/ngày đối với dạng phóng thích tức thời, uống sau ăn. Để hạn chế tác động bất lợi nên chỉ định liều khởi đầu thấp (100 mg $\times$ 3 lần/ngày, dạng phóng thích tức thời) và tăng dần liều mỗi tuần cho đến khi đạt liều điều trị mong muốn.
 
@@ -3591,7 +3595,7 @@ Làm tăng tác động giãn mạch của thuốc chẹn thụ thể $\alpha$-a
 
 Loét dạ dày, bệnh gan mạn tính, phụ nữ có thai.
 
-## 3.5. Ezetimib
+### 3.5. Ezetimib
 
 ### Cơ chế tác động
 
@@ -3601,7 +3605,7 @@ Ezetimib ngăn chặn sự vận chuyển cholesterol qua ruột do ức chế p
 
 **Hình 6.5. Cơ chế tác động của ezetimib**
 
-### Tác động
+Tác động
 
 Làm giảm LDL (18-22%), triglycerid (0-5%) và tăng HDL (0-2%).
 
@@ -3609,7 +3613,7 @@ Làm giảm LDL (18-22%), triglycerid (0-5%) và tăng HDL (0-2%).
 
 Sinh khả dụng dao động, đạt nồng độ đỉnh sau 4-12 giờ, gắn protein huyết tương > 99%, chuyển hóa qua phản ứng glucuronid hóa với $T_{1/2}$ khoảng 22 giờ.
 
-### Chỉ định
+Chỉ định
 
 Đơn trị liệu hoặc phối hợp với statin kết hợp cùng chế độ ăn trong điều trị tăng cholesterol tiên phát. Phối hợp với fenofibrat cùng chế độ ăn trong điều trị tăng lipid hỗn hợp. Liều sử dụng là 10 mg × 1 lần/ngày vào bất kỳ lúc nào.
 
@@ -3625,7 +3629,7 @@ Cyclosporin làm tăng nồng độ ezetimib.
 
 Đang có bệnh gan hoặc tăng enzym gan không rõ nguyên nhân.
 
-## 3.6. Acid bempedoic
+### 3.6. Acid bempedoic
 
 ### Cơ chế tác động
 
@@ -3652,9 +3656,9 @@ Tăng acid uric, đau gân, tăng men gan.
 **Chống chỉ định**
 Phụ nữ có thai, cho con bú, dùng chung với simvastatin với liều trên 40 mg/ngày.
 
-## 3.7. Các thuốc thế hệ mới
+### 3.7. Các thuốc thế hệ mới
 
-### 3.7.1. Mipomersen
+#### 3.7.1. Mipomersen
 
 *Cơ chế tác động*
 Mipomersen là một antisen oligonucleotid bắt cặp đặc hiệu với mARN mã hóa apoB-100. Phức hợp lai ARN-ADN này bị nhận diện bởi RNase H, dẫn đến phân hủy apoB-100 mRNA. Kết quả là ức chế dịch mã và tế bào không tổng hợp được apoB-100, từ đó làm giảm tổng hợp các lipoprotein chứa apoB-100 (Hình 6.7).
@@ -3694,7 +3698,7 @@ Tăng men gan, gan nhiễm mỡ.
 
 Bệnh gan hoạt động, ALT hoặc AST tăng hơn 3 lần giới hạn bình thường.
 
-## 3.7.2. Thuốc ức chế PCSK9
+#### 3.7.2. Thuốc ức chế PCSK9
 
 ### Cơ chế tác động
 
@@ -3733,7 +3737,7 @@ Viêm mũi họng, đau lưng, nhức đầu.
 
 Bệnh nhân có tiền sử phản ứng quá mẫn với thuốc.
 
-### 3.7.3. Inclisiran
+#### 3.7.3. Inclisiran
 
 **Cơ chế tác động**
 
@@ -3743,13 +3747,13 @@ Inclisiran là siRNA nhỏ mạch kép, một sợi đơn sẽ liên kết và t
 
 **Hình 6.9. Cơ chế tác động của inclisiran**
 
-### Tác động
+Tác động
 Giảm LDL-C, giảm lipoprotein (a), giảm triglycerid và tăng nhẹ HDL.
 
 ### Dược động học
 Sau khi tiêm dưới da, thuốc đạt nồng độ đỉnh trong 4 giờ, $T_{1/2} \sim 9$ giờ.
 
-### Chỉ định
+Chỉ định
 Tăng cholesterol nguyên phát, rối loạn lipid huyết hỗn hợp.
 
 ### Liều dùng
@@ -3761,7 +3765,7 @@ Viêm phế quản, đau khớp.
 ### Chống chỉ định
 Bệnh nhân có tiền sử phản ứng quá mẫn với thuốc.
 
-## 3.7.4. Lomitapid
+#### 3.7.4. Lomitapid
 
 ### Cơ chế tác động
 Lomitapid ức chế microsomal triglyceryd transfer protein (MTP), làm giảm tổng hợp chylomicron và VLDL, từ đó giảm LDL (Hình 6.10).
@@ -3788,7 +3792,7 @@ Rối loạn tiêu hóa, viêm mũi họng, đau ngực.
 **Chống chỉ định**
 Bệnh nhân suy gan trung bình-nặng, phụ nữ có thai, dùng chung với thuốc ức chế CYP3A4 mức độ trung bình-mạnh.
 
-### 3.7.5. Evinacumab
+#### 3.7.5. Evinacumab
 
 **Cơ chế tác động**
 ANGPTL3 (*angiopoietin-like protein 3*) là một protein ức chế lipoprotein lipase (LPL) và endothelial lipase (EL), protein này bị ức chế bởi evinacumab - là một kháng thể đơn dòng. Khi đó, hoạt tính của LPL và EL không bị ức chế, dẫn đến tăng phân giải lipid, làm giảm VLDL, LDL, triglycerid và HDL (Hình 6.11).
@@ -3819,7 +3823,7 @@ Viêm mũi họng, cúm, chóng mặt.
 
 Bệnh nhân có tiền sử phản ứng quá mẫn với thuốc.
 
-### 3.7.6. Thuốc ức chế apoC3
+#### 3.7.6. Thuốc ức chế apoC3
 
 **Cơ chế tác động**
 
@@ -3849,7 +3853,7 @@ Giảm tiểu cầu, tăng men gan.
 _Chống chỉ định_
 Giảm tiểu cầu mạn tính hoặc không rõ nguyên nhân, có tiền sử quá mẫn với thuốc.
 
-## 3.8. Các thuốc khác
+### 3.8. Các thuốc khác
 
 Probucol: probucol là một chất chống oxy hóa được dùng trong công nghiệp thực phẩm, sau này phát hiện có tác dụng làm giảm lipid huyết. Cơ chế tác động chưa rõ, có thể do làm tăng biểu hiện apoA1 và apoB đồng thời làm tăng hoạt tính của lipoprotein lipase nên làm giảm lipid huyết. Probucol có thể gây rối loạn tiêu hóa, nhức đầu, chóng mặt, kéo dài khoảng QT. Probucol đã bị thu hồi khỏi Mỹ từ 1995.
 
@@ -3910,18 +3914,18 @@ Cơ chế tác động của dầu cá vẫn chưa được giải thích rõ, c
 
 10. Trình bày phân loại statin theo mức độ tác động giảm LDL-C?
 
-# Chương 2.
+## Chương 2.
 HORMON VÀ THUỐC TÁC ĐỘNG TRÊN HỆ NỘI TIẾT
 
-# Bài 7.
-# ĐẠI CƯƠNG VỀ HORMON
+## Bài 7.
+## ĐẠI CƯƠNG VỀ HORMON
 
 ## MỤC TIÊU BÀI HỌC
 
 1. Trình bày được cách phân loại và đặc điểm của hormon.
 2. Giải thích được vai trò và cơ chế tác động của hormon.
 
-## 1. ĐẠI CƯƠNG VỀ HORMON
+# 1. ĐẠI CƯƠNG VỀ HORMON
 
 ### 1.1. Định nghĩa hormon
 
@@ -3959,14 +3963,14 @@ Cơ chế quan trọng giúp điều hòa bài tiết hormon là cơ chế phả
 | **Tần suất** | Ít gặp | Thường xuyên |
 | **Ví dụ** | **Quá trình sinh ở phụ nữ:** tuyến yên tiết hormon oxytocin kích thích cơn co thắt tử cung. Cơn co thắt này kích thích tiết thêm oxytocin, tạo vòng lặp đến khi em bé chào đời.<br>**Rụng trứng:** estrogen tăng cao kích thích tuyến yên tiết nhiều LH (luteinizing hormone - hormon tạo hoàng thể) dẫn đến rụng trứng. | **Điều hòa nồng độ glucose:** khi đường huyết tăng cao, tuyến tụy tiết insulin để giảm glucose máu; khi đường huyết giảm, insulin ngừng tiết.<br>**Trục hạ đồi - tuyến yên - tuyến thượng thận:** cortisol tiết ra từ tuyến thượng thận ức chế hạ đồi và tuyến yên để giảm tiết hormon kích thích thượng thận bao gồm CRH (Corticotropin-Releasing Hormone) và ACTH (Adrenocorticotropic Hormone) |
 
-## 1.4. Phân loại hormon
+### 1.4. Phân loại hormon
 
 Có 3 cách phân loại hormon:
 - Theo nguồn gốc: hormon tuyến giáp, hormon tuyến tụy, hormon vỏ thượng thận, hormon sinh dục...
-- Theo tính chất hóa học: hormon tan trong nước (hormon có cấu trúc acid amin, peptid), hormon tan trong lipid (steroid, $\text{T}_3$, $\text{T}_4$... ).
+- Theo tính chất hóa học: hormon tan trong nước (hormon có cấu trúc acid amin, peptid), hormon tan trong lipid (steroid, $\text{T}_3$, $\text{T}_4$...).
 - Theo cấu trúc: có 3 nhóm cấu trúc khác nhau bao gồm amin, steroid, protein và peptid.
 
-### 1.4.1. Phân loại hormon theo nguồn gốc
+#### 1.4.1. Phân loại hormon theo nguồn gốc
 
 **Bảng 7.2.** Phân loại hormon theo nguồn gốc
 
@@ -3996,7 +4000,7 @@ Có 3 cách phân loại hormon:
 | Tinh hoàn | Testosteron | Steroid | Kích thích phát triển đặc tính sinh dục nam, sản xuất tinh trùng |
 | Buồng trứng | Estrogen và progesteron | Steroid | Kích thích phát triển đặc tính sinh dục nữ và chuẩn bị cơ thể cho việc sinh nở |
 
-## 1.4.2. Phân loại hormon theo cấu trúc
+#### 1.4.2. Phân loại hormon theo cấu trúc
 
 ### Hormon có cấu trúc amin
 
@@ -4043,7 +4047,7 @@ Khi hormon gắn vào thụ thể trên màng tế bào, protein G gắn với t
 
 *Tác động thông qua GMP vòng (cGMP)*
 
-Khi hormon gắn với thụ thể trên màng tế bào hoặc khuếch tán vào trong tế bào, enzym guanylyl cyclase được hoạt hóa và xúc tác chuyển GTP thành cGMP. cGMP sau đó hoạt hóa protein kinase G (PKG), giúp phosphoryl hóa nhiều protein đích và làm thay đổi hoạt động tế bào. Tương tự với cAMP, cGMP cũng bị phân hủy bởi PDE nhằm chấm dứt tín hiệu. Các hormon tác động qua cGMP bao gồm nitric oxid, peptid thải natri từ tâm nhĩ (*Atrial Natriuretic Peptide* - ANP) ...
+Khi hormon gắn với thụ thể trên màng tế bào hoặc khuếch tán vào trong tế bào, enzym guanylyl cyclase được hoạt hóa và xúc tác chuyển GTP thành cGMP. cGMP sau đó hoạt hóa protein kinase G (PKG), giúp phosphoryl hóa nhiều protein đích và làm thay đổi hoạt động tế bào. Tương tự với cAMP, cGMP cũng bị phân hủy bởi PDE nhằm chấm dứt tín hiệu. Các hormon tác động qua cGMP bao gồm nitric oxid, peptid thải natri từ tâm nhĩ (*Atrial Natriuretic Peptide* - ANP)...
 
 [Hình: Cơ chế tác động thông qua GMP vòng (cGMP)]
 
@@ -4086,7 +4090,7 @@ Thụ thể tyrosin kinase (RTK) tồn tại ở dạng đơn phân với vùng 
 
 Khi hormon gắn vào thụ thể sẽ hoạt hóa protein $\text{G}_\text{q}$, từ đó hoạt hóa phospholipase C ($\text{PLC}$). $\text{PLC}$ phân giải phospholipid của màng tế bào ($\text{PIP}_2$) thành hai phân tử: diacylglycerol ($\text{DAG}$) và inositol triphosphat ($\text{IP}_3$). $\text{IP}_3$ làm tăng phóng thích $\text{Ca}^{2+}$ từ lưới nội chất. $\text{Ca}^{2+}$ sẽ đóng vai trò là chất truyền tin thứ hai và tác động qua hai con đường: trực tiếp hoặc gắn vào calmodulin. Calmodulin khi gắn với $\text{Ca}^{2+}$ sẽ có khả năng điều hòa protein kinase trong tế bào. Đồng thời, $\text{DAG}$ kết hợp với $\text{Ca}^{2+}$ để hoạt hóa protein kinase C ($\text{PKC}$). Các hormon tác động qua $\text{Ca}^{2+}$/calmodulin bao gồm epinephrin, norepinephrin, angiotensin II, $\text{ADH}$, $\text{GnRH}$ và $\text{TRH}$.
 
-## 2.2.2. Cơ chế tác động của hormon gắn với thụ thể nội bào
+#### 2.2.2. Cơ chế tác động của hormon gắn với thụ thể nội bào
 
 Các hormon thân dầu có thể khuếch tán qua màng tế bào nội tiết. Khi ở bên ngoài tế bào, các hormon này gắn với protein vận chuyển để giúp chúng di chuyển trong máu. Khi đến được tế bào đích, hormon sẽ tách khỏi protein vận chuyển và khuếch tán vào màng tế bào để gắn vào thụ thể nội bào nằm trong bào tương hoặc trong nhân tế bào. Hormon hoạt động theo cơ chế này thường gây hiệu quả chậm sau vài chục phút đến vài giờ hoặc vài ngày.
 
@@ -4301,7 +4305,7 @@ Hydrogen sulfid ($\text{H}_2\text{S}$)
 Được tổng hợp từ L-cystein
 Giãn mạch, chống viêm, bảo vệ tế bào
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Hormon nào sau đây được tổng hợp từ tyrosin?
 - A. ADH
@@ -4339,8 +4343,8 @@ Giãn mạch, chống viêm, bảo vệ tế bào
 9. Trình bày các cơ chế tác động của hormon trên thụ thể trên màng tế bào và thụ thể nội bào.
 10. Phân loại hormon tại chỗ theo cấu trúc và nêu ví dụ cho từng nhóm.
 
-# Bài 8.
-# HORMON TUYẾN GIÁP VÀ CÁC THUỐC KHÁNG GIÁP
+## Bài 8.
+## HORMON TUYẾN GIÁP VÀ CÁC THUỐC KHÁNG GIÁP
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -4362,7 +4366,7 @@ $T_3$ là dạng chuyển hóa có hoạt tính của $T_4$. Hiệu lực của 
 
 **Hình 8.1.** Công thức hóa học của thyroxin ($T_4$) và triiodothyronin ($T_3$)
 
-### 1.1.1. Quá trình sinh tổng hợp, bài tiết thyroxin $T_4$ và triiodothyronin $T_3$
+#### 1.1.1. Quá trình sinh tổng hợp, bài tiết thyroxin $T_4$ và triiodothyronin $T_3$
 
 Nguyên liệu chính để sinh tổng hợp hormon tuyến giáp là tyrosin và iod (có nguồn gốc từ thức ăn hoặc quá trình thoái biến hormon). Iod chiếm 65% trọng lượng phân tử của $T_4$ và 58% trọng lượng phân tử của $T_3$.
 
@@ -4482,13 +4486,13 @@ Khi thiếu iod, hormon tuyến giáp giảm, từ đó gây tăng tiết TSH d�
 
 Thời tiết lạnh hoặc các tác nhân stress có thể kích thích vùng dưới đồi tăng tiết TRH, từ đó tăng tiết TSH và tăng sản xuất $T_3$, $T_4$ nhằm điều chỉnh chuyển hóa, nhiệt độ cơ thể.
 
-## 1.1.3. Cơ chế tác động của $T_4$ và $T_3$
+#### 1.1.3. Cơ chế tác động của $T_4$ và $T_3$
 
 Hormon tuyến giáp gắn với thụ thể trong nhân tạo phức hợp “hormon - thụ thể” để kích thích tổng hợp protein chuyên biệt liên quan đến tác động của hormon tuyến giáp. Các protein được tổng hợp dưới sự kiểm soát của $T_3$ thay đổi tùy mỗi mô gồm $\text{Na}^+/\text{K}^+$-ATPase, enzym liên quan đến chuyển hóa lipid, các thành phần phát triển trong não...
 
 Ngoài thụ thể trong nhân tế bào, $T_3$ cũng có thể có tác động thông qua thụ thể trên màng tế bào ở một số mô.
 
-## 1.1.4. Tác động
+#### 1.1.4. Tác động
 
 ### Tác động trên chuyển hóa
 
@@ -4575,7 +4579,7 @@ Hormon tuyến giáp cần cho sự chuyển hóa caroten ở gan thành vitamin
 | **Sinh nhiệt** | Đổ mồ hôi, khát, bàn tay nóng và ẩm, sợ nóng | Thân nhiệt giảm, sợ lạnh |
 | **Tạo huyết** | Bạch cầu trung tính giảm (do tăng dị hóa), tiểu cầu giảm | Thiếu máu do suy giảm sản xuất |
 
-### 1.1.5. Đặc tính dược động học
+#### 1.1.5. Đặc tính dược động học
 
 Các đặc tính dược động học của hormon tuyến giáp được trình bày trong Bảng 8.2.
 
@@ -4594,15 +4598,15 @@ Các đặc tính dược động học của hormon tuyến giáp được trì
 | Hoạt lực | 1 | 4 |
 | Hấp thu đường uống (%) | 80 | 95 |
 
-### 1.1.6. Chỉ định
+#### 1.1.6. Chỉ định
 
 Xem Bảng 8.3.
 
-### 1.1.7. Tác dụng không mong muốn
+#### 1.1.7. Tác dụng không mong muốn
 
 Xem Bảng 8.3.
 
-### 1.1.8. Tương tác thuốc
+#### 1.1.8. Tương tác thuốc
 
 **Một số thuốc làm giảm hấp thu levothyroxin:**
 
@@ -4618,7 +4622,7 @@ Xem Bảng 8.3.
 - Giảm chuyển hóa $\text{T}_4$ thành $\text{T}_3$: propranolol, amiodaron.
 - Tăng chuyển hóa levothyroxin: carbamazepin, phenobarbital, rifampin.
 
-## 1.1.9. Các thuốc trong nhóm
+#### 1.1.9. Các thuốc trong nhóm
 
 **Bảng 8.3.** Các thuốc hormon tuyến giáp
 
@@ -4640,11 +4644,11 @@ Liều dùng: thyroid khởi đầu $15\text{ }\mu\text{g/ngày}$ sau tăng dầ
 
 Calcitonin do các tế bào cạnh nang (còn gọi là tế bào C, chiếm khoảng 0,1% tuyến giáp) ở mô kẽ giữa các nang giáp của tuyến giáp bài tiết.
 
-### 1.2.1. Điều hòa bài tiết calcitonin
+#### 1.2.1. Điều hòa bài tiết calcitonin
 
 Sự bài tiết calcitonin được điều hòa bởi nồng độ $\text{Ca}^{2+}$ huyết tương. Khi nồng độ ion $\text{Ca}^{2+}$ tăng khoảng 10% thì ngay lập tức calcitonin bài tiết tăng gấp 2-3 lần, kết quả là ion $\text{Ca}^{2+}$ máu trở về bình thường. Cơ chế này thường yếu và xảy ra trong thời gian ngắn. Hormon tuyến cận giáp (parathyrin) có tác động mạnh hơn và nhanh hơn.
 
-### 1.2.2. Tác động
+#### 1.2.2. Tác động
 
 Calcitonin tác động qua các thụ thể calcitonin có trên các tế bào hủy xương và tế bào ống thận, liên kết với các con đường dẫn truyền tín hiệu khác nhau.
 
@@ -4657,22 +4661,22 @@ Calcitonin làm giảm nồng độ $\text{Ca}^{2+}$ huyết tương (tác độ
 
 Do các tác động trên nên nồng độ $\text{Ca}^{2+}$ huyết tương giảm. Tác động này rất yếu ở người trưởng thành vì người trưởng thành có tốc độ tạo xương hàng ngày rất chậm.
 
-### 1.2.3. Đặc tính dược động học
+#### 1.2.3. Đặc tính dược động học
 
 Calcitonin được dùng đường tiêm bắp hoặc tiêm dưới da. Thuốc ít liên kết với protein huyết tương, chuyển hóa nhanh ở gan và thận. Thời gian bán thải khoảng 20 phút.
 
-### 1.2.4. Chỉ định
+#### 1.2.4. Chỉ định
 
 - Loãng xương sau mãn kinh.
 - Bệnh Paget.
 - Tăng calci máu.
 - Một số chỉ định “off-label” gồm: đau nửa đầu, mất xương cấp do bất động đột ngột (do chấn thương, phẫu thuật).
 
-### 1.2.5. Tác dụng không mong muốn
+#### 1.2.5. Tác dụng không mong muốn
 
 Calcitonin có thể gây buồn nôn, nôn, ban da, mày đay, co thắt ống tiêu hóa.
 
-### 1.2.6. Tương tác thuốc
+#### 1.2.6. Tương tác thuốc
 
 Lithium: giảm nồng độ lithium trong máu do tăng thải lithium qua nước tiểu.
 
@@ -4729,7 +4733,7 @@ Kali perclorat sử dụng đồng thời với thuốc lợi tiểu tiết ki�
 
 **Thiocyanat và nitrat**: ức chế hấp thu iod vào tuyến giáp, nhưng không còn dùng trong điều trị do thiocyanat gây tác dụng không mong muốn nghiêm trọng như bướu cổ, suy giáp, độc thần kinh; nitrat chỉ hiệu quả ở nồng độ rất cao, gây methemoglobin ở trẻ em.
 
-## 2.2. Nhóm ức chế tổng hợp hormon tuyến giáp: thionamid
+### 2.2. Nhóm ức chế tổng hợp hormon tuyến giáp: thionamid
 
 Các thuốc ức chế tổng hợp hormon tuyến giáp bao gồm propylthiouracil (PTU), carbimazol và methimazol.
 
@@ -4745,7 +4749,7 @@ Propylthiouracil được hấp thu nhanh, đạt nồng độ tối đa trong m
 
 Carbimazol bị chuyển hóa thành methimazol. Methimazol được hấp thu hoàn toàn nhưng tốc độ hấp thu thay đổi. Bài tiết chậm hơn PTU. Thời gian bán thải của methimazol từ 4-6 giờ nhưng thời gian tác động dài do tập trung nhiều trong tuyến giáp nên ngày dùng một lần. Các thuốc kháng giáp tổng hợp đều có thể qua nhau thai và bài tiết vào sữa mẹ, nên cần thận trọng khi dùng trong thai kỳ và cho con bú. Tuy nhiên, PTU có thể dùng trong 3 tháng đầu thai kỳ do gắn với protein huyết tương cao hơn, nên giảm khả năng khuếch tán qua nhau thai. Ngược lại, methimazol được ưu tiên hơn ở giai đoạn sau do PTU có nguy cơ gây độc gan cao khi dùng lâu dài.
 
-### Chỉ định
+Chỉ định
 
 - Cường giáp như bệnh Graves.
 - Thường phối hợp trong khi dùng iod phóng xạ hay chuẩn bị phẫu thuật tuyến giáp.
@@ -4772,7 +4776,7 @@ Carbimazol bị chuyển hóa thành methimazol. Methimazol được hấp thu h
 - Methimazol: uống 30-60 mg/ngày mỗi 8 giờ (liều tấn công), 5-30 mg/ngày mỗi 8 giờ (liều duy trì).
 - Carbimazol: uống 20-60 mg/ngày (liều tấn công), 5-15 mg/ngày (liều duy trì).
 
-## 2.3. Nhóm ức chế giải phóng hormon hướng giáp của tuyến yên
+### 2.3. Nhóm ức chế giải phóng hormon hướng giáp của tuyến yên
 
 **Dung dịch Lugol mạnh**
 **Thành phần:** 5 g iod + 10 g kali iodur/100 mL nước.
@@ -4791,7 +4795,7 @@ Tổn thương niêm mạc thực quản và tá tràng, xuất huyết.
 - Dùng trước khi phẫu thuật tuyến giáp: 0,05-0,1 mL (1-2 giọt, 50-100 mg) x 3 lần/ngày trong 10 ngày.
 - Bão giáp: 0,25 mL (5 giọt, 250 mg) x 4 lần/ngày.
 
-## 2.4. Nhóm phá hủy mô tuyến giáp
+### 2.4. Nhóm phá hủy mô tuyến giáp
 
 **Iod phóng xạ ($^{131}\text{I}$)**
 Iod phóng xạ có thời gian bán thải dài (8 ngày). Thường được chỉ định trong điều trị cường giáp với liều thấp, liều cao điều trị ung thư tuyến giáp, dùng trong chẩn đoán chức năng tuyến giáp.
@@ -4799,7 +4803,7 @@ Iod phóng xạ có thời gian bán thải dài (8 ngày). Thường được c
 **Tia $\gamma$, tia $\beta$**
 Các tia $\gamma$, $\beta$ phá hủy tế bào tuyến giáp nhưng ít được áp dụng trên lâm sàng do thường gây phù niêm dịch, nhất là ở người trẻ tuổi; chỉ áp dụng cho bệnh nhân trên 45 tuổi.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Triiodothyronin được tạo thành từ thyroxin nhờ chất nào sau đây?
 A. Iodinase
@@ -4861,7 +4865,7 @@ D. Có khả năng ngăn chuyển hóa $\text{T}_4$ thành $\text{T}_3$ ở ngo�
 - C. Giảm nguy cơ gây suy giáp do thuốc kháng giáp
 - D. Hỗ trợ ức chế TSH tuyến yên
 
-# Bài 9.
+## Bài 9.
 HORMON TUYẾN THƯỢNG THẬN VÀ DẪN XUẤT TỔNG HỢP
 
 **MỤC TIÊU BÀI HỌC**
@@ -4885,7 +4889,7 @@ Tuyến thượng thận là hai tuyến nhỏ, màu vàng nằm ở cực trên
 
 **Hình 9.1.** Cấu trúc tuyến thượng thận
 
-## 1.1. Vỏ thượng thận
+### 1.1. Vỏ thượng thận
 
 Vỏ thượng thận màu vàng, gồm ba lớp lần lượt từ ngoài vào trong là: lớp cầu (zona glomerulosa), lớp bó (zona fasciculata), lớp lưới (zona reticularis).
 
@@ -4896,17 +4900,17 @@ Khi vào tế bào vỏ thượng thận, cholesterol được chuyển hóa th�
 
 - Lớp lưới: tiết các tiền chất của hormon sinh dục, bao gồm dehydroepiandrosteron (DHEA) và androstenedion.
 
-## 1.2. Tủy thượng thận
+### 1.2. Tủy thượng thận
 
 Tủy thượng thận nằm ở trung tâm của tuyến và chiếm khoảng 20% trọng lượng tuyến. Tuyến có màu nâu, gồm những tế bào đa diện lớn, chứa trong bào tương những hạt tròn nhỏ gọi là những hạt ưa crom hay là những hạt sinh adrenalin và noradrenalin.
 
-# 2. HORMON VỎ THƯỢNG THẬN
+## 2. HORMON VỎ THƯỢNG THẬN
 
-## 2.1. Nhóm mineralocorticoid
+### 2.1. Nhóm mineralocorticoid
 
 Nhóm này có 2 chất là: deoxycorticosteron (DOC) và aldosteron.
 
-### 2.1.1. Sinh tổng hợp deoxycorticosteron và aldosteron
+#### 2.1.1. Sinh tổng hợp deoxycorticosteron và aldosteron
 
 Quá trình sinh tổng hợp aldosteron được trình bày ở Hình 9.2. Tại lớp cầu, pregnenolon được chuyển hóa lần lượt qua các enzym sau:
 - $3\beta$-dehydrogenase (HSD3B2) $\rightarrow$ tạo progesteron.
@@ -4924,7 +4928,7 @@ Corticosteron -- AS --> 18-hydroxycorticosteron -- AS --> Aldosteron -- AS --> A
 
 **Hình 9.2.** Quá trình sinh tổng hợp aldosteron
 
-### 2.1.2. Điều hòa bài tiết aldosteron
+#### 2.1.2. Điều hòa bài tiết aldosteron
 
 Có bốn yếu tố chính tham gia điều hòa bài tiết aldosteron:
 
@@ -4935,7 +4939,7 @@ Có bốn yếu tố chính tham gia điều hòa bài tiết aldosteron:
 
 Trong bốn yếu tố trên, nồng độ $\text{K}^+$ và hoạt động của hệ RAA là yếu tố điều hòa chủ yếu. Đặc biệt, sự tăng nhẹ nồng độ $\text{K}^+$ có thể làm tăng bài tiết aldosteron gấp nhiều lần.
 
-### 2.1.3. Cơ chế tác động
+#### 2.1.3. Cơ chế tác động
 
 **Sơ đồ: Hình 9.3. Cơ chế tác động của aldosteron**
 - Lòng mao mạch
@@ -4959,7 +4963,7 @@ Aldosteron là hormon có cấu trúc steroid, tác động bằng cách tăng t
 
 Tế bào đích của aldosteron là tế bào biểu mô ống lượn xa và ống góp ở thận. Sau khoảng 45 phút kể từ khi aldosteron đi vào tế bào, các protein như kênh ENaC và bơm $\text{Na}^+/\text{K}^+\text{-ATPase}$ bắt đầu xuất hiện, góp phần tăng tái hấp thu $\text{Na}^+$ từ lòng ống và bài tiết $\text{K}^+$ ra lòng ống. Vì quá trình này cần thời gian để điều hòa biểu hiện gen và tổng hợp protein, tác động của aldosteron nói riêng và hormon steroid thường khởi phát chậm, ít nhất là 45 phút cho đến nhiều giờ, thậm chí nhiều ngày để hormon có tác động đầy đủ.
 
-## 2.1.4. Tác động
+#### 2.1.4. Tác động
 
 - Tăng tái hấp thu $\text{Na}^+$ và bài tiết $\text{K}^+$ ở ống thận ở ống lượn xa và phần đầu ống góp.
 - Tăng thể tích dịch ngoại bào và huyết áp động mạch.
@@ -4968,13 +4972,13 @@ Tế bào đích của aldosteron là tế bào biểu mô ống lượn xa và 
   + Ở tuyến nước bọt: aldosteron giúp giữ lại muối khi bài tiết nhiều nước bọt.
   + Ở ruột già: aldosteron ngăn mất muối và nước theo phân.
 
-## 2.1.5. Chỉ định
+#### 2.1.5. Chỉ định
 
 - Suy vỏ thượng thận nguyên phát (bệnh Addison).
 - Suy thượng thận cấp do stress, chấn thương, phẫu thuật hoặc nhiễm độc cấp.
 - Tăng sản thượng thận bẩm sinh, hạ huyết áp tư thế mạn tính do thần kinh.
 
-## 2.1.6. Tác dụng không mong muốn
+#### 2.1.6. Tác dụng không mong muốn
 
 - Tăng huyết áp, phù, suy tim sung huyết.
 - Hạ kali máu, nhiễm kiềm chuyển hóa.
@@ -4985,7 +4989,7 @@ Tế bào đích của aldosteron là tế bào biểu mô ống lượn xa và 
 - Yếu cơ, tăng nguy cơ loãng xương, hoại tử đầu xương đùi.
 - Đục thủy tinh thể, tăng nhãn áp.
 
-### 2.1.7. Tương tác thuốc
+#### 2.1.7. Tương tác thuốc
 
 - Thuốc kháng acid, thuốc ức chế bơm proton: giảm hấp thu thuốc.
 - Amphotericin B, thuốc lợi tiểu, digoxin: gây hạ kali máu nghiêm trọng.
@@ -4996,13 +5000,13 @@ Tế bào đích của aldosteron là tế bào biểu mô ống lượn xa và 
 - Estrogen, dẫn xuất testosteron nam: tăng nguy cơ sưng tấy.
 - Vắc xin: làm giảm hiệu quả của vắc xin.
 
-### 2.1.8. Chống chỉ định
+#### 2.1.8. Chống chỉ định
 
 - Quá mẫn với thuốc.
 - Nhiễm nấm toàn thân.
 - Thận trọng khi dùng cho bệnh nhân tăng huyết áp hoặc giảm albumin máu.
 
-### 2.1.9. Các thuốc trong nhóm
+#### 2.1.9. Các thuốc trong nhóm
 
 **Desoxycorticosteron (DOC)**
 
@@ -5016,20 +5020,20 @@ Fludrocortison được chỉ định trong suy tuyến thượng thận nguyên
 
 Thuốc được dùng đường uống với liều thông thường: 0,1 mg/24 giờ, dùng hàng ngày, có thể dao động từ 0,1 mg/lần x 3 lần/tuần đến 0,2 mg mỗi ngày. Trong trường hợp xuất hiện tăng huyết áp do thuốc, phải giảm liều xuống còn 0,05 mg mỗi ngày hoặc ngưng dùng thuốc.
 
-## 2.2. Nhóm glucocorticoid
+### 2.2. Nhóm glucocorticoid
 
-### 2.2.1. Phân loại
+#### 2.2.1. Phân loại
 
 - Glucocorticoid thiên nhiên: gồm 2 chất chính là hydrocortison (cortisol) và cortison.
 - Glucocorticoid tổng hợp: tăng tác động kháng viêm và giảm độc tính so với dạng tự nhiên.
 
-### 2.2.2. Sinh tổng hợp glucocorticoid
+#### 2.2.2. Sinh tổng hợp glucocorticoid
 
 Tại lớp bó, pregnenolon được chuyển hóa lần lượt qua các enzym sau (Hình 9.4.):
 - $17\alpha$-hydroxylase (CYP17A1): chuyển pregnenolon thành $17\alpha$-hydroxypregnenolon.
-- $3\beta$-dehydrogenase ($3\beta$-HSD): chuyển $17$-hydroxypregnenolon thành $17\alpha$-hydroxyprogesteron.
-- $21$-hydroxylase (CYP21A2): chuyển $17$-hydroxyprogesteron thành $11$-deoxycortisol.
-- $11\beta$-hydroxylase (CYP11B1): chuyển $11$-deoxycortisol thành cortisol.
+- $3\beta$-dehydrogenase ($3\beta$-HSD): chuyển 17-hydroxypregnenolon thành $17\alpha$-hydroxyprogesteron.
+- 21-hydroxylase (CYP21A2): chuyển 17-hydroxyprogesteron thành 11-deoxycortisol.
+- $11\beta$-hydroxylase (CYP11B1): chuyển 11-deoxycortisol thành cortisol.
 - $11\beta$-hydroxysteroid dehydrogenase týp 1 ($11\beta$-HSD1): chuyển cortison (dạng không hoạt tính) thành cortisol (dạng có hoạt tính) tại gan.
 - $11\beta$-hydroxysteroid dehydrogenase týp 2 ($11\beta$-HSD2): chuyển cortisol (dạng có hoạt tính) thành cortison (dạng không hoạt tính).
 
@@ -5043,14 +5047,14 @@ Tại lớp bó, pregnenolon được chuyển hóa lần lượt qua các enzym
 - Pregnenolon --> CYP17A1 --> $17\alpha$-hydroxypregnenolon
 - $17\alpha$-hydroxypregnenolon --> $3\beta$-HSD --> $17\alpha$-hydroxyprogesteron
 - Progesteron --> CYP17A1 --> $17\alpha$-hydroxyprogesteron
-- $17\alpha$-hydroxyprogesteron --> CYP21A2 --> $11$-deoxycortisol
+- $17\alpha$-hydroxyprogesteron --> CYP21A2 --> 11-deoxycortisol
 - 11-deoxycorticosteron --> CYP11B1 --> 11-deoxycortisol
 - Corticosteron --> $11\beta$-HSD1 --> 11-dehydrocorticosteron
 - Cortisol --> $11\beta$-HSD2 --> Cortison
 
 [Hình: Hình 9.4. Sinh tổng hợp glucocorticoid]
 
-### 2.2.3. Điều hòa bài tiết cortisol
+#### 2.2.3. Điều hòa bài tiết cortisol
 
 Bình thường, cơ thể tiết 15-25 mg cortisol mỗi ngày. Nồng độ cortisol trong máu tăng từ 4 giờ sáng đến khoảng 8 giờ sáng đạt nồng độ cao nhất (20 mg/dL), sau đó giảm, thấp nhất vào lúc 12 giờ đêm (5 mg/dL). Tình trạng stress gây tăng tiết cortisol 2-10 lần.
 
@@ -5076,7 +5080,7 @@ ACTH gắn vào thụ thể melanocortin týp 2 (MC2R) trên tuyến thượng t
 
 Khi nồng độ cortisol quá cao và enzym 11$\beta$-HSD2 bị bão hòa, cortisol có thể kích hoạt các thụ thể mineralocorticoid tại mô, gây ra tác dụng tương tự aldosteron. Hiện tượng này thường xảy ra khi sử dụng glucocorticoid ngoại sinh ở liều cao vượt mức sinh lý. Do đó, khi sử dụng glucocorticoid lâu dài mà nồng độ glucocorticoid cao hơn nồng độ glucocorticoid sinh lý sẽ dẫn đến ức chế tiết CRH và ACTH, gây teo vỏ thượng thận.
 
-### 2.2.4. Cơ chế tác động
+#### 2.2.4. Cơ chế tác động
 
 Glucocorticoid ức chế phản ứng viêm do tăng chuyển những tế bào lympho, bạch cầu eosin, bạch cầu đơn nhân từ mạch máu vào mô lympho, làm giảm sự di chuyển của những tế bào này đến các mô bị viêm và ức chế sự hoạt động của các tế bào lympho, các đại thực bào. Đồng thời, glucocorticoid cũng giảm số lượng bạch cầu trung tính thoát ra khỏi mạch máu và thâm nhập vào vị trí viêm.
 
@@ -5092,7 +5096,7 @@ Glucocorticoid còn có thể làm chết các tế bào lympho T trong một s�
 
 Glucocorticoid ức chế biểu hiện kháng nguyên hòa hợp mô (*Human Leukocyte Antigen* - HLA) trên mô ghép, làm chậm quá trình tái tạo mạch máu tại vị trí ghép, giảm sự hoạt hóa của tế bào lympho T, gây độc tế bào và tế bào lympho B sản xuất kháng thể, từ đó làm giảm nguy cơ thải ghép cấp và mạn tính.
 
-## 2.2.5. Tác động
+#### 2.2.5. Tác động
 
 Tác động của glucocorticoid được trình bày ở Bảng 9.1.
 
@@ -5117,7 +5121,7 @@ Bảng 9.1. Tác động của glucocorticoid
 | **Cơ vân** | Duy trì chức năng bình thường của cơ | Thiếu sẽ gây yếu cơ, mệt mỏi |
 | **Tuyến nội tiết** | Giảm tiết ACTH ở tuyến yên (liều cao hoặc kéo dài) | Gây teo vỏ thượng thận |
 
-### 2.2.6. Đặc tính dược động học
+#### 2.2.6. Đặc tính dược động học
 
 Cortisol là glucocorticoid nội sinh chính của người. Ở người khỏe mạnh, nếu không chịu tác động của stress, mỗi ngày tuyến thượng thận bài tiết khoảng 20 mg cortisol dưới sự điều hòa của ACTH.
 
@@ -5127,7 +5131,7 @@ Trong tuần hoàn, khoảng 80% glucocorticoid gắn thuận nghịch với $\a
 
 Glucocorticoid chuyển hóa ở gan thành dạng mất hoạt tính do khử nối đôi ở C4 và khử ceton ở C3 nhờ enzym $11\beta$-hydroxysteroid dehydrogenase ($11\beta$-HSD). Các chất này liên hợp với acid glucuronic hay sulfat tạo dẫn xuất dễ tan trong nước, thải trừ qua thận.
 
-### 2.2.7. Chỉ định
+#### 2.2.7. Chỉ định
 
 **Điều trị các bệnh do rối loạn chức năng tuyến thượng thận**
 
@@ -5185,7 +5189,7 @@ Trong các trường hợp này, phải khởi đầu liều cao để nhanh ch�
 
 Ghép tạng: dùng glucocorticoid phối hợp với tacrolimus, cyclosporin, mycophenolat để chống thải ghép. Glucocorticoid thường dùng là methylprednisolon truyền tĩnh mạch liều cao trong những ngày đầu và chuyển sang duy trì liều thấp.
 
-## 2.2.8. Tác dụng không mong muốn
+#### 2.2.8. Tác dụng không mong muốn
 
 - Chuyển hóa: tăng đường huyết, loãng xương, xốp xương, ức chế phát triển chiều cao trẻ em, bệnh Cushing do thuốc.
 - Tiêu hóa: loét dạ dày - tá tràng, viêm tụy.
@@ -5197,18 +5201,18 @@ Ghép tạng: dùng glucocorticoid phối hợp với tacrolimus, cyclosporin, m
 - Ức chế miễn dịch dẫn đến dễ nhiễm khuẩn, nấm, giảm đề kháng với nhiễm trùng; dạng xịt gây nhiễm nấm candida ở miệng.
 - Suy tuyến thượng thận cấp khi sử dụng lâu dài, ngừng thuốc đột ngột.
 
-## 2.2.9. Tương tác thuốc
+#### 2.2.9. Tương tác thuốc
 
 - Các thuốc chuyển hóa qua CYP450: tác động đến chuyển hóa của thuốc do glucocorticoid cảm ứng CYP450.
 - Các thuốc cảm ứng enzym gan và các thuốc lợi tiểu: giảm kali huyết có thể làm giảm hiệu lực của glucocorticoid.
 - Insulin: cần dùng liều insulin cao hơn do glucocorticoid gây tăng glucose huyết.
 
-## 2.2.10. Chống chỉ định
+#### 2.2.10. Chống chỉ định
 
 - Loét dạ dày-tá tràng, mẫn cảm với thuốc, nhiễm nấm toàn thân, đang nhiễm virus, đang dùng vắc xin sống (vắc xin sởi, quai bị, rubella).
 - Thận trọng: đái tháo đường, phù, tăng huyết áp, loãng xương, glaucom hoặc tiền sử đục thủy tinh thể, bệnh lao tiềm ẩn.
 
-### 2.2.11. Các thuốc trong nhóm
+#### 2.2.11. Các thuốc trong nhóm
 
 Các thuốc tự nhiên hay tổng hợp có đặc điểm tác động tương tự nhau, chỉ khác về mức độ kháng viêm, giữ muối nước và thời gian tác động. Dựa vào thời gian tác động, các thuốc được chia thành 3 nhóm:
 
@@ -5255,7 +5259,7 @@ Ngoài ra, một số dẫn xuất fluor hóa khác như triamcinolon acetonid, 
 
 Chế phẩm dạng phun xịt như betamethason, beclometason, budesonid, flunisonid... thường được dùng điều trị hen phế quản, viêm mũi dị ứng. Tác dụng không mong muốn thường gặp là khô miệng, khàn giọng, nhiễm nấm ở miệng và cổ họng. Để giảm các tác động không mong muốn này phải súc miệng và họng kỹ sau khi dùng thuốc.
 
-## 2.2.12. Nguyên tắc sử dụng
+#### 2.2.12. Nguyên tắc sử dụng
 
 - Corticoid chủ yếu làm giảm triệu chứng, ít khi chữa khỏi bệnh (trừ điều trị thay thế, bệnh bạch cầu và hội chứng thận hư).
 - Kiêng muối natri clorid (ăn nhạt), ăn ít lipid và carbohydrat, ăn nhiều protein.
@@ -5264,7 +5268,7 @@ Chế phẩm dạng phun xịt như betamethason, beclometason, budesonid, fluni
 - Khi đã dùng liều cao, muốn ngưng thuốc thì phải giảm liều từ từ trước khi ngưng hẳn.
 - Nên uống hết liều trong ngày vào buổi sáng (không chia nhỏ liều) hoặc dùng liều gấp đôi và cách ngày vì uống vào buổi chiều tối thì tuyến thượng thận sẽ bị ức chế suốt ngày, nếu kéo dài việc dùng glucocorticoid thì sẽ bị teo vỏ thượng thận.
 
-# 3. HORMON TỦY THƯỢNG THẬN
+## 3. HORMON TỦY THƯỢNG THẬN
 
 Tủy thượng thận có nguồn gốc từ ngoại bì, cùng với hệ thần kinh giao cảm. Đây là những tế bào thần kinh không có sợi trục, biệt hóa thành tế bào bài tiết có hạt, gọi là tế bào ưa crom (vì bắt màu khi nhuộm).
 
@@ -5272,7 +5276,7 @@ Về mô học, tủy thượng thận gồm các đám tế bào đa diện, nh
 
 Noradrenalin được giải phóng đồng thời từ tủy thượng thận và từ kích thích trực tiếp hệ thần kinh giao cảm. Do đó, các cơ quan chịu sự điều hòa của tủy thượng thận và hệ giao cảm thường ít bị ảnh hưởng khi một trong hai cơ chế bị ức chế. Hai cơ chế này có thể hỗ trợ và thay thế lẫn nhau; ví dụ, khi đường dẫn truyền giao cảm đến cơ quan bị phá hủy, adrenalin và noradrenalin vẫn được giải phóng từ tủy thượng thận vào máu và gián tiếp gây kích thích cơ quan đích.
 
-## 3.1. Sinh tổng hợp
+### 3.1. Sinh tổng hợp
 
 Sự tổng hợp các catecholamin bao gồm các bước chính sau đây (Hình 9.6):
 
@@ -5288,11 +5292,11 @@ Hình 9.6. Quá trình sinh tổng hợp catecholamin
 
 Adrenalin và noradrenalin khác nhau ở nhóm methyl. Adrenalin có nhóm methyl, noradrenalin thì không. Có khoảng $80\%$ noradrenalin được methyl hóa thành adrenalin. Cả hai đều bị chuyển hóa bởi catechol-O-methyltransferase (COMT) và monoamin oxidase (MAO) để tạo sản phẩm thoái hóa cuối cùng của cả hai chất là acid vanilmandelic.
 
-## 3.2. Dự trữ và bài tiết
+### 3.2. Dự trữ và bài tiết
 
 Sau khi tổng hợp, catecholamin không được bài tiết ngay vào máu mà được dự trữ ở trong các nang của tế bào tủy thượng thận dưới dạng gắn với ATP và protein đặc hiệu. Dưới tác động của các xung thần kinh theo các sợi giao cảm tiền hạch truyền tới, acetylcholin gây khử cực màng, làm ion $\text{Ca}^{2+}$ xâm nhập vào tế bào, dẫn đến tăng tính thấm các nang chứa và giải phóng các catecholamin vào máu.
 
-## 3.3. Điều hòa bài tiết
+### 3.3. Điều hòa bài tiết
 
 Nồng độ catecholamin trong máu nhiều hay ít tùy thuộc vào trạng thái của cơ thể, trong đó vùng dưới đồi đóng vai trò rất lớn. Phần trước vùng dưới đồi là trung khu đối giao cảm, phần sau là trung khu giao cảm. Sự bài tiết các catecholamin được điều hòa bởi:
 
@@ -5304,7 +5308,7 @@ Bài tiết catecholamin giảm thấp trong điều kiện cơ bản và khi ng
 
 Một số trường hợp như đường huyết giảm, huyết áp giảm, lạnh, stress, kích thích hệ giao cảm... vùng dưới đồi sẽ bị kích thích, xung động theo các sợi giao cảm chi phối tủy thượng thận làm tăng hưng phấn hệ thần kinh giao cảm và tăng hoạt động tủy thượng thận, từ đó làm tăng bài tiết catecholamin.
 
-## 3.4. Cơ chế tác động
+### 3.4. Cơ chế tác động
 
 Adrenalin và noradrenalin tác động trên cơ quan hiệu ứng cần phải thông qua các thụ thể đặc hiệu trên màng các tế bào đích. Có hai loại thụ thể là thụ thể $\alpha$-adrenergic và thụ thể $\beta$-adrenergic, thụ thể $\alpha$ chia ra $\alpha_1$ và $\alpha_2$, thụ thể $\beta$ cũng chia ra $\beta_1$, $\beta_2$ và $\beta_3$.
 
@@ -5334,9 +5338,9 @@ Tại tế bào đích có hai loại thụ thể tiếp nhận catecholamin là
 
 Trong phân tử noradrenalin có nhóm chức amin nên noradrenalin tác động chủ yếu lên thụ thể $\alpha$-adrenergic. Trong phân tử adrenalin có cả nhóm amin và methyl nên tác động lên cả thụ thể $\alpha$-adrenergic và $\beta$-adrenergic.
 
-## 3.5. Tác động
+### 3.5. Tác động
 
-### 3.5.1. Tác động của adrenalin
+#### 3.5.1. Tác động của adrenalin
 
 Trên thần kinh giao cảm: tác động của adrenalin rất phức tạp, tương tự như kích thích hệ giao cảm. Biểu hiện tác động của adrenalin trên các cơ quan và tuyến như sau:
 
@@ -5352,7 +5356,7 @@ Trên thần kinh giao cảm: tác động của adrenalin rất phức tạp, t
 - Trên chuyển hóa: giảm tiết insulin, tăng tiết glucagon và tăng tốc độ phân giải glycogen nên tăng glucose máu. Tăng chuyển hóa cơ bản 20-30%, tăng tiêu thụ oxy, tăng cholesterol máu, tăng tạo hormon tuyến yên (ACTH) và vỏ thượng thận (cortisol và cortison).
 - Trên thần kinh trung ương: ở liều điều trị, adrenalin ít ảnh hưởng do ít qua hàng rào máu não. Liều cao adrenalin kích thích thần kinh trung ương gây hồi hộp, bứt rứt, khó chịu, đánh trống ngực, căng thẳng, run, đặc biệt trên bệnh nhân Parkinson. Ngoài ra, adrenalin làm tăng khả năng kết dính tiểu cầu.
 
-## 3.5.2. Tác động của noradrenalin
+#### 3.5.2. Tác động của noradrenalin
 
 Trên thần kinh thực vật, noradrenalin kích thích cả thụ thể $\alpha$- và $\beta$-adrenergic nhưng tác động trên $\beta$ rất yếu nên thực tế có thể xem chỉ tác động lên thụ thể $\alpha$-adrenergic. Biểu hiện tác động trên các cơ quan như sau:
 - Trên hệ tuần hoàn: noradrenalin ít ảnh hưởng đến nhịp tim (do ít tác động trên thụ thể $\beta$), vì vậy không gây phản xạ cường dây phế vị; gây co mạch mạnh hơn adrenalin (do tác động chủ yếu trên thụ thể $\alpha$). Noradrenalin gây co tất cả mạch máu, co mạch vành, làm tăng sức cản ngoại vi, gây tăng cả huyết áp tâm thu, huyết áp tâm trương, tăng huyết áp trung bình và không gây phản xạ hạ huyết áp bù trừ.
@@ -5372,9 +5376,9 @@ Trên thần kinh thực vật, noradrenalin kích thích cả thụ thể $\alp
 | --- | --- | --- |
 | - Co mạch ngoại vi<br>- Co cơ tia đồng tử<br>- Co cơ dựng lông<br>- Tăng tiết tuyến mồ hôi<br>- Co cơ vòng môn vị | - Tăng phát nhịp nút xoang<br>- Tăng co bóp cơ tim<br>- Tăng tiết renin<br>- Phân giải glycogen ở gan<br>- Phân giải lipid ở mô mỡ | - Giãn mạch vành<br>- Giãn mạch não<br>- Giãn cơ trơn phế quản<br>- Giãn cơ trơn ống tiêu hóa<br>- Giãn cơ mí mắt. |
 
-## 3.6. Đặc tính dược động học
+### 3.6. Đặc tính dược động học
 
-### 3.6.1. Hấp thu
+#### 3.6.1. Hấp thu
 
 Adrenalin ít được hấp thu và bị phân hủy ở đường tiêu hóa. Thuốc hấp thu được qua đường đặt dưới lưỡi và đường tiêm. Tiêm dưới da và tiêm bắp hấp thu chậm do gây co mạch nơi tiêm. Tiêm tĩnh mạch hấp thu nhanh, xuất hiện tác động quá nhanh và mạnh nên dễ gây tai biến như phù phổi cấp, giãn mạch mạnh, tai biến mạch máu não. Vì vậy, adrenalin dùng chủ yếu là đường truyền tĩnh mạch.
 
@@ -5382,23 +5386,23 @@ Khi hít, adrenalin được hấp thu với lượng nhỏ và gây tác dụng
 
 Noradrenalin có đặc tính dược động học tương tự adrenalin, chỉ khác là noradrenalin gây co mạch mạnh nên không tiêm dưới da và tiêm bắp, chỉ dùng đường tiêm và truyền tĩnh mạch.
 
-### 3.6.2. Phân bố
+#### 3.6.2. Phân bố
 
 Adrenalin có thể qua hàng rào nhau thai nhưng không qua hàng rào máu não. Thuốc được phân bố vào sữa mẹ.
 
 Noradrenalin chủ yếu khu trú ở mô thần kinh giao cảm. Thuốc qua nhau thai nhưng không qua được hàng rào máu não.
 
-### 3.6.3. Chuyển hóa
+#### 3.6.3. Chuyển hóa
 
 Trong cơ thể, catecholamin bị chuyển hóa bởi hai enzym là COMT và MAO để tạo thành các chất chuyển hóa không có hoạt tính.
 
-### 3.6.4. Thải trừ
+#### 3.6.4. Thải trừ
 
 Adrenalin được thải trừ phần lớn qua nước tiểu dưới dạng đã chuyển hóa (acid vanilmandelic liên hợp với acid glucuronic hoặc acid sulfuric).
 
-## 3.7. Chỉ định
+### 3.7. Chỉ định
 
-### 3.7.1. Chỉ định của adrenalin
+#### 3.7.1. Chỉ định của adrenalin
 
 - Dùng tại chỗ để cầm máu niêm mạc, trị viêm mũi, viêm mống mắt nhờ tác động làm co mạch (đắp tại chỗ dung dịch adrenalin hydroclorid 1%).
 - Tăng tác dụng của thuốc tê.
@@ -5412,7 +5416,7 @@ Adrenalin được thải trừ phần lớn qua nước tiểu dưới dạng �
 - Cơn hen cấp không đáp ứng với thuốc chủ vận thụ thể $\beta 2$: adrenalin tiêm dưới da hoặc tiêm bắp để cấp cứu.
 - Hỗ trợ hồi sức tuần hoàn hoặc suy tim cấp.
 
-### 3.7.2. Chỉ định của noradrenalin
+#### 3.7.2. Chỉ định của noradrenalin
 
 - Sốc giãn mạch kèm hạ huyết áp không đáp ứng với bù dịch, bao gồm:
   + Sốc nhiễm trùng.
@@ -5423,21 +5427,21 @@ Adrenalin được thải trừ phần lớn qua nước tiểu dưới dạng �
 - Không được tiêm bắp hoặc dưới da vì gây co mạch kéo dài, dễ gây hoại tử nơi tiêm.
 Ống 1 mL = 0,001 g.
 
-## 3.8. Tác dụng không mong muốn
+### 3.8. Tác dụng không mong muốn
 
 Adrenalin có thể gây lo âu, hồi hộp, đau đầu, đánh trống ngực và loạn nhịp tim, đặc biệt khi dùng liều cao hoặc tiêm tĩnh mạch nhanh. Trong một số trường hợp, có thể xảy ra phù phổi cấp hoặc xuất huyết não.
 
 Noradrenalin có thể gây lo âu, đau đầu, tăng huyết áp, co mạch ngoại vi (lạnh chi), nhưng thường ít gây loạn nhịp hơn adrenalin do tác động chọn lọc chủ yếu trên thụ thể $\alpha$.
 
-## 3.9. Tương tác thuốc
+### 3.9. Tương tác thuốc
 
-### 3.9.1. Tương tác thuốc của adrenalin
+#### 3.9.1. Tương tác thuốc của adrenalin
 
 - Thuốc chẹn beta: làm tăng huyết áp tăng khi dùng chung với thuốc chẹn beta không chọn lọc như propranolol, có thể gây chậm nhịp tim, nguy cơ gây tử vong.
 - Thuốc gây mê: khi dùng chung với thuốc gây mê qua đường hô hấp (cyclopropan, enfluran, halothan, isofluran, fluroxen, methoxyfluran, diethyl ether) có thể gây loạn nhịp tim, trừ khi với liều rất nhỏ. Do đó, liều adrenalin không quá 1 µg/kg/30 phút nếu có dùng halothan; không quá 3 µg/kg/30 phút nếu dùng enfluran, isofluran để đề phòng loạn nhịp thất. Trẻ em ít bị hơn.
 - Thuốc chống trầm cảm ba vòng: khi dùng chung, tác động của adrenalin dạng tiêm tăng (tăng huyết áp, rối loạn nhịp tim...); do đó, không dùng chung.
 
-### 3.9.2. Tương tác thuốc của noradrenalin
+#### 3.9.2. Tương tác thuốc của noradrenalin
 
 - Thuốc chẹn alpha và beta: khi dùng chung làm mất tác dụng của noradrenalin. Nếu thêm 5-10 mg phentolamin vào mỗi lít dịch truyền chứa noradrenalin thì có thể phòng được hoại tử mô khi thuốc thoát mạch, không ảnh hưởng lên tác dụng tăng huyết áp của noradrenalin. Dùng noradrenalin chung với propranolol có thể làm cho huyết áp tăng cao hơn do ức chế giãn mạch thông qua thụ thể beta.
 - Atropin: ức chế phản xạ nhịp tim chậm do noradrenalin và làm tác dụng tăng huyết áp của noradrenalin mạnh hơn.
@@ -5445,7 +5449,7 @@ Noradrenalin có thể gây lo âu, đau đầu, tăng huyết áp, co mạch ng
 - Thuốc ức chế MAO: khi dùng chung với thuốc ức chế MAO, có thể gây ra những cơn tăng huyết áp nặng và kéo dài.
 - Cyclopropan hoặc thuốc gây mê nhóm halogen: làm tăng kích thích cơ tim và có thể gây loạn nhịp tim nếu dùng chung với noradrenalin.
 
-## 3.10. Chống chỉ định
+### 3.10. Chống chỉ định
 
 - Quá mẫn với adrenalin/noradrenalin hoặc bất kỳ thành phần nào của thuốc.
 - Sử dụng đồng thời với các thuốc gây mê cyclopropan hoặc nhóm hydrocarbon halogen do nguy cơ gây rung thất.
@@ -5459,7 +5463,7 @@ Noradrenalin có thể gây lo âu, đau đầu, tăng huyết áp, co mạch ng
 - Đang dùng thuốc ức chế MAO trong vòng 2 tuần hoặc dùng chung với thuốc tiêm gây tê tại chỗ ở ngón tay, ngón chân, tai vì tăng nguy cơ co mạch và bị kết vầy tại mô tiêm.
 Trong tình huống cấp cứu (sốc phản vệ, ngừng tim), các chống chỉ định trên không còn áp dụng do adrenalin vẫn là thuốc ưu tiên hàng đầu và cần được sử dụng ngay lập tức.
 
-## 3.11. Các thuốc trong nhóm
+### 3.11. Các thuốc trong nhóm
 
 ### Adrenalin
 - Dung dịch tiêm 0,1 mg/mL (0,1:1.000), 1 mg/mL (1:1.000) epinephrin dưới dạng muối hydroclorid. Có thể pha loãng trong dung dịch muối đẳng trương (natri clorid 0,9%) hoặc dung dịch glucose đẳng trương (glucose 5,0%).
@@ -5532,7 +5536,7 @@ C. DOC
 - C. Giãn cơ trơn
 - D. Hạ huyết áp
 
-# Bài 10. HORMON TUYẾN TỤY VÀ THUỐC TRỊ ĐÁI THÁO ĐƯỜNG
+## Bài 10. HORMON TUYẾN TỤY VÀ THUỐC TRỊ ĐÁI THÁO ĐƯỜNG
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -5593,7 +5597,7 @@ Hiệp hội Đái tháo đường Hoa Kỳ (*American Diabetes Association* - A
 - Yếu tố di truyền.
 - Tiền sử đái tháo đường thai kỳ, tiền sử sinh con > 4 kg, sẩy thai hoặc đa ối.
 
-## 2.4. Triệu chứng
+### 2.4. Triệu chứng
 
 Các biểu hiện của bệnh đái tháo đường týp 1 thường xuất hiện đột ngột và tiến triển nhanh trong một vài ngày hoặc vài tuần. Triệu chứng lâm sàng thường được gọi là hội chứng 4 nhiều, bao gồm:
 - Đái nhiều: do glucose niệu kéo nước ra theo cơ chế thẩm thấu.
@@ -5605,7 +5609,7 @@ Ngoài ra, bệnh nhân có biểu hiện mệt mỏi, buồn ngủ do glucose k
 
 Đái tháo đường týp 2 có triệu chứng tương tự nhưng thường khởi phát âm thầm, tiến triển chậm và ít được chú ý. Đái tháo đường týp 2 thường được phát hiện muộn, đặc biệt ở những người béo phì, ít vận động hoặc có hội chứng chuyển hóa, khi đường huyết đã tăng kéo dài. Một số triệu chứng có thể gặp như ngứa, nhiễm nấm âm đạo tái phát ở nữ, rối loạn cương và giảm ham muốn tình dục ở nam, giảm khả năng tập trung và giảm trí nhớ.
 
-## 2.5. Biến chứng
+### 2.5. Biến chứng
 
 Đái tháo đường gây ra một số biến chứng trên nhiều hệ cơ quan, bao gồm các biến chứng cấp tính và biến chứng mạn tính (Bảng 10.1). Đa số các biến chứng này có thể phòng ngừa hoặc làm chậm tiến triển nếu bệnh đái tháo đường được phát hiện sớm, theo dõi chặt chẽ và điều trị đúng cách.
 
@@ -5621,7 +5625,7 @@ Bảng 10.1. Các biến chứng của đái tháo đường
 | Biến chứng mạn tính | Biến chứng mạch máu lớn | Bệnh mạch vành<br>Bệnh mạch máu não<br>Bệnh mạch máu ngoại biên |
 | | Biến chứng mạch máu nhỏ | Bệnh lý võng mạc (giảm thị lực, đục thủy tinh thể, glaucom)<br>Bệnh thận đái tháo đường (tổn thương cầu thận)<br>Bệnh thần kinh đái tháo đường (loét bàn chân, hoại tử, nguy cơ đoạn chi) |
 
-## 2.6. Chẩn đoán
+### 2.6. Chẩn đoán
 
 Nếu có triệu chứng điển hình của tăng đường huyết, chỉ cần đáp ứng một trong bốn tiêu chuẩn là đủ để chẩn đoán đái tháo đường. Ngược lại, nếu không có triệu chứng rõ ràng, nên lặp lại xét nghiệm thứ hai (cùng loại hoặc khác loại) để xác nhận chẩn đoán. Các xét nghiệm chẩn đoán xác định đái tháo đường được trình bày trong Bảng 10.2.
 
@@ -5644,7 +5648,7 @@ Chẩn đoán phân biệt đái tháo đường týp 1 cần dựa vào các y�
 - Đường huyết sau OGTT 1 giờ $\ge 180\text{ mg/dL}$ ($\ge 10,0\text{ mmol/L}$).
 - Đường huyết sau OGTT 2 giờ $\ge 153\text{ mg/dL}$ ($\ge 8,5\text{ mmol/L}$).
 
-## 2.7. Nguyên tắc điều trị
+### 2.7. Nguyên tắc điều trị
 
 Mục tiêu điều trị bao gồm ngăn ngừa tăng đường huyết, giảm cân và duy trì cân nặng lý tưởng, phòng ngừa các biến chứng mạch máu nhỏ và mạch máu lớn, giảm nguy cơ tử vong và cải thiện chất lượng cuộc sống của bệnh nhân.
 
@@ -5693,13 +5697,13 @@ Insulin là hormon polypeptid do tế bào $\beta$ của đảo Langerhans tụy
 
 Toàn bộ tuyến tụy của người có 8 mg insulin, tương đương 200 đơn vị sinh học. Khi đói, mỗi giờ tuyến tụy tiết khoảng 40 $\mu\text{g}$ (1 đơn vị) insulin vào tĩnh mạch cửa, trong đó có khoảng $0,5\text{ mg/mL}$ ($12\text{ }\mu\text{U/mL}$) hiện diện trong tuần hoàn ngoại biên.
 
-### 3.1.1. Điều hòa tiết insulin
+#### 3.1.1. Điều hòa tiết insulin
 
 Ở người bình thường, insulin tiết không đều, khoảng 18-40 đơn vị/ngày, trong đó 50% là insulin nền và 50% lượng insulin còn lại được bài tiết theo bữa ăn (bài tiết nhiều sau bữa ăn).
 
 Insulin được kích thích tiết khi nồng độ glucose trong máu tăng, do kích thích thần kinh phế vị hoặc do các enzym dịch ruột (gastrin, pancreozymin) và hormon incretin như GLP-1 *(Glucagon-like Peptide 1)* và GIP *(Glucose-dependent Insulinotropic Polypeptide)*. Incretin được tiết ra từ ruột non sau bữa ăn tùy theo lượng dinh dưỡng nạp vào, báo trước cho tụy về nhu cầu tiết insulin, giúp đáp ứng nhanh và phù hợp với bữa ăn. Hai hormon này cũng chính là cơ sở sinh lý cho việc phát triển các thuốc điều trị đái tháo đường thế hệ mới, đặc biệt là nhóm thuốc đồng vận GLP-1.
 
-### 3.1.2. Cơ chế tác động
+#### 3.1.2. Cơ chế tác động
 
 **Sơ đồ: Cơ chế tác động của insulin**
 - Insulin --> Thụ thể insulin --> 1 Insulin gắn vào thụ thể
@@ -5716,7 +5720,7 @@ Insulin liên kết với thụ thể glycoprotein đặc hiệu gồm 2 đơn v
 
 Khi insulin gắn vào đơn vị $\alpha$, cấu hình không gian của thụ thể thay đổi, gây kích thích tyrosin kinase của đơn vị $\beta$, dẫn đến tự phosphoryl hóa các gốc tyrosin. Quá trình này khởi phát một chuỗi tín hiệu nội bào, bao gồm phosphoryl hóa các protein trung gian IRS *(Insulin Receptor Substrate)* và hoạt hóa các nhánh truyền tín hiệu như PI3K/Akt và MAP kinase. Trong đó, nhánh PI3K/Akt là con đường chính trong điều hòa chuyển hóa glucose, cho phép vận chuyển các túi nội bào chứa chất vận chuyển glucose (GLUT-4) ra màng tế bào để thu nhận glucose đi vào tế bào. Tác dụng làm hạ glucose máu của insulin xuất hiện nhanh chỉ trong vòng vài phút sau khi tiêm tĩnh mạch và bị mất tác dụng bởi insulinase. Thông qua thụ thể glycoprotein, các chất trung gian của insulin và các tín hiệu khác được tạo ra làm hoạt hóa hoặc ức chế các enzym tác động lên quá trình chuyển hóa carbohydrat, lipid và protein tại các mô đích.
 
-## 3.1.3. Tác động
+#### 3.1.3. Tác động
 
 *Tác động của insulin tại gan*
 - Ở gan, glucose vận chuyển vào tế bào qua GLUT-2.
@@ -5741,7 +5745,7 @@ Khi insulin gắn vào đơn vị $\alpha$, cấu hình không gian của thụ 
 *Tác động của insulin tại thận*
 - Tăng tái hấp thu natri.
 
-## 3.1.4. Đặc tính dược động học
+#### 3.1.4. Đặc tính dược động học
 
 Khoảng 50% insulin đến gan qua tĩnh mạch cửa bị phân hủy và không vào được hệ tuần hoàn nên insulin chỉ sử dụng đường tiêm, thường là tiêm dưới da. Insulin bị chuyển hóa chủ yếu ở gan và thận do bị cắt cầu nối disulfid giữa chuỗi A và B bởi insulinase. Thời gian bán thải của insulin là 5-6 phút và proinsulin là khoảng 17 phút.
 
@@ -5784,7 +5788,7 @@ Insulin tiêm vào biến mất và hiện tượng bình minh: đường huyế
 | Insulin mất + bình minh | 110 | 190 | 220 | Bình thường | Thấp | Thấp |
 | Cả ba hiện tượng | 110 | 40 | 380 | Cao | Bình thường | Thấp |
 
-### 3.1.8. Tương tác thuốc
+#### 3.1.8. Tương tác thuốc
 
 - Salicylat liều cao (aspirin > 2 g/ngày): tăng độ nhạy insulin, giảm tân tạo glucose.
 - Rượu: giảm tân tạo glucose tại gan.
@@ -5801,7 +5805,7 @@ Insulin tiêm vào biến mất và hiện tượng bình minh: đường huyế
 - Danazol: có hoạt tính androgen nhẹ, làm tăng đề kháng insulin.
 - Thuốc điều trị HIV (ritonavir): gây rối loạn chuyển hóa glucose, đề kháng insulin.
 
-### 3.1.9. Chống chỉ định
+#### 3.1.9. Chống chỉ định
 
 - Dị ứng.
 - Dùng đơn trị insulin tác dụng trung bình và tác dụng kéo dài trong trường hợp toan máu hoặc hôn mê do đái tháo đường.
@@ -5951,14 +5955,14 @@ Các thuốc hạ đường huyết dạng uống được chia thành các nhó
 
 **Hình 10.3.** Vị trí tác dụng của các thuốc hạ đường huyết dạng uống
 
-## 3.2.1. Nhóm sulfonylurea
+#### 3.2.1. Nhóm sulfonylurea
 
 Từ năm 1942, Janbon và cộng sự đã phát hiện được tác dụng hạ glucose máu của một số sulfonamid ở súc vật thí nghiệm và bệnh nhân điều trị thương hàn. Nhờ phát hiện này, carbutamid, sulfonamid được tổng hợp có tác dụng hạ glucose máu và sử dụng trên lâm sàng. Tuy nhiên, do tác dụng phụ ức chế tủy xương, thuốc đã bị lãng quên. Đến nay, khoảng 20 thuốc hạ đường huyết nhóm sulfonylurea đã được tổng hợp và xếp thành ba thế hệ 1, 2 và 3 dựa vào cường độ tác dụng, dược động học.
 - Thế hệ 1 gồm: tolbutamid, acetohexamid, tolazamid, clopropamid... viên 500 mg, hiện ít sử dụng do độc tính trên thận cao (thuốc có trọng lượng phân tử lớn).
 - Thế hệ 2: tác dụng mạnh gấp khoảng 100 lần và thời gian tác dụng dài, ít độc hơn thế hệ 1 nên chỉ dùng 1 lần/ngày, gồm: gliclazid, glibenclamid (glyburid), glipizid.
 - Thế hệ 3: glimepirid.
 
-# Cơ chế tác động
+## Cơ chế tác động
 
 **Sơ đồ: Hình 10.4. Cơ chế tác động của sulfonylurea**
 - Glucose --> Vận chuyển glucose
@@ -5971,7 +5975,7 @@ Sulfonylurea gắn với thụ thể SUR1, một tiểu đơn vị của kênh $
 
 Ngoài ra, thuốc nhóm sulfonylurea làm tăng số lượng và tăng tính nhạy cảm của mô ngoại biên với insulin và ức chế nhẹ sự bài tiết glucagon. Thuốc ức chế insulinase, ức chế sự kết hợp insulin với kháng thể kháng insulin.
 
-## Tác động
+Tác động
 
 Sulfonylurea có hiệu quả trên bệnh nhân đái tháo đường týp 2 tăng glucose huyết nhẹ đến trung bình (< 200-240 mg/dL hoặc < 12,2-13,3 mmol/L) và tế bào $\beta$ vẫn còn hoạt động. Sulfonylurea làm giảm glucose trung bình 50-60 mg/dL, giảm HbA1c tới 2%.
 
@@ -5986,7 +5990,7 @@ bị suy thận. Sulfonylurea thế hệ 1 thay đổi khá lớn về thời gi
 
 Thuốc qua nhau thai và có thể ảnh hưởng đến sự tiết insulin tụy tạng thai nhi, do đó không được sử dụng cho phụ nữ có thai.
 
-## Chỉ định
+Chỉ định
 
 Bệnh nhân đái tháo đường týp 2 không bị thừa cân hoặc bị chống chỉ định hoặc điều trị với metformin không hiệu quả. Có thể đơn trị hoặc phối hợp với metformin, insulin.
 
@@ -6033,7 +6037,7 @@ Các thuốc trong nhóm
 
 Nên uống thuốc khoảng 30 phút trước các bữa ăn. Các thuốc có thời gian bán thải ngắn (tolbutamid) nên uống ngay trước bữa ăn. Các thuốc phóng thích chậm (gliclazid 30 mg MR) nên uống duy nhất 1 lần/ngày vào buổi sáng hoặc ngay trước bữa ăn sáng.
 
-## 3.2.2. Nhóm meglitinid (glinid)
+#### 3.2.2. Nhóm meglitinid (glinid)
 
 Nhóm meglitinid gồm repaglinid và nateglinid là dẫn xuất của D-phenylalanin.
 
@@ -6084,7 +6088,7 @@ Thận trọng trên bệnh nhân bị rối loạn chức năng gan. Trong trư
 
 Uống trước bữa ăn 15-30 phút theo khẩu hiệu “One meal-One dose, No meal-No dose”, nếu bệnh nhân có ăn thì uống thuốc, không ăn thì không cần uống thuốc. Điều chỉnh liều sau ít nhất 7 ngày, cần kéo dài hơn trên bệnh nhân rối loạn chức năng gan. Có thể dùng kết hợp với metformin và thiazolidinedion.
 
-## 3.2.3. Nhóm biguanid
+#### 3.2.3. Nhóm biguanid
 
 Các dẫn xuất của biguanid gồm: phenformin, metformin và buformin. Phenformin (phenethylbiguanid) ve buformin do gây tăng acid lactic máu, nên đã bị đình chỉ lưu hành trên thị trường, hiện chỉ còn metformin (dimethylbiguanid).
 
@@ -6144,7 +6148,7 @@ Thận trọng trên bệnh nhân có chế độ ăn ít calo (để giảm câ
 ## Liều dùng
 250 mg x 2 lần/ngày (liều khởi đầu), 2.550-3.000 mg/ngày chia làm 3 lần (liều tối đa). Hiện nay trên thị trường còn có viên phối hợp giữa metformin với các nhóm hoạt chất khác như nhóm ức chế DPP-4 (sitagliptin, linagliptin, alogliptin, saxagliptin), nhóm ức chế SGLT2 (dapagliflozin, empagliflozin, canagliflozin, ertugliflozin), nhóm thiazolidinedion (pioglitazon, rosiglitazon), nhóm sulfonylurea (glyburid, glipizid), hay repaglinid.
 
-## 3.2.4. Nhóm thiazolidinedion (TZD, glitazon)
+#### 3.2.4. Nhóm thiazolidinedion (TZD, glitazon)
 Các thuốc thuộc nhóm thiazolidinedion bao gồm troglitazon (độc gan, ngưng sử dụng), rosiglitazon (bị rút khỏi thị trường từ năm 2010), pioglitazon.
 
 ### Cơ chế tác động
@@ -6196,7 +6200,7 @@ Bệnh nhân đái tháo đường týp 2 kháng insulin, có thể dùng riêng
 **Các thuốc trong nhóm**
 Pioglitazon: viên 15, 30, 45 mg; liều khởi đầu 15 mg/ngày, tăng dần đến tối đa 45 mg/ngày, dùng một lần/ngày; có thể uống cùng với bữa ăn hoặc ngoài bữa ăn.
 
-### 3.2.5. Nhóm ức chế $\alpha$-glucosidase
+#### 3.2.5. Nhóm ức chế $\alpha$-glucosidase
 Các thuốc trong nhóm ức chế $\alpha$-glucosidase bao gồm acarbose, voglibose và miglitol (ít được sử dụng).
 
 **Cơ chế tác động**
@@ -6242,7 +6246,7 @@ Các thuốc kháng acid, cholestyramin, một số chất hấp phụ mạnh v�
 - Voglibose: 200 mg x 3 lần/ngày (liều khởi đầu), 300 mg x 3 lần/ngày (liều duy trì).
 - Miglitol: 25 mg x 3 lần/ngày (liều khởi đầu), 50-100 mg x 3 lần/ngày (liều duy trì).
 
-## 3.2.6. Nhóm ức chế enzym DPP-4 (Dipeptidyl peptidase-4)
+#### 3.2.6. Nhóm ức chế enzym DPP-4 (Dipeptidyl peptidase-4)
 
 Các thuốc ức chế DPP-4 có thể dùng đường uống, gồm: sitagliptin, vildagliptin, saxagliptin, linagliptin, alogliptin.
 
@@ -6289,7 +6293,7 @@ Bệnh nhân đái tháo đường týp 1, nhiễm toan ceton.
 | Tenegliptin | 24-27 | 20 mg/ngày | GFR > 50 Liều bình thường<br>GFR < 50 Liều bình thường | Liều bình thường<br>Liều bình thường |
 | Anagliptin | 25-30 | 100 mg<br>2 lần/ngày | GFR > 50 Liều bình thường<br>GFR: 30-50 Liều bình thường<br>GFR < 30 100 mg 1 lần/ngày | Liều bình thường<br>Liều bình thường |
 
-### 3.2.7. Nhóm ức chế đồng vận chuyển Na-glucose 2 (Sodium Glucose cotransporter 2 - SGLT-2)
+#### 3.2.7. Nhóm ức chế đồng vận chuyển Na-glucose 2 (Sodium Glucose cotransporter 2 - SGLT-2)
 
 Các thuốc ức chế SGLT-2 bao gồm: canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, sotagliflozin, bexagliflozin.
 
@@ -6351,7 +6355,7 @@ Các thuốc ức chế SGLT-2, ngăn tái hấp thu glucose tại ống lượn
 - Sotagliflozin: 200 mg x 1 lần/ngày (liều khởi đầu), tối đa 400 mg/ngày.
 - Bexagliflozin: 20 mg x 1 lần/ngày
 
-### 3.2.8. Thuốc gắn acid mật
+#### 3.2.8. Thuốc gắn acid mật
 
 Thuốc gắn acid mật bao gồm colesevelam.
 
@@ -6386,7 +6390,7 @@ Thuốc không hấp thu, đào thải nguyên vẹn qua phân.
 **Các thuốc trong nhóm**
 Liều colesevelam (viên nén 625 mg hoặc dịch treo) đường uống là 1.875 mg/lần x 2 lần/ngày hoặc 3.750 mg x 1 lần/ngày.
 
-## 3.2.9. Bromocriptin
+#### 3.2.9. Bromocriptin
 **Cơ chế tác động**
 Chủ vận thụ thể dopamin, cho tác động chủ yếu lên hệ thần kinh trung ương, làm giảm hoạt động của serotonin và norepinephrin ở vùng dưới đồi và làm tăng dopamin, chất bị giảm trong tình trạng kháng insulin.
 **Tác động**
@@ -6440,11 +6444,11 @@ Buồn nôn, táo bón, tiêu chảy, hạ đường huyết.
 
 **Chống chỉ định:** quá mẫn với imeglumin.
 
-## 3.3. Thuốc hạ đường huyết đường tiêm không phải insulin
+### 3.3. Thuốc hạ đường huyết đường tiêm không phải insulin
 
 Khi nồng độ glucose trong ống tiêu hóa tăng, các hormon incretin được tiết ra ở biểu mô ruột non, vào máu và đến tụy kích thích tiết insulin. Có 2 loại incretin là glucose-dependent insulinotropic peptid (GIP) và glucagon-like peptid-1 (GLP-1). Tuy nhiên, GLP-1 có thời gian bán hủy rất ngắn, 1-2 phút sau khi được bài tiết do bị phân hủy bởi enzym dipeptidyl peptidase 4 (DPP-4) do đó, thuốc đồng vận thụ thể GLP-1 và GIP được phát triển để duy trì tác dụng của incretin và kháng lại tác dụng của DPP-4.
 
-### 3.3.1. Nhóm chủ vận tại thụ thể GLP-1 (GLP-1 receptor agonist - GLP-1RA)
+#### 3.3.1. Nhóm chủ vận tại thụ thể GLP-1 (GLP-1 receptor agonist - GLP-1RA)
 
 Các thuốc chủ vận tại thụ thể GLP-1 bao gồm: exenatid, liraglutid, dulaglutid, lixisenatid và semaglutid.
 
@@ -6473,7 +6477,7 @@ Tất cả các thuốc GLP-1RA đều cho tác dụng giảm HbA1c và giảm c
 | Lixisenatid | 1-3,5 giờ | 2-4 giờ | Tiêm dưới da $10\text{ }\mu\text{g}\text{ x }1\text{ lần/ngày}$ (liều khởi đầu), tăng đến $20\text{ }\mu\text{g}\text{ x }1\text{ lần/ngày}$ (liều tối đa) |
 | Semaglutid | SC: 1-3 ngày<br>PO: 0,5-1,5 giờ | 7 ngày | Tiêm dưới da $0,25\text{ mg/tuần}$ (liều khởi đầu), tăng đến $2\text{ mg/tuần}$ (liều tối đa)<br>Uống $3\text{ mg x }1\text{ lần/ngày}$ (liều khởi đầu), tăng đến $14\text{ mg x }1\text{ lần/ngày}$ (liều tối đa) |
 
-### Chỉ định
+Chỉ định
 
 Phối hợp điều trị đái tháo đường týp 2 khi không kiểm soát được đường huyết với sulfonylurea, metformin, TZD.
 
@@ -6497,7 +6501,7 @@ Phối hợp điều trị đái tháo đường týp 2 khi không kiểm soát 
 
 Xem Bảng 10.8.
 
-## 3.3.2. Nhóm chủ vận kép thụ thể GLP-1 và GIP
+#### 3.3.2. Nhóm chủ vận kép thụ thể GLP-1 và GIP
 
 Thuốc chủ vận kép thụ thể GLP-1 và GIP là tirzepatid.
 
@@ -6532,7 +6536,7 @@ Gây giảm cảm giác thèm ăn, buồn nôn, nôn, tiêu chảy, viêm tụy 
 **Liều dùng**
 Tiêm dưới da 2,5 mg x 1 lần/tuần (liều khởi đầu), 15 mg x 1 lần/tuần (liều tối đa).
 
-### 3.3.3. Nhóm dẫn xuất amylin tổng hợp
+#### 3.3.3. Nhóm dẫn xuất amylin tổng hợp
 Amylin bài tiết cùng insulin bởi tế bào $\beta$ sau ăn, có tác dụng kéo dài thời gian làm rỗng dạ dày, giảm tiết glucagon sau ăn. Dẫn xuất tổng hợp của amylin là pramlintid.
 
 **Cơ chế tác động**
@@ -6633,8 +6637,8 @@ B. Ertugliflozin
 C. Sotagliflozin
 D. Bexagliflozin
 
-# Bài 11.
-# HORMON SINH DỤC VÀ THUỐC KHÁNG HORMON SINH DỤC - THUỐC TRÁNH THAI
+## Bài 11.
+## HORMON SINH DỤC VÀ THUỐC KHÁNG HORMON SINH DỤC - THUỐC TRÁNH THAI
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -6725,7 +6729,7 @@ Các thay đổi trong sinh tổng hợp, điều hòa bài tiết và chuyển 
 | Suy sinh dục nguyên phát | Tổn thương tinh hoàn (viêm tinh hoàn, chấn thương, hóa trị) | $\downarrow$ testosteron, $\uparrow$ LH, $\uparrow$ FSH |
 | Suy sinh dục thứ phát | Tổn thương vùng dưới đồi - tuyến yên (u, thuốc, stress, bệnh mạn) | $\downarrow$ testosteron, $\downarrow$ LH, $\downarrow$ FSH |
 
-## 1.3. Cơ chế tác động
+### 1.3. Cơ chế tác động
 
 **Sơ đồ: Hình 11.3. Cơ chế tác động của testosteron**
 - SHBG --> Testosteron
@@ -6742,20 +6746,20 @@ Testosteron và DHT cùng gắn vào thụ thể trong tế bào chất (AR), t�
 
 DHT là androgen ưu thế ở tuyến tiền liệt, túi tinh, mào tinh. Trong bệnh lưỡng tính giả, cơ thể vẫn tiết testosteron bình thường, nhưng tế bào đích thiếu 5$\alpha$-reductase hoặc thiếu thụ thể với testosteron và DHT nên testosteron không thể hiện tác dụng.
 
-## 1.4. Tác động
+### 1.4. Tác động
 
 - **Tác động androgen**: phát triển cơ quan sinh dục nam (túi tinh, mào tinh, tuyến tiền liệt, dương vật và bìu...) và các đặc tính thứ phát của phái nam.
 - **Chuyển hóa protein**: tăng tổng hợp, phát triển hệ cơ xương làm cho cơ thể phát triển nhanh khi dậy thì (cơ bắp nở nang, xương dài ra), sau đó đóng các đầu xương dài làm ngưng phát triển chiều cao, sụn nối bị cốt hóa.
 - **Tác động khác**: làm tăng LDL-C và giảm HDL-C nên có thể gây xơ vữa động mạch, tăng tạo hồng cầu do kích thích sản xuất erythropoietin ở thận và tác dụng trực tiếp trên tủy xương.
 
-## 1.5. Đặc tính dược động học
+### 1.5. Đặc tính dược động học
 
 - **Hấp thu**: các dạng testosteron sử dụng qua đường tiêm bắp gồm các testosteron ester (cypionat, enantat, proprionat), hấp thu chậm và có tác dụng kéo dài; các chế phẩm testosteron đường uống gồm testosteron undecanoat (hấp thu qua bạch huyết) và mesterolon (dẫn xuất DHT, hấp thu nhanh). Ngoài ra, testosteron còn được dùng ở dạng gel bôi qua da, miếng dán da, cấy dưới da, qua niêm mạc miệng (nướu trên hoặc mặt trong má) và gel mũi.
 - **Phân bố**: sau khi được hấp thu, phần lớn testosteron trong huyết tương (khoảng 60%) sẽ gắn với SHBG. Nồng độ testosteron tự do trong máu phụ thuộc vào lượng SHBG trong huyết tương: khi SHBG tăng thì testosteron tự do giảm và ngược lại.
 - **Chuyển hóa**: testosteron được chuyển hóa thành dạng mất hoạt tính tại gan thông qua liên hợp với acid glucuronic và acid sulfuric hoặc chuyển hóa thành androsteron và etiocholanolon không có hoạt tính.
 - **Thải trừ**: 90% testosteron và dẫn xuất tổng hợp được thải trừ qua nước tiểu ở dạng liên hợp với acid glucuronic và acid sulfuric. Khoảng 6% được thải trừ qua phân ở dạng không liên hợp. Thời gian bán thải của các dạng ester của testosteron là: cypionat (8 ngày), enantat (7 ngày) và undecanoat (2 giờ).
 
-## 1.6. Chỉ định
+### 1.6. Chỉ định
 
 - Nam giới: suy sinh dục nam bẩm sinh hoặc mắc phải, chậm phát triển cơ quan sinh dục nam, dậy thì muộn, loãng xương ở nam.
 - Làm tăng chuyển hóa protein nên được sử dụng trong trường hợp giảm protein huyết như sau phẫu thuật, chấn thương, thận hư, bỏng...
@@ -6866,7 +6870,7 @@ Các thuốc ức chế CYP3A4 hoặc thuốc cảm ứng enzym CYP3A4.
 
 Liều dùng: liều uống $1.000\text{ mg}\times1\text{ lần/ngày}$ kèm với prednison $5\text{ mg}\times2\text{ lần/ngày}$.
 
-## 2.1.2. Ketoconazol
+#### 2.1.2. Ketoconazol
 
 Cơ chế tác động
 
@@ -6902,7 +6906,7 @@ Bệnh gan cấp hoặc mạn, suy thượng thận, quá mẫn với ketoconazo
 
 **Liều dùng:** liều khởi đầu $200\text{ mg}\times2\text{ lần/ngày}$; liều tối đa $1.200\text{ mg/ngày}$.
 
-## 2.1.3. Thuốc ức chế $5\alpha\text{-reductase}$
+#### 2.1.3. Thuốc ức chế $5\alpha\text{-reductase}$
 
 $5\alpha\text{-reductase}$ là một enzym tham gia chuyển hóa testosteron thành dạng có hoạt tính mạnh hơn là DHT. Nhóm thuốc ức chế $5\alpha\text{-reductase}$ bao gồm finasterid và dutasterid.
 
@@ -6910,7 +6914,7 @@ $5\alpha\text{-reductase}$ là một enzym tham gia chuyển hóa testosteron th
 
 Thuốc ức chế $5\alpha\text{-reductase}$, làm giảm chuyển hóa testosteron thành DHT.
 
-### Tác động
+Tác động
 
 Finasterid có tác dụng ức chế chọn lọc trên $5\alpha\text{-reductase}$ loại II (có ở nang lông, mào tinh, ống dẫn tinh, túi tinh và tuyến tiền liệt) nên không làm giảm nồng độ testosteron và LH huyết tương. Ngược lại, dutasterid ức chế cả $5\alpha\text{-reductase}$ loại I và II nên làm giảm $99\%$ nồng độ DHT huyết thanh.
 
@@ -6918,7 +6922,7 @@ Finasterid có tác dụng ức chế chọn lọc trên $5\alpha\text{-reductas
 
 Cả hai thuốc đều được hấp thu tốt qua đường uống và có tỷ lệ gắn với protein huyết tương cao, trong đó dutasterid khởi phát tác dụng chậm hơn. Cả finasterid và dutasterid đều được chuyển hóa qua gan bởi CYP3A5. Dutasterid có thời gian bán thải rất dài (5 tuần) và được thải trừ chủ yếu qua phân, trong khi finasterid có thời gian bán thải ngắn hơn (5-8 giờ) và được thải trừ qua cả phân và nước tiểu.
 
-### Chỉ định
+Chỉ định
 
 - Điều trị phì đại tuyến tiền liệt lành tính, rụng tóc do androgen (dutasterid, finasterid).
 - Điều trị chứng rậm lông ở nữ giới, kết hợp với estrogen trong điều trị cho phụ nữ chuyển giới (finasterid).
@@ -6949,11 +6953,11 @@ Cả hai thuốc đều được hấp thu tốt qua đường uống và có t�
 - **Finasterid**: phì đại lành tính tuyến tiền liệt (uống 5 mg x 1 lần/ngày), hói đầu nam giới (uống 1 mg x 1 lần/ngày), trị rậm lông ở nữ (uống 5 mg/ngày, chia làm 1-2 lần).
 - **Dutasterid**: phì đại lành tính tuyến tiền liệt (uống 0,5 mg x 1 lần/ngày).
 
-## 2.2. Thuốc đối kháng tại thụ thể androgen
+### 2.2. Thuốc đối kháng tại thụ thể androgen
 
 Các thuốc đối kháng thụ thể androgen được chia làm hai nhóm theo cấu trúc: steroid và không steroid. Thuốc đối kháng thụ thể androgen có cấu trúc steroid là cyproteron. Thuốc có cấu trúc không steroid bao gồm flutamid, bicalutamid, nilutamid, enzalutamid, apalutamid và darolutamid.
 
-### 2.2.1. Thuốc đối kháng thụ thể androgen có cấu trúc steroid (cyproteron)
+#### 2.2.1. Thuốc đối kháng thụ thể androgen có cấu trúc steroid (cyproteron)
 
 **Cơ chế tác động**
 
@@ -6993,7 +6997,7 @@ _Chống chỉ định_
 - Tình trạng thuyên tắc huyết khối.
 _Liều dùng:_ uống 200-300 mg/ngày, chia thành 2-3 liều.
 
-## 2.2.2. Thuốc đối kháng thụ thể androgen không có cấu trúc steroid
+#### 2.2.2. Thuốc đối kháng thụ thể androgen không có cấu trúc steroid
 
 Thuốc đối kháng thụ thể androgen không có cấu trúc steroid bao gồm: thế hệ 1 (flutamid, bicalutamid, nilutamid) và thế hệ 2 (enzalutamid, apalutamid, darolutamid).
 
@@ -7051,7 +7055,7 @@ Estrogen được tổng hợp từ androgen chủ yếu tại buồng trứng (
 
 Progesteron là hormon steroid trung gian để tổng hợp nhiều hormon steroid, bao gồm estrogen, androgen và steroid vỏ thượng thận. Progesteron được tổng hợp từ cholesterol từ hoàng thể của buồng trứng, nhau thai, tinh hoàn và vỏ thượng thận (Hình 11.2.) Ngoài ra, một lượng lớn progesteron cũng được tổng hợp và bài tiết bởi nhau thai trong giai đoạn mang thai.
 
-## 3.2. Điều hòa bài tiết hormon sinh dục nữ
+### 3.2. Điều hòa bài tiết hormon sinh dục nữ
 
 **Sơ đồ: Điều hòa bài tiết hormon sinh dục nữ**
 - Vùng dưới đồi --> GnRH
@@ -7078,7 +7082,7 @@ FSH kích thích nang trứng phát triển và tiết estrogen. Nồng độ es
 
 Progesteron được bài tiết dưới tác dụng của LH. Khi nồng độ progesteron cao sẽ ức chế tiết LH ở tuyến yên. Ở nam giới bài tiết khoảng 1-5 µg/ngày. Ở nữ giới, progesteron được bài tiết khoảng 1-5 µg/ngày ở giai đoạn nang của chu kỳ kinh nguyệt, 10-20 µg/ngày ở giai đoạn hoàng thể và lên đến vài trăm µg ở cuối thời kỳ mang thai.
 
-## 3.3. Chu kỳ kinh nguyệt
+### 3.3. Chu kỳ kinh nguyệt
 
 Chu kỳ kinh nguyệt bắt đầu ở tuổi dậy thì và đóng vai trò quan trọng trong việc chuẩn bị cơ thể phụ nữ cho quá trình rụng trứng và mang thai. Chu kỳ kinh nguyệt thường kéo dài 28 ngày, bao gồm 2 chu kỳ song song: chu kỳ buồng trứng (gồm giai đoạn nang trứng, rụng trứng và hoàng thể) và chu kỳ nội mạc tử cung (gồm giai đoạn kinh nguyệt, tăng sinh và bài tiết). Giai đoạn nang trứng của buồng trứng tương ứng với giai đoạn kinh nguyệt và tăng sinh của nội mạc tử cung (ngày 1-13), còn giai đoạn hoàng thể tương ứng với giai đoạn bài tiết (ngày 15-28), do progesteron chi phối (Hình 11.6).
 
@@ -7086,7 +7090,7 @@ Chu kỳ kinh nguyệt bắt đầu ở tuổi dậy thì và đóng vai trò qu
 
 **Hình 11.6.** Diễn biến nồng độ hormon và nội mạc tử cung trong chu kỳ kinh nguyệt
 
-## 3.3.1. Giai đoạn nang trứng và giai đoạn tăng sinh
+#### 3.3.1. Giai đoạn nang trứng và giai đoạn tăng sinh
 
 Giai đoạn nang trứng bắt đầu vào ngày 1 của chu kỳ kinh nguyệt và kết thúc vào ngày rụng trứng (ngày 14). Giai đoạn tăng sinh tại tử cung cũng bắt đầu sau khi kinh nguyệt kết thúc và tiếp tục cho đến khi rụng trứng.
 
@@ -7104,7 +7108,7 @@ Rụng trứng thường xảy ra 14 ngày trước khi bắt đầu kinh nguy�
 
 Kết quả là LH được tăng tiết gấp 10 lần trong khi FSH tăng ít hơn. Quá trình này tạo điều kiện cho nang trứng trưởng thành, tiết ra chất hoạt hóa plasminogen và các cytokinin khác, dẫn đến vỡ nang trứng và giải phóng noãn. Rụng trứng thường xảy ra ra sau 36-44 giờ sau khi LH tăng và chỉ một nang trứng phóng noãn. Vào cuối giai đoạn này, nồng độ $17\text{-}\beta\text{ estradiol}$ giảm.
 
-## 3.3.2. Giai đoạn hoàng thể và giai đoạn tiết
+#### 3.3.2. Giai đoạn hoàng thể và giai đoạn tiết
 
 Hai giai đoạn này bắt đầu bằng rụng trứng (ngày 14) và kết thúc khi bắt đầu chảy máu kinh nguyệt (ngày 28).
 
@@ -7112,7 +7116,7 @@ Sau khi trứng rụng, tuyến yên tiếp tục tiết một lượng LH vừa
 
 Nếu trứng được thụ tinh và làm tổ, phôi thai tiết hCG khoảng 6-8 ngày sau rụng trứng, kích thích hoàng thể duy trì sản xuất progesteron. Ngược lại, nếu không được thụ tinh, phản hồi ức chế từ progesteron và estradiol sẽ ức chế tiết GnRH và LH, khiến hoàng thể thoái hóa. Sự suy giảm progesteron và estradiol vào cuối chu kỳ kích hoạt quá trình bong tróc nội mạc tử cung, tạo thành dịch kinh nguyệt gồm máu, tế bào nội mạc tử cung, dịch tiết âm đạo và nhiều phân tử sinh hóa khác nhau.
 
-## 3.4. Cơ chế tác động
+### 3.4. Cơ chế tác động
 
 **Sơ đồ: Cơ chế tác động của estrogen**
 - E --> E
@@ -7127,7 +7131,7 @@ Estrogen cho tác động nhờ tương tác với các thụ thể estrogen tro
 
 Ngoài ra, một số ER có thể nằm ở màng tế bào và không gắn trực tiếp với ADN. Các thụ thể này khi gắn với estrogen sẽ hoạt hóa nhanh một số protein tín hiệu như MAPK, cAMP, PI3K/AKT, tạo ra các tác động nhanh chóng đến tế bào mà không cần trực tiếp điều hòa gen.
 
-## 3.5. Tác động
+### 3.5. Tác động
 
 - *Trên vú:* phát triển tuyến vú và các thay đổi nhu mô và mô đệm ở vú trong giai đoạn tuổi dậy thì ở phụ nữ; phát triển ống dẫn sữa trong thời kỳ dậy thì và mang thai, có chức năng tiết sữa mẹ trong thời kỳ con bú sau sinh.
 
@@ -7139,14 +7143,14 @@ Ngoài ra, một số ER có thể nằm ở màng tế bào và không gắn tr
 - Tác dụng khác: gây thoát dịch từ lòng mạch ra khoảng gian bào, gây phù. Khi thể tích máu giảm, thận giữ $\text{Na}^+$ và nước, thúc đẩy tổng hợp receptor của progesteron.
 - Ở nam giới, estrogen liều cao ức chế bài tiết FSH nên có tính kháng androgen, làm teo tinh hoàn, ngừng tạo tinh trùng, làm ngừng phát triển, teo cơ quan sinh dục ngoài.
 
-## 3.6. Đặc tính dược động học
+### 3.6. Đặc tính dược động học
 
 - Hấp thu: sinh khả dụng đường uống kém do chuyển hóa lần đầu ở gan. Các đường dùng khác như dán da, tiêm bắp dạng dung dịch dầu hấp thu tốt, gây tác động toàn thân. Dạng ester hấp thu chậm và tác động dài hơn. Dạng dán da hoặc kem dễ hấp thu qua da và niêm mạc.
 - Phân bố: phần lớn gắn với SHBG và albumin.
 - Chuyển hóa: được chuyển hóa tại gan và trải qua chu trình gan-ruột. Estron và estriol là sản phẩm chuyển hóa của estrogen.
 - Thải trừ: phần lớn qua thận ở dạng liên hợp với acid glucuronid và acid sulfuric.
 
-## 3.7. Chỉ định
+### 3.7. Chỉ định
 
 Estrogen được chỉ định trong các trường hợp sau:
 - Phối hợp với progestin làm thuốc tránh thai.
@@ -7159,14 +7163,14 @@ Estrogen được chỉ định trong các trường hợp sau:
 - Phòng ngừa loãng xương ở phụ nữ có nguy cơ cao.
 - Liệu pháp hormon cho người chuyển giới nữ.
 
-## 3.8. Tác dụng không mong muốn
+### 3.8. Tác dụng không mong muốn
 
 - Buồn nôn và căng ngực, nhức nửa đầu, thay đổi tính tình.
 - Tăng huyết áp, viêm tắc mạch, nguy cơ huyết khối tĩnh mạch và phổi.
 - Thay đổi chuyển hóa carbohydrat và lipid, vàng da, ứ mật.
 - Tăng nguy cơ ung thư vú, ung thư nội mạc tử cung.
 
-## 3.9. Tương tác thuốc
+### 3.9. Tương tác thuốc
 
 - Thuốc cảm ứng CYP3A4: giảm nồng độ estrogen trong huyết tương.
 - Thuốc ức chế CYP3A4: tăng nồng độ estrogen trong huyết tương.
@@ -7174,7 +7178,7 @@ Estrogen được chỉ định trong các trường hợp sau:
 - Corticosteroid, hormon sinh dục: estrogen làm giảm nồng độ corticosteroid hoặc hormon sinh dục tự do do làm tăng (CBG).
 - Thuốc đối kháng vitamin K (warfarin, acecoumarol): tăng nguy cơ huyết khối, đột quỵ, nhồi máu cơ tim do làm tăng nồng độ một số yếu tố đông máu như fibrinogen, prothrombin, các yếu tố VII và VIII.
 
-## 3.10. Chống chỉ định
+### 3.10. Chống chỉ định
 
 Estrogen chống chỉ định ở các trường hợp sau (không áp dụng với đường âm đạo, dạng kem hoặc thuốc đạn):
 
@@ -7183,7 +7187,7 @@ Estrogen chống chỉ định ở các trường hợp sau (không áp dụng v
 - Chảy máu đường sinh dục không rõ nguyên nhân.
 - Tiền sử bệnh gan, huyết khối tắc mạch, nguy cơ đột quỵ, rối loạn đông máu, phù mạch di truyền.
 
-## 3.11. Các thuốc trong nhóm
+### 3.11. Các thuốc trong nhóm
 
 Estrogen tổng hợp được dùng dưới dạng uống, tiêm, hấp thu qua da, bôi tại chỗ. Có 2 nhóm estrogen tổng hợp là: estrogen loại steroid và estrogen không steroid. Một số estrogen không steroid (diethylstillbestrol, benzestrol, methestrol, hexestrol, chlorotrianisen, methallenestril) đã bị hạn chế sử dụng do nguy cơ tác dụng không mong muốn nghiêm trọng. Một số thuốc estrogen steroid thường dùng bao gồm:
 
@@ -7206,7 +7210,7 @@ Các thuốc điều biến chọn lọc thụ thể estrogen bao gồm tamoxife
 
 Các thuốc gắn vào thụ thể estrogen và hoạt động như chất chủ vận hoặc đối kháng tùy vào mô đích.
 
-#### Tác động
+Tác động
 
 Tác động của các thuốc nhóm này tùy thuộc vào mô đích (Bảng 11.2).
 
@@ -7226,7 +7230,7 @@ Tác động của các thuốc nhóm này tùy thuộc vào mô đích (Bảng 
 - *Chuyển hóa:* các thuốc chuyển hóa qua gan, trong đó tamoxifen và toremifen chuyển hóa thành chất có hoạt tính lần lượt là endoxifen và N-demethyltoremifen.
 - *Thải trừ:* các thuốc thải trừ chủ yếu qua phân.
 
-#### Chỉ định
+Chỉ định
 
 - Ngăn sự phát triển của khối u phụ thuộc vào estrogen, trị ung thư vú phụ thuộc hormon trên phụ nữ mãn kinh (tamoxifen, toremifen).
 - Điều trị và dự phòng loãng xương sau mãn kinh (raloxifen).
@@ -7252,11 +7256,11 @@ Tác động của các thuốc nhóm này tùy thuộc vào mô đích (Bảng 
 - Raloxifen: uống 60 mg/ngày.
 - Bazedoxifen: uống 20 mg/ngày (kèm 0,45 mg estrogen).
 
-## 4.2. Thuốc đối kháng thụ thể estrogen
+### 4.2. Thuốc đối kháng thụ thể estrogen
 
 Các thuốc đối kháng thụ thể estrogen bao gồm clomiphen citrat, fulvestrant và elacestrant.
 
-### 4.2.1. Clomiphen citrat
+#### 4.2.1. Clomiphen citrat
 
 **Cơ chế tác động**
 
@@ -7295,7 +7299,7 @@ Chống chỉ định
 Dạng thuốc
 Viên nén 50 mg. Liều đầu tiên: 1 viên/ngày, uống 5 ngày liên tiếp kể từ ngày thứ 5 của chu kỳ kinh. Nếu không thành công, đợi 30 ngày trước khi bắt đầu lượt điều trị thứ hai bằng uống 1 hoặc 2 viên/ngày.
 
-## 4.2.2. Fulvestrant và elacestrant
+#### 4.2.2. Fulvestrant và elacestrant
 
 Cơ chế tác động
 - Đối kháng estrogen tại thụ thể estrogen.
@@ -7309,7 +7313,7 @@ Tác động
 
 - Thải trừ: chủ yếu qua phân (khoảng 90%), một ít qua thận (< 1%). Thời gian bán thải khoảng 40 ngày.
 
-## Chỉ định
+Chỉ định
 - Điều trị ung thư vú di căn có biểu hiện thụ thể hormon (ER+) ở phụ nữ sau mãn kinh, khi bệnh tiến triển sau điều trị kháng estrogen (fulvestrant).
 - Điều trị ung thư vú di căn có biểu hiện thụ thể estrogen (ER+, HER2-) có đột biến ESR1, ở phụ nữ sau mãn kinh, khi bệnh tiến triển sau tối thiểu 1 chu kỳ điều trị bằng liệu pháp nội tiết (elacestrant).
 
@@ -7331,14 +7335,14 @@ Tác động
 - Fulvestrant: 500 mg tiêm bắp chậm (1-2 phút/lần tiêm), chia thành hai mũi 5 mL mỗi bên mông vào các ngày 1, 15, 29 và sau đó mỗi 4 tuần.
 - Elacestrant: dạng uống 345 mg x 1 lần/ngày.
 
-## 4.3. Thuốc ức chế aromatase
+### 4.3. Thuốc ức chế aromatase
 
 Các thuốc ức chế aromatase gồm nhóm không steroid (anastrozol, letrozol) và nhóm steroid (exemestan - còn được gọi là thuốc bất hoạt aromatase do ức chế aromatase không thuận nghịch).
 
 ### Cơ chế tác động
 Ức chế aromatase ở mô ngoại vi chịu trách nhiệm sản xuất estrogen ở phụ nữ sau mãn kinh, không ức chế sản xuất estrogen từ buồng trứng.
 
-### Tác động
+Tác động
 Chỉ có tác động trên phụ nữ có buồng trứng không hoạt động (mãn kinh).
 
 **Đặc tính dược động học**
@@ -7381,7 +7385,7 @@ Chỉ có tác động trên phụ nữ có buồng trứng không hoạt độn
 
 5. CÁC PROGESTIN (PROGESTERON)
 
-## 5.1. Nguồn gốc
+### 5.1. Nguồn gốc
 
 Progesteron là tiền chất quan trọng để tổng hợp estrogen, androgen và steroid vỏ thượng thận. Progesteron được bài tiết dưới tác dụng của LH. Ngược lại, khi nồng độ progesteron cao sẽ ức chế tiết LH ở thùy trước tuyến yên.
 
@@ -7390,11 +7394,11 @@ Progestin bao gồm progesteron tự nhiên và dẫn xuất progesteron tổng 
 - Tự nhiên: progesteron được tổng hợp từ cholesterol, tiết ra trong giai đoạn hoàng thể của chu kỳ kinh nguyệt, chủ yếu từ hoàng thể của buồng trứng, nhau thai, tinh hoàn và vỏ thượng thận. Khi có thai, nhau thai tổng hợp một số lượng lớn progesteron. Trong giai đoạn nang, progesteron được bài tiết khoảng 1-5 $\mu\text{g}$/ngày. Ở giai đoạn hoàng thể, bài tiết khoảng 10-20 $\mu\text{g}$/ngày, vào ba tháng cuối thời kỳ mang thai là vài trăm $\mu\text{g}$. Ở nam là khoảng 1-5 $\mu\text{g}$/ngày.
 - Tổng hợp: các progestin tổng hợp có thể dùng đường uống, hoạt tính mạnh và cho tác dụng kéo dài. Các hoạt chất có 21 carbon (progesteron, medroxyprogesteron, megestrol và dimethisteron) có cấu trúc và tác dụng tương đồng với progesteron. Các progestin tổng hợp thế hệ thứ ba như desogestrel, gestoden và norgestimat thường được dùng trong thuốc tránh thai phối hợp và có tác dụng kháng androgen yếu hơn.
 
-## 5.2. Cơ chế tác động
+### 5.2. Cơ chế tác động
 
 Progesteron có cơ chế tác động tương tự với estrogen (Hình 11.7). Progesteron khuếch tán thụ động qua màng và liên kết với thụ thể progesteron (PR-A, PR-B). Sau khi liên kết, thụ thể thay đổi cấu hình từ dạng monomer thành một dimer. Sau đó, phức hợp hormon - thụ thể được hoạt hóa và di chuyển vào nhân, gắn vào yếu tố đáp ứng progesteron (Progesterone Response Element - PRE) trên ADN và hoạt hóa quá trình tổng hợp mARN làm nguyên liệu tổng hợp các protein mới. Các thụ thể của progesteron tập trung ở tử cung, vú và não. Ngoài ra, một phần progesteron cũng tác động qua thụ thể màng, hoạt hóa các con đường tín hiệu thứ hai như $\text{Ca}^{2+}$, cAMP hay MAPK.
 
-## 5.3. Tác động
+### 5.3. Tác động
 
 - Trên tử cung: ở giai đoạn hoàng thể, progesteron được bài tiết nhiều sẽ làm chậm giai đoạn tăng sinh của nội mạc từ cung dưới tác dụng của estrogen ở giai đoạn nang và làm phát triển nội mạc xuất tiết, tạo điều kiện cho trứng làm tổ. Cuối kỳ kinh, hoàng thể giảm đột ngột làm giảm giải phóng progesteron là yếu tố chính khởi phát kinh nguyệt. Khi có thai, progesteron ức chế tạo vòng kinh và ức chế co bóp tử cung, có tác dụng giữ thai.
 - Trên tuyến vú: ở nửa sau của chu kỳ kinh và nhất là khi có thai, cùng với estrogen, progesteron làm tăng sinh chùm nang tuyến vú để chuẩn bị cho việc tiết sữa.
@@ -7403,25 +7407,25 @@ Progesteron có cơ chế tác động tương tự với estrogen (Hình 11.7).
 
 - Trên chuyển hóa: progesteron kích thích hoạt tính của enzym lipoprotein lipase, làm tăng tích lũy mỡ, làm giảm LDL và làm giảm tác dụng có lợi của estrogen trên chuyển hóa lipid. Tuy nhiên, tác dụng còn phụ thuộc vào chế phẩm, liều lượng và đường dùng. Progesteron có thể làm giảm tác dụng của aldosteron trên ống thận, làm giảm tái hấp thu natri, do đó dễ làm tăng bài tiết bù aldosteron, gây giữ $\text{Na}^+$ và nước.
 
-## 5.4. Đặc tính dược động học
+### 5.4. Đặc tính dược động học
 
 Trong máu, 45% gắn với transcortin, 50% gắn với albumin, 1-2% dạng tự do. Thời gian bán thải của progesteron trong tuần hoàn chỉ có vài phút, chuyển hóa ở gan thành pregnandiol, kết hợp với acid glucuronic, sulfat rồi thải vào nước tiểu.
 
 Progesteron thiên nhiên ít dùng trong điều trị vì bị phân hủy ở gan, mất hoạt tính sau khi uống. Dẫn xuất tổng hợp ít bị phân hủy ở gan, có thể dùng đường uống.
 
-## 5.5. Chỉ định
+### 5.5. Chỉ định
 
 - Phối hợp với estrogen hoặc dùng riêng trong thuốc tránh thai.
 - Liệu pháp thay thế hormon sau thời kỳ mãn kinh; thường phối hợp với estrogen để làm giảm nguy cơ gây ung thư vú, tử cung.
 - Trị rối loạn kinh nguyệt, ung thư nội mạc tử cung, ung thư vú.
 - Ức chế buồng trứng trong các chứng đau kinh, chảy máu tử cung, rậm lông, lạc màng trong tử cung (tiêm bắp liều cao medroxyprogesteron acetat 150 mg cách 90 ngày/lần).
 
-## 5.6. Tác dụng không mong muốn
+### 5.6. Tác dụng không mong muốn
 
 - Làm tăng LDL, giảm HDL, tăng nguy cơ xơ vữa động mạch.
 - Gây kinh nguyệt không đều, tăng cân, mụn, mọc râu ở phụ nữ.
 
-## 5.7. Tương tác thuốc
+### 5.7. Tương tác thuốc
 
 - Bromocriptin: ngăn cản tác dụng của bromocriptin
 - Morphin: tăng nồng độ morphin trong máu, gây suy hô hấp, hôn mê và tử vong.
@@ -7429,7 +7433,7 @@ Progesteron thiên nhiên ít dùng trong điều trị vì bị phân hủy ở
 - Edoxaban: tăng nồng độ edoxaban, dẫn đến biến chứng chảy máu.
 - Thuốc cảm ứng enzym CYP450: giảm nồng độ progestin trong huyết thanh, dẫn đến thất bại trong tránh thai.
 
-## 5.8. Chống chỉ định
+### 5.8. Chống chỉ định
 
 - Phụ nữ có thai ở 3 tháng giữa và 3 tháng cuối thai kỳ.
 - Bệnh nhân tăng lipid máu, suy gan nặng.
@@ -7590,15 +7594,15 @@ Gồm 2 loại: đơn pha và đa pha.
 
 - Quan hệ tình dục không có biện pháp bảo vệ, quên uống hai viên trở lên: nên sử dụng tránh thai khẩn cấp trong tuần đầu tiên của chu kỳ.
 
-## 7.4. Thuốc viên tránh thai chỉ có progestin
+### 7.4. Thuốc viên tránh thai chỉ có progestin
 
 ### Cơ chế tác động
 Làm thay đổi dịch nhầy cổ tử cung, ức chế rụng trứng và làm kém phát triển niêm mạc nội mạc tử cung.
 
-### Tác động
+Tác động
 Hiệu quả tránh thai kém hơn dạng thuốc phối hợp. Hiệu lực chỉ có sau 15 ngày dùng thuốc và đảm bảo nếu uống đều, không quên.
 
-### Chỉ định
+Chỉ định
 Dùng cho phụ nữ không dung nạp hoặc chống chỉ định với estrogen, đang cho con bú, có bệnh gan, tăng huyết áp, tiền sử viêm tắc mạch, chậm kinh, bị bệnh tâm thần.
 
 ### Tác dụng không mong muốn
@@ -7618,7 +7622,7 @@ Thuốc cảm ứng enzym gan (phenytoin, carbamazepin, rifampicin): giảm hi�
 - Loại liều cao (*lynestrenol 5 mg*): uống 1 viên/ngày, bắt đầu vào ngày thứ nhất nhưng không được trễ hơn ngày thứ năm của chu kỳ. Có thể tiến hành điều trị liên tục trong nhiều tháng. Nếu chảy máu bất thường, tăng lên 2-3 viên/ngày trong 3-5 ngày. Dùng cho phụ nữ có tai biến mạch máu hoặc trên 50 tuổi.
 - Loại liều thấp (*norethindron 0,35 mg, desogestrel 75 µg, drosperinon 4 mg*): dùng liên tục 28 ngày bắt đầu từ ngày thứ nhất, không nghỉ ngay cả khi có kinh nguyệt. Dùng cho người không dùng được estrogen, phụ nữ cho con bú hoặc chống chỉ định với thuốc tránh thai loại phối hợp.
 
-## 7.5. Thuốc viên tránh thai sau giao hợp (tránh thai khẩn cấp)
+### 7.5. Thuốc viên tránh thai sau giao hợp (tránh thai khẩn cấp)
 Thuốc tránh thai khẩn cấp bao gồm levonorgestrel và ulipristal acetat.
 
 7.5.1. Levonorgestrel
@@ -7693,7 +7697,7 @@ Ulipristal acetat không dùng cho trường hợp có thai hoặc nghi ngờ c�
 - Tránh thai khẩn cấp: dùng 1 viên 30 mg uống sớm nhất trong vòng 120 giờ sau quan hệ không sử dụng biện pháp tránh thai hoặc biện pháp thất bại.
 - Điều trị u xơ tử cung: dùng liều 5 mg x 1 lần/ngày bắt đầu từ 7 ngày đầu của chu kỳ kinh nguyệt và dùng liên tục trong 3 tháng.
 
-## 7.6. Các lợi ích khác của viên uống tránh thai
+### 7.6. Các lợi ích khác của viên uống tránh thai
 
 - Giảm nguy cơ u nang buồng trứng, ung thư buồng trứng và nội mạc tử cung sau 6 tháng dùng thuốc; sau 2 năm dùng thuốc tỷ lệ mới mắc giảm tới 50%.
 - Giảm u lành tính tuyến vú.
@@ -7701,7 +7705,7 @@ Ulipristal acetat không dùng cho trường hợp có thai hoặc nghi ngờ c�
 - Điều hòa được kinh nguyệt, giảm đau bụng kinh, giảm mất máu khi thấy kinh, do đó giảm được tỷ lệ thiếu máu thiếu sắt.
 - Giảm tỷ lệ loét tiêu hóa, viêm khớp dạng thấp, cải thiện mụn trứng cá, rậm lông.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Testosteron tổng hợp nào sau đây được dùng trong trường hợp bệnh nhân bị giảm protein huyết, thận hư?
 - A. Diethyl stilbestrol
@@ -7764,7 +7768,7 @@ B. Anastrozol
 C. Exemestan
 D. Elacestrant
 
-# Chương 3.
+## Chương 3.
 THUỐC ĐIỀU TRỊ BỆNH NHIỄM
 
 # Bài 12. ĐẠI CƯƠNG KHÁNG SINH
@@ -7808,7 +7812,7 @@ Polymyxin, bacitracin, daptomycin: tăng tính thấm của một số ion, làm
 
 **Hình 12.1. Cơ chế tác động của các nhóm kháng sinh**
 
-## 2.2. Phân loại theo cấu trúc hóa học
+### 2.2. Phân loại theo cấu trúc hóa học
 
 Phân loại theo cấu trúc hóa học thường sử dụng tại các cơ sở điều trị hiện nay. Theo cách phân loại này, kháng sinh được chia thành các nhóm như trình bày ở Bảng 12.1.
 
@@ -7857,7 +7861,7 @@ Theo đặc tính dược lực học này, kháng sinh được chia làm 2 lo�
 
 Một số kháng sinh khác cũng có đặc tính này là các macrolid (azithromycin), carbapenem, lincosamid nhưng ngắn hơn.
 
-## 2.3.3. Kháng sinh phụ thuộc thời gian và kháng sinh phụ thuộc nồng độ
+#### 2.3.3. Kháng sinh phụ thuộc thời gian và kháng sinh phụ thuộc nồng độ
 
 Hoạt tính diệt khuẩn của kháng sinh phụ thuộc vào 2 yếu tố chính: thời gian vi khuẩn tiếp xúc với kháng sinh và nồng độ kháng sinh. Tùy theo loại kháng sinh mà một trong hai yếu tố này chiếm ưu thế.
 
@@ -7877,9 +7881,9 @@ Tốc độ và mức độ diệt khuẩn phụ thuộc chủ yếu vào thời
 
 Ví dụ: thông số cần tối ưu của beta-lactam là $\% \text{T} > \text{MIC}$ là 40-60 %. Do đó, để tối ưu hóa hiệu quả của beta-lactam, một số phương pháp đã được áp dụng như tăng tần suất sử dụng, truyền chậm thay vì tiêm nhanh (meropenem mỗi 6-8 giờ, truyền liên tục hoặc truyền ngắt quãng trong 3 giờ thay vì truyền trong 15-30 phút theo thông thường) hoặc phối hợp thuốc khác để kéo dài $\text{T}_{1/2}$ (probenecid phối hợp penicillin G).
 
-# 3. SỰ ĐỀ KHÁNG CỦA VI KHUẨN
+## 3. SỰ ĐỀ KHÁNG CỦA VI KHUẨN
 
-## 3.1. Các nguyên tắc về tác động của kháng sinh và sự đề kháng của vi khuẩn
+### 3.1. Các nguyên tắc về tác động của kháng sinh và sự đề kháng của vi khuẩn
 
 Sự phòng vệ của vi khuẩn xảy ra tại một hoặc nhiều giai đoạn trong quá trình kháng sinh di chuyển đến và gắn vào vị trí đích tác động (Bảng 12.2).
 
@@ -7893,7 +7897,7 @@ Sự phòng vệ của vi khuẩn xảy ra tại một hoặc nhiều giai đo�
 | $\rightarrow$ Ở dạng nguyên vẹn, có hoạt tính | $\rightarrow$ Bài tiết các enzym phá hủy hay biến đổi các kháng sinh |
 | $\rightarrow$ Gắn vào điểm đích tác động | $\rightarrow$ Biến đổi hay hủy bỏ hay thêm vào điểm đích mới nên kháng sinh không nhận diện được đích tác động |
 
-## 3.2. Đề kháng tự nhiên và đề kháng thu nhận
+### 3.2. Đề kháng tự nhiên và đề kháng thu nhận
 
 **Đề kháng tự nhiên:** thuộc tất cả các chủng của cùng một loại vi khuẩn. Ví dụ:
 
@@ -7905,7 +7909,7 @@ Sự phòng vệ của vi khuẩn xảy ra tại một hoặc nhiều giai đo�
 - Do thu nhận gen mới, thường xảy ra (80-90%). Gen mới này có thể nằm trên một plasmid hay transposon; có thể truyền đề kháng giữa các loại vi khuẩn khác nhau.
 - Do sự đột biến nhiễm sắc thể, ít xảy ra (10-20%) và mang tính tự phát.
 
-## 3.3. Cơ chế đề kháng của vi khuẩn
+### 3.3. Cơ chế đề kháng của vi khuẩn
 
 Có 4 cơ chế đề kháng kháng sinh chính, như sau:
 
@@ -7934,7 +7938,7 @@ Vi khuẩn thay đổi kiểu biến dưỡng trong quá trình tổng hợp aci
 
 Ví dụ: *P. aeruginosa* đề kháng kháng sinh beta-lactam có thể do tiết enzym beta-lactamase, làm giảm tính thấm của màng tế bào hoặc thay đổi cấu trúc các PBP.
 
-## 3.4. Yếu tố thuận lợi cho sự phát triển các chủng vi khuẩn đề kháng
+### 3.4. Yếu tố thuận lợi cho sự phát triển các chủng vi khuẩn đề kháng
 
 Sự chọn lọc ra chủng đề kháng kháng sinh có thể do nhiều nguyên nhân như:
 
@@ -7943,9 +7947,9 @@ Sự chọn lọc ra chủng đề kháng kháng sinh có thể do nhiều nguy�
 - Sự nhân lên nhanh chóng của vi khuẩn (*in vivo* trong vài giờ đã có sự nhân đôi).
 - Lạm dụng kháng sinh trong chăn nuôi.
 
-# 4. TÁC DỤNG KHÔNG MONG MUỐN CỦA KHÁNG SINH
+## 4. TÁC DỤNG KHÔNG MONG MUỐN CỦA KHÁNG SINH
 
-## 4.1. Về mặt vi khuẩn học
+### 4.1. Về mặt vi khuẩn học
 
 *Rối loạn hệ tạp khuẩn đường ruột*
 
@@ -7965,13 +7969,13 @@ Ví dụ: Penicilin nhóm M (như methicilin, oxacilin...) tác động được
 
 Đây là một phản ứng toàn thân, xảy ra sau 1-2 giờ kể từ lúc sử dụng liều kháng sinh đầu tiên trong điều trị các bệnh nhiễm khuẩn như giang mai, thương hàn, bệnh Lyme, bệnh Brucellose, bệnh Leptospirose... Phản ứng này thường xảy ra với các kháng sinh như penicilin hay cloramphenicol, đặc biệt khi dùng liều cao; do đó, nên bắt đầu bằng liều thấp và tăng liều từ từ. Nguyên nhân là do phóng thích nội độc tố và các sản phẩm khác của vi khuẩn, dẫn đến hoạt hóa hệ miễn dịch, giải phóng các chất trung gian gây viêm. Các triệu chứng kéo dài từ 12-24 giờ và sẽ tự giới hạn, bao gồm: sốt đột ngột, ớn lạnh, đau đầu, nhịp tim nhanh, thở nhanh, giãn mạch, hạ huyết áp, trụy tim mạch...
 
-## 4.2. Phản ứng dị ứng
+### 4.2. Phản ứng dị ứng
 
 Xảy ra do phản ứng quá mẫn ở một số người bệnh, khởi phát sớm trong vài giờ hoặc muộn trong vài tuần. Các triệu chứng bao gồm từ nhẹ như ngứa, sưng, phát ban da, nổi mề đay đến nặng như sốt, khó thở, tiểu ra đạm hay ra máu, shock phản vệ có thể dẫn đến tử vong. Ngoài ra, còn có một số phản ứng trên da khác xảy ra muộn nhưng nghiêm trọng như ban đỏ mụn mủ toàn thân cấp tính, hội chứng Stevens-Johnson, hoại tử thượng bì nhiễm độc (hội chứng Lyell)...
 
 Sự xuất hiện các phản ứng này có thể không phụ thuộc liều dùng. Các kháng sinh thường gây dị ứng bao gồm các penicilin, sulfonamid.
 
-## 4.3. Tai biến do độc tính
+### 4.3. Tai biến do độc tính
 
 Các độc tính này đặc trưng cho từng loại kháng sinh:
 - Độc tính trên thận: aminoglycosid, vancomycin, sulfonamid...
@@ -8034,7 +8038,7 @@ D. Sử dụng trong chăn nuôi
 9. Trình bày cơ chế tác động của các nhóm kháng sinh và cho ví dụ một số thuốc ở mỗi nhóm.
 10. Trình bày một số tác dụng không mong muốn của kháng sinh.
 
-# Bài 13. KHÁNG SINH ỨC CHẾ TỔNG HỢP THÀNH TẾ BÀO VI KHUẨN
+## Bài 13. KHÁNG SINH ỨC CHẾ TỔNG HỢP THÀNH TẾ BÀO VI KHUẨN
 
 ## MỤC TIÊU BÀI HỌC
 1. Trình bày được các nhóm kháng sinh và các thuốc cụ thể trong mỗi nhóm.
@@ -8085,7 +8089,7 @@ Bảng 13.1. Phổ kháng khuẩn của các kháng sinh nhóm penicillin
 | **Carboxypenicillin**<br>Carbenicilin, ticarcilin | Phổ kháng khuẩn của penicillin A mở rộng thêm:<br>*Pseudomonas aeruginosa*, *Enterobacter* |
 | **Ureidopenicillin**<br>Mezlocilin, piperacilin | Phổ kháng khuẩn của penicillin A mở rộng thêm:<br>*P. aeruginosa*, *Enterobacter*, *Klebsiella*, *Bacteroides* |
 
-### 1.3.2. Penicilin thiên nhiên
+#### 1.3.2. Penicilin thiên nhiên
 
 #### Đặc tính dược động học
 Penicilin G bị hủy trong môi trường acid dịch vị nên được sử dụng qua đường tĩnh mạch (IV) hoặc tiêm bắp (IM) ở dạng muối $K^+$ hay $Na^+$. Các dạng tác dụng kéo dài (như benzathin penicilin) chỉ được dùng đường IM. Khi tiêm IM, nồng độ tối đa trong máu đạt sau 15-30 phút.
@@ -8094,7 +8098,7 @@ Penicilin G được phân bố rộng rãi trong cơ thể nhưng có nồng đ
 
 Penicilin V bền hơn penicilin G trong môi trường acid nên được dùng bằng đường uống. Quá trình phân bố, thải trừ tương tự như penicilin G.
 
-#### Chỉ định
+Chỉ định
 Các bệnh nhiễm khuẩn tại chỗ hay toàn thân do các chủng vi khuẩn nhạy cảm như: nhiễm khuẩn hô hấp, nhiễm khuẩn huyết, viêm nội tâm mạc, viêm màng não, bệnh bạch hầu, bệnh than, giang mai, lậu, bệnh do vi khuẩn kỵ khí.
 
 Penicilin G và V không có hiệu lực với *S. aureus* tiết penicillinase (90% các chủng *Staphylococcus*) và trực khuẩn Gram âm. Một số vi khuẩn nhạy cảm hiện đã có khả năng đề kháng do tiết beta-lactamase (*N. gonorrhoeae*, *Clostridium*, *Fusobacterium*).
@@ -8112,7 +8116,7 @@ Do là kháng sinh diệt khuẩn, không phối hợp penicilin với các khá
 - Benzathin penicilin: 1,2-2,4 triệu đơn vị/15 ngày, IM.
 - Penicilin V: 3-4 triệu đơn vị/ngày, chia 3-4 lần, PO.
 
-### 1.3.3. Penicillin nhóm A (Aminopenicillin)
+#### 1.3.3. Penicillin nhóm A (Aminopenicillin)
 
 _Đặc tính dược động học_
 
@@ -8195,7 +8199,7 @@ Các thuốc trong nhóm
 
 Ngoài ra còn có dạng phối hợp của ticarcilin và acid clavulanic để khôi phục phổ kháng khuẩn trên các vi khuẩn tiết penicillinase.
 
-## 1.3.6. Nhóm Ureidopenicilin
+#### 1.3.6. Nhóm Ureidopenicilin
 
 Đây là nhóm kháng sinh có phổ kháng khuẩn rộng do bền vững với enzym cephalosporinase và cũng bền vững với penicillinase (nếu vi khuẩn tiết ra ở mức thấp).
 
@@ -8220,11 +8224,11 @@ Mezlocilin, piperacilin: 6-15 g/ngày, chia 3-4 lần/ngày, truyền IV chậm.
 
 Ngoài ra, còn có dạng phối hợp của piperacilin và tazobactam để khôi phục phổ kháng khuẩn trong trị liệu.
 
-## 1.4. Các cephem hay cephalosporin
+### 1.4. Các cephem hay cephalosporin
 
 Các cephalosporin đầu tiên được phân lập từ nấm *Cephalosporium acremonium* vào năm 1948. Sau đó, từ nhân của cephalosporin C, nhiều cephalosporin với hoạt tính kháng khuẩn cao hơn đã được bán tổng hợp. Các cephalosporin được chia làm 5 thế hệ: cephalosporin thế hệ I, II, III, IV và V.
 
-### 1.4.1. Phổ kháng khuẩn
+#### 1.4.1. Phổ kháng khuẩn
 
 Phổ kháng khuẩn của các kháng sinh nhóm cephalosporin được trình bày ở Bảng 13.2.
 
@@ -8304,7 +8308,7 @@ Các thuốc trong nhóm
 - Cefoxitin: 3-6 g/ngày, chia làm 3 lần, IV.
 - Cefotetan: 2-6 g/ngày, chia làm 2-3 lần, IM hoặc IV.
 
-## 1.4.4. Cephalosporin thế hệ III
+#### 1.4.4. Cephalosporin thế hệ III
 
 Các cephalosporin thế hệ III bền vững với nhiều cephalosporinase hơn so với các cephalosporin thế hệ II và hiệu lực ức chế cao đối với sự tăng trưởng của vi khuẩn (MIC rất thấp). Phổ kháng khuẩn mở rộng đối với Enterobacteriaceae, *P. aeruginosa* (ceftazidim, cefoperazon) và vi khuẩn kỵ khí (latamoxef). Nhóm thuốc này không có hiệu lực đối với MRSA và *Enterococcus*.
 
@@ -8344,7 +8348,7 @@ Cần hiệu chỉnh liều khi dùng cefoperazon cho người suy gan.
 
 Ngoài ra còn có dạng phối hợp của ceftazidim và avibactam để khôi phục phổ kháng khuẩn trên các vi khuẩn tiết cephalosporinase.
 
-### 1.4.5. Cephalosporin thế hệ IV
+#### 1.4.5. Cephalosporin thế hệ IV
 
 Hoạt tính kháng khuẩn tương tự cephalosporin thế hệ III nhưng đặc biệt bền hơn đối với các enzym beta-lactamase phổ rộng có nguồn gốc plasmid (như TEMP-1, TEMP-2, SHV-1...).
 
@@ -8364,7 +8368,7 @@ Thuốc được sử dụng trong các trường hợp nhiễm khuẩn nặng n
 - Cefepim: 2 g mỗi 12 giờ, IV.
 - Cefpirom: 1-2 g mỗi 12 giờ, IV.
 
-## 1.4.6. Cephalosporin thế hệ V
+#### 1.4.6. Cephalosporin thế hệ V
 
 ### Ceftarolin, ceftobirol
 Là các cephalosporin có cấu trúc được sửa đổi để có thể gắn kết và bất hoạt các PBP ái lực thấp, đã bị đột biến do các chủng MRSA, MRSE (*Methicillin-resistant S. epidermidis*) và PRSP (*Penicillin-resistant S. pneumoniae*).
@@ -8385,7 +8389,7 @@ Khi phối hợp với chất ức chế beta-lactamase, phổ kháng khuẩn c�
 
 Một số tác dụng không mong muốn của thuốc bao gồm rối loạn tiêu hóa (buồn nôn, nôn, tiêu chảy...), đau đầu, tăng enzym gan nhưng thường ở mức nhẹ đến trung bình. Chống chỉ định và tương tác thuốc tương tự các cephalosporin thế hệ trước.
 
-## 1.4.7. Cephalosporin siderophor
+#### 1.4.7. Cephalosporin siderophor
 
 Cefiderocol là một cephalosporin nhóm siderophor, có cơ chế đặc biệt, liên kết với sắt để vận chuyển chủ động qua màng tế bào của vi khuẩn Gram âm, làm tăng hiệu lực *in vitro* đối với các chủng Gram âm hiếu khí biểu hiện nhiều cơ chế đề kháng khác nhau. Thuốc được tăng cường hoạt tính trên *P. aeruginosa*, đặc biệt là các chủng kháng ceftazidim và bền hơn với beta-lactamase.
 
@@ -8393,13 +8397,13 @@ Cefiderocol là một cephalosporin nhóm siderophor, có cơ chế đặc biệ
 
 Một số tác dụng không mong muốn bao gồm tiêu chảy liên quan đến *C. difficile*, phản ứng dị ứng, đau tại vị trí tiêm, co giật, tăng enzym gan... Thuốc chống chỉ định cho bệnh nhân có tiền sử dị ứng với cephalosporin. Cần thận trọng khi sử dụng cefiderocol với các thuốc chống trầm cảm (như bupropion, SSRI, MAOI, TCA...), thuốc kích thích thần kinh trung ương, thuốc giảm đau opioid (như tramadol) do làm tăng nguy cơ co giật ở bệnh nhân.
 
-## 1.4.8. Cephalosporin phổ hẹp
+#### 1.4.8. Cephalosporin phổ hẹp
 
 Cefsulodin: tác dụng chủ yếu trên *P. aeruginosa*, không hấp thu qua đường uống, bài tiết phần lớn qua thận.
 
 Tiêm IM hay IV chậm 3-6 g/ngày, chia 3-4 lần.
 
-## 1.5. Các penem hay carbapenem
+### 1.5. Các penem hay carbapenem
 
 Carbapenem có phổ kháng khuẩn rộng nhất trong nhóm kháng sinh beta-lactam và được chia thành 3 phân nhóm nhỏ dựa trên sự khác biệt về phổ kháng khuẩn, cụ thể như sau:
 
@@ -8486,7 +8490,7 @@ Probenecid, metronidazol, furosemid làm tăng nhẹ nồng độ đỉnh trong 
 
 **Liều dùng:** liều cho người lớn từ 3-8 g/ngày, chia làm 3-4 lần, IM hoặc IV.
 
-## 1.7. Các chất ức chế beta-lactamase
+### 1.7. Các chất ức chế beta-lactamase
 
 Hiện có 7 chất ức chế beta-lactamase đang được sử dụng trong lâm sàng:
 - Acid clavulanic
@@ -8608,7 +8612,7 @@ Cần theo dõi chặt chẽ chức năng thận và thính lực của bệnh n
 - Liều thông thường: 6 mg/kg (khoảng 400 mg) IV vào ngày 1, sau đó 6 mg/kg hay 3 mg/kg (khoảng 200 mg) IV/IM vào các ngày kế tiếp.
 - Nhiễm khuẩn nặng: 6 mg/kg IV mỗi 12 giờ. Sau 3 liều, dùng tiếp 6 mg/kg mỗi 24 giờ. Có thể tăng đến 12 mg/kg/ngày.
 
-## 2.2. Nhóm lipoglycopeptid
+### 2.2. Nhóm lipoglycopeptid
 
 Một số thuốc trong nhóm bao gồm: telavancin, dalbavancin và oritavancin.
 
@@ -8685,7 +8689,7 @@ Oritavancin ức chế nhẹ CYP2C9 và 2C19 nên cần thận trọng và theo 
 9. Trình bày phổ kháng khuẩn và một số chỉ định sử dụng của vancomycin.
 10. Liệt kê các kháng sinh trong nhóm lipoglycopeptid.
 
-# Bài 14. KHÁNG SINH ỨC CHẾ TỔNG HỢP PROTEIN VI KHUẨN
+## Bài 14. KHÁNG SINH ỨC CHẾ TỔNG HỢP PROTEIN VI KHUẨN
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -8722,7 +8726,7 @@ Sự đề kháng của vi khuẩn đối với macrolid có nguồn gốc plasm
 - Phân hủy macrolid do Enterobacteriaceae sản xuất enzym esterase.
 - Đột biến nhiễm sắc thể, thay đổi protein ribosom 50S.
 
-## 1.2. Phổ kháng khuẩn
+### 1.2. Phổ kháng khuẩn
 
 Tác động chủ yếu trên cầu khuẩn Gram dương và vi khuẩn nội bào (vi khuẩn không điển hình), bao gồm:
 
@@ -8767,13 +8771,13 @@ Fidaxomicin không hấp thu toàn thân nên chỉ được dùng tại chỗ �
 
 Do tác động ức chế CYP450 nên khi dùng một số macrolid như erythromycin, roxithromycin, azithromycin có thể làm tăng nồng độ trong huyết tương của một số thuốc khác và có thể dẫn đến độc tính như các alkaloid nấm cựa gà (ergotamin), các statin, theophylin, carbamazepin, cyclosporin, warfarin, terfenadin, astemizol, digoxin...
 
-## 1.7. Chống chỉ định
+### 1.7. Chống chỉ định
 
 - Bệnh nhân có tiền sử dị ứng với thuốc.
 - Sử dụng đồng thời với các thuốc kéo dài khoảng QT (cisaprid, pimozid).
 - Suy gan nặng.
 
-## 1.8. Các thuốc trong nhóm
+### 1.8. Các thuốc trong nhóm
 
 - **Erythromycin**: 1-2 g/ngày, chia 2-3 lần, trước bữa ăn, PO.
 - **Roxithromycin**: 0,3 g/ngày, chia 2 lần, PO.
@@ -8782,7 +8786,7 @@ Do tác động ức chế CYP450 nên khi dùng một số macrolid như erythr
 - **Azithromycin**: 0,5-1 g/ngày, 1 lần/ngày ngoài bữa ăn. Trong viêm đường tiểu hay viêm cổ tử cung do Chlamydia, dùng liều duy nhất 1 g; với các chỉ định khác (nhiễm khuẩn hô hấp, da, mô mềm...), 500 mg trong ngày đầu, 250 mg/ngày cho 4 ngày kế tiếp, PO.
 - **Fidaxomicin**: 200 mg x 2 lần/ngày trong 10 ngày, PO.
 
-## 1.9. Nhóm khác: ketolid
+### 1.9. Nhóm khác: ketolid
 
 Ketolid là dẫn chất bán tổng hợp của erythromycin, thay nhóm ceton trên vòng lacton 14 nguyên tử, có cơ chế tác động tương tự macrolid. Một số thuốc trong nhóm bao gồm: telithromycin, cethromycin, solithromycin. Thuốc có phổ rộng, hiệu lực trên các vi khuẩn gây viêm phổi cộng đồng như *H. influenzae*, *S. pneumoniae*, *M. pneumoniae* và các vi khuẩn khác đề kháng với macrolid và penicilin.
 
@@ -8790,7 +8794,7 @@ Chỉ có telithromycin được FDA chấp thuận sử dụng năm 2004 cho 3 
 
 Solithromycin hiện đang được nghiên cứu trong điều trị viêm phổi cộng đồng, cho thấy hiệu lực mạnh hơn azithromycin trên hầu hết tác nhân gây bệnh đường hô hấp và hoạt tính *in vitro* cao đối với *S. pneumoniae* kháng macrolid.
 
-# 2. NHÓM AMINOGLYCOSID (AMINOSID)
+## 2. NHÓM AMINOGLYCOSID (AMINOSID)
 
 Kháng sinh đầu tiên của nhóm aminoglycosid được sử dụng trong lâm sàng là streptomycin, được ly trích từ chủng *Streptomyces griseus* (1944). Đây là nhóm kháng sinh có tác động diệt khuẩn. Tùy theo nguồn gốc, có thể chia các aminoglycosid ra làm hai loại:
 
@@ -8812,7 +8816,7 @@ Aminoglycosid bán tổng hợp
 
 Ngoài ra, còn có thuốc có cấu trúc tương tự aminoglycosid là spectinomycin (ly trích từ chủng *Streptomyces spectabilis*).
 
-## 2.1. Cơ chế tác động và cơ chế đề kháng
+### 2.1. Cơ chế tác động và cơ chế đề kháng
 
 Các aminoglycosid gắn vào tiểu đơn vị 30S của ribosom vi khuẩn, làm ngăn cản sự tổng hợp protein và cũng làm sai lệch sự dịch mã của mARN (Hình 14.2).
 
@@ -8827,7 +8831,7 @@ Các aminoglycosid gắn vào tiểu đơn vị 30S của ribosom vi khuẩn, l�
 
 Plazomicin là một thuốc mới, có cấu trúc hóa học được điều chỉnh nên không bị ảnh hưởng bởi các enzym bất hoạt aminoglycosid do vi khuẩn tiết ra (là cơ chế đề kháng chính của vi khuẩn với aminoglycosid).
 
-## 2.2. Phổ kháng khuẩn
+### 2.2. Phổ kháng khuẩn
 
 Các aminoglycosid thể hiện hiệu lực diệt khuẩn rất nhanh trên:
 - Trực khuẩn Gram âm hiếu khí: *Enterobacteriaceae, Haemophilus, Pseudomonas*...
@@ -8842,13 +8846,13 @@ Hoạt tính của các aminoglycosid tăng dần theo thứ tự sau: streptomy
 
 Plazomicin có hoạt tính trên vi khuẩn Gram âm kháng các aminoglycosid khác và kháng cả carbapenem. Hoạt tính *in vitro* cao hơn amikacin.
 
-## 2.3. Đặc tính dược động học
+### 2.3. Đặc tính dược động học
 
 Các aminoglycosid không được hấp thu qua đường uống. Đường sử dụng là IM hay IV chậm (30 phút đến 1 giờ). Thuốc phân tán kém vào các mô và dịch cơ thể như mô xương, tuyến tiền liệt, dịch đường hô hấp, dịch não tủy... nhưng tương đối tốt qua màng phổi và hoạt dịch; tập trung với nồng độ cao ở thận và tai trong; phản ứng viêm làm tăng sự phân tán thuốc qua màng bụng và màng tim.
 
 Thuốc được thải trừ chủ yếu qua thận ở dạng có hoạt tính, với $T_{1/2}$ là 1,5-3 giờ. Ở bệnh nhân bị suy giảm chức năng thận, phải giảm liều kháng sinh và nếu được cần theo dõi nồng độ thuốc trong huyết tương để hiệu chỉnh liều cho đúng do đây là kháng sinh có giới hạn trị liệu hẹp.
 
-## 2.4. Chỉ định
+### 2.4. Chỉ định
 
 Aminoglycosid thường phối hợp với một kháng sinh ức chế tổng hợp thành tế bào (beta-lactam hoặc glycopeptid), cho tác động hiệp đồng, được sử dụng trong các trường hợp sau:
 - Phác đồ kháng sinh kinh nghiệm khi điều trị các nhiễm khuẩn nặng (viêm phổi bệnh viện, nhiễm khuẩn huyết...) do vi khuẩn Gram âm đa kháng như: *P. aeruginosa, Enterobacter, Klebsiella, Serratia*.
@@ -8861,7 +8865,7 @@ Ngoài ra, do độc tính cao, aminoglycosid được chỉ định giới hạ
 - Nhiễm *Mycobacterium* (trong trường hợp đề kháng với các thuốc khác như nhiễm lao đa kháng, nhiễm *M. avium* ở người bị HIV/AIDS): streptomycin, kanamycin.
 - Nhiễm khuẩn tại chỗ như ở da, niêm mạc mắt, tiêu hóa...: neomycin, framycetin, paromomycin.
 
-## 2.5. Tác dụng không mong muốn
+### 2.5. Tác dụng không mong muốn
 
 ### Độc tính trên thận
 Sử dụng liều cao hay kéo dài aminoglycosid (trừ spectinomycin) làm tổn thương tế bào ống thận và ảnh hưởng quá trình lọc của cầu thận. Tuy nhiên, tình trạng này sẽ hồi phục nếu ngưng hay giảm liều thuốc. Streptomycin ít độc hơn so với các aminoglycosid khác. Neomycin tập trung tại thận nhiều nhất nên độc tính trên thận rất cao, chỉ được dùng tại chỗ.
@@ -8905,7 +8909,7 @@ Aminoglycosid là kháng sinh diệt khuẩn phụ thuộc nồng độ, có hi�
 - Bệnh nhân suy gan nặng, cổ trướng.
 - Bệnh nhân bỏng nặng, tổn thương $> 20\%$ diện tích da.
 
-# 3. NHÓM TETRACYCLIN
+## 3. NHÓM TETRACYCLIN
 
 Nhóm tetracyclin là những kháng sinh có phổ kháng khuẩn rộng, được sử dụng bằng đường uống từ năm 1948. Các tetracyclin có thể có nguồn gốc tự nhiên (clotetracyclin từ *Streptomyces aureofaciens*; oxytetracyclin từ *Streptomyces rimosus*) hay bán tổng hợp (tetracyclin, doxycyclin, minocyclin). Đây là nhóm kháng sinh có tác động kìm khuẩn và được chia làm 3 thế hệ như sau:
 
@@ -8915,7 +8919,7 @@ Nhóm tetracyclin là những kháng sinh có phổ kháng khuẩn rộng, đư�
 
 Trong các tetracyclin thế hệ III, tigecyclin được FDA chấp thuận sớm nhất năm 2005 và cả 3 thuốc còn lại được chấp thuận năm 2018.
 
-## 3.1. Cơ chế tác động và cơ chế đề kháng
+### 3.1. Cơ chế tác động và cơ chế đề kháng
 
 Tetracyclin tác động bằng cách gắn thuận nghịch vào tiểu đơn vị 30S của ribosom vi khuẩn, ngăn tARN gắn vào vị trí A để ức chế quá trình tổng hợp protein (Hình 14.3).
 
@@ -8939,7 +8943,7 @@ Sự đề kháng xảy ra do nhiều cơ chế và có sự kháng chéo giữa
 - Tiết enzym bất hoạt tetracyclin.
 - Thay đổi điểm gắn trên ribosom.
 
-## 3.2. Phổ kháng khuẩn
+### 3.2. Phổ kháng khuẩn
 
 Phổ kháng khuẩn của nhóm tetracyclin rất rộng, bao gồm nhiều vi khuẩn Gram âm, Gram dương và các vi khuẩn nội bào như *Chlamydia*, *Mycoplasma*, *Rickettsia*... Tetracyclin cũng có hiệu lực đối với *Treponema*, *Borrelia*... Tuy nhiên, do mức đề kháng cao của nhiều vi khuẩn như *Streptococcus*, *Staphylococcus*, *Pneumococcus*, *Pseudomonas*, *E. coli*... nên các tetracyclin không còn được sử dụng trong điều trị nhiễm khuẩn do các vi khuẩn này.
 
@@ -8954,7 +8958,7 @@ Sự biến đổi cấu trúc của các tetracyclin thế hệ mới đã giú
 
 Omadacyclin có hoạt tính mạnh trên vi khuẩn nội bào. Cả omadacyclin và eravacyclin đều có hoạt tính cao hơn tigecyclin. Sarecyclin là kháng sinh phổ hẹp duy nhất của nhóm, với hoạt tính cao hơn trên chủng *Cutinebacterium acnes* so với minocyclin và doxycyclin.
 
-## 3.3. Đặc tính dược động học
+### 3.3. Đặc tính dược động học
 
 Đa số các tetracyclin không được hấp thu hoàn toàn qua đường uống. Tỷ lệ hấp thu khi bụng đói khoảng 30% đối với clotetracyclin, dao động từ 60-80% với oxytetracyclin, demeclocyclin và tetracyclin. Hấp thu bị giảm bởi sự hiện diện của thức ăn (nhất là thức ăn chế biến từ sữa) và các thuốc kháng acid chứa ion kim loại đa hóa trị (hydroxid Mg, Al...). Tetracyclin thế hệ II (doxycyclin và minocyclin) hấp thu rất tốt, đạt 95-100% và không bị ảnh hưởng bởi thức ăn. Các tetracyclin thế hệ III như tigecyclin và eravacyclin chỉ được dùng đường tiêm.
 
@@ -8962,7 +8966,7 @@ Thuốc gắn với protein huyết tương và được phân bố tốt ở c�
 
 $T_{1/2}$ thay đổi tùy thuốc và dài nhất với tigecyclin có $T_{1/2}$ khoảng 27-42 giờ. Thuốc được đào thải chủ yếu qua thận, ngoại trừ doxycyclin và các tetracyclin thế hệ III (tigecyclin, eravacyclin...) được thải trừ qua mật nên có thể dùng được cho bệnh nhân suy giảm chức năng thận mà không cần điều chỉnh liều. Các tetracyclin đều có chu kỳ gan-ruột.
 
-## 3.4. Chỉ định
+### 3.4. Chỉ định
 
 Các tetracyclin thường dùng bằng đường uống. Đường tiêm bắp (oxytetracyclin, doxycyclin) ít dùng vì gây đau (chế phẩm phải phối hợp với thuốc tê). Đường tĩnh mạch (minocyclin, doxycyclin, tigecyclin...) cũng ít sử dụng vì có thể gây viêm tĩnh mạch.
 
@@ -8984,20 +8988,20 @@ Tuy hiệu lực mạnh, minocyclin ít được dùng hơn doxycyclin vì có t
 - Omadacyclin: viêm phổi cộng đồng; nhiễm khuẩn da, cấu trúc da phức tạp và đang nghiên cứu cho nhiễm khuẩn đường tiết niệu.
 - Eravacyclin: nhiễm khuẩn ổ bụng phức tạp.
 
-## 3.5. Tác dụng không mong muốn
+### 3.5. Tác dụng không mong muốn
 Trên da: dễ nhạy cảm với ánh sáng (nhất là doxycyclin, demeclocyclin).
 Rối loạn tiêu hóa: buồn nôn, nôn ói, đau bụng, tiêu chảy, viêm ruột kết màng giả do *Clostridium difficile...*
 Độc đối với gan, thận: có thể gây tổn thương gan và suy thận khi sử dụng ở liều cao. Ở trẻ em dưới 8 tuổi, gây bất thường ở xương và làm răng có màu vàng vĩnh viễn.
 Đôi khi có thể gặp phản ứng dị ứng như ngứa, nổi mẩn, hen...; phản ứng viêm tĩnh mạch khi tiêm tĩnh mạch; rối loạn về máu như giảm tiểu cầu, thiếu máu tán huyết.
 Các tác dụng không mong muốn và độc tính giảm nhiều với tetracyclin thế hệ II và III.
 
-## 3.6. Tương tác thuốc
+### 3.6. Tương tác thuốc
 Tiếp xúc trực tiếp với ánh sáng mặt trời và tia UV.
 Các ion kim loại, nhất là $\text{Ca}^{2+}$, $\text{Al}^{3+}$, $\text{Mg}^{2+}$ và thuốc kháng acid làm giảm hấp thu các tetracyclin. Doxycyclin và minocyclin tan dễ trong lipid nên ít bị ảnh hưởng hơn.
 Các tetracyclin làm tăng hiệu lực chống đông của các thuốc kháng vitamin K.
 Các chất gây cảm ứng CYP450 (barbiturat, diphenylhydantoin) làm giảm $T_{1/2}$ của doxycyclin và eravacyclin.
 
-## 3.7. Chống chỉ định
+### 3.7. Chống chỉ định
 - Dị ứng với các tetracyclin.
 - Phụ nữ có thai và cho con bú.
 - Trẻ em dưới 8 tuổi.
@@ -9017,7 +9021,7 @@ Các chất gây cảm ứng CYP450 (barbiturat, diphenylhydantoin) làm giảm 
 
 Nhóm phenicol gồm hai kháng sinh là cloramfenicol và thiamphenicol. Cloramfenicol được phân lập từ chủng *Streptomyces venezuela* vào năm 1947 và được tổng hợp hóa học từ năm 1948. Do có phổ kháng khuẩn rộng và khả năng phân tán tốt vào các mô cơ thể, cloramfenicol rất được ưa chuộng trong trị liệu. Tuy nhiên, từ năm 1950, do phát hiện độc tính trên hệ tạo máu nên việc sử dụng thuốc này trên lâm sàng đã bị hạn chế. Thiamphenicol là dẫn chất tổng hợp của cloramfenicol.
 
-## 4.1. Cơ chế tác động và cơ chế đề kháng
+### 4.1. Cơ chế tác động và cơ chế đề kháng
 
 Cloramfenicol ức chế quá trình tổng hợp protein của vi khuẩn. Thuốc gắn vào tiểu đơn vị 50S của ribosom, ngăn chặn sự thành lập cầu nối peptid giữa các acid amin (Hình 14.4). Điểm gắn của các phenicol trên 50S của ribosom rất gần với điểm tác động của nhóm macrolid và lincosamid nên có thể cạnh tranh với các thuốc thuộc 2 nhóm này.
 
@@ -9035,7 +9039,7 @@ Cloramfenicol ức chế quá trình tổng hợp protein của vi khuẩn. Thu�
 
 Sự đề kháng thuốc của vi khuẩn có nguồn gốc plasmid và chủ yếu do sự tiết enzym acetyl transferase làm cloramphenicol mất hoạt tính. Ngoài ra, ở vài loài như *E. coli*, *P. aeruginosa*, sự đề kháng là do giảm tính thấm của vi khuẩn đối với thuốc.
 
-## 4.2. Phổ kháng khuẩn
+### 4.2. Phổ kháng khuẩn
 
 Phổ kháng khuẩn rộng, bao gồm:
 - Gram âm: *H. influenzae, Salmonella, N. meningitidis, N. gonorrhoeae, Brucella, Shigella, E. coli.*
@@ -9045,13 +9049,13 @@ Phổ kháng khuẩn rộng, bao gồm:
 
 Các phenicol là những kháng sinh kìm khuẩn, tuy nhiên, thuốc có hiệu lực diệt khuẩn trên vài chủng vi khuẩn như *H. influenzae, N. meningitidis, N. gonorrhoeae*.
 
-## 4.3. Đặc tính dược động học
+### 4.3. Đặc tính dược động học
 
 Các phenicol được hấp thu rất tốt qua đường uống (cloramphenicol: 75-90% và thiamphenicol gần như hoàn toàn). Các phenicol phân bố tốt vào nhiều mô của cơ thể, bao gồm: dịch não tủy, xương khớp, phổi, màng bụng... và cả bên trong tế bào.
 
 Ở gan, cloramphenicol được chuyển hóa thành dẫn chất glucuronid mất hoạt tính. Quá trình đào thải chủ yếu qua đường tiểu và chỉ một phần rất nhỏ (2-3%) vào mật. Thiamphenicol không bị chuyển hóa ở gan và được đào thải ở dạng không đổi, có hoạt tính vào nước tiểu (70%) và vào mật (5%). Do đó, thuốc này còn được dùng để trị nhiễm khuẩn gan mật và tiết niệu. $T_{1/2}$ của cloramphenicol là 2-3 giờ và thiamphenicol là 2,5-3,5 giờ.
 
-## 4.4. Chỉ định
+### 4.4. Chỉ định
 
 Do độc tính cao trên hệ tạo máu nên hiện nay, các phenicol chỉ được dùng giới hạn trong trường hợp nhiễm khuẩn nặng, khi các loại thuốc khác ít độc tính hơn bị chống chỉ định hay không hiệu quả do sự đề kháng của vi khuẩn.
 
@@ -9118,7 +9122,7 @@ Chủ yếu trên vi khuẩn Gram dương, bao gồm nhiều vi khuẩn kháng t
 
 Pristinamycin hấp thu tốt và nhanh qua đường uống với $C_{max}$ khoảng 1-2 giờ. Phối hợp quinupristin/dalfopristin được sử dụng đường tiêm truyền. Thuốc phân bố tốt vào các mô (da, xương, phổi, gan, thận), ngoại trừ dịch não tủy. Thuốc được chuyển hóa qua gan, bài tiết vào mật ($80\%$), chỉ một phần nhỏ vào nước tiểu với $T_{1/2}$ của pristinamycin là 6 giờ, quinupristin khoảng 0,85 giờ và dalfopristin là 0,7 giờ.
 
-## Chỉ định
+Chỉ định
 
 - Nhiễm VRE.
 - Nhiễm MRSA: viêm phổi bệnh viện, nhiễm khuẩn da, mô mềm phức tạp, nhiễm khuẩn xương khớp.
@@ -9287,7 +9291,7 @@ _Các thuốc trong nhóm_
 
 10. Trình bày cơ chế tác động của các nhóm kháng sinh ức chế tổng hợp protein vi khuẩn và cho ví dụ một số thuốc cụ thể của từng nhóm.
 
-# Bài 15. KHÁNG SINH TÁC ĐỘNG QUA CƠ CHẾ ỨC CHẾ TỔNG HỢP ACID NUCLEIC
+## Bài 15. KHÁNG SINH TÁC ĐỘNG QUA CƠ CHẾ ỨC CHẾ TỔNG HỢP ACID NUCLEIC
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -9320,7 +9324,7 @@ Sự đề kháng với quinolon được ghi nhận nhiều ở các chủng *E
 
 Có sự đề kháng chéo giữa các fluoroquinolon.
 
-## 1.2. Phổ kháng khuẩn
+### 1.2. Phổ kháng khuẩn
 
 Phổ kháng khuẩn của kháng sinh quinolon theo từng thế hệ được trình bày ở Bảng 15.1.
 
@@ -9335,7 +9339,7 @@ Bảng 15.1. Phổ kháng khuẩn của các thế hệ kháng sinh quinolon
 
 Các quinolon có tác động diệt khuẩn và hiệu ứng hậu kháng sinh tương đối kéo dài (4-8 giờ) đối với các vi khuẩn Gram âm và Gram dương. Do đó, có thể kéo dài khoảng cách giữa các lần dùng thuốc đến 12 giờ.
 
-## 1.3. Đặc tính dược động học
+### 1.3. Đặc tính dược động học
 
 Các quinolon được hấp thu tốt qua đường tiêu hóa.
 
@@ -9345,7 +9349,7 @@ Các quinolon thế hệ II (fluoroquinolon) được phân bố rất tốt ở
 
 Các fluoroquinolon đều được đào thải chủ yếu qua đường tiểu ở cả hai dạng có hoạt tính và không còn hoạt tính do bị chuyển hóa. Riêng pefloxacin thải trừ phần lớn qua mật ở dạng chuyển hóa và trovafloxacin (> 40%) ở dạng nguyên vẹn.
 
-## 1.4. Chỉ định
+### 1.4. Chỉ định
 
 - Quinolon thế hệ I và norfloxacin: được chỉ định trong nhiễm khuẩn tiết niệu, tuyến tiền liệt. Riêng rosoxacin được dùng trong nhiễm lậu cầu khuẩn.
 
@@ -9355,7 +9359,7 @@ Các fluoroquinolon đều được đào thải chủ yếu qua đường tiể
 
 Tuy nhiên, do có thể gây hiện tượng chọn lọc ra các chủng đề kháng, đặc biệt với *S. aureus* và *P. aeruginosa*, nên đối với nhiễm khuẩn bệnh viện và trong trường hợp bị nhiễm vi khuẩn đa đề kháng phải sử dụng phối hợp với kháng sinh khác (vancomycin, aminoglycosid, cephalosporin III...). Do đó, chỉ sử dụng nhóm kháng sinh này trong các trường hợp nhiễm khuẩn nặng.
 
-## 1.5. Tác dụng không mong muốn
+### 1.5. Tác dụng không mong muốn
 
 - Nhạy cảm với ánh sáng (da), đặc biệt khi sử dụng sparfloxacin nếu tiếp xúc trực tiếp ánh nắng có thể bị tổn thương tương tự phỏng độ 2.
 - Rối loạn tiêu hóa: buồn nôn, tiêu chảy, viêm ruột kết màng giả do *C. difficile*...
@@ -9368,7 +9372,7 @@ Tuy nhiên, do có thể gây hiện tượng chọn lọc ra các chủng đề
 
 Do các tác dụng không mong muốn hiểm gặp và có khả năng gây tử vong nên một số kháng sinh nhóm quinolon đã bị rút khỏi thị trường như lomefloxacin, sparfloxacin (độc tính trên da, kéo dài khoảng QT), gatifloxacin đường toàn thân (rối loạn đường huyết), trovafloxacin (độc gan), grepafloxacin (độc tim)...
 
-## 1.6. Tương tác thuốc
+### 1.6. Tương tác thuốc
 
 - Các thuốc kháng acid và các chế phẩm chứa sắt làm giảm hấp thu các quinolon do có cation đa hóa trị, tạo phức chelat với quinolon.
 - Phần lớn các quinolon làm tăng hoạt tính của warfarin và theophyllin. Khác với các fluoroquinolon có trước, levofloxacin và sparfloxacin không gây tương tác với
@@ -9378,7 +9382,7 @@ theophylin. Trovafloxacin cũng không có tương tác dược động đáng k
 - Cimetidin làm giảm chuyển hóa các quinolon (nhất là pefloxacin) và làm tăng thời gian bán thải.
 - Hiệu lực của các quinolon ở đường tiểubị giảm khi sử dụng các chất acid hóa nước tiểu và tăng khi dùng các chất kiềm hóa nước tiểu.
 
-## 1.7. Thận trọng và chống chỉ định
+### 1.7. Thận trọng và chống chỉ định
 
 ### Thận trọng
 - Ở người thiểu năng gan (với pefloxacin và trovafloxacin).
@@ -9391,7 +9395,7 @@ Phải tránh ánh nắng mặt trời và chiếu xạ tia tử ngoại trong t
 - Trẻ em dưới 15 tuổi.
 - Người thiếu enzym glucose-6-phosphat dehydrogenase (G6PD).
 
-## 1.8. Các thuốc trong nhóm
+### 1.8. Các thuốc trong nhóm
 
 Các quinolon I và norfloxacin dùng bằng đường uống. Các fluoroquinolon khác có thể sử dụng bằng đường uống hay tiêm tĩnh mạch chậm.
 
@@ -9416,7 +9420,7 @@ Liều dùng cho người lớn, có chức năng thận bình thường:
 
 ### 2.1. Nhóm sulfamid
 
-### 2.1.1. Đại cương
+#### 2.1.1. Đại cương
 
 Hiện nay, nhóm sulfamid được sử dụng chủ yếu trong điều trị nhiễm khuẩn đường tiết niệu và phối hợp của sulfamid với trimethoprim cũng thường được dùng trong điều trị viêm tai, viêm phế quản, phổi, viêm xoang. Sự phát triển của các chủng đề kháng thuốc đã giới hạn việc sử dụng sulfamid vào các mục đích trị liệu khác. Phân loại các kháng sinh nhóm sulfamid được trình bày trong Bảng 15.2.
 
@@ -9431,7 +9435,7 @@ Hiện nay, nhóm sulfamid được sử dụng chủ yếu trong điều trị 
 | Mắt | - Sulfacetamid |
 | Ruột<br>(không hấp thu) | - Sulfasalazin (mesalazin/sulfapyridin)<br>- Sulfasuxidin (succinylsulfathiazol)<br>- Sulfaguanidin |
 
-### 2.1.2. Cơ chế tác động và cơ chế đề kháng
+#### 2.1.2. Cơ chế tác động và cơ chế đề kháng
 
 Do có cấu trúc hóa học tương tự với para-amino benzoic acid (PABA) nên các sulfamid đổi kháng cạnh tranh với PABA, ngăn chặn vi khuẩn sử dụng PABA để tổng hợp acid folic. Ngoài ra, sulfamid còn có hiệu lực ức chế enzym dihydropteroat synthase, là enzym giúp vi khuẩn chuyển đổi PABA thành acid dihydropteroic - chất trung gian trong quá trình tổng hợp acid folic (Hình 15.2). Sulfamid không có hiệu lực trên các vi khuẩn có thể sử dụng acid folic hay folat có sẵn.
 
@@ -9450,11 +9454,11 @@ Sự đề kháng của vi khuẩn đối với sulfamid là do đột biến ge
 - Sử dụng con đường chuyển hóa thay thế.
 - Tăng sản xuất chất chuyển hóa thiết yếu hoặc chất đối kháng sulfamid (PABA).
 
-## 2.1.3. Phổ kháng khuẩn
+#### 2.1.3. Phổ kháng khuẩn
 
 Các sulfamid có phổ kháng khuẩn rộng, tác động kìm khuẩn trên nhiều vi khuẩn Gram dương và Gram âm như *S. pyogenes, S. pneumoniae, S. aureus, H. influenzae*. Tuy nhiên, sự đề kháng của vi khuẩn với sulfamid phát triển nhanh trong những năm gần đây, kể cả các chủng *N. meningitidis, Shigella, E. coli*. Ngoài vi khuẩn, sulfamid còn có hoạt tính trên ký sinh trùng và vi nấm.
 
-## 2.1.4. Đặc tính dược động học
+#### 2.1.4. Đặc tính dược động học
 
 Ngoại trừ các sulfamid tác động ngay tại ruột, các thuốc khác được hấp thu nhanh qua đường uống. Quá trình hấp thu qua da, âm đạo, đường hô hấp thường không ổn định và khó dự đoán nhưng vẫn có thể đủ để gây ra tác dụng không mong muốn toàn thân hoặc phản ứng dị ứng.
 
@@ -9462,7 +9466,7 @@ Thuốc phân bố tốt trong hầu hết các mô, dịch ngoại bào, qua đ
 
 Sulfamid được chuyển hóa một phần ở gan thành dạng acetyl hóa mất hoạt tính; được đào thải chủ yếu qua thận ở dạng nguyên vẹn và dạng chuyển hóa. Trong nước tiểu có tính acid, một số sản phẩm acetyl của sulfamid khó hòa tan và có thể lắng đọng ở dạng tinh thể, gây tắc nghẽn đường tiểu. Một phần nhỏ sulfamid được bài tiết vào mật, sữa.
 
-### 2.1.5. Chỉ định
+#### 2.1.5. Chỉ định
 
 Do gia tăng đề kháng nên các chỉ định dùng sulfamid ngày càng giới hạn.
 
@@ -9482,7 +9486,7 @@ Thuốc trong nhóm được dùng nhiều là sulfamethoxazol ở dạng phối
 
 Sulfadoxin được phối hợp với pyrimethamin trong phòng ngừa và điều trị sốt rét do *P. falciparum* đề kháng với mefloquin. Do một số tác dụng không mong muốn nghiêm trọng như hội chứng Stevens-Johnson... thuốc chỉ dùng phòng ngừa sốt rét nếu nguy cơ mắc bệnh do chủng đề kháng cao.
 
-### 2.1.6. Tác dụng không mong muốn
+#### 2.1.6. Tác dụng không mong muốn
 
 **Phản ứng dị ứng**
 
@@ -9500,7 +9504,7 @@ Sự hình thành các tinh thể trong nước tiểu hiếm xảy ra đối v�
 
 **Các phản ứng khác:** ăn mất ngon, buồn nôn, nôn mửa (1-2%), viêm não ở trẻ sơ sinh.
 
-### 2.1.7. Tương tác thuốc
+#### 2.1.7. Tương tác thuốc
 
 Sulfamid gây tương tác thuốc qua cơ chế ức chế chuyển hóa hoặc cạnh tranh vị trí gắn trên protein huyết tương khi sử dụng đồng thời với các thuốc dưới đây:
 
@@ -9509,13 +9513,13 @@ Sulfamid gây tương tác thuốc qua cơ chế ức chế chuyển hóa hoặc
 - Thuốc hạ đường huyết dùng đường uống (nhóm sulfonylurea).
 - Thuốc trị co giật nhóm hydantoin.
 
-### 2.1.8. Chống chỉ định
+#### 2.1.8. Chống chỉ định
 
 - Bệnh nhân có tiền sử dị ứng với thuốc.
 - Bệnh nhân mắc bệnh porphyria.
 - Phụ nữ có thai và cho con bú, trẻ dưới 2 tháng tuổi.
 
-### 2.1.9. Các thuốc trong nhóm
+#### 2.1.9. Các thuốc trong nhóm
 
 Liều dùng đường uống của một số thuốc:
 - Sulfasalazin: 2 g/ngày chia 3-4 lần/ngày.
@@ -9524,7 +9528,7 @@ Liều dùng đường uống của một số thuốc:
 
 Trong bệnh viêm não do Toxoplasma ở người bị AIDS, sulfadiazin được dùng với liều 4-6 g/ngày trong 6 tuần, sau đó tiếp tục dùng 2-3 g/ngày.
 
-## 2.2. Các phối hợp thuốc có sulfamid
+### 2.2. Các phối hợp thuốc có sulfamid
 
 Phối hợp trimethoprim và sulfamid là bước tiến quan trọng trong việc phát hiện thuốc kháng khuẩn có hiệu lực tốt. Hai chất này tác động ở hai giai đoạn khác nhau thuộc quá trình biến dưỡng của vi khuẩn và dẫn đến kết quả là sự hiệp đồng (Hình 15.2).
 
@@ -9532,21 +9536,21 @@ Dạng phối hợp thường gặp nhất là co-trimoxazol, là phối hợp g
 
 Phối hợp của pyrimethamin và sulfadoxin cũng cho sự hiệp đồng như trên và được dùng trong dự phòng và điều trị sốt rét.
 
-### 2.2.1. Cơ chế tác động và cơ chế đề kháng
+#### 2.2.1. Cơ chế tác động và cơ chế đề kháng
 
 Trimethoprim (hay pyrimethamin) phối hợp với sulfamid cho tác động hiệp đồng vì trimethoprim là chất ức chế cạnh tranh dihydrofolat reductase, enzym giúp chuyển đổi dihydrofolat thành tetrahydrofolat. Sử dụng đồng thời sulfamid và trimethoprim gây sự ức chế nối tiếp trong quá trình tổng hợp acid folic, chất không thể thiếu trong sự tổng hợp acid nucleic cho vi khuẩn (Hình 15.2). Khi phối hợp với trimethoprim, thuốc sẽ cho tác động diệt khuẩn.
 
 Sự đề kháng của vi khuẩn với co-trimoxazol phát triển chậm hơn so với mỗi thành phần riêng lẻ. Cơ chế đề kháng thuốc giống như cơ chế đề kháng các sulfamid.
 
-### 2.2.2. Phổ kháng khuẩn
+#### 2.2.2. Phổ kháng khuẩn
 
 Phổ kháng khuẩn của trimethoprim và sulfamethoxazol tương tự nhau, tuy hiệu lực của trimethoprim thường gấp 20-100 lần sulfamethoxazol. Nhiều vi khuẩn Gram dương và Gram âm nhạy cảm với trimethoprim nhưng sự đề kháng dễ phát triển khi dùng riêng lẻ thuốc này. Các vi khuẩn đề kháng với sulfamethoxazol hay trimethoprim dùng riêng lẻ vẫn có thể nhạy cảm với phối hợp của hai thuốc. Tuy nhiên, hiệu lực tối đa của co-trimoxazol đạt được khi vi khuẩn nhạy cảm với cả hai thành phần kết hợp. Với một số vi khuẩn, sự phối hợp này cho tác động diệt khuẩn (trimethoprim có tác động kìm khuẩn khi dùng riêng như sulfamid).
 
-## 2.2.3. Đặc tính dược động học
+#### 2.2.3. Đặc tính dược động học
 
 Tỷ lệ nồng độ phối hợp để cho hoạt tính tốt nhất của trimethoprim và sulfamethoxazol là 1:5. Trimethoprim được hấp thu tốt ($>95\%$) bằng đường uống nhưng tỷ lệ gắn với protein huyết tương thấp hơn so với sulfamethoxazol. Chỉ 10-15% chất này bị chuyển hóa thành dạng không hoạt tính và trimethoprim được bài tiết chủ yếu qua nước tiểu với phần lớn ở dạng có hoạt tính.
 
-## 2.2.4. Chỉ định
+#### 2.2.4. Chỉ định
 
 - Nhiễm khuẩn đường tiết niệu cấp, không biến chứng.
 - Viêm tai giữa cấp.
@@ -9563,7 +9567,7 @@ Tỷ lệ nồng độ phối hợp để cho hoạt tính tốt nhất của tr
 
 Ngoài PO, thuốc còn được dùng ở đường IM hoặc IV.
 
-## 2.2.5. Tác dụng không mong muốn
+#### 2.2.5. Tác dụng không mong muốn
 
 Tương tự như các sulfamid.
 
@@ -9619,7 +9623,7 @@ D. Làm tăng hiệu lực của các thuốc chống đông
 9. Trình bày cơ chế tác động và sự khác biệt phổ kháng khuẩn của các thế hệ kháng sinh quinolon.
 10. Liệt kê một số chỉ định sử dụng của cotrimoxazol.
 
-# Bài 16. CÁC KHÁNG SINH KHÁC
+## Bài 16. CÁC KHÁNG SINH KHÁC
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -9806,7 +9810,7 @@ Fosfomycin hiệu lực trên các tác nhân ở đường tiết niệu như: 
 
 Dạng dùng đường uống là fosfomycin trometamol hấp thu nhanh với sinh khả dụng khoảng 40% và giảm khi có thức ăn. $C_{max}$ trong huyết tương của fosfomycin đường uống đạt được sau 2 giờ và bằng 1/10 so với đường tĩnh mạch. Thuốc ít gắn kết với protein huyết tương, phân bố rộng vào các mô, chủ yếu là thận, bàng quang, tuyến tiền liệt, mắt, dịch não tủy... Thuốc không bị chuyển hóa và cũng không qua chu trình gan ruột nên không bị tích lũy trên bệnh nhân suy giảm chức năng gan. Cả 2 dạng dùng của thuốc được thải trừ chủ yếu qua thận, với $T_{1/2}$ của đường uống là 5,7 giờ và đường tĩnh mạch là 2 giờ. Ngoài ra, fosfomycin trometamol còn thải trừ một phần qua phân.
 
-## Chỉ định
+Chỉ định
 
 Dạng truyền tĩnh mạch: phối hợp các kháng sinh khác để điều trị một vài nhiễm khuẩn toàn thân khi liệu pháp kháng sinh ban đầu không phù hợp hoặc thất bại như ở cơ xương khớp, màng não, phổi, nhiễm khuẩn huyết có liên quan đến các vị trí trên. Liều: 12-24 g/ngày (tùy loại nhiễm khuẩn), chia 3-4 lần/ngày, liều dùng 1 lần không quá 8 g.
 
@@ -9878,7 +9882,7 @@ Chống chỉ định
 - Tiêm bắp và tiêm dưới da do gây hoại tử.
 - Tiền sử dị ứng với thuốc.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Cơ chế tác động của nhóm polymyxin?
 A. Ức chế tổng hợp acid folic của vi khuẩn
@@ -9936,7 +9940,7 @@ D. Viêm ruột kết màng giả do C. difficile
 
 10. Vì sao colistin trong điều trị các nhiễm khuẩn nặng đều cần phải phối hợp các kháng sinh khác?
 
-# Bài 17. THUỐC ĐIỀU TRỊ LAO, PHONG
+## Bài 17. THUỐC ĐIỀU TRỊ LAO, PHONG
 
 ## MỤC TIÊU BÀI HỌC
 1. Trình bày định nghĩa, triệu chứng, nguyên nhân, phân loại của bệnh lao, phong.
@@ -9956,7 +9960,7 @@ Bệnh lao khó chẩn đoán và điều trị do một số rào cản tự nh
 
 Bệnh lao gây tổn thương ở nhiều bộ phận của cơ thể, trong đó, lao phổi là thể lao phổ biến và là nguồn lây chính trong cộng đồng (khi ở dạng hoạt động); ngoài ra, còn có các thể lao ngoài phổi như lao hạch, lao da, lao thận, lao xương khớp, lao màng não... và thể bệnh nặng như lao toàn thể. Lao phổi có các triệu chứng tại đường hô hấp (ho khan, ho có đờm, ho ra máu, đau ngực, khó thở, phổi ran) hoặc ngoài đường hô hấp (sụt cân, kém ăn, mệt mỏi, sốt nhẹ về chiều, đổ mồ hôi trộm...).
 
-## 1.2. Sinh lý bệnh
+### 1.2. Sinh lý bệnh
 
 Bệnh lao lây nhiễm chủ yếu qua đường hô hấp, do hít phải hạt khí dung trong không khí chứa vi khuẩn lao. Hạt khí dung chứa vi khuẩn lao được tạo ra khi người đang có bệnh lao hoạt động ho, khạc, hắt hơi và phân tán vi khuẩn lao vào môi trường. Vi khuẩn lao sau khi được hít vào, nếu không bị loại trừ ở đường hô hấp trên, sẽ đi sâu đến phế nang để gây bệnh. Tại đây, sau khi bị thực bào, vi khuẩn lao không bị tiêu diệt mà tiếp tục nhân lên bên trong đại thực bào phế nang. Các tế bào miễn dịch khác như tế bào lympho, bạch cầu đơn nhân... được hóa ứng động đến và tập trung quanh các đại thực bào bị nhiễm, hình thành các u hạt - một dạng tổn thương điển hình trong lao có vai trò kìm hãm sự phát triển của vi khuẩn.
 
@@ -9966,7 +9970,7 @@ Khi hệ miễn dịch suy yếu, bệnh sẽ tiến triển thành lao hoạt �
 
 Do đó, bệnh lao được xem là bệnh nhiễm khuẩn cơ hội khi hệ thống miễn dịch của bệnh nhân suy giảm. Các yếu tố nguy cơ gây bệnh bao gồm nhiễm HIV; trẻ em tiếp xúc trực tiếp với nguồn lây; người nghiện ma túy, rượu, thuốc lá...; người mắc bệnh mạn tính như đái tháo đường, suy thận mạn...; người đang sử dụng các thuốc ức chế miễn dịch như corticosteroid, thuốc trị ung thư...
 
-## 1.3. Phân loại bệnh lao
+### 1.3. Phân loại bệnh lao
 
 Hiện nay, có rất nhiều cách phân loại bệnh lao như: theo tình trạng kháng thuốc, theo tiền sử điều trị (lao mới chưa điều trị hoặc điều trị dưới 1 tháng; lao điều trị lại do tái phát, do thất bại hoặc điều trị lại sau bỏ trị; không rõ tiền sử điều trị lao), theo vị trí nhiễm, kết quả nhuộm soi trực tiếp, kết quả vi khuẩn học hoặc tình trạng đồng nhiễm HIV. Trong đó, việc phân loại theo tình trạng kháng thuốc giúp lựa chọn phác đồ điều trị phù hợp và ngăn ngừa lây lan các chủng lao kháng thuốc trong cộng đồng. Phân loại lao kháng thuốc theo hướng dẫn của Bộ y tế 2024, bao gồm:
 
@@ -9978,7 +9982,7 @@ Hiện nay, có rất nhiều cách phân loại bệnh lao như: theo tình tr�
 - Lao tiền siêu kháng: lao đa kháng thuốc hoặc lao kháng rifampicin + kháng thêm quinolon (levofloxacin hoặc moxifloxacin).
 - Lao siêu kháng thuốc: lao đa kháng thuốc hoặc lao kháng rifampicin + kháng thêm quinolon + kháng thêm thuốc nhóm A khác (bedaquilin hoặc linezolid).
 
-## 1.4. Nguyên tắc điều trị bệnh lao
+### 1.4. Nguyên tắc điều trị bệnh lao
 
 ### Phối hợp các thuốc kháng lao
 Để tăng hiệu quả điều trị và giảm thiểu đề kháng thuốc. Đối với lao nhạy cảm, cần phối hợp ít nhất 3 loại thuốc (giai đoạn tấn công), hoặc 2 loại thuốc (giai đoạn duy trì). Đối với lao kháng thuốc, các thuốc phối hợp theo nguyên tắc riêng, tùy thuộc phác đồ.
@@ -10047,9 +10051,9 @@ Cơ chế tác động của các thuốc kháng lao rất đa dạng, ảnh hư
 
 **Hình 17.1.** Tóm tắt cơ chế tác động của một số thuốc kháng lao
 
-## 2.2. Thuốc kháng lao hàng 1
+### 2.2. Thuốc kháng lao hàng 1
 
-### 2.2.1. Isoniazid (H)
+#### 2.2.1. Isoniazid (H)
 
 Isoniazid (H), còn được gọi là acid isonicotinic hydrazid (INH), cùng với rifampicin là 2 thuốc hàng đầu thường được ưu tiên đưa vào các phác đồ điều trị lao trong giai đoạn tấn công cũng như giai đoạn duy trì.
 
@@ -10073,7 +10077,7 @@ Thuốc tác động đặc hiệu trên vi khuẩn lao và một số *Mycobact
 
 Thuốc hấp thu tốt qua đường tiêu hóa và tiêm bắp, phân bố vào tất cả các cơ quan, dịch cơ thể và hang lao. Nồng độ thuốc trong dịch não tủy tăng lên khi màng não bị viêm. Tại gan, thuốc chủ yếu được acetyl hóa nhờ enzym NAT2 (N-acetyltransferase 2) thành acetylisoniazid (50-90%) và qua enzym amidase tạo acid isonicotinic. Các chất chuyển hóa này tiếp tục được oxy hóa bởi CYP2E1 tạo các chất gây độc gan. Hiệu quả điều trị của thuốc giảm ở nhóm bệnh nhân chuyển hóa nhanh (do sự đa hình của gen mã hóa enzym NAT2) khi dùng thuốc 1 lần/tuần. Quá trình chuyển hóa nhờ NAT2 không bị ảnh hưởng khi dùng thuốc hàng ngày hoặc 2-3 lần/tuần. Các chất chuyển hóa trên được đào thải phần lớn qua nước tiểu (khoảng 80%).
 
-## Chỉ định
+Chỉ định
 
 Ngoài việc phối hợp với các thuốc khác trong điều trị lao hoạt động, INH còn được khuyến cáo sử dụng trong dự phòng lao cho nhóm người bệnh sau:
 
@@ -10096,7 +10100,7 @@ INH là chất ức chế CYP2C19 và CYP3A nên làm tăng nồng độ của c
 
 Người có tiền sử dị ứng hoặc bị tổn thương gan do isoniazid, bệnh gan nặng, viêm dây thần kinh, động kinh.
 
-## 2.2.2. Rifamycin: rifampicin (R), rifapentin (Rpt), rifabutin (Rfb)
+#### 2.2.2. Rifamycin: rifampicin (R), rifapentin (Rpt), rifabutin (Rfb)
 
 **Cơ chế tác động và cơ chế đề kháng**
 
@@ -10116,7 +10120,7 @@ Thuốc hấp thu nhanh qua đường tiêu hóa. Thức ăn không ảnh hưở
 
 Do có hiện tượng tự cảm ứng nên mức độ thải trừ của 3 thuốc tăng lên khi sử dụng liều lặp lại nhiều lần. Rifampicin được chuyển hóa ở gan, bị khử acetyl thành chất chuyển hóa có hoạt tính (25-O-desacetylrifampicin). Cả 3 thuốc đều trải qua chu trình gan ruột, thải trừ chủ yếu qua phân với $T_{1/2}$ của rifampicin, rifapentin và rifabutinh lần lượt là 2-5 giờ, 14-18 giờ và 32-67 giờ.
 
-## Chỉ định
+Chỉ định
 
 Điều trị nhiễm các loài vi khuẩn thuộc chi *Mycobacterium* như *M. tuberculosis* (lao hoạt động và lao tiềm ẩn), *M. leprae* (bệnh phong) và phức hợp *M. avium* ở bệnh nhân HIV/AIDS. Liều dùng của rifampicin trong điều trị lao tham khảo ở Bảng 17.2.
 
@@ -10134,7 +10138,7 @@ Rifampin là chất cảm ứng CYP450 nên làm giảm nồng độ của thu�
 
 Rối loạn chuyển hóa porphyrin, dùng chung với thuốc ức chế protease.
 
-## 2.2.3. Pyrazinamid (Z)
+#### 2.2.3. Pyrazinamid (Z)
 
 ### Cơ chế tác động và cơ chế đề kháng
 
@@ -10159,7 +10163,7 @@ Thuốc tác động kìm khuẩn hoặc diệt khuẩn tùy thuộc vào nồng
 
 Thuốc được hấp thu tốt qua đường tiêu hóa, với sinh khả dụng trên 90%, phân bố tốt vào các mô và dịch cơ thể kể cả gan, phổi và dịch não tủy. Tại gan, pyrazinamid bị thủy phân thành chất chuyển hóa chính có hoạt tính là $\text{POA}^-$. Nồng độ của $\text{POA}^-$ trong máu thường lớn hơn nồng độ của pyrazinamid và đạt đỉnh trong vòng 48 giờ sau khi uống. Trên các bệnh nhân viêm màng não, nồng độ thuốc trong dịch não tủy tương đương nồng độ thuốc trong máu. $\text{POA}^-$ phần lớn được hydroxyl hóa thành 5-hydroxy pyrazinoic, sau đó được đào thải chủ yếu qua lọc cầu thận.
 
-## Chỉ định
+Chỉ định
 
 Phối hợp với các thuốc kháng lao khác trong điều trị các thể lao, bao gồm cả lao mới và lao kháng thuốc do các chủng *M. tuberculosis* nhạy cảm với pyrazinamid. Liều dùng trong điều trị lao tham khảo ở Bảng 17.2.
 
@@ -10175,7 +10179,7 @@ Giảm hiệu quả của thuốc trị bệnh gout (như allopurinol, colchicin
 
 **Chống chỉ định:** tiền sử dị ứng với thuốc, tổn thương gan nặng, gout cấp, ure huyết cao, rối loạn chuyển hóa porphyrin.
 
-## 2.2.4. Ethambutol (E)
+#### 2.2.4. Ethambutol (E)
 
 ### Cơ chế tác động và đề kháng
 
@@ -10189,7 +10193,7 @@ Thuốc có tác động kìm khuẩn và đặc hiệu trên *Mycobacterium* (*
 
 Thuốc hấp thu nhanh qua đường tiêu hóa với sinh khả dụng khoảng 80%, phân bố tốt vào các mô và dịch cơ thể, nhất là ở phổi, thận, hồng cầu, nước bọt. Thuốc được chuyển hóa một phần tại gan bởi aldehyd dehydrogenase, đào thải chủ yếu qua nước tiểu ở dạng không đổi (khoảng 80%).
 
-### Chỉ định
+Chỉ định
 
 Thuốc được dùng phối hợp với các thuốc kháng lao khác để điều trị cả lao mới và lao điều trị lại do tái phát để ngăn chặn phát triển đề kháng thuốc. Liều dùng trong điều trị lao tham khảo ở Bảng 17.2.
 
@@ -10203,7 +10207,7 @@ Viêm dây thần kinh thị giác (giảm thị lực, giảm thị trường, 
 
 Người có tiền sử dị ứng với ethambutol, bệnh viêm dây thần kinh thị giác.
 
-### 2.2.5. Streptomycin (S)
+#### 2.2.5. Streptomycin (S)
 
 Streptomycin là một kháng sinh nhóm aminoglycosid, được phân lập từ *Streptomyces griseus*.
 
@@ -10248,15 +10252,15 @@ Liều dùng của các thuốc kháng lao hàng 1 được trình bày trong B�
 
 \*Trẻ em có cân nặng từ 25 kg trở lên, dùng thuốc theo hướng dẫn của người lớn
 
-## 2.3. Thuốc kháng lao hàng 2
+### 2.3. Thuốc kháng lao hàng 2
 
-### 2.3.1. Nhóm fluoroquinolon: moxifloxacin (Mfx), levofloxacin (Lfx)
+#### 2.3.1. Nhóm fluoroquinolon: moxifloxacin (Mfx), levofloxacin (Lfx)
 
 Fluoroquinolon thường được dùng là levofloxacin, moxifloxacin. Nhóm thuốc này được sử dụng để điều trị lao kháng thuốc, hoặc các trường hợp bệnh lao nặng có tổn thương gan không thể sử dụng isoniazid, pyrazinamid và rifampicin.
 
 Có hiện tượng đề kháng chéo ở nhiều mức độ khác nhau giữa các thuốc trong nhóm. Việc sử dụng moxifloxacin không được đảm bảo khi có bằng chứng đề kháng levofloxacin. Các đặc tính dược lý học của fluoroquinolon đã được trình bày ở Bài 15. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-### 2.3.2. Bedaquilin (Bdq)
+#### 2.3.2. Bedaquilin (Bdq)
 
 Bedaquilin là một thuốc mới được phát triển từ năm 2005 và được FDA chấp thuận năm 2012 cho điều trị lao kháng thuốc. Bedaquilin có hiệu lực diệt khuẩn cao và giúp giảm tỷ lệ tử vong ở bệnh nhân mắc lao đa kháng thuốc. Thuốc ức chế hoạt động của ATP synthase, làm giảm ATP, từ đó tác động đến quá trình chuyển hóa năng lượng và chuỗi truyền điện tử của vi khuẩn lao. Thuốc có hiệu lực trên nhiều chủng vi khuẩn *Mycobacterium*.
 
@@ -10266,11 +10270,11 @@ Thuốc được dung nạp tốt. Tác dụng không mong muốn phổ biến g
 
 CYP3A4. Cần theo dõi điện tâm đồ nếu dùng chung với các thuốc trên cũng như các thuốc gây kéo dài khoảng QT. Bedaquilin chống chỉ định cho người bệnh có tiền sử dị ứng với thuốc. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.3. Linezolid (Lzd)
+#### 2.3.3. Linezolid (Lzd)
 
 Linezolid được sử dụng để điều trị các chủng cầu khuẩn Gram dương. Các nghiên cứu về hiệu quả của linezolid trong điều trị lao đa kháng đã cho thấy linezolid làm tăng đáng kể tỷ lệ cấy đờm âm tính nhưng gây ra nhiều tác dụng không mong muốn. Hiện nay, WHO xếp linezolid vào nhóm A trong phác đồ điều trị lao đa kháng thuốc. Các thông tin về đặc tính dược lý học của thuốc đã được trình bày ở Bài 14. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.4. Clofazimin (Cfz)
+#### 2.3.4. Clofazimin (Cfz)
 
 Clofazimin là một thuốc nhuộm phenazin thân dầu, được phát triển ban đầu để điều trị lao nhưng do kết quả thử nghiệm trên động vật không đồng nhất, clofazimin sau đó được sử dụng cho bệnh nhân phong vào năm 1969. Hiện nay, clofazimin đã được sử dụng cho lao kháng rifampicin hoặc lao đa kháng thuốc.
 
@@ -10280,7 +10284,7 @@ Clofazimin được hấp thu không hoàn toàn qua đường tiêu hóa với 
 
 Tác dụng không mong muốn thường gặp là rối loạn tiêu hóa; nổi vảy, ban, ngứa (thường hồi phục chậm sau khi ngưng thuốc); đổi màu da, màu mắt và dịch tiết do sự lắng đọng của clofazimin. Isoniazid làm tăng nồng độ của clofazimin trong nước tiểu, huyết tương và làm giảm nồng độ trên da. Clofazimin chống chỉ định cho người bệnh có tiền sử dị ứng với thuốc. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.5. Cycloserin (Cs), terizidon (Trd)
+#### 2.3.5. Cycloserin (Cs), terizidon (Trd)
 
 Cycloserin là chất có cấu trúc giống D-alanin, được chiết xuất từ *Streptomyces orchidaceus*, *Streptomyces garyphalus*, hoặc tổng hợp hóa học và được sử dụng đường uống trong điều trị các trường hợp lao kháng thuốc. Terizidon có cấu trúc tương tự cycloserin và 2 thuốc này có thể thay thế cho nhau.
 
@@ -10290,7 +10294,7 @@ Cả 2 thuốc được hấp thu hoàn toàn qua đường uống nhưng giảm
 
 Tác dụng không mong muốn thường gặp là trên hệ thần kinh (50% bệnh nhân), với các triệu chứng như đau đầu, buồn ngủ, co giật... Nguy cơ co giật tăng lên khi dùng đồng thời cycloserin với rượu. Thuốc chống chỉ định cho người bệnh có tiền sử dị ứng với thuốc; tiền sử động kinh, trầm cảm, lo âu nghiêm trọng hoặc rối loạn tâm thần; nghiện rượu và suy thận nặng. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.6. Bicyclic nitroimidazol: pretomanid (Pa), delamanid (Dlm)
+#### 2.3.6. Bicyclic nitroimidazol: pretomanid (Pa), delamanid (Dlm)
 
 Pretomanid và delamanid là dẫn chất bicyclic nitroimidazol, ra đời lần lượt vào năm 2000 và 2006. Hiện nay, 2 thuốc được dùng để điều trị lao đa kháng và siêu kháng thuốc. Pretomanid có tác động diệt khuẩn chủ yếu lên trực khuẩn lao, ít có hoạt tính trên các chủng *Mycobacterium* khác, thông qua 2 cơ chế chính:
 
@@ -10303,15 +10307,15 @@ Tác dụng không mong muốn thường gặp của delamanid là đau đầu, 
 
 Đối với pretomanid, các tác dụng phụ và chống chỉ định của thuốc vẫn chưa được báo cáo đầy đủ nhưng độc tính trên gan đã được ghi nhận trong một số trường hợp. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.7. Carbapenem: Imipenem-cilastatin (Imp-cln), meropenem (Mpm)
+#### 2.3.7. Carbapenem: Imipenem-cilastatin (Imp-cln), meropenem (Mpm)
 
 Carbapenem khi kết hợp với chất ức chế beta-lactamase đã chứng minh hiệu quả kháng *M. tuberculosis*. Các đặc tính dược lý của carbapenem được trình bày ở Bài 13. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.8. Aminoglycosid
+#### 2.3.8. Aminoglycosid
 
 Aminoglycosid được dùng như thuốc hàng 2 và thường sử dụng là amikacin và kanamycin. Hai thuốc này độc trên thận nhiều hơn streptomycin. Streptomycin có tỷ lệ kháng chéo thấp với amikacin và kanamycin. Amikacin và kanamycin có tỷ lệ kháng chéo rất cao. Các đặc tính dược lý học của aminoglycosid đã được trình bày ở Bài 14. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.9. Ethionamid (Eto), prothionamid (Pto)
+#### 2.3.9. Ethionamid (Eto), prothionamid (Pto)
 
 Là dẫn chất thioisonicotinamid, có đích tác động tương tự isoniazid, gây ức chế quá trình tổng hợp acid mycolic trên thành tế bào vi khuẩn. Thuốc có tính đặc hiệu cao và chỉ có tác động trên *Mycobacterium* bao gồm: *M. tuberculosis*, *M. bovis*, *M. kansaii*, một số chủng *M. avium* và *M. leprae* (trực khuẩn phong). Trong điều trị lao, thuốc được xếp vào nhóm C, phối hợp với 2-4 thuốc khác để điều trị lao đa kháng.
 
@@ -10319,7 +10323,7 @@ Thuốc hấp thu hoàn toàn qua đường uống (sinh khả dụng đạt $10
 
 Thuốc dung nạp kém. Các tác dụng không mong muốn thường gặp bao gồm rối loạn tiêu hóa, hạ huyết áp tư thế, buồn ngủ, viêm gan, vàng da, tăng enzym gan, yếu cơ, phản ứng dị ứng... Chống chỉ định cho người bệnh suy gan nặng hoặc có tiền sử dị ứng với thuốc. Liều dùng trong điều trị lao tham khảo ở Bảng 17.3.
 
-## 2.3.10. Acid para aminosalicylic (PAS)
+#### 2.3.10. Acid para aminosalicylic (PAS)
 
 PAS ức chế con đường tổng hợp folat, tương tự nhóm sulfamid do có cấu trúc tương đồng với PABA, là cơ chất của enzym dihydropteroat synthase. PAS là kháng sinh kìm khuẩn, hoạt tính chủ yếu trên trực khuẩn lao.
 
@@ -10471,7 +10475,7 @@ D. Dapson
 
 10. Liệt kê các thuốc kháng lao hàng 1 và hàng 2.
 
-# Bài 18. THUỐC ĐIỀU TRỊ NẤM
+## Bài 18. THUỐC ĐIỀU TRỊ NẤM
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -10498,7 +10502,7 @@ Triệu chứng của nhiễm nấm rất đa dạng tùy thuộc vào chủng v
 
 Các triệu chứng này thường không điển hình, rất dễ nhầm lẫn với một số bệnh lý khác (viêm da, chàm, nhiễm khuẩn da, nhiễm khuẩn hô hấp, nhiễm khuẩn huyết...), do đó cần phải chẩn đoán phân biệt để có hướng điều trị đúng.
 
-## 1.2.2. Phân loại nhiễm nấm
+#### 1.2.2. Phân loại nhiễm nấm
 
 Có nhiều cách phân loại tình trạng nhiễm nấm như theo nguồn lây nhiễm (nội sinh, ngoại sinh), theo độc lực của vi nấm (nhiễm nguyên phát, nhiễm cơ hội) và theo vị trí nhiễm. Việc phân loại theo vị trí nhiễm sẽ giúp cho việc lựa chọn phương pháp chẩn đoán và liệu pháp điều trị phù hợp. Dựa trên vị trí nhiễm, tình trạng nhiễm nấm được chia làm 3 loại là nhiễm nấm nông, nhiễm nấm dưới da và nhiễm nấm toàn thân.
 
@@ -10523,7 +10527,7 @@ Nhiễm nấm xâm lấn vào các mô sâu ở một hay nhiều cơ quan (ph�
 
 2. CÁC NHÓM THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ NHIỄM NẤM
 
-## 2.1. Phân loại
+### 2.1. Phân loại
 
 Thuốc kháng nấm là các kháng sinh đặc hiệu, thường không có tác động trên vi khuẩn và mỗi loại có một phổ kháng nấm nhất định. Có nhiều cách để phân loại các nhóm thuốc kháng nấm, bao gồm:
 
@@ -10544,9 +10548,9 @@ Thuốc kháng nấm là các kháng sinh đặc hiệu, thường không có t�
 - Nhóm echinocandin: caspofungin, micafungin và anidulafungin.
 - Các nhóm cấu trúc khác: griseofulvin, flucytosin.
 
-## 2.2. Nhóm polyen
+### 2.2. Nhóm polyen
 
-### 2.2.1. Amphotericin B
+#### 2.2.1. Amphotericin B
 
 Amphotericin B được phân lập từ nấm *Streptomyces nodosus* (1956), thuộc nhóm kháng sinh polyen macrolid, có phổ rộng nhất trong các thuốc kháng nấm hiện có.
 
@@ -10600,7 +10604,7 @@ Một số thông số dược động của 4 dạng amphotericin B được tr
 | Dạng liposom | 5 mg/kg | 83 µg/mL | 0,11 L/kg | 100-153 giờ |
 | Dạng phức hợp lipid | 5 mg/kg | 1,7 µg/mL | 131 L/kg | 173 giờ |
 
-## Chỉ định
+Chỉ định
 
 Các chỉ định của amphotericin B dạng thông thường truyền tĩnh mạch bao gồm:
 
@@ -10633,7 +10637,7 @@ Các thuốc độc trên thận (aminoglycosid, colistin, vancomycin, cyclospor
 
 **Chống chỉ định:** dị ứng với amphotericin B. Thận trọng khi sử dụng cho bệnh nhân suy giảm chức năng thận.
 
-### 2.2.2. Nystatin
+#### 2.2.2. Nystatin
 
 Nystatin được phân lập từ *Streptomyces noursei* (1950). Nystatin có cấu trúc tương tự và cùng cơ chế tác động với amphotericin B nhưng độc tính cao hơn nên không dùng đường toàn thân. Thuốc có tác động chủ yếu trên các chủng *Candida (C. albicans, C. glabrata, C. tropicalis...)*, *Trichophyton rubrum* và *T. mentagrophytes*.
 
@@ -10658,11 +10662,11 @@ Thuốc dung nạp tốt (có thể gây buồn nôn, rối loạn tiêu hóa kh
 
 *Chống chỉ định:* tiền sử dị ứng với nystatin. Không dùng để điều trị nhiễm nấm toàn thân.
 
-## 2.3. Nhóm azol
+### 2.3. Nhóm azol
 
 Đây là các thuốc kháng nấm tổng hợp, được sử dụng trị liệu từ đầu thập niên 1970. Các thuốc trong nhóm có cùng cơ chế tác động, được chia thành dẫn xuất imidazol và triazol.
 
-### 2.3.1. Đặc điểm chung của nhóm azol
+#### 2.3.1. Đặc điểm chung của nhóm azol
 
 *Cơ chế tác động và đề kháng*
 
@@ -10691,7 +10695,7 @@ Thuốc có phổ rộng, gồm *Candida, Cryptococcus, Blastomyces, Histoplasma
 
 Azol vừa là cơ chất vừa là chất ức chế các enzym cytochrom P450, đặc biệt là CYP3A4, CYP2C9 và CYP2D6 ở gan nên gây ra nhiều tương tác có ý nghĩa lâm sàng. Khi dùng chung, azol làm tăng nồng độ các thuốc như nhóm statin, benzodiazepin, warfarin, tacrolimus, corticosteroid... Ngoài ra, azol bị giảm nồng độ khi dùng chung với phenytoin, carbamazepin, isoniazid, rifampicin, thuốc kháng virus (ritonavir, efavirenz)...
 
-## 2.3.2. Dẫn chất imidazol
+#### 2.3.2. Dẫn chất imidazol
 
 Nhóm kháng nấm imidazol giữ vai trò quan trọng trong điều trị các nhiễm nấm nông nhờ phổ tác động rộng và hiệu quả trên nhiều loại nấm gây bệnh ngoài da. Các thuốc thường được sử dụng bao gồm ketoconazol, miconazol và clotrimazol. Đặc tính của các thuốc trên được trình bày trong Bảng 18.2.
 
@@ -10711,7 +10715,7 @@ Nhóm kháng nấm imidazol giữ vai trò quan trọng trong điều trị các
 
 Ngoài ra, một số thuốc khác trong nhóm bao gồm: econazol, tioconazol, oxiconazol, isoconazol, butoconazol, sulconazol, tioconazol, luliconazol.
 
-## 2.3.3. Dẫn chất triazol
+#### 2.3.3. Dẫn chất triazol
 
 Itraconazol, fluconazol là các dẫn xuất triazol được sử dụng gần đây để điều trị các bệnh nhiễm nấm toàn thân, nhất là ở người bị suy giảm miễn dịch như bệnh nhân AIDS. Các thuốc triazol khác bao gồm voriconazol, posaconazol và isavuconazol.
 
@@ -10747,7 +10751,7 @@ Isavuconazol
 
 Isavuconazol là một triazol, sử dụng ở dạng tiền dược muối isavuconazonium sulfat, được FDA chấp thuận năm 2015 cho điều trị nhiễm *Aspergillus* và *Mucor* xâm lấn. Thuốc có phổ kháng nấm rộng, trên hầu hết các chủng nấm men (*Candida*, *Cryptococcus*) và nấm sợi (*Aspergillus*, hầu hết các chủng họ *Mucorales*). Thuốc được dung nạp tốt. Một số tác dụng không mong muốn gồm: rối loạn tiêu hóa, táo bón, đau đầu, sốt, ho.
 
-## 2.4. Allylamin: terbinafin
+### 2.4. Allylamin: terbinafin
 
 ### Cơ chế tác động
 
@@ -10768,7 +10772,7 @@ Phổ rộng, tác động trên các loại nấm da (gồm *Trichophyton*, *Mi
 
 Thuốc hấp thu tốt qua đường tiêu hóa (> 70%). Tỷ lệ hấp thu khi bôi ngoài da là dưới 5%. Thuốc phân bố chủ yếu vào lớp sừng của da, lớp bã nhờn, móng chân, móng tay và tóc. Nồng độ thuốc tại các mô này cao hơn đáng kể so với nồng độ trong huyết tương. Thuốc chuyển hóa ở gan thành các chất chuyển hóa không có hoạt tính, thải trừ phần lớn qua thận, với $T_{1/2}$ khoảng 17-36 giờ.
 
-### Chỉ định
+Chỉ định
 
 - Dùng ngoài da để điều trị bệnh nấm da, lang ben và *Candida* da: kem, gel, thuốc xịt 1%, 1-2 lần/ngày, trong 1-2 tuần (không quá 4 tuần).
 - Đường uống để điều trị nhiễm nấm da và nấm móng: 250 mg/lần, 1 lần/ngày trong 2-6 tuần với nấm da, 6 tuần với nấm móng tay và 12 tuần với nấm móng chân.
@@ -10785,11 +10789,11 @@ Các thuốc cảm ứng hay ức chế CYP làm thay đổi nồng độ terbin
 
 *Chống chỉ định:* dị ứng với terbinafin, bệnh gan mạn tính hoặc bệnh gan hoạt động.
 
-## 2.5. Echinocandin
+### 2.5. Echinocandin
 
 Echinocandin là nhóm kháng nấm mới, với cơ chế khác với các thuốc đang sử dụng như polyen, azol, allylumin (là các thuốc có đích tác động là ergosterol). Các thuốc trong nhóm được phát hiện trong quá trình sàng lọc tìm kiếm kháng sinh. Các echinocandin đã được sử dụng trong lâm sàng gồm caspofungin, micafungin và anidulafungin.
 
-### 2.5.1. Đặc điểm chung
+#### 2.5.1. Đặc điểm chung
 
 *Cơ chế tác động và cơ chế đề kháng*
 
@@ -10817,7 +10821,7 @@ Cả 3 thuốc trong nhóm đều không hấp thu qua đường tiêu hóa nên
 
 Thuốc được dung nạp tốt và ít có tác dụng phụ, ngoại trừ một số trường hợp viêm tĩnh mạch tại vị trí truyền. Các phản ứng giống histamin đã được ghi nhận khi truyền nhanh. Cả 3 thuốc đều chống chỉ định trong thai kỳ.
 
-## 2.5.2. Các thuốc trong nhóm
+#### 2.5.2. Các thuốc trong nhóm
 
 ### Caspofungin
 
@@ -10843,7 +10847,7 @@ Là dẫn chất bán tổng hợp, được phân lập từ nấm *Aspergillus
 
 Liều dùng: liều nạp 200 mg trong ngày đầu, sau đó duy trì với 100 mg, 1 lần/ngày, truyền IV chậm.
 
-## 2.6. Griseofulvin
+### 2.6. Griseofulvin
 
 Griseofulvin được phân lập từ *Penicillin griseofulvum*, là dẫn chất benzohydrofuran.
 
@@ -10861,7 +10865,7 @@ Griseofulvin được hấp thu qua đường tiêu hóa tương đối tốt nh
 
 Thuốc được phân tán chủ yếu trong chất sừng ở da, tóc, móng. Griseofulvin có $T_{1/2}$ khoảng 1 ngày; khoảng 50% liều uống được bài tiết qua nước tiểu trong vòng 5 ngày, chủ yếu dưới dạng chất chuyển hóa.
 
-### Chỉ định
+Chỉ định
 
 Bệnh nấm da, tóc, móng, đặc biệt là bệnh hắc lào da đầu do các loại nấm da gây ra
 
@@ -10880,7 +10884,7 @@ Thuốc làm tăng tác dụng của rượu (gây tim nhanh, đỏ bừng, vã 
 
 **Chống chỉ định:** rối loạn chuyển hóa porphyrin, lupus ban đỏ, bệnh gan nặng.
 
-## 2.7. Flucytosin
+### 2.7. Flucytosin
 
 Flucytosin (5-fluorocytosin) là thuốc kháng nấm tổng hợp được sử dụng trị liệu từ năm 1967, có cấu trúc tương tự với cytosin.
 
@@ -10959,7 +10963,7 @@ Dị ứng với flucytosin; phối hợp với các thuốc kháng virus cấu 
 9. Trình bày các nhóm thuốc kháng nấm và cơ chế tác động của từng nhóm.
 10. Liệt kê các tác dụng không mong muốn thường gặp của amphotericin B.
 
-# Bài 19. THUỐC KHÁNG VIRUS
+## Bài 19. THUỐC KHÁNG VIRUS
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -11009,7 +11013,7 @@ Dựa vào đặc điểm của vật liệu di truyền, virus thường đư�
 | Virus ARN | Coronavirus | Hội chứng hô hấp cấp tính nặng (*Severe Acute Respiratory Syndrome* - SARS), bệnh do virus corona 2019 (COVID-19) |
 | Virus ARN | Retrovirus (HIV) | Hội chứng gây suy giảm miễn dịch ở người |
 
-## 1.2. Chu trình sao chép của virus
+### 1.2. Chu trình sao chép của virus
 
 Bước đầu tiên của quá trình sao chép đòi hỏi virus phải liên kết được với các thụ thể đặc hiệu cho từng loại virus trên tế bào ký chủ. Sau khi liên kết, virus cần đưa được bộ gen vào trong bào tương của tế bào ký chủ. Trong một số trường hợp, một tiểu phần của virus chứa vật liệu di truyền, thường là nucleocapsid hoặc chỉ acid nucleic hoặc một cấu trúc lõi hoạt hóa, được đưa vào trong tế bào và thực hiện các quá trình phiên mã, dịch mã tạo protein, lắp ráp thành virus hoàn chỉnh.
 
@@ -11038,11 +11042,11 @@ Các thuốc trình bày ở phần này chủ yếu được sử dụng để 
 
 Hình 19.3. Cơ chế của các nhóm thuốc kháng herpes virus
 
-## 2.1. Vidarabin
+### 2.1. Vidarabin
 
 Đây là thuốc đầu tiên được dùng trong trị liệu *herpes simplex* nhưng do độc tính cao nên việc sử dụng thuốc này chỉ giới hạn trong các trường hợp nghiêm trọng gây bởi HSV và VZV gây bệnh zona và bệnh thủy đậu.
 
-## 2.2. Aciclovir và valaciclovir
+### 2.2. Aciclovir và valaciclovir
 
 Valaciclovir là L-valyl ester của aciclovir. Đây là những thuốc có cấu trúc tương tự guanin nucleosid, có hiệu lực tốt hơn và độc tính thấp hơn so với vidarabin. Hoạt tính kháng virus trên HSV của các thuốc này mạnh gấp 10 lần so với trên VZV.
 
@@ -11056,7 +11060,7 @@ Sự đề kháng của virus với aciclovir có thể xảy ra theo 1 trong 3 
 
 Aciclovir sử dụng đường uống với sinh khả dụng từ 10-30%. Valaciclovir là dạng tiền dược của aciclovir, có sinh khả dụng cao hơn (55-70%), được chuyển hóa nhanh chóng và gần như hoàn toàn thành aciclovir ở ruột và gan. Aciclovir phân bố rộng rãi trong các dịch của cơ thể, kể cả dịch não tủy. Ngoài ra, aciclovir còn qua được nhau thai, tập trung nồng độ cao trong dịch ối và sữa mẹ. Hấp thu qua da khi dùng tại chỗ của aciclovir tương đối thấp. Thuốc bài tiết chủ yếu qua thận ở dạng không chuyển hóa.
 
-### Chỉ định
+Chỉ định
 
 Bệnh mụn rộp do HSV:
 - Tác động tại chỗ rất ít hiệu quả so với tác động toàn thân.
@@ -11084,7 +11088,7 @@ Dùng đồng thời zidovudin và aciclovir làm tăng độc tính trên thầ
 
 *Chống chỉ định:* tiền sử dị ứng với aciclovir và valaciclovir.
 
-## 2.3. Penciclovir và famiclovir
+### 2.3. Penciclovir và famiclovir
 
 Penciclovir là dẫn chất của aciclovir, có cơ chế tác động, phổ tác dụng và hiệu lực tương tự aciclovir đối với HSV và VZV. Ngoài ra, penciclovir cũng có khả năng ức chế virus viêm gan B (*Hepatitis B virus* - HBV). Mặc dù, penciclovir triphosphat có hiệu lực ức chế ADN polymerase của virus chỉ bằng 1/100 so với aciclovir nhưng tồn tại trong tế bào nhiễm virus với nồng độ cao hơn và thời gian dài hơn nên vẫn cho hiệu quả kháng virus kéo dài. Do cùng cơ chế tác động, nên có sự đề kháng chéo giữa 2 thuốc này. Famciclovir là dạng tiền dược của penciclovir.
 
@@ -11094,7 +11098,7 @@ Do sinh khả dụng đường uống thấp (< 5%), penciclovir chỉ được 
 
 Các tác dụng không mong muốn thường gặp tương tự aciclovir. Do thuốc làm giảm hiệu quả của vắc xin (như vắc xin thủy đậu, vắc xin phòng bệnh zona), chỉ nên tiêm vắc xin sau khi ngưng famciclovir 24 giờ. Nếu đã được tiêm vắc xin, chỉ nên bắt đầu sử dụng famciclovir 2 tuần sau đó. Chống chỉ định cho bệnh nhân có tiền sử dị ứng với penciclovir hoặc famciclovir.
 
-## 2.4. Ganciclovir và valganciclovir
+### 2.4. Ganciclovir và valganciclovir
 
 Ganciclovir là thuốc có cấu trúc gần với aciclovir, với cơ chế tác động và hiệu lực ức chế HSV tương tự aciclovir nhưng đặc biệt có tác động trên CMV ở liều thấp hơn 10-100 lần. Valganciclovir là dạng tiền chất của ganciclovir, dùng được đường uống do sinh khả dụng tốt hơn ganciclovir (khoảng 60%).
 
@@ -11107,7 +11111,7 @@ Do độc tính cao, ganciclovir thường được chỉ định ở các bện
 
 Tránh phối hợp ganciclovir và valganciclovir với các thuốc có độc tính trên tủy xương và trên thận, bao gồm dapson, flucytosin, amphotericin B, cotrimoxazol, zidovudin, tenofovir... do có thể hiệp đồng làm tăng độc tính. Ngoài ra, không dùng đồng thời 2 thuốc này với imipenem/cilastatin do tăng nguy cơ xuất hiện phản ứng co giật. Chống chỉ định với phụ nữ có thai vì gây độc tính trên bào thai ở thú thử nghiệm.
 
-## 2.5. Cidofovir
+### 2.5. Cidofovir
 
 Cidofovir là dẫn chất cytidin (nucleotid), có hoạt tính ức chế herpes ở người và một số virus khác như papilloma, polyoma, pox, adenovirus. Cơ chế tác động tương tự aciclovir nhưng cidofovir được phosphoryl hóa bởi enzym của tế bào chủ nên thuốc có thể ức chế các chủng HSV hoặc VZV kháng aciclovir, CMV kháng ganciclovir (đề kháng liên quan các enzym phosphoryl hóa).
 
@@ -11121,7 +11125,7 @@ Dùng đồng thời cidofovir và tenofovir có thể làm tăng nồng độ t
 - Bệnh nhân có creatinin huyết thanh > 1,5 mg/dL, $\text{Cl}_{\text{Cr}} \le 55\text{ mL/phút}$ hoặc protein niệu $\ge 100\text{ mg/dL}$.
 - Tiền sử dị ứng với cidofovir.
 
-## 2.6. Foscarnet
+### 2.6. Foscarnet
 
 Foscarnet là một phosphat vô cơ, ức chế tổng hợp acid nucleic của virus bằng cách tác động trực tiếp trên ADN polymerase của virus herpes hay enzym sao chép ngược của HIV. Thuốc có hiệu lực ức chế tất cả virus herpes, HIV và có thêm tác động trên CMV. Do sinh khả dụng đường uống thấp (12-22%), foscarnet được sử dụng chủ yếu là đường tĩnh mạch.
 
@@ -11131,7 +11135,7 @@ Tác dụng không mong muốn trên thần kinh thường xảy ra ở khoảng
 
 Tránh phối hợp foscarnet với các thuốc gây độc thận khác (như aminoglycosid, amphotericin B, cidofovir, cyclosporin...) và các thuốc làm kéo dài khoảng QT (như thuốc chống loạn nhịp, fluoroquinolon, macrolid...). Chống chỉ định cho bệnh nhân có tiền sử dị ứng với thuốc.
 
-## 2.7. Letermovir
+### 2.7. Letermovir
 
 Letermovir là thuốc kháng virus đầu tiên có hoạt tính trên CMV được cấp phép trong hơn 20 năm qua. Đây là chất ức chế mới của enzym ADN terminase, là một enzym quan trọng trong quá trình phân cắt ADN mới tổng hợp thành bộ gen virus riêng lẻ, lắp ráp ADN vào vỏ protein, từ đó ức chế hình thành virus hoàn chỉnh. Do cơ chế này khác so với các thuốc trước đó như ganciclovir, foscarnet nên sự đề kháng chéo khó xảy ra.
 
@@ -11139,7 +11143,7 @@ Letermovir hấp thu tốt qua đường uống, với sinh khả dụng có th�
 
 Tác dụng không mong muốn thường gặp của letermovir ($\ge 10\%$) bao gồm đau bụng, buồn nôn, nôn, tiêu chảy, phù ngoại biên, ho, đau đầu, chóng mặt. Letermovir là chất ức chế CYP3A nên không phối hợp với các thuốc chuyển hóa qua hệ enzym này (như voriconazol, các alkaloid nấm cựa gà, nhóm statin...). Ngoài ra, thuốc còn là cơ chất của CYP3A và CYP2D6 nên hạn chế phối hợp với các thuốc cảm ứng enzym gan (như rifampicin, phenobarbital, carbamazepin...) do làm giảm nồng độ letermovir trong máu. Chống chỉ định sử dụng đồng thời letermovir với pimozid, alkaloid nấm cựa gà và nhóm statin.
 
-## 2.8. Các thuốc khác
+### 2.8. Các thuốc khác
 
 Một số thuốc kháng herpes với cơ chế khác được trình bày trong Bảng 19.2.
 
@@ -11151,7 +11155,7 @@ Một số thuốc kháng herpes với cơ chế khác được trình bày tron
 | Idoxuridin | Là dẫn xuất thymidin có chứa iod, ức chế sự tổng hợp ADN nhưng tính chọn lọc thấp vì có thể ức chế cả những tế bào chưa bị nhiễm | Dùng tại chỗ để điều trị viêm giác mạc do HSV, herpes ở da |
 | Trifluridin | Là dẫn xuất pyrimidin chứa flo. Cơ chế tác động giống idoxuridin, có hoạt tính kháng HSV, CMV và một số adenovirus *in vitro*. Tính chọn lọc thấp tương tự idoxuridin | Dùng tại chỗ để điều trị viêm giác mạc do HSV, herpes ở da |
 
-# 3. CÁC THUỐC KHÁNG INFLUENZA VIRUS - VIRUS ARN
+## 3. CÁC THUỐC KHÁNG INFLUENZA VIRUS - VIRUS ARN
 
 Influenza virus (virus cúm) là một virus ARN sợi đơn, hướng âm, thuộc họ *Orthomyxoviridae* và có 3 týp: A, B và C. Trong đó, týp A là loại phổ biến và nghiêm trọng nhất thường gặp ở người. Cúm là một bệnh truyền nhiễm qua không khí, có mức độ lây lan rất cao, gây ra tình trạng viêm đường hô hấp cấp kèm theo sốt, với các triệu chứng toàn thân từ mệt mỏi nhẹ đến suy hô hấp và tử vong. Hiện nay, có 6 loại thuốc được FDA phê duyệt để điều trị và dự phòng nhiễm virus cúm, bao gồm: nhóm adamantan là amantadin và rimantadin; oseltamivir; zanamivir; peramivir và baloxavir marboxil. Cơ chế tác động của các thuốc kháng influenza virus được trình bày trong Hình 19.4.
 
@@ -11159,7 +11163,7 @@ Influenza virus (virus cúm) là một virus ARN sợi đơn, hướng âm, thu�
 
 Hình 19.4. Cơ chế tác động của các thuốc kháng influenza virus
 
-## 3.1. Thuốc ức chế M2 (nhóm adamantan): amantadin và rimantadin
+### 3.1. Thuốc ức chế M2 (nhóm adamantan): amantadin và rimantadin
 
 Amantadin và rimantadin (dẫn chất $\alpha$-methyl của amantadin) có cấu trúc amin bậc 3 vòng. Thuốc ức chế chuyên biệt sự sao chép của virus influenza týp A ở nồng độ thấp. Rimantadin có hiệu lực mạnh hơn 4-10 lần.
 
@@ -11187,7 +11191,7 @@ Thận trọng khi phối hợp nhóm adamantan với các thuốc làm giảm n
 
 *Chống chỉ định:* bệnh nhân có tiền sử dị ứng với thuốc. Không dùng amantadin dạng phóng thích kéo dài cho bệnh nhân suy thận giai đoạn cuối.
 
-## 3.2. Thuốc ức chế neuraminidase: oseltamivir, zanamivir, peramivir
+### 3.2. Thuốc ức chế neuraminidase: oseltamivir, zanamivir, peramivir
 
 Khác với nhóm adamantan, thuốc ức chế neuraminidase tác động được lên cả influenza virus týp A, B và các chủng đề kháng với amantadin và rimantadin.
 
@@ -11201,7 +11205,7 @@ Khác với nhóm adamantan, thuốc ức chế neuraminidase tác động đư�
 
 Oseltamivir là thuốc duy nhất trong nhóm sử dụng đường uống do có sinh khả dụng cao (80%) và sử dụng ở dạng tiền dược là oseltamivir phosphat, nhanh chóng được chuyển hóa ở gan thành dạng có hoạt tính là oseltamivir carboxylat. Các thuốc còn lại được sử dụng đường tĩnh mạch (peramivir) hoặc dạng bột khô để hít (zanamivir). Thuốc chuyển hóa qua gan không đáng kể và được đào thải chủ yếu qua thận (> 90%).
 
-## Chỉ định
+Chỉ định
 
 Chỉ định chung cho nhóm thuốc này là điều trị bệnh cúm cấp tính, không biến chứng do influenza virus týp A và B nhạy cảm gây ra, với triệu chứng xuất hiện trong vòng 48 giờ. Oseltamivir và zanamivir còn được chấp thuận trong dự phòng cúm nhưng peramivir, do chưa xác định được tính an toàn và hiệu quả nên không được khuyến cáo để dự phòng. Liều dùng của các thuốc tham khảo ở Bảng 19.3.
 
@@ -11219,7 +11223,7 @@ Do thuốc ức chế sự nhân lên của virus trong vắc xin cúm sống n�
 
 Ngoài ra, nhóm ức chế neuraminidase còn có thuốc laninamivir, hiện chỉ được chấp thuận sử dụng trong điều trị (năm 2010) và dự phòng (năm 2023) tại Nhật Bản. Thuốc được sử dụng đường hít dạng tiền dược laninamivir octanoat, chuyển thành laninamivir ngay tại đường hô hấp và có hoạt tính ức chế neuraminidase kéo dài ($T_{1/2}$ khoảng 3 ngày).
 
-## 3.3. Thuốc ức chế polymerase virus: baloxavir marboxil, ribavirin
+### 3.3. Thuốc ức chế polymerase virus: baloxavir marboxil, ribavirin
 
 ### Cơ chế tác động và cơ chế đề kháng
 
@@ -11235,7 +11239,7 @@ Baloxavir marboxil là dạng tiền dược, khi vào cơ thể sẽ nhanh chó
 
 Ribavirin có sinh khả dụng đường uống khoảng 50% và tăng lên đáng kể khi có thức ăn. Thuốc phân bố tốt trong cơ thể và chuyển hóa qua gan. Ribavirin và các chất chuyển hóa thải trừ chủ yếu qua thận, với $T_{1/2}$ trong huyết tương là 7-10 ngày. Do đó, cần giảm liều ở bệnh nhân suy giảm chức năng thận.
 
-### Chỉ định
+Chỉ định
 
 Baloxavir được chỉ định trong điều trị và dự phòng nhiễm cúm theo mùa, týp A và B.
 
@@ -11287,9 +11291,9 @@ Virus HIV chia làm 2 loại chính: HIV-1 và HIV-2. Phần lớn đại dịch
 
 [Hình: Hình 19.5. Quá trình sao chép của HIV và cơ chế tác động của các thuốc kháng HIV]
 
-## 4.2. Thuốc ức chế reverse transcriptase
+### 4.2. Thuốc ức chế reverse transcriptase
 
-### 4.2.1. Thuốc có cấu trúc nucleosid/nucleotid (NRTI - Nucleoside/Nucleotide Reverse Transcriptase Inhibitor)
+#### 4.2.1. Thuốc có cấu trúc nucleosid/nucleotid (NRTI - Nucleoside/Nucleotide Reverse Transcriptase Inhibitor)
 
 #### Tenofovir
 
@@ -11334,7 +11338,7 @@ Các thuốc khác trong nhóm và một số đặc điểm chính được tr�
 | Zalcitabin (ddC) | Cytidin | Không còn được sử dụng rộng rãi do nhiều độc tính so với các thuốc khác trong nhóm |
 | Didanosin (ddl) | Adenosin | |
 
-## 4.2.2. Thuốc không có cấu trúc nucleosid/nucleotid (NNRTI - Non-Nucleoside Reverse Transcriptase Inhibitor)
+#### 4.2.2. Thuốc không có cấu trúc nucleosid/nucleotid (NNRTI - Non-Nucleoside Reverse Transcriptase Inhibitor)
 
 ### Cơ chế tác động và cơ chế đề kháng
 Các thuốc NNRTI gắn vào một khung kỵ nước của enzym sao chép ngược HIV-1, tại vị trí cách xa vị trí hoạt động của enzym. Thuốc làm thay đổi cấu trúc không gian của enzym, giảm mạnh hoạt tính, do đó, hoạt động như các chất ức chế không cạnh tranh. Sự đề kháng xảy ra do thay đổi một acid amin tại vị trí gắn của thuốc. Mặc dù có hiệu lực mạnh nhưng cần được phối hợp với các thuốc kháng retrovirus (Antiretrovirus - ARV) khác do khả năng đề kháng phát triển nhanh, sau 2-6 tuần điều trị.
@@ -11368,7 +11372,7 @@ Các thuốc trong nhóm và một số đặc điểm của từng thuốc đư
 | Doravirin<br>(DOR) | - Tác động được trên chủng HIV-1 kháng efavirenz và các NNRTI khác<br>- Ít gây tác dụng phụ đặc biệt là trên hệ thần kinh trung ương so với efavirenz và không gây kéo dài khoảng QT như rilpivirin<br>- Chống chỉ định phối hợp doravirin với các thuốc cảm ứng mạnh CYP3A như carbamazepin, phenobarbital, phenytoin, rifampin...<br>- Liều dùng: 100 mg x 1 lần/ngày, PO. Nếu dùng chung với rifabutin, cần tăng lên 100 mg x 2 lần/ngày |
 | Delavirdin<br>(DLV) | Không còn được sử dụng nhiều do độc tính và cần dùng nhiều lần trong ngày |
 
-## 4.3. Thuốc ức chế integrase (INSTI - INtegrase Strand Transfer Inhibitor)
+### 4.3. Thuốc ức chế integrase (INSTI - INtegrase Strand Transfer Inhibitor)
 
 ### Cơ chế tác động
 
@@ -11406,7 +11410,7 @@ Các thuốc trong nhóm và một số đặc điểm của từng thuốc đư
 | Bictegravir (BTG) | - Là một dẫn chất của dolutegravir nên có đặc điểm tương tự<br>- Chuyển hóa qua cả CYP450 và glucuronid hóa nên lưu ý tương tác thuốc.<br>- Không gây tăng cân<br>- Liều dùng: 50 mg x 1 lần/ngày dưới dạng viên phối hợp bictegravir, emtricitabin và tenofovir |
 | Cabotegravir (CBT) | - Là một dẫn chất của dolutegravir, được bào chế dạng tinh thể nano tác động kéo dài, tiêm bắp mỗi 4 hoặc 8 tuần, phối hợp với rilpivirin<br>- Lưu ý tương tác thuốc tương tự dolutegravir. Chống chỉ định phối hợp với các thuốc cảm ứng CYP450 do làm giảm tác dụng của cabotegravir<br>- Tác dụng không mong muốn thường gặp nhất là phản ứng tại vị trí tiêm (> 80%), sốt, mệt mỏi, nhức đầu...<br>- Liều dùng: 30 mg x 1 lần/ngày, PO |
 
-## 4.4. Thuốc ức chế protease (PI - Protease Inhibitor)
+### 4.4. Thuốc ức chế protease (PI - Protease Inhibitor)
 
 *Cơ chế tác động và cơ chế đề kháng*
 
@@ -11450,7 +11454,7 @@ Các thuốc trong nhóm và đặc điểm chính của từng thuốc được
 | Atazanavir (ATV) | - Liều dùng: atazanavir 300-400 mg + ritonavir 100 mg x 1 lần/ngày, PO |
 | Các PI cũ hơn | Saquinavir (SQV), indinavir (IDV), nelfinavir (NFV), fosamprenavir (FPV) và tipranavir (TPV) không còn được sử dụng nhiều do độc tính và kém dung nạp so với các PI khác |
 
-## 4.5. Thuốc ức chế xâm nhập
+### 4.5. Thuốc ức chế xâm nhập
 
 ### Thuốc đối kháng CCR5: maraviroc (MVC)
 
@@ -11508,7 +11512,7 @@ Bảng 19.8. Liều dùng một số thuốc ARV sử dụng cho người lớn 
 | Dolutegravir (DTG) | 50 mg x 1 lần/ngày |
 | Không cần điều chỉnh liều với rifabutin và rifapentin nhưng với rifampicin: điều chỉnh liều RAL (800 mg x 2 lần/ngày) và DTG (50 mg x 2 lần/ngày). | |
 
-## 4.6. Nguyên tắc điều trị HIV
+### 4.6. Nguyên tắc điều trị HIV
 
 Mục tiêu của việc điều trị HIV là ức chế tối đa và lâu dài quá trình nhân lên của virus trong cơ thể và phục hồi hệ thống miễn dịch. Việc điều trị sẽ làm giảm nguy cơ mắc bệnh, tử vong liên quan đến HIV và dự phòng lây truyền HIV từ người nhiễm sang người khác hay từ mẹ sang con. Để đảm bảo hiệu quả điều trị, cần phải tuân thủ 3 nguyên tắc sau:
 
@@ -11560,7 +11564,7 @@ Do interferon có khả năng gây ức chế tủy xương nên cần thận tr
 Chống chỉ định
 Suy giảm chức năng gan, thận, trường hợp bệnh tim nặng, suy tủy, viêm gan mạn kèm xơ gan.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Cấu tạo của một virus hoàn chỉnh?
    A. Vật chất di truyền, capsid, lớp màng bao, protein lớp màng bao
@@ -11607,7 +11611,7 @@ Suy giảm chức năng gan, thận, trường hợp bệnh tim nặng, suy tủ
 9. Trình bày cơ chế tác động của nhóm thuốc ức chế enzym neuraminidase.
 10. Trình bày vị trí tác động của các thuốc kháng HIV.
 
-# Bài 20. THUỐC ĐIỀU TRỊ BỆNH SỐT RÉT
+## Bài 20. THUỐC ĐIỀU TRỊ BỆNH SỐT RÉT
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -11630,7 +11634,7 @@ Các biểu hiện của sốt rét trên lâm sàng rất đa dạng. Tùy theo
 
 thân), rối loạn tri giác hoặc hôn mê, co giật nhiều lần, suy hô hấp, sốc, thiếu máu nặng, tổn thương gan, suy thận cấp, rối loạn đông máu, toan chuyển hóa, hạ đường huyết.
 
-## 1.3. Nguyên tắc điều trị
+### 1.3. Nguyên tắc điều trị
 
 Các nguyên tắc trong điều trị sốt rét, bao gồm:
 
@@ -11643,9 +11647,9 @@ Các nguyên tắc trong điều trị sốt rét, bao gồm:
 - Các trường hợp sốt rét ác tính phải chuyển về đơn vị hồi sức cấp cứu của bệnh viện từ tuyến huyện trở lên, theo dõi chặt chẽ và hồi sức tích cực;
 - Có thể chỉ định điều trị cho một số trường hợp nghi ngờ sốt rét có dấu hiệu đe dọa đến tính mạng của người bệnh sau khi đã loại trừ các nguyên nhân khác.
 
-# 2. THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ SỐT RÉT
+## 2. THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ SỐT RÉT
 
-## 2.1. Phân loại nhóm thuốc
+### 2.1. Phân loại nhóm thuốc
 
 Dựa trên hướng dẫn chẩn đoán và điều trị bệnh sốt rét (ban hành kèm theo quyết định số 3377/QĐ-BYT ngày 30 tháng 8 năm 2023 của Bộ trưởng Bộ Y tế), thuốc đặc hiệu ưu tiên được sử dụng là phối hợp pyronaridin tetraphosphat-artesunat, ngoài ra còn các thuốc khác được sử dụng tùy theo mục đích điều trị như sau: (Hình 20.1).
 
@@ -11719,9 +11723,9 @@ Piperaquin có cấu trúc tương tự cloroquin. Thuốc được hấp thu nh
 
 Ngoài ra, còn có các phối hợp giữa artesunat với sulfadoxin và pyrimethamin, hoặc artesunat với mefloquin.
 
-## 2.3. Quinolin và các chất tương tự
+### 2.3. Quinolin và các chất tương tự
 
-### 2.3.1. Quinin
+#### 2.3.1. Quinin
 
 Quinin là thuốc chống sốt rét có nguồn gốc tự nhiên, được chiết xuất từ vỏ cây canh-ki-na (*Cinchona* spp.).
 
@@ -11780,7 +11784,7 @@ Chống chỉ định
 
 Quá mẫn với quinin, quinidin hoặc mefloquin, ù tai, viêm thần kinh mắt, có biểu hiện tán huyết, nhược cơ, kéo dài khoảng QT.
 
-## 2.3.2. Choloroquin
+#### 2.3.2. Choloroquin
 
 Cloroquin là thuốc trị sốt rét tổng hợp, có tác dụng nhanh chóng trên các thể phân liệt trong hồng cầu của các loài ký sinh trùng sốt rét (thường máu bệnh nhân hết ký sinh trùng sau 48-72 giờ trị liệu). Ngoại trừ trường hợp một số chủng đề kháng, cloroquin có hiệu quả rất tốt trong điều trị sốt rét do *P. falciparum*.
 
@@ -11792,13 +11796,13 @@ Tại Việt Nam, từ những năm 1980, tình hình *P. falciparum* đề khá
 
 Tình trạng kháng cloroquin hiện đang lan rộng trên toàn cầu. Đối với *P. falciparum*, hiện tượng này chủ yếu liên quan đến đột biến đa hình trong kiểu gen PfCRT (*P. falciparum* chloroquine resistance transporter). Sự biến đổi của PfCRT làm thay đổi quá trình tích lũy cloroquin trong không bào, khiến thuốc mất tác dụng diệt ký sinh trùng. Hiện tượng kháng cloroquin ở *P. vivax* cũng đã được ghi nhận; biểu hiện lâm sàng thường là tái phát sớm sau điều trị và về mặt cơ chế có liên quan đến sự tăng biểu hiện của protein vận chuyển PvCRT (*P. vivax* chloroquine resistance transporter).
 
-### Tác động
+Tác động
 So với quinin, cloroquin dễ dung nạp hơn, có hiệu lực mạnh và kéo dài hơn, độc tính thấp hơn. Ngoài tác động trên ký sinh trùng sốt rét, thuốc còn có hiệu lực trên amip, có tác động kháng viêm và được chỉ định trong điều trị lupus ban đỏ, viêm khớp dạng thấp.
 
 ### Đặc tính dược động học
 Cloroquin hấp thu nhanh và gần như hoàn toàn ở đường tiêu hóa. Qua đường tiêm bắp và tiêm dưới da thuốc cũng hấp thu rất nhanh. Cloroquin phân bố rộng khắp các mô trong cơ thể, bao gồm cả nhau thai và sữa mẹ. Cloroquin chuyển hóa chính ở gan, sản phẩm chuyển hóa chính là monodesethylchloroquin có hoạt tính diệt ký sinh trùng *P. falciparum*. Cloroquin và sản phẩm chuyển hóa của chúng thải trừ rất chậm, $T_{1/2}$ từ 1-2 tháng, nhưng thải trừ tăng khi nước tiểu bị acid hóa.
 
-### Chỉ định
+Chỉ định
 - Dự phòng sốt rét: cloroquin phosphat liều 500 mg/1 lần/tuần, PO (trẻ em 8,3 mg/kg), bắt đầu 2 tuần trước khi vào vùng có dịch và tiếp tục dùng 4 tuần sau khi rời vùng này.
 - Điều trị cắt cơn sốt
 Ngày đầu: 1 g cloroquin phosphat hay 10 mg dạng base/kg.
@@ -11848,7 +11852,7 @@ Tăng loạn nhịp tim khi dùng cùng halofantrin hoặc trong vòng 15 tuần
 
 Tiền sử bệnh tâm thần, động kinh, những người bệnh nhạy cảm với mefloquin, hoặc nhạy cảm với các chất có cấu trúc liên quan như cloroquin, quinin, quinidin. Suy gan hoặc suy thận nặng. Nghẽn tim độ 1 hoặc 2. Điều trị dự phòng ở người có tiền sử co giật.
 
-## 2.4. Primaquin, tafenoquin
+### 2.4. Primaquin, tafenoquin
 
 Pamaquin là chất đầu tiên được sử dụng (1926). Sau đó, một số chất được tổng hợp để tăng hiệu lực và giảm bớt độc tính của pamaquin như pentaquin, primaquin (1946). Trong đó, primaquin là thuốc thông dụng hiện nay. Tafenoquin là dẫn xuất của primaquin và được cho là có cơ chế tác động, độc tính và tác dụng không mong muốn tương tự primaquin.
 
@@ -11856,7 +11860,7 @@ Pamaquin là chất đầu tiên được sử dụng (1926). Sau đó, một s�
 
 Primaquin và tafenoquin là các dẫn xuất thuộc nhóm 8-aminoquinolin, cơ chế tác động chưa được làm rõ hoàn toàn, nhưng các nghiên cứu cho thấy thuốc được chuyển hóa ở gan thành các chất trung gian sinh gốc tự do (ROS), từ đó gây tổn thương màng tế bào, ADN và ty thể của ký sinh trùng, làm gián đoạn quá trình hô hấp tế bào và tổng hợp năng lượng. Nhờ đó, thuốc tiêu diệt thể ngủ trong gan và ngăn ngừa tái phát bệnh.
 
-### Tác động
+Tác động
 
 Tác động chủ yếu lên các thể phân liệt trong hồng cầu của ký sinh trùng sốt rét, tuy nhiên lại có hiệu lực tốt trên các thể ngoài hồng cầu như thể giao bào trong máu, các thể phân liệt ở gan và thể ngủ. Do tác động diệt giao tử, thuốc có giá trị dự phòng cho tập thể.
 
@@ -11864,7 +11868,7 @@ Tác động chủ yếu lên các thể phân liệt trong hồng cầu của k
 
 Primaquin được hấp thu nhanh qua đường tiêu hóa, bị biến đổi nhanh thành các dạng chuyển hóa có hoạt tính. Trong khi tafenoquin hấp thu chậm qua đường tiêu hóa, $\text{T}_{1/2}$ khoảng 14 ngày, quá trình chuyển hóa trong cơ thể người và các chất chuyển hóa của tafenoquin chưa được hiểu rõ.
 
-### Chỉ định
+Chỉ định
 
 Primaquin được sử dụng chủ yếu trong trị liệu tiệt căn (chống tái phát) của sốt rét do *P. vivax* và *P. ovale*, thường được kết hợp với thuốc diệt thể phân liệt loại amino-4-quinolin. Primaquin cũng có hiệu lực phòng ngừa cho cá nhân nhưng do độc tính cao nên không được sử dụng cho mục đích này;
 
@@ -11884,7 +11888,7 @@ Tránh dùng đồng thời quinacrin, mepacrin với primaquin vì gây tăng �
 
 **Chống chỉ định:** phụ nữ có thai và cho con bú, thiếu máu, suy tủy và thiếu máu G6PD.
 
-## 2.5. Atovaquon
+### 2.5. Atovaquon
 
 Atovaquon là một chất tương tự ubiquinon (coenzym Q), thường được dùng phối hợp với proguanil trong điều trị sốt rét. Phối hợp thuốc atovaquon + proguanil (Malarone) làm tăng hiệu quả diệt trừ sốt rét và giảm tình trạng đề kháng thuốc của atovaquon khi sử dụng đơn độc.
 
@@ -11918,11 +11922,11 @@ Dùng đồng thời với rifampin hoặc tetracyclin có thể làm giảm n�
 
 Chống chỉ định: trẻ em có cân nặng dưới 11 kg, phụ nữ mang thai và cho con bú.
 
-## 2.6. Kháng sinh
+### 2.6. Kháng sinh
 
 Từ năm 1984, nhiều mức độ đề kháng với cloroquin đã được xác định tại hơn 30 quốc gia châu Á, Nam Mỹ và châu Phi. Ở một số vùng thuộc Đông Nam Á, phối hợp pyrimethamin + sulfadoxin mất hiệu lực trong việc phòng ngừa và điều trị sốt rét do nhiễm *P. falciparum* đề kháng với cloroquin. Trong nhiều trường hợp, điều trị phải sử dụng loại thuốc diệt thể phân liệt mạnh nhưng có độc tính cao như quinin hay quinidin riêng biệt hoặc phối hợp với các kháng sinh (doxycyclin, clindamycin).
 
-### 2.6.1. Cyclin: doxycyclin
+#### 2.6.1. Cyclin: doxycyclin
 
 Cơ chế tác động
 
@@ -11942,7 +11946,7 @@ Thuốc thường dùng hiện nay là doxycyclin với liều điều trị t�
 
 Người lớn: quinin sulfat 650 mg mỗi 8 giờ trong 3-7 ngày + doxycyclin 100 mg/ngày trong 7 ngày (tối đa 200 mg/ngày).
 
-## 2.6.2. Lincosamid: clindamycin
+#### 2.6.2. Lincosamid: clindamycin
 
 **Cơ chế tác động**
 
@@ -11963,13 +11967,13 @@ Phối hợp với quinin trong điều trị *P. falciparum* cho các đối t�
 
 **Liều dùng, dạng bào chế:** xem Bảng 20.1.
 
-## 2.7. Thuốc ức chế chuyển hóa acid folic
+### 2.7. Thuốc ức chế chuyển hóa acid folic
 
 Các thuốc ức chế chuyển hóa acid folic dùng trong điều trị sốt rét có 2 cơ chế chính: ức chế dihydrofolat reductase và cạnh tranh với PABA để làm giảm nguồn cung cấp folat cho hoạt động chuyển hóa của ký sinh trùng sốt rét. Bao gồm các thuốc proguanil, pyrimethamin, sulfonamid, dapson. Do một số tác dụng phụ nghiêm trọng và mức độ kháng thuốc cao, nên hiện nay các thuốc ức chế chuyển hóa acid folic không còn được sử dụng nhiều trong điều trị sốt rét.
 
-# 3. PHÁC ĐỒ ĐIỀU TRỊ SỐT RÉT
+## 3. PHÁC ĐỒ ĐIỀU TRỊ SỐT RÉT
 
-## 3.1. Điều trị sốt rét thể thông thường
+### 3.1. Điều trị sốt rét thể thông thường
 
 ### Điều trị đặc hiệu ưu tiên
 Pyronaridin tetraphosphat-artesunat uống 3 ngày. Tiếp theo, sử dụng primaquin liều duy nhất đối với trường hợp nhiễm *P. falciparum* có hoặc không có nhiễm *P. malariae* hoặc *P. knowlesi*; dùng primaquin 7 ngày hoặc 14 ngày đối với trường hợp đồng nhiễm *P. falciparum* và *P. vivax* hoặc *P. ovale*. Có thể thay thế pyronaridin tetraphosphat-artesunat bằng cloroquin trong trường hợp nhiễm *P. vivax, P. malariae, P. vivax* hoặc *P. ovale*. Lưu ý: primaquin nên được uống ngay từ ngày đầu tiên (Liều dùng, dạng bào chế xem Bảng 20.1).
@@ -11997,7 +12001,7 @@ amodiaquin uống 3 ngày. Quinin có liên quan đến việc tăng nguy cơ h�
 
 - Điều trị sốt rét do P. vivax hoặc P. malariae hoặc P. ovale hoặc P. knowlesi: cloroquin trong 3 ngày hoặc artemether-lumefantrin hoặc artesunat-mefloquin hoặc dihydroartemisinin-piperaquin uống 3 ngày (Liều dùng, dạng bào chế xem Bảng 20.1).
 
-## 3.2. Điều trị sốt rét ác tính
+### 3.2. Điều trị sốt rét ác tính
 
 Thuốc điều trị đặc hiệu bao gồm artesunat tiêm, artemether và quinin dihydrochlorid. Đối với phụ nữ mang thai, việc điều trị được cụ thể như sau
 
@@ -12029,7 +12033,7 @@ Bảng 20.1. Dạng bào chế, liều dùng của các thuốc điều trị s�
 | Clindamycin | Viên nang, cốm pha dung dịch uống | 15 mg/kg/ngày chia 2 lần/ngày trong 7 ngày. |
 | Doxycyclin | Viên nén, viên nang, bột pha dung dịch uống | 3 mg/kg/ngày uống 1 lần/ngày trong 7 ngày |
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Phát biểu nào dưới đây là không đúng?
    A. *P. falciparum* gây sốt rét lành tính
@@ -12085,7 +12089,7 @@ Bảng 20.1. Dạng bào chế, liều dùng của các thuốc điều trị s�
 - C. Primaquin + Proguanil
 - D. Atovaquon + sulfadoxin
 
-# BÀI 21. THUỐC ĐIỀU TRỊ LỴ AMIP
+## BÀI 21. THUỐC ĐIỀU TRỊ LỴ AMIP
 
 ## MỤC TIÊU BÀI HỌC
 
@@ -12133,7 +12137,7 @@ Các thuốc loại này có tác động chủ yếu trên amip dạng minuta h
 
 Mặc dù không thể giải quyết đầy đủ các triệu chứng của bệnh lỵ, với vai trò quan trọng trong việc ngừa lây nhiễm, các thuốc này thường được sử dụng tiếp nối sau các thuốc tác động trên amip ngoài ruột hoặc sử dụng cho người lành mang mầm bệnh.
 
-### 2.2.1. Diloxanid
+#### 2.2.1. Diloxanid
 
 *Cơ chế tác động:* chưa rõ
 
@@ -12155,7 +12159,7 @@ Người lành mang mầm bệnh (amip mạn tính), amip cấp (điều trị s
 
 *Chống chỉ định:* mẫn cảm với thành phần của thuốc.
 
-### 2.2.2. Iodoquinol
+#### 2.2.2. Iodoquinol
 
 *Cơ chế tác động:* chưa rõ
 
@@ -12171,7 +12175,7 @@ Thuốc được hấp thu kém qua đường tiêu hóa, phần lớn thuốc �
 
 *Chống chỉ định:* dị ứng với iod.
 
-### 2.2.3. Paromomycin
+#### 2.2.3. Paromomycin
 
 Paromomycin là kháng sinh nhóm aminoglycosid, ngoài tác động trên vi khuẩn Gram âm hiếu khí, thuốc còn tác động trên nguyên sinh bào (*Entamoeba histolytica*, *Balantidium coli*), sến *Diphyllobothrium latum*, *Dipylidium caninum*, *Hymenolepis nana*, *Taenia saginata*, *Taenia solium*).
 
@@ -12182,7 +12186,7 @@ Paromomycin là thuốc được lựa chọn ưu tiên khi điều trị thể 
 ## Đặc tính dược động học
 Không hấp thu qua đường tiêu hóa, hầu hết lượng thuốc uống vào được đào thải qua phân dưới dạng không đổi.
 
-## Chỉ định
+Chỉ định
 Amip trong lòng ruột, liều dùng: 25-30 mg/kg/ngày chia làm 3 lần/ngày, uống vào bữa ăn, trong 5-10 ngày.
 
 *Tác dụng không mong muốn:* rối loạn tiêu hóa như chán ăn, nôn, đau bụng, tiêu chảy.
@@ -12191,11 +12195,11 @@ Amip trong lòng ruột, liều dùng: 25-30 mg/kg/ngày chia làm 3 lần/ngày
 
 *Chống chỉ định:* quá mẫn, tắc nghẽn ruột.
 
-## 2.3. Thuốc tác động trên amip ngoài ruột
+### 2.3. Thuốc tác động trên amip ngoài ruột
 
 Các thuốc này có hiệu lực chủ yếu đối với các dạng gây bệnh (histolytica) của amip với các biểu hiện tổn thương trong thành ruột hay áp xe ở các mô khác như gan, não... Hiệu lực đối với thể amip trong lòng ruột không có hoặc không đáng kể, do đó, sau đợt điều trị bằng các thuốc này, cần tiếp tục sử dụng các thuốc tác động trong lòng ruột để tránh lây lan.
 
-### 2.3.1. Nhóm 5-nitroimidazol
+#### 2.3.1. Nhóm 5-nitroimidazol
 
 Các thuốc thuộc nhóm 5-nitroimidazol dùng trong điều trị lỵ amip bao gồm metronidazol (thế hệ 1), tinidazol, secnidazol và ornidazol (thế hệ 2). Các thuốc này cho tác động tốt trên vi khuẩn kỵ khí (*Bacteroides, Clostridium, Helicobacter pylori...*), sinh vật đơn bào (*Entamoeba histolytica, Trichomonas vaginalis, Giardia lamblia* và *Balantidium coli*). Với amip, thuốc tác động tốt trên các thể tự dưỡng, ít hiệu quả trên thể bào nang.
 
@@ -12212,7 +12216,7 @@ Bảng 21.1. Liều dùng của các thuốc 5-nitroimidazol trong điều trị
 | Secnidazol | 1,5 - 2 gram/ngày, trong 3-5 ngày | Lỵ amip cấp tính: 30 mg/kg/ngày, liều duy nhất. Amip ở gan: 30 mg/kg/ngày trong 5 ngày |
 | Ornidazol | 500 mg/lần, 2 lần/ngày, trong 5-10 ngày. Hoặc 1,5-2 g/ngày, chia 1-2 lần trong 3 ngày | 25 mg/kg/ngày trong 5-10 ngày. Hoặc 40 mg/kg/ngày trong 3 ngày |
 
-## 2.3.2. Emetin, dehydroemetin
+#### 2.3.2. Emetin, dehydroemetin
 
 Emetin là alkaloid của Ipeca (*Cephaelis ipecacuanha*), được sử dụng từ năm 1912, có hiệu lực tốt trên amip ngoài ruột, ít tác động trên dạng nang. Dehydroemetin là dẫn xuất tổng hợp của emetin và được dùng tương tự như emetin, có độc tính thấp hơn, dễ hấp thu và thải trừ nhanh hơn emetin.
 
@@ -12222,7 +12226,7 @@ Emetin là alkaloid của Ipeca (*Cephaelis ipecacuanha*), được sử dụng 
 
 Có thể do ngăn cản sự chuyển dịch mARN dọc theo ribosom, nên ức chế tổng hợp protein của amip.
 
-#### Tác động
+Tác động
 
 Hiệu lực tốt trên amip ở thành ruột và gan. Độc tính cao nên chỉ dùng khi các thuốc khác không hiệu quả hoặc không dung nạp.
 
@@ -12230,7 +12234,7 @@ Hiệu lực tốt trên amip ở thành ruột và gan. Độc tính cao nên c
 
 Gây kích ứng đường tiêu hóa và gây độc tim khi dùng đường tĩnh mạch do đó thuốc chỉ được dùng bằng đường tiêm bắp sâu. Thuốc phân bố vào các mô, nhất là gan, phổi. Thuốc được đào thải qua nước tiểu.
 
-#### Chỉ định
+Chỉ định
 
 Lỵ amip nặng, áp xe gan khi không dùng được các thuốc khác: IM 1 mg/kg/ngày (tối đa 60 mg) trong 4-6 ngày. Khi điều trị áp xe gan, cần phối hợp với cloroquin.
 
@@ -12336,7 +12340,7 @@ B. Thể minuta
 C. Thể kén
 D. Thể bào nang
 
-# BÀI 22. THUỐC ĐIỀU TRỊ GIUN, SÁN
+## BÀI 22. THUỐC ĐIỀU TRỊ GIUN, SÁN
 
 **MỤC TIÊU BÀI HỌC**
 
@@ -12362,9 +12366,9 @@ Giun, sán ký sinh ở người thường được chia thành các loại như
 
 Ngoài các giun, sán trưởng thành ký sinh trên người, có một số loài giun, sán trưởng thành ký sinh chính trên động vật như giun đũa chó (*Toxocara canis*), giun đũa mèo (*Toxocara cati*), sán kim hay còn gọi là sán chó (*Echinococcus granulosus*) và người có thể bị nhiễm thể ấu trùng của chúng. Các ấu trùng này không thể hoàn thành vòng đời trên người nhưng cũng gây ra các bệnh lý nguy hiểm ở nội tạng như ở não, mắt...
 
-# 2. CÁC NHÓM THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ GIUN, SÁN
+## 2. CÁC NHÓM THUỐC SỬ DỤNG TRONG ĐIỀU TRỊ GIUN, SÁN
 
-## 2.1. Phân loại
+### 2.1. Phân loại
 
 Các thuốc điều trị giun sán được phân loại theo dẫn chất hóa học, cụ thể như sau:
 - Dẫn chất benzimidazol: albendazol, mebendazol, triclabendazol.
@@ -12374,9 +12378,9 @@ Các thuốc điều trị giun sán được phân loại theo dẫn chất hó
 - Dẫn chất quinolin: praziquantel.
 - Dẫn chất acid salicylic: niclosamid.
 
-## 2.2. Dẫn chất benzimidazol
+### 2.2. Dẫn chất benzimidazol
 
-### 2.2.1. Mebendazol
+#### 2.2.1. Mebendazol
 
 *Cơ chế tác động*
 
@@ -12408,7 +12412,7 @@ Rối loạn tiêu hóa (đau bụng thoáng qua, buồn nôn, tiêu chảy), đ
 
 **Chống chỉ định:** có thai 3 tháng đầu, viêm ruột Crohn, viêm đại trực tràng.
 
-## 2.2.2. Albendazol
+#### 2.2.2. Albendazol
 
 **Cơ chế tác động:** tương tự mebendazol.
 
@@ -12446,7 +12450,7 @@ Dexamethason, cimetidin, praziquantel làm tăng nồng độ của albendazol s
 
 **Chống chỉ định:** mẫn cảm với thành phần của thuốc.
 
-## 2.2.3. Triclabendazol
+#### 2.2.3. Triclabendazol
 
 **Cơ chế tác động:** tương tự mebendazol.
 
@@ -12472,7 +12476,7 @@ Tránh dùng đồng thời triclabendazol với các thuốc có khả năng l�
 
 _Chống chỉ định:_ mẫn cảm với thành phần của thuốc.
 
-## 2.2. Dẫn chất marcrolid lacton
+### 2.2. Dẫn chất marcrolid lacton
 
 ### Ivermectin
 
@@ -12510,9 +12514,9 @@ Nồng độ trong huyết tương của ivermectin tăng khi phối hợp với
 
 **Chống chỉ định:** mẫn cảm với thành phần của thuốc.
 
-## 2.3. Piperazin và dẫn chất
+### 2.3. Piperazin và dẫn chất
 
-### 2.3.1. Piperazin
+#### 2.3.1. Piperazin
 
 **Cơ chế tác động**
 
@@ -12540,7 +12544,7 @@ Piperazin làm tăng tác dụng phụ của clorpromazin, làm giảm tác đ�
 
 **Chống chỉ định:** bệnh thần kinh, suy gan thận nặng.
 
-## 2.3.2. Diethylcarbamazin (DEC)
+#### 2.3.2. Diethylcarbamazin (DEC)
 
 **Cơ chế tác động:** chưa rõ.
 
@@ -12571,7 +12575,7 @@ Có thể gặp một số tác dụng phụ bao gồm chán ăn, buồn nôn, �
 
 Chống chỉ định điều trị bệnh giun chỉ do Onchocerciasis vì gây ra tác dụng phụ nghiêm trọng trên mắt bệnh nhân.
 
-## 2.4. Dẫn chất tetrahydropyrimidin
+### 2.4. Dẫn chất tetrahydropyrimidin
 
 ### Pyrantel
 
@@ -12579,7 +12583,7 @@ Chống chỉ định điều trị bệnh giun chỉ do Onchocerciasis vì gây
 
 Giải phóng acetylcholin và ức chế cholinesterase, dẫn đến kích thích thụ thể nicotin ở hạch đối giao cảm của giun, làm phong bế thần kinh-cơ, tăng đẩy giun ra khỏi đường tiêu hóa.
 
-#### Tác động
+Tác động
 
 Hiệu quả cao với giun đũa (*Ascaris lumbricoides*), giun kim (*Enterobius vermicularis*), giun tóc (*Trichostrongylus spp.*), giun xoắn (*Trichinella spiralis*), giun móc (*Ancylostoma duodenale*), giun mỏ (*Necator americanus*).
 
@@ -12587,7 +12591,7 @@ Hiệu quả cao với giun đũa (*Ascaris lumbricoides*), giun kim (*Enterobiu
 
 Thuốc hấp thu kém qua đường tiêu hóa, sau khi vào máu được chuyển hóa ở gan. Thuốc được đào thải phần lớn qua phân ở dạng không chuyển hóa.
 
-#### Chỉ định
+Chỉ định
 
 Liều dùng được thể hiện theo dạng base của pyrantel.
 
@@ -12602,7 +12606,7 @@ Tác dụng không mong muốn: thuốc được dung nạp tốt, ít gây rố
 
 **Chống chỉ định:** quá mẫn.
 
-## 2.5. Dẫn chất quinolin
+### 2.5. Dẫn chất quinolin
 
 ### Praziquantel
 **Cơ chế tác động**
@@ -12635,7 +12639,7 @@ Thuốc bị thay đổi nồng độ khi dùng chung với các thuốc gây c�
 
 *Chống chỉ định:* quá mẫn, nang sán trong mắt, tủy sống.
 
-## 2.6. Dẫn chất acid salicylic
+### 2.6. Dẫn chất acid salicylic
 
 ### Niclosamid
 
@@ -12665,7 +12669,7 @@ Thuốc được dung nạp tốt, chủ yếu gây rối loạn tiêu hóa, ban
 
 *Chống chỉ định:* quá mẫn.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Chọn phát biểu **sai** về cặp thuốc - nhóm trị giun sán?
 - A. Albendazol - dẫn chất benzimidazol
@@ -12727,7 +12731,7 @@ Thuốc được dung nạp tốt, chủ yếu gây rối loạn tiêu hóa, ban
 - C. Chuyển hóa qua CYP3A4
 - D. Gắn ít với protein huyết tương
 
-# ĐÁP ÁN CÂU HỎI LƯỢNG GIÁ
+## ĐÁP ÁN CÂU HỎI LƯỢNG GIÁ
 
 **CHƯƠNG 1**
 
@@ -12799,7 +12803,7 @@ Bài 11. Hormon sinh dục, thuốc kháng hormon sinh dục - thuốc tránh th
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Đáp án | D | A | D | D | D | B | B | A | A | C |
 
-# CHƯƠNG 3
+## CHƯƠNG 3
 
 Bài 12. Đại cương kháng sinh
 
@@ -12831,43 +12835,43 @@ Bài 16. Các kháng sinh khác
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Đáp án | B | C | A | D | B | A | D | D | A | Tự luận |
 
-# Bài 17. Thuốc điều trị lao, phong
+## Bài 17. Thuốc điều trị lao, phong
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Đáp án | C | A | B | C | D | D | B | C | C | Tự luận |
 
-# Bài 18. Thuốc điều trị nấm
+## Bài 18. Thuốc điều trị nấm
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Đáp án | C | D | C | B | C | B | A | Tự luận | Tự luận | Tự luận |
 
-# Bài 19. Thuốc kháng virus
+## Bài 19. Thuốc kháng virus
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Đáp án | A | D | B | C | C | B | D | Tự luận | Tự luận | Tự luận |
 
-# Bài 20. Thuốc điều trị bệnh sốt rét
+## Bài 20. Thuốc điều trị bệnh sốt rét
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Đáp án | D | C | C | D | B | A | B | C | C | B |
 
-# Bài 21. Thuốc điều trị lỵ amip
+## Bài 21. Thuốc điều trị lỵ amip
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Đáp án | B | C | C | C | A | A | B | B | B | A |
 
-# Bài 22. Thuốc điều trị giun sán
+## Bài 22. Thuốc điều trị giun sán
 
 | Câu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Đáp án | C | B | A | A | D | B | A | C | C | C |
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 
 1. Dược thư quốc gia Việt Nam – Bộ Y tế, Nhà xuất bản Y học 2023.
 2. Dược điển Việt Nam V – Bộ Y tế, Nhà xuất bản Y học 2018.
@@ -12899,7 +12903,7 @@ Email: cnxuatbanyhoc@gmail.com
 
 GIÁO TRÌNH GIẢNG DẠY ĐẠI HỌC
 
-# DƯỢC LÝ HỌC
+## DƯỢC LÝ HỌC
 ## Tập 2
 
 Chịu trách nhiệm xuất bản

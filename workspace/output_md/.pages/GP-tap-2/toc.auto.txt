@@ -1,0 +1,40 @@
+1	MODULE TIÊU HÓA	1
+2	19. Đại cương hệ tiêu hóa	2
+1	*TS.BS. Nguyễn Hoàng Vũ* 20. Ó miệng – thực quản	7
+1	*TS.BS. Nguyễn Hoàng Vũ* 21. Dạ dày	15
+1	*TS.BS. Nguyễn Hoàng Vũ* 22. Ruột non	22
+1	*GS.TS.BS. Lê Văn Cường - TS.BS. Nguyễn Hoàng Vũ* 23. Đại tràng	34
+1	*TS.BS. Nguyễn Hoàng Vũ – PGS.TS.BS. Dương Văn Hải* 24. Gan mật và hệ tĩnh mạch cửa	43
+1	*GS.TS.BS. Lê Văn Cường – TS.BS. Nguyễn Hoàng Vũ* 25. Tụy	53
+1	*TS.BS. Nguyễn Hoàng Vũ* 26. Phúc mạc và các cấu trúc nâng đỡ ống tiêu hóa	62
+1	*GS.TS.BS. Lê Văn Cường* MODULE SINH SẢN	75
+2	27. Hệ sinh dục nữ	76
+1	*ThS.BS. Nguyễn Phước Vĩnh* 28. Hệ sinh dục nam	90
+1	*ThS.BS. Nguyễn Phước Vĩnh* MODULE CƠ XƯƠNG KHỚP	103
+2	29. Xương đầu mặt	104
+1	*ThS.BS. Võ Thành Nghĩa* 30. Cột sống	130
+1	*ThS.BS. Võ Thành Nghĩa* 31. Cơ vùng đầu cổ	144
+1	*TS.BS. Nguyễn Hoàng Vũ* 32. Cơ thân mình	152
+1	*TS.BS. Nguyễn Hoàng Vũ* 33. Đai vai – vùng vai – cánh tay	163
+1	*TS.BS. Nguyễn Hoàng Vũ - TS.BS. Trang Mạnh Khôi* 34. Khuỷu – cẳng tay	183
+1	*TS.BS. Trang Mạnh Khôi* 35. Cổ tay – bàn tay	202
+1	*TS.BS. Trang Mạnh Khôi – TS.BS. Nguyễn Hoàng Vũ* 36. Đại hông và vùng mông	216
+1	_TS.BS. Nguyễn Hoàng Vũ - ThS.BS. Nguyễn Trường Kỳ_ 37. Khớp hông và vùng đùi	229
+1	_TS.BS. Nguyễn Hoàng Vũ_ 38. Gối	259
+1	_TS.BS. Nguyễn Hoàng Vũ_ 39. Cẳng chân	268
+1	_TS.BS. Nguyễn Hoàng Vũ_ 40. Cổ chân và bàn chân	286
+1	_TS.BS. Nguyễn Hoàng Vũ_ **MODULE THẦN KINH**	315
+2	41. Đại cương hệ thần kinh	316
+1	_TS.BS. Nguyễn Hoàng Vũ_ 42. Tủy gai	321
+1	_GS.TS.BS. Lê Văn Cường_ 43. Não bộ	328
+1	_GS.TS.BS. Lê Văn Cường_ 44. Màng não tủy	346
+1	_ThS.BS. Võ Thành Nghĩa_ 45. Mạch máu não	352
+1	_ThS.BS. Võ Thành Nghĩa_ 46. Các dây thần kinh gai sống	366
+1	_GS.TS.BS. Lê Văn Cường_ 47. Các dây thần kinh sọ	381
+1	_GS.TS.BS. Lê Văn Cường_ **MODULE NỘI TIẾT**	401
+2	48. Tuyến thượng thận	402
+1	_ThS.BS. Nguyễn Phước Vĩnh_ 49. Tuyến giáp	408
+1	_ThS.BS. Phan Ngọc Toàn_ 50. Tuyến cận giáp	411
+1	_ThS.BS. Phan Ngọc Toàn_ **MODULE GIÁC QUAN**	413
+2	51. Mắt	414
+1	_TS.BS. Nguyễn Hoàng Vũ_ 52. Tai	425

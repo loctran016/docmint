@@ -5,7 +5,7 @@
 - [ ] Trang 1 — chính tả: "cadaceus→caduceus" <!-- hash:c38ed4147c99348a9f9e647d7157a4c8f4e07abc -->
 - [ ] Trang 2 — trang ngắn <!-- hash:46038ccc68724d768e6148ac2b7111e7cb4d097b -->
 - [ ] Trang 8 — chính tả: "creatinin→creatinine", "deaminase→deaminate", "fetoprotein→metaprotein", "aminotransferase", "natriuretic", "natri→nature" <!-- hash:2962efdb851d60da917863d70b7997e484de8e52 -->
-- [ ] Trang 9 — chính tả: "glomerular→glomeruli", "solube→soluble", "streptolysin→streptomycin", "aminotransferase", "natriuretic", "natri→nature", "cytomegalo", "immuno→immune", "sorbent→sorbet", "cholangio" <!-- hash:38fd771e8462c977eaa26114d1249603987dd760 -->
+- [ ] Trang 9 — chính tả: "glomerular→glomerule", "solube→soluble", "streptolysin→streptomycin", "aminotransferase", "natriuretic", "natri→nature", "cytomegalo", "immuno→immune", "sorbent→sorbet", "cholangio" <!-- hash:38fd771e8462c977eaa26114d1249603987dd760 -->
 - [ ] Trang 10 — chính tả: "glutamyl", "iminodiacetic", "acyltransferase", "metallo→metal" <!-- hash:040d78d5ee13060236f2066bca5f8aa45c9bc502 -->
 - [ ] Trang 11 — chính tả: "oxid→oxide", "inflamation→inflammation", "polyme→polymer", "transhepatic", "angiotensin", "oxy→ox", "somatostatin", "metalloproteinase", "thrombocytopenic", "thoracoscopic" <!-- hash:63692bb7819c75dea696ee1261169f7accd00400 -->
 - [ ] Trang 12 — chính tả: "vii→via", "viii→veii" <!-- hash:5923f1e3019c1d8c024ba50d72a0b0b099a2b2b7 -->
@@ -34,20 +34,20 @@
 - [ ] Trang 56 — chính tả: "hgb→hub", "creatinin→creatinine", "ure→are", "mmol→mom", "troponin→tropeolin", "ery→very" <!-- hash:f0907b395d266d22a8c4b6e5100081a22461c77b -->
 - [ ] Trang 58 — chính tả: "oxy→ox", "braunwald", "whelton→shelton", "aronow→arrow" <!-- hash:1c30b25da1a11c12823121e737d7cf8bc1e4d43e -->
 - [ ] Trang 59 — chính tả: "peptid→peptic", "natri→nature" <!-- hash:e8c9777adba1fda6578c4f3c073f4865fffb5710 -->
-- [ ] Trang 60 — chính tả: "peptid→peptic", "prostaglandin", "angiotensin", "cytokin→cytosine", "endothelin→endothelia", "superoxid" <!-- hash:c6a3dd92f7fd995ac783a698bcba2bfe59ccba21 -->
+- [ ] Trang 60 — chính tả: "peptid→peptic", "prostaglandin", "angiotensin", "cytokin→catkin", "endothelin→endothelia", "superoxid" <!-- hash:c6a3dd92f7fd995ac783a698bcba2bfe59ccba21 -->
 - [ ] Trang 61 — chính tả: "autocrine→apocrine", "paracrine→paraffine", "angiotensin", "endothelin→endothelia", "cytokines→cytosine's", "calci→cali", "sarcoplasmic", "triphosphatase", "sarcolemma" <!-- hash:8834f6ad220d38e12dd8483c4055886da1105c60 -->
 - [ ] Trang 62 — chính tả: "elip→slip", "afterload→afterword", "oxy→ox", "angiotensin", "endothelin→endothelia", "calcineurin", "caspases→canvases", "integrin→integrity", "catenin→catering" <!-- hash:b6ab8cf38a9806a6c889a9bde59f64d89802468f -->
 - [ ] Trang 63 — chính tả: "novo→nova" <!-- hash:8178296a1bbb8a96cd79e379fb86245107ed475c -->
-- [ ] Trang 66 — chính tả: "oxy→ox", "bilirubin", "cytokin→cytosine" <!-- hash:fcd18e052ab2abb2ccb5fbc7b31625a8939401f4 -->
+- [ ] Trang 66 — chính tả: "oxy→ox", "bilirubin", "cytokin→catkin" <!-- hash:fcd18e052ab2abb2ccb5fbc7b31625a8939401f4 -->
 - [ ] Trang 70 — chính tả: "peptid→peptic" <!-- hash:42f5eeb0184290ff538944c922de8796b0d0a492 -->
 - [ ] Trang 72 — chính tả: "peptid→peptic", "natri→nature" <!-- hash:466bdb277024e60bef77d4b1e33a995e5bd0b85c -->
-- [ ] Trang 73 — chính tả: "hormon→hormone", "ceton→seton", "peptid→peptic", "natriuretic" <!-- hash:89bfa0e1fac2af509a6b01ec4bffe9f38bf3b583 -->
+- [ ] Trang 73 — chính tả: "hormon→hormone", "ceton→eton", "peptid→peptic", "natriuretic" <!-- hash:89bfa0e1fac2af509a6b01ec4bffe9f38bf3b583 -->
 - [ ] Trang 74 — chính tả: "creatinin→creatinine", "bilan→milan", "cocain→cocaine" <!-- hash:f5fc9796c56a21f188928e970f723d61b6162a12 -->
 - [ ] Trang 75 — chính tả: "proteasome→protease", "galactosidase" <!-- hash:c3dd627b874a179f204c39f527f6776d6e0d4e45 -->
 - [ ] Trang 76 — chính tả: "metanephrines", "selen→seen" <!-- hash:a3bb8a057941c7acc470d471752b326af381cd27 -->
 - [ ] Trang 77 — chính tả: "mm³", "creatinin→creatinine" <!-- hash:7ce7469666a8991367a35157cdb5a3143ec1da88 -->
 - [ ] Trang 78 — chính tả: "creatinin→creatinine" <!-- hash:d09537a2527d46670e5acf5f2e9867f1628b3335 -->
-- [ ] Trang 80 — chính tả: "muntner→manner", "alsonso→alfonso", "bers→bars", "elsevier→levier", "hilfiker→hilfiger", "kleiner→cleaner", "landmesser→landmasses", "drexler→dealer", "ure→are", "januzzi→jacuzzi", "braunwald", "chakinala", "pathophysiology", "hasenfuss", "connor→connors", "westenbrink", "ouwerkerk", "chaudhry", "desai→dead" <!-- hash:0653f5bb28fa758503da0ec977146cf3cfe67629 -->
+- [ ] Trang 80 — chính tả: "muntner→manner", "alsonso→alfonso", "bers→bars", "elsevier→elzevir", "hilfiker→hilfiger", "kleiner→cleaner", "landmesser→landmasses", "drexler→dealer", "ure→are", "januzzi→jacuzzi", "braunwald", "chakinala", "pathophysiology", "hasenfuss", "connor→connors", "westenbrink", "ouwerkerk", "chaudhry", "desai→dead" <!-- hash:0653f5bb28fa758503da0ec977146cf3cfe67629 -->
 - [ ] Trang 81 — chính tả: "troponin→tropeolin", "oxy→ox" <!-- hash:56edeb5143745ee09808ef3571043c4e6f95cd29 -->
 - [ ] Trang 82 — chính tả: "pepine→repine", "triglycerid→triglyceride" <!-- hash:abdab22808eb75de68233566ebf1e4ec4614718a -->
 - [ ] Trang 83 — chính tả: "triglycerid→triglyceride", "homocystein", "oxy→ox" <!-- hash:43735f1ec57758dbf05e89210468eba67a84e3dc -->
@@ -75,7 +75,7 @@
 - [ ] Trang 116 — chính tả: "holter→hotter" <!-- hash:de13858dac05233447ab011cc538971f67c02995 -->
 - [ ] Trang 118 — chính tả: "geq→get" <!-- hash:606d7fadc6660a49663776b5a3a550cbbb2d325f -->
 - [ ] Trang 119 — chính tả: "mmol→mom", "triglycerid→triglyceride", "cocain→cocaine" <!-- hash:9622c4d0802ab522ec14f6f780ab4119986047a8 -->
-- [ ] Trang 120 — chính tả: "fihn→fin", "gardin→garden", "gulati→gelatin", "mukherjee", "knuuti→knuth", "wijns→wins", "saraste→karate", "montalescot", "sechtem→sachem", "achenbach", "braunwald", "elsevier→levier", "sintek→sinter", "barger→larger", "lippincott" <!-- hash:c39c4518cc8770f4b0e497464bc8ab85a66f0348 -->
+- [ ] Trang 120 — chính tả: "fihn→fin", "gardin→garden", "gulati→gelatin", "mukherjee", "knuuti→knuth", "wijns→wins", "saraste→karate", "montalescot", "sechtem→bechtel", "achenbach", "braunwald", "elsevier→elzevir", "sintek→sinter", "barger→larger", "lippincott" <!-- hash:c39c4518cc8770f4b0e497464bc8ab85a66f0348 -->
 - [ ] Trang 121 — trang ngắn <!-- hash:780fedc832599a518698982155f4eaa5640b69a6 -->
 - [ ] Trang 122 — chính tả: "hemoptysis→hemostasis", "oxy→ox" <!-- hash:5f5832ce4aa05d665654a500fff8dbe21f5c6783 -->
 - [ ] Trang 123 — chính tả: "pseudohemoptysis", "marcescens→marcescent", "prodigiosin" <!-- hash:01e9d20a21b3d53e785624c019921e31a989aba5 -->
@@ -93,7 +93,7 @@
 - [ ] Trang 146 — chính tả: "nifedipin" <!-- hash:09e8986df38ce6aafa95a0a67b1e231d3d26499a -->
 - [ ] Trang 147 — chính tả: "creatinin→creatinine", "lympho→lymph" <!-- hash:37c732eb1ae89a2b8f9f5fe5c7c8326c2081204c -->
 - [ ] Trang 148 — chính tả: "creatinin→creatinine", "protid→parotid", "bintcliffe", "kalantri→kalahari" <!-- hash:64bdc087c38163cfb65676d397daf2bf17295798 -->
-- [ ] Trang 149 — chính tả: "respir→respire", "rmed→red", "broaddus→broads", "eds→ends", "elsevier→levier", "kalomenidis", "eosinophilic→eosinophil", "curr→cure", "saguil→sail" <!-- hash:a7b954c09f7a705eb037f4c01a7b5b5533c35d06 -->
+- [ ] Trang 149 — chính tả: "respir→respire", "rmed→red", "broaddus→broads", "eds→ends", "elsevier→elzevir", "kalomenidis", "eosinophilic→eosinophil", "curr→cure", "saguil→sail" <!-- hash:a7b954c09f7a705eb037f4c01a7b5b5533c35d06 -->
 - [ ] Trang 151 — chính tả: "amiđan", "klebsiella", "cricoarytenoid" <!-- hash:eb8d60218f58a6a65202934898d16c928036bc9a -->
 - [ ] Trang 153 — chính tả: "phospho→phosphor" <!-- hash:d4ab24be248a4647b9c726e0344d405d9d624d40 -->
 - [ ] Trang 156 — chính tả: "oxy→ox" <!-- hash:239f7a4e623978b50f52cf9b68eca4627e9eb2af -->
@@ -116,16 +116,16 @@
 - [ ] Trang 184 — chính tả: "mmol→mom" <!-- hash:7289902ea78c943d4b841a2291e920a729c4941a -->
 - [ ] Trang 185 — chính tả: "mmol→mom", "hct→hit" <!-- hash:42971fbec5356d282456833f38fec554713f9154 -->
 - [ ] Trang 187 — chính tả: "oxy→ox" <!-- hash:e56d16dd912933b61f3c1f59b5ba53d20022d7a6 -->
-- [ ] Trang 188 — chính tả: "oxy→ox", "pneumoniae→pneumonia", "haemophilus→haemophilia", "influenzae→influenza", "moraxella", "catarrhalis→catarrhal", "legionella", "spp→spy", "syncytial→syncytium", "mycoplasma", "coronaviruses" <!-- hash:118947c561a6bb7f86021d041782af8c172fe9ab -->
+- [ ] Trang 188 — chính tả: "oxy→ox", "pneumoniae→pneumonia", "haemophilus→herophilus", "influenzae→influenza", "moraxella", "catarrhalis→catarrhal", "legionella", "spp→spy", "syncytial→syncytium", "mycoplasma", "coronaviruses" <!-- hash:118947c561a6bb7f86021d041782af8c172fe9ab -->
 - [ ] Trang 189 — chính tả: "coxiella", "burnetii→burnett", "bacteroides→bacteroids", "spp→spy", "fusobacterium", "peptococcus", "peptostreptococcus", "coxsackie", "rhinoviruses", "pneumoniae→pneumonia", "influenzae→influenza", "aeruginosa", "catarrhalis→catarrhal", "capsulatum→capsulated", "cepacia" <!-- hash:da814fcad0a1cd20fb0fc3e09ff91b0800fd9de9 -->
 - [ ] Trang 190 — chính tả: "oxy→ox", "influenzae→influenza", "aeruginosa" <!-- hash:179a2ad15d42193f82a69cb1b95e7ed82bdc1652 -->
-- [ ] Trang 191 — chính tả: "haemophilus→haemophilia", "influenzae→influenza", "pneumoniae→pneumonia", "pseudomonas", "aeruginosa" <!-- hash:e530e78e6f2cb8e3f037dfed1cc219dd8ea12d5e -->
-- [ ] Trang 192 — chính tả: "haemophilus→haemophilia", "influenzae→influenza", "legionella", "pneumophila", "pneumocystis", "jiroverci", "catarrhalis→catarrhal", "mmol→mom" <!-- hash:349a7f72b0246d76f5e04f5f502c16351574b046 -->
+- [ ] Trang 191 — chính tả: "haemophilus→herophilus", "influenzae→influenza", "pneumoniae→pneumonia", "pseudomonas", "aeruginosa" <!-- hash:e530e78e6f2cb8e3f037dfed1cc219dd8ea12d5e -->
+- [ ] Trang 192 — chính tả: "haemophilus→herophilus", "influenzae→influenza", "legionella", "pneumophila", "pneumocystis", "jiroverci", "catarrhalis→catarrhal", "mmol→mom" <!-- hash:349a7f72b0246d76f5e04f5f502c16351574b046 -->
 - [ ] Trang 193 — chính tả: "corticoid→cricoid", "oxy→ox" <!-- hash:baed8e1f764f54bc234dc65d2db28bc349f6f22a -->
 - [ ] Trang 194 — chính tả: "antoni→antonio", "acquyred→acquired", "clin→coin", "feldman→headman", "aetiologies→etiologies", "schluger→scaliger", "koppaka", "woodhead→wooded" <!-- hash:00d4d244f5f2358cbbcd7eeb6ed0be7c3830a4da -->
 - [ ] Trang 195 — trang ngắn <!-- hash:6ceef11f3af4c3156f447d4f3f327d4484b268f3 -->
-- [ ] Trang 196 — chính tả: "transaminase", "aminotransferase", "keto→veto", "glutamic→glutamine", "pyruvic→pyretic", "aspartate→aspartame", "oxaloacetic" <!-- hash:70a3b5cedca014b106f8b90636fefa36d2604785 -->
-- [ ] Trang 197 — chính tả: "transaminase", "aspartate→aspartame", "aminotransferase", "glutamic→glutamine", "oxaloacetic", "pyruvic→pyretic" <!-- hash:6481793a797ac9ceb6ebc01b6824c29f4ecdc71d -->
+- [ ] Trang 196 — chính tả: "transaminase", "aminotransferase", "keto→veto", "glutamic→glutamine", "pyruvic→pyritic", "aspartate→aspartame", "oxaloacetic" <!-- hash:70a3b5cedca014b106f8b90636fefa36d2604785 -->
+- [ ] Trang 197 — chính tả: "transaminase", "aspartate→aspartame", "aminotransferase", "glutamic→glutamine", "oxaloacetic", "pyruvic→pyritic" <!-- hash:6481793a797ac9ceb6ebc01b6824c29f4ecdc71d -->
 - [ ] Trang 198 — chính tả: "pyridoxal", "isocitrate", "lympho→lymph", "apoferritin" <!-- hash:b4b96d2d685f39747a49565234d99650f7d3c828 -->
 - [ ] Trang 199 — chính tả: "cytokine→cytosine", "bilirubin", "lympho→lymph" <!-- hash:5508676f43dd4572e4ff0f3df03abe75f2f563ca -->
 - [ ] Trang 200 — chính tả: "antithrombin", "bilirubin", "glucuronic" <!-- hash:53bb47a413096553ee7d35eb854f5c96c8dadffc -->
@@ -145,7 +145,7 @@
 - [ ] Trang 218 — chính tả: "citrat→citrate", "bilirubin" <!-- hash:5996f4a382c84cce221dd85ed30bce518e4ef1b4 -->
 - [ ] Trang 222 — chính tả: "bilirubin", "glutamyl", "vaccin→vaccine" <!-- hash:6577f7db9756cafbb8aa2e5e758743eb01e12d78 -->
 - [ ] Trang 223 — chính tả: "bilirubin" <!-- hash:877c1b77c6e3bef8d0f4b28a7373c23d63f70880 -->
-- [ ] Trang 224 — chính tả: "bilirubin", "canan→canal", "prakash→rakish", "lippincott", "longo→long", "fauci→farci", "eds→ends", "ghany→ghana", "fuction→function", "feldman→headman", "sleisenger", "elsevier→levier" <!-- hash:5f4ec1de426c3347326ea7f9d0de268ae902ab96 -->
+- [ ] Trang 224 — chính tả: "bilirubin", "canan→canal", "prakash→rakish", "lippincott", "longo→long", "fauci→farci", "eds→ends", "ghany→ghana", "fuction→function", "feldman→headman", "sleisenger", "elsevier→elzevir" <!-- hash:5f4ec1de426c3347326ea7f9d0de268ae902ab96 -->
 - [ ] Trang 225 — chính tả: "transaminase" <!-- hash:8fa63aea5571db749ec83adf8ec5310e74a66b80 -->
 - [ ] Trang 226 — chính tả: "bilirubin", "glutamyl", "transpeptidase", "phenytoin" <!-- hash:d769df88af26239394347663e7d43246766e8c18 -->
 - [ ] Trang 228 — chính tả: "vaccin→vaccine", "stickel" <!-- hash:36c5d302f4ba7bd8435e49bcca556cb547cdf12c -->
@@ -158,7 +158,7 @@
 - [ ] Trang 235 — chính tả: "bilirubin" <!-- hash:99550b79b6de6ab4b95e3b395ac5932ee66c047d -->
 - [ ] Trang 236 — chính tả: "bilirubin" <!-- hash:bb978a5e05e0da6745d514c674c1f4ad4dd715a7 -->
 - [ ] Trang 237 — chính tả: "liang", "yamada" <!-- hash:f6befcd70ae1a8d0a49cdce3364dc907a0773223 -->
-- [ ] Trang 238 — chính tả: "fibronectin", "cytokin→cytosine" <!-- hash:86813013aadc0588b9eadd884894ab7c754ae406 -->
+- [ ] Trang 238 — chính tả: "fibronectin", "cytokin→catkin" <!-- hash:86813013aadc0588b9eadd884894ab7c754ae406 -->
 - [ ] Trang 239 — chính tả: "endothelin→endothelia", "norepinephrin", "angiotensin", "vasopressin", "leukotrien", "oxit", "monoxit" <!-- hash:36de35be2e121c600165056e89bcae61e9113849 -->
 - [ ] Trang 240 — chính tả: "antitrypsin" <!-- hash:daa34c8337b0972950430d8a91dfcbe9eb51faa1 -->
 - [ ] Trang 241 — chính tả: "antitrypsin", "methotrexate", "amiodarone" <!-- hash:e3c0d40e883b1789920cecc400e0ca6cf6dd0c10 -->
@@ -190,14 +190,14 @@
 - [ ] Trang 283 — chính tả: "membranoproliferative", "mesangioproliferative", "fibrillary", "immunotactoid", "penicillamin", "bucillamin", "probenecid", "alfa", "rifampin", "chlopropamid", "pamidronate", "cytomegalovirus", "toxoplasma" <!-- hash:718cf4be6e274c11cb2585833ea8b8cd85a58a05 -->
 - [ ] Trang 284 — chính tả: "hyalin", "protid→parotid" <!-- hash:9cd49614071e6205ce65b04041e6983bdd70f5d3 -->
 - [ ] Trang 287 — chính tả: "creatinin→creatinine", "methicillin", "cephalosporin", "rifampin", "vancomycin", "ciprofloxacin", "macrolide", "captopril", "thiazid", "furosemid", "cimetidin", "carbamazepin", "phenytoin", "allopurinol", "coli", "cytomegalovirus" <!-- hash:b5beb4f811227b53edcb5ff1930835aed04c1a25 -->
-- [ ] Trang 288 — chính tả: "tubulointerstitial", "glomerular→glomeruli", "nonglomerular", "hemocytometer" <!-- hash:e2bd9290d31f140ece423315368487aee47e1d93 -->
+- [ ] Trang 288 — chính tả: "tubulointerstitial", "glomerular→glomerule", "nonglomerular", "hemocytometer" <!-- hash:e2bd9290d31f140ece423315368487aee47e1d93 -->
 - [ ] Trang 289 — chính tả: "catched", "indoxylcarbonic", "aminoacid" <!-- hash:c497558b716e500905121ce0001fb8c54da76ad2 -->
 - [ ] Trang 290 — chính tả: "polycystin", "nitrit" <!-- hash:b42ed990428bfab2af27330550acaec68ed2f21b -->
 - [ ] Trang 292 — chính tả: "creatinin→creatinine" <!-- hash:8b0c89b6a7eab5f970f4f93ef162006e29816ef6 -->
 - [ ] Trang 295 — chính tả: "calcineurin" <!-- hash:b81527efa454d18b6d64d483ac57a6dcac96c309 -->
 - [ ] Trang 296 — chính tả: "rifampin", "coli", "protid→parotid", "creatinin→creatinine", "rifampicin", "bilirubin" <!-- hash:1234414a24f582eb1ee4880022dcecf5189017c4 -->
 - [ ] Trang 297 — chính tả: "creatinin→creatinine" <!-- hash:a58ce3e16cc9a9c59288229549b56c49e3c0edc0 -->
-- [ ] Trang 298 — chính tả: "anupam", "elsevier→levier", "schrier", "lippincott" <!-- hash:ddba99b10e7707001fd377c83db378d7d8be835c -->
+- [ ] Trang 298 — chính tả: "anupam", "elsevier→elzevir", "schrier", "lippincott" <!-- hash:ddba99b10e7707001fd377c83db378d7d8be835c -->
 - [ ] Trang 301 — chính tả: "viridans", "mucopolysaccharide" <!-- hash:923a6182a1ba320f8a18901f78403dc712b1183f -->
 - [ ] Trang 302 — chính tả: "coli", "cytokine→cytosine" <!-- hash:3b1cf9def3575e00e35e7b13295f81a3106d9dd7 -->
 - [ ] Trang 303 — chính tả: "coli", "saprophyticus", "aeruginosa", "faecalis", "mirabilis", "trimethoprime", "sulfamethoxazole", "ciprofloxacin", "enterococcus" <!-- hash:161a5bdc9dc0ed9f257dbb6cd23610f478b6a246 -->
@@ -207,7 +207,7 @@
 - [ ] Trang 310 — chính tả: "coli", "klebsiella", "pneumoniae→pneumonia", "pseudomonas", "aeruginosa" <!-- hash:792a07be81f3b2ec97e135b2731bcfb75ebb8512 -->
 - [ ] Trang 312 — chính tả: "amlodipin", "atorvastatin", "urobilinogen", "mmol→mom" <!-- hash:c2acf67a2d76709c466bb5b6feaf7c2522db4b98 -->
 - [ ] Trang 313 — chính tả: "mmol→mom", "bilirubin", "urobilinogen", "leuko", "coli" <!-- hash:b98eb8798a80e2c153171e09cad74c76c37e8936 -->
-- [ ] Trang 314 — chính tả: "cefazolin", "ceftriaxon", "ceftazidim", "cefepim", "ciprofloxacin", "levofloxacin", "trimethoprim", "sulfamethoxazol", "sulbactam", "piperacillin", "tazobactam", "ertapenem", "imipenem", "gentamicin", "tobramycin", "amikacin", "nitrofurantoin", "fosfomycin", "bonkat", "wolters", "kirmani", "liang", "nicolle", "elsevier→levier" <!-- hash:db36d246e09b01bd973fbedade1bea9c678e78fb -->
+- [ ] Trang 314 — chính tả: "cefazolin", "ceftriaxon", "ceftazidim", "cefepim", "ciprofloxacin", "levofloxacin", "trimethoprim", "sulfamethoxazol", "sulbactam", "piperacillin", "tazobactam", "ertapenem", "imipenem", "gentamicin", "tobramycin", "amikacin", "nitrofurantoin", "fosfomycin", "bonkat", "wolters", "kirmani", "liang", "nicolle", "elsevier→elzevir" <!-- hash:db36d246e09b01bd973fbedade1bea9c678e78fb -->
 - [ ] Trang 315 — chính tả: "glomerulo", "pauci", "cryoglobulin" <!-- hash:e9d8d9419194849638eda779b21b0953e86d38bf -->
 - [ ] Trang 316 — chính tả: "penicillamine", "pamidronate", "cyclosporin→cyclosporine", "tacrolimus", "mitomycin", "cryoglobulin" <!-- hash:f388aae9b99b5527172b40564ccfb730cb8edd25 -->
 - [ ] Trang 318 — chính tả: "cryoglobulin", "streptolysin→streptomycin" <!-- hash:750572ccfaa4f9a567d46f274fe0e4947840168a -->
@@ -231,7 +231,7 @@
 - [ ] Trang 343 — chính tả: "corticoid→cricoid", "glucocorticoid", "hyalin", "kimmelstiel" <!-- hash:05cb9948910fbb034b96e6b0f87bf63944471aa5 -->
 - [ ] Trang 344 — chính tả: "prednison", "creatinin→creatinine" <!-- hash:384d38ad4b05bda784b8c57cb4bc2fa5195cb465 -->
 - [ ] Trang 345 — chính tả: "creatinin→creatinine", "amlodipin" <!-- hash:1670bf34d12f30d6d7b3ccb6ceeae688ce26effe -->
-- [ ] Trang 346 — chính tả: "creatinin→creatinine", "telmisartan", "amlodipin", "atorvastatin", "floege", "feehally", "fogo", "kashgarian", "fornoni", "najafian", "groop", "eds→ends", "jennette", "falk", "glomerular→glomeruli" <!-- hash:94fc998f16722a7cfd12c3ba51d82c926527ca3e -->
+- [ ] Trang 346 — chính tả: "creatinin→creatinine", "telmisartan", "amlodipin", "atorvastatin", "floege", "feehally", "fogo", "kashgarian", "fornoni", "najafian", "groop", "eds→ends", "jennette", "falk", "glomerular→glomerule" <!-- hash:94fc998f16722a7cfd12c3ba51d82c926527ca3e -->
 - [ ] Trang 347 — chính tả: "https", "org", "kint", "neilson", "longo→long", "eds→ends", "radhakrishnan", "saha", "sharma" <!-- hash:d80bc7041a8d47a94c5cab85c4b4345c588c3676 -->
 - [ ] Trang 348 — chính tả: "creatinin→creatinine" <!-- hash:4d2aa006d53c9db25e5149f87e52b62dc1e81a56 -->
 - [ ] Trang 349 — chính tả: "creatinin→creatinine" <!-- hash:d9e31378a5c2391b881e9609c0c6393ba90c05f6 -->
@@ -241,7 +241,7 @@
 - [ ] Trang 353 — chính tả: "anticholinergics", "urê", "creatinin→creatinine", "hyalin" <!-- hash:de4e60b41c9a94a41d66d39e6d1d53d8b0950bca -->
 - [ ] Trang 354 — chính tả: "urate", "phospho→phosphor" <!-- hash:f7a4c2f924b08ffbb5759c27116b5cef6d56d414 -->
 - [ ] Trang 355 — chính tả: "mmol→mom", "creatinin→creatinine", "mosm", "biomarker", "cystatin" <!-- hash:ac6e52bd311ed8b02dc33e015130b2f2d01e730e -->
-- [ ] Trang 356 — chính tả: "urê", "aminoglycosides", "amphotericin", "cisplatin", "natri→nature", "phospho→phosphor", "calci→cali", "ceton→seton", "urat→rat" <!-- hash:62749f836b9a612efcccde047916bb56650f939b -->
+- [ ] Trang 356 — chính tả: "urê", "aminoglycosides", "amphotericin", "cisplatin", "natri→nature", "phospho→phosphor", "calci→cali", "ceton→eton", "urat→rat" <!-- hash:62749f836b9a612efcccde047916bb56650f939b -->
 - [ ] Trang 357 — chính tả: "erythropoietin→erythropoiesis" <!-- hash:882f36e2cf656a0210d70c66c1182f51bdaea53a -->
 - [ ] Trang 358 — chính tả: "creatinin→creatinine" <!-- hash:bcf9370e14524c1db676a437f400d61db11be72b -->
 - [ ] Trang 359 — chính tả: "hyalin", "amlodipin", "creatinin→creatinine" <!-- hash:5041c92f680146dd4c7155dd2535c6ce63e3a595 -->

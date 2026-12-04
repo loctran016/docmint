@@ -1,0 +1,33 @@
+1	LỜI GIỚI THIỆU	5
+1	LỜI NÓI ĐẦU	7
+1	**Chương 1. TIM MẠCH**	1
+1	- Bài 1. TIẾP CẬN ĐIỀU TRỊ TĂNG HUYẾT ÁP	2
+1	- Bài 2. TIẾP CẬN ĐIỀU TRỊ HỘI CHỨNG MẠCH VÀNH MẠN	26
+1	- Bài 3. TIẾP CẬN ĐIỀU TRỊ HỘI CHỨNG MẠCH VÀNH CẤP	60
+1	- Bài 4. TIẾP CẬN ĐIỀU TRỊ BỆNH VAN TIM	82
+1	- Bài 5. TIẾP CẬN ĐIỀU TRỊ SUY TIM MẠN	102
+1	- Bài 6. TIẾP CẬN ĐIỀU TRỊ PHÙ PHỔI CẤP	113
+1	- Bài 7. KĨ THUẬT ĐO HUYẾT ÁP TƯ THẾ – HẠ HUYẾT ÁP TƯ THẾ	132
+1	- Bài 8. KĨ THUẬT ẤN XOANG CẢNH	146
+1	**Chương 2. TIÊU HÓA**	153
+1	- Bài 9. TIẾP CẬN ĐIỀU TRỊ CÁC BỆNH LIÊN QUAN ACID DỊCH VỊ	154
+1	- Bài 10. TIẾP CẬN ĐIỀU TRỊ XƠ GAN	175
+1	- Bài 11. TIẾP CẬN ĐIỀU TRỊ VIÊM TỤY CẤP	189
+1	- Bài 12. TIẾP CẬN ĐIỀU TRỊ XUẤT HUYẾT TIÊU HÓA	201
+1	- Bài 13. KĨ THUẬT CHỌC DÒ DỊCH BÁNG	217
+1	**Chương 3. HÔ HẤP**	225
+1	- Bài 14. TIẾP CẬN ĐIỀU TRỊ HO RA MÁU	226
+1	- Bài 15. TIẾP CẬN ĐIỀU TRỊ NHIỄM KHUẨN HÔ HẤP DƯỚI	235
+1	- Bài 16. TIẾP CẬN ĐIỀU TRỊ HỘI CHỨNG TẮC NGHẼN HÔ HẤP DƯỚI	246
+1	- Bài 17. TIẾP CẬN ĐIỀU TRỊ SUY HÔ HẤP	265
+1	- Bài 18. TIẾP CẬN ĐIỀU TRỊ TRÀN DỊCH MÀNG PHỔI	286
+1	- Bài 19. KĨ THUẬT LẤY KHÍ MÁU ĐỘNG MẠCH	298
+1	- Bài 20. SỬ DỤNG DỤNG CỤ HÍT TRONG ĐIỀU TRỊ BỆNH LÝ HÔ HẤP	304
+1	**Chương 4. THẬN**	315
+1	- Bài 21. TIẾP CẬN ĐIỀU TRỊ BỆNH THẬN MẠN	316
+1	- Bài 22. TIẾP CẬN ĐIỀU TRỊ TỔN THƯƠNG THẬN CẤP	329
+1	Bài 23. TIẾP CẬN ĐIỀU TRỊ NHIỄM TRÙNG TIÊU	348
+1	Bài 24. TIẾP CẬN ĐIỀU TRỊ BỆNH THẬN ĐÁI THÁO ĐƯỜNG	370
+1	Bài 25. KĨ THUẬT LẤY BỆNH PHẨM NƯỚC TIỂU TRONG XÉT NGHIỆM BỆNH LÝ THẬN NIỆU	387
+1	BẢNG TRA TỪ	398
+1	# Chương	1

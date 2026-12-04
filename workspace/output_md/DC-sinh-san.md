@@ -1,7 +1,7 @@
 ĐẠI HỌC Y DƯỢC THÀNH PHỐ HỒ CHÍ MINH
 MODULE HỆ SINH SẢN
 
-# Y HỌC SINH SẢN ĐẠI CƯƠNG
+## Y HỌC SINH SẢN ĐẠI CƯƠNG
 
 Giáo trình dành cho chương trình đào tạo Bác sĩ Y khoa
 
@@ -13,7 +13,7 @@ NHÀ XUẤT BẢN Y HỌC
 ĐẠI HỌC Y DƯỢC THÀNH PHỐ HỒ CHÍ MINH
 MODULE HỆ SINH SẢN
 
-# Y HỌC SINH SẢN ĐẠI CƯƠNG
+## Y HỌC SINH SẢN ĐẠI CƯƠNG
 
 Giáo trình dành cho chương trình đào tạo Bác sĩ Y khoa
 
@@ -24,7 +24,7 @@ NHÀ XUẤT BẢN Y HỌC
 
 Năm 2020
 
-# Ban biên tập
+## Ban biên tập
 
 **Vương Thị Ngọc Lan**
 Phó giáo sư, Tiến sĩ, Bác sĩ
@@ -35,7 +35,7 @@ Trưởng Module Y học Sinh sản
 Bác sĩ chuyên khoa cấp 1
 Phó trưởng Bộ môn Phụ Sản
 
-# Các tác giả
+## Các tác giả
 
 **Lê Kim Ngọc Giao**
 Thạc sĩ, Bác sĩ
@@ -127,82 +127,86 @@ Tiến sĩ, Bác sĩ
 Giảng viên Bộ môn Mô phôi
 – Giải phẫu bệnh
 
+<!-- toc:start -->
+
 # Mục lục
 
-Chương 1. Đường sinh dục trên ở người nữ và buồng trứng ................................................. 8
+Chương 1. Đường sinh dục trên ở người nữ và buồng trứng................................................. 8
 
-Giải phẫu, mô học và vai trò sinh lý của đường sinh dục trên ở người nữ ................................. 9
+Giải phẫu, mô học và vai trò sinh lý của đường sinh dục trên ở người nữ................................. 9
 Nguyễn Phước Vĩnh, Trần Thị Thanh Loan, Huỳnh Phượng Hải, Lê Quốc Tuấn
 Lê Kim Ngọc Giao, Đỗ Thị Ngọc Mỹ, Âu Nhựt Luân, Ngô Thị Bình Lụa
 
-Đường sinh dục trên ở người nữ là cơ quan đích của hormone steroid sinh dục ......... 49
+Đường sinh dục trên ở người nữ là cơ quan đích của hormone steroid sinh dục......... 49
 Nguyễn Thị Băng Sương, Lê Quốc Tuấn, Đỗ Thị Ngọc Mỹ, Âu Nhựt Luân
 
-Từ ống Müller đến đường sinh dục trên ở người nữ .............................................................. 64
+Từ ống Müller đến đường sinh dục trên ở người nữ.............................................................. 64
 Bùi Võ Minh Hoàng, Huỳnh Phượng Hải, Âu Nhựt Luân
 
-Câu hỏi tự lượng giá ............................................................................................................. 69
+Câu hỏi tự lượng giá............................................................................................................. 69
 
-Chương 2. Hệ sinh dục nam ................................................................................................. 73
+Chương 2. Hệ sinh dục nam................................................................................................. 73
 
-Giải phẫu, mô học và vai trò sinh lý của hệ sinh dục nam ......................................................... 74
+Giải phẫu, mô học và vai trò sinh lý của hệ sinh dục nam......................................................... 74
 Nguyễn Phước Vĩnh, Đặng Trần Quân, Đỗ Anh Toàn, Nguyễn Ngọc Thái, Ngô Xuân Thái
 
-Nhiễm sắc thể Y .................................................................................................................... 96
+Nhiễm sắc thể Y.................................................................................................................... 96
 Âu Nhựt Luân, Trần Nhật Huy
 
-Câu hỏi tự lượng giá ........................................................................................................... 102
+Câu hỏi tự lượng giá........................................................................................................... 102
 
-Chương 3. Tế bào đơn bội là những tế bào duy nhất sẵn sàng thực hiện tiến trình sinh sản ................................................................................................................................. 106
+Chương 3. Tế bào đơn bội là những tế bào duy nhất sẵn sàng thực hiện tiến trình sinh sản................................................................................................................................. 106
 
-Giao tử ở loài người. Sự sinh sản giao tử ........................................................................... 107
+Giao tử ở loài người. Sự sinh sản giao tử........................................................................... 107
 Đỗ Thị Ngọc Mỹ, Huỳnh Vĩnh Phạm Uyên, Âu Nhựt Luân
 
-Nhiễm sắc thể và sự lệch lạc về di truyền .......................................................................... 116
+Nhiễm sắc thể và sự lệch lạc về di truyền.......................................................................... 116
 Bùi Võ Minh Hoàng
 
 Sinh lý hiện tượng thụ tinh.
-Hợp tử trong giai đoạn từ sau thụ tinh đến trước khi làm tổ ............................................... 125
+Hợp tử trong giai đoạn từ sau thụ tinh đến trước khi làm tổ............................................... 125
 Đỗ Thị Ngọc Mỹ, Huỳnh Vĩnh Phạm Uyên, Âu Nhựt Luân
 
-Câu hỏi tự lượng giá ........................................................................................................... 134
+Câu hỏi tự lượng giá........................................................................................................... 134
 
-# Chương 4. Vai trò cốt lõi của hệ trục hạ đồi – tuyến yên – buồng trứng trong sự sinh sản ở loài người .................................................................................................... 138
+# Chương 4. Vai trò cốt lõi của hệ trục hạ đồi – tuyến yên – buồng trứng trong sự sinh sản ở loài người.................................................................................................... 138
 
-Hạ đồi và tuyến yên .................................................................................................... 139
+Hạ đồi và tuyến yên.................................................................................................... 139
 *Lê Quốc Tuấn, Đỗ Lệnh Hùng, Lê Thị Mỹ Trinh, Nguyễn Thành Tuân*
 
-Tuyến sinh dục nội tiết ................................................................................................ 150
+Tuyến sinh dục nội tiết................................................................................................ 150
 *Lê Quốc Tuấn, Đỗ Thị Ngọc Mỹ, Âu Nhựt Luân, Nguyễn Thành Tuân*
 
-Câu hỏi tự lượng giá .................................................................................................... 167
+Câu hỏi tự lượng giá.................................................................................................... 167
 
-# Chương 5. Những đặc trưng của đối thoại hóa học và miễn dịch giữa phôi và nội mạc tử cung trong quá trình làm tổ .................................................................................. 171
+# Chương 5. Những đặc trưng của đối thoại hóa học và miễn dịch giữa phôi và nội mạc tử cung trong quá trình làm tổ.................................................................................. 171
 
-Khái niệm về “cửa sổ làm tổ” ........................................................................................ 172
+Khái niệm về “cửa sổ làm tổ”........................................................................................ 172
 *Bùi Võ Minh Hoàng, Trần Nguyễn Quốc Vương, Âu Nhựt Luân, Đỗ Thị Ngọc Mỹ*
 
-Những đặc trưng của đối thoại hóa học và miễn dịch giữa phôi và nội mạc tử cung trong quá trình làm tổ ............................................................................................................. 177
+Những đặc trưng của đối thoại hóa học và miễn dịch giữa phôi và nội mạc tử cung trong quá trình làm tổ............................................................................................................. 177
 *Âu Nhựt Luân, Đỗ Thị Ngọc Mỹ*
 
-Câu hỏi tự lượng giá .................................................................................................... 186
+Câu hỏi tự lượng giá.................................................................................................... 186
 
-# Chương 6. Sự phát triển của phôi giai đoạn sớm: những vấn đề về di truyền và thượng di truyền ........................................................................................................................ 190
+# Chương 6. Sự phát triển của phôi giai đoạn sớm: những vấn đề về di truyền và thượng di truyền........................................................................................................................ 190
 
-Sự phát triển phôi giai đoạn sớm: vấn đề thượng di truyền .............................................. 191
+Sự phát triển phôi giai đoạn sớm: vấn đề thượng di truyền.............................................. 191
 *Bùi Võ Minh Hoàng*
 
-Những sản phẩm của lá nuôi - Ứng dụng trong chẩn đoán di truyền phôi tiền làm tổ và chẩn đoán tiền sản ...................................................................................................... 198
+Những sản phẩm của lá nuôi - Ứng dụng trong chẩn đoán di truyền phôi tiền làm tổ và chẩn đoán tiền sản...................................................................................................... 198
 *Vương Thị Ngọc Lan*
 
-Câu hỏi tự lượng giá .................................................................................................... 208
+Câu hỏi tự lượng giá.................................................................................................... 208
 
-Phụ lục 1. Danh sách hình ........................................................................................... 212
+Phụ lục 1. Danh sách hình........................................................................................... 212
 
-Phụ lục 2. Danh sách bảng .......................................................................................... 217
+Phụ lục 2. Danh sách bảng.......................................................................................... 217
 
 # Chương 1
 Đường sinh dục trên ở người nữ và buồng trứng
+
+<!-- toc:end -->
 
 # GIẢI PHẪU, MÔ HỌC VÀ VAI TRÒ SINH LÝ CỦA ĐƯỜNG SINH DỤC TRÊN Ở NGƯỜI NỮ
 
@@ -227,7 +231,7 @@ Sau khi học xong bài này, sinh viên có khả năng:
 
 Vòi trứng (vòi tử cung, vòi Fallope, ống dẫn trứng) là 2 ống dài khoảng hơn 10 cm chạy ngang từ buồng trứng tới góc bên tử cung, giữa 2 lá của bờ tự do của dây chằng rộng.
 
-### 1.1.1. Hình thể ngoài
+#### 1.1.1. Hình thể ngoài
 
 Gồm 4 đoạn: phễu vòi, bóng vòi, eo vòi, phần tử cung.
 
@@ -254,7 +258,7 @@ Vòi trứng nhìn từ trên xuống.
 **Hình 1.3.**
 Động mạch tử cung và buồng trứng.
 
-## 1.1.2. Mạch và thần kinh
+#### 1.1.2. Mạch và thần kinh
 
 Động mạch và tĩnh mạch là các nhánh vòi của mạch tử cung và mạch buồng trứng nối nhau dọc bờ dưới vòi.
 
@@ -313,7 +317,7 @@ Trong các phim tiếp theo, sẽ thấy thuốc cản quang lấp đầy đến
 
 Khi thuốc tương phản thoát vào khoang phúc mạc chậu, nhờ tương phản giữa thuốc trong lòng vòi trứng và trong khoang phúc mạc, đôi khi chúng ta sẽ quan sát được cả thành trong và thành ngoài của vòi trứng.
 
-## 1.4. Chức năng của vòi trứng
+### 1.4. Chức năng của vòi trứng
 
 Hệ sinh sản nữ gồm 2 thành phần chính:
 
@@ -325,9 +329,9 @@ Hệ sinh sản nữ gồm 2 thành phần chính:
 
 Chức năng chính của vòi trứng là hỗ trợ vận chuyển noãn từ buồng trứng đến lòng tử cung và cũng là nơi xảy ra hiện tượng thụ tinh giữa trứng và tinh trùng.
 
-Mặt trong của ống dẫn trứng được lót bởi các tế bào biểu mô trụ có lông chuyển nằm xen kẽ với các tế bào tiết nhày, giúp cung cấp chất dinh dưỡng và đẩy noãn về phía tử cung. Lớp cơ trơn xung quanh niêm mạc giúp vận chuyển trứng và tinh trùng hướng về gần nhau để thực hiện quá trình thụ tinh. Lớp cơ này nhạy cảm với các hormone steroid sinh dục, trong đó nhu động lớn nhất được tạo ra khi nồng độ estrogen ở mức cao trong chu kỳ kinh nguyệt. Các bệnh lý xảy ra ở ống dẫn trứng như tình trạng tắc nghẽn, viêm nhiễm, rối loạn chức năng ... đều là những nguyên nhân phổ biến dẫn đến vô sinh ở người nữ.
+Mặt trong của ống dẫn trứng được lót bởi các tế bào biểu mô trụ có lông chuyển nằm xen kẽ với các tế bào tiết nhày, giúp cung cấp chất dinh dưỡng và đẩy noãn về phía tử cung. Lớp cơ trơn xung quanh niêm mạc giúp vận chuyển trứng và tinh trùng hướng về gần nhau để thực hiện quá trình thụ tinh. Lớp cơ này nhạy cảm với các hormone steroid sinh dục, trong đó nhu động lớn nhất được tạo ra khi nồng độ estrogen ở mức cao trong chu kỳ kinh nguyệt. Các bệnh lý xảy ra ở ống dẫn trứng như tình trạng tắc nghẽn, viêm nhiễm, rối loạn chức năng... đều là những nguyên nhân phổ biến dẫn đến vô sinh ở người nữ.
 
-## 1.5. Ví dụ bệnh lý có thể ảnh hưởng đến chức năng của vòi trứng: nhiễm *Chlamydia*
+### 1.5. Ví dụ bệnh lý có thể ảnh hưởng đến chức năng của vòi trứng: nhiễm *Chlamydia*
 
 Viêm đường sinh dục do *Chlamydia trachomatis* được coi là bệnh lây truyền qua đường tình dục hàng đầu thế giới.
 
@@ -410,7 +414,7 @@ Là cơ quan chứa thai và đẩy thai ra ngoài lúc sinh.
 
 Có 1 thân, 1 cổ, phần thắt lại giữa thân và cổ là eo (isthmus uteri)
 
-### 2.1.1. Hướng và tư thế
+#### 2.1.1. Hướng và tư thế
 **Tư thế sinh lý bình thường: gấp ra trước và ngã ra trước.**
 
 - Gấp ra trước (anteflexio): trục của thân tử cung hợp với trục của cổ tử cung 1 góc khoảng $120^0$ quay ra trước.
@@ -418,7 +422,7 @@ Có 1 thân, 1 cổ, phần thắt lại giữa thân và cổ là eo (isthmus u
 
 Đây là tư thế bình thường nhằm làm trọng tâm tử cung rơi ra phía trước trục âm đạo để tử cung không bị sa xuống âm đạo.
 
-### 2.1.2. Hình thể ngoài và liên quan
+#### 2.1.2. Hình thể ngoài và liên quan
 *a. Thân:*
 
 - 2 mặt: mặt bàng quang và mặt ruột
@@ -465,7 +469,7 @@ Các thành âm đạo quây xung quanh mõm cá mè tạo thành vòm âm đạ
 Vòm âm đạo là 1 túi bịt vòng gồm 4 đoạn: cùng đồ trước, cùng đồ sau, 2 cùng đồ bên.
 Cùng đồ sau sâu hơn cả và liên quan với túi cùng trực tràng – tử cung. Do đó có thể đưa ngón tay vào âm đạo tới cùng đồ sau để thăm khám tình trạng túi cùng trực tràng – tử cung (nếu trong trường hợp có mủ hoặc máu đọng ở túi cùng thì bệnh nhân sẽ rất đau).
 
-## 2.1.3. Các dây chằng
+#### 2.1.3. Các dây chằng
 Từ tử cung được giữ tại chỗ nhờ một số dây chằng nối từ cung với các thành của chậu hông.
 ### a. Dây chằng rộng
 - Là một nếp gồm 2 lá phúc mạc liên tiếp với phúc mạc ở mặt bàng quang và mặt ruột của tử cung, bám từ bờ bên tử cung và vòi tử cung tới thành bên chậu hông.
@@ -486,7 +490,7 @@ vào lỗ bẹn sâu đi trong ống bẹn ra lỗ bẹn nông rồi tỏa ra th
 
 **Dây chằng ngang cổ tử cung** hay dây chằng Mac Kenrodt: là dải mô xơ liên kết bám từ bờ bên cổ tử cung ngay trên phần bên vòm âm đạo rồi đi sang ngang thành bên chậu hông dưới đáy dây chằng rộng và trên hoành chậu hông.
 
-## 2.1.4. Hình thể trong của tử cung
+#### 2.1.4. Hình thể trong của tử cung
 
 [Hình: Hình 1.17. Tử cung nhìn từ bên.]
 - Ống vòi trứng
@@ -555,13 +559,13 @@ Từ cung là khoang dẹt theo chiều trước sau, thắt lại ở eo tử c
 
 **e. Thần kinh**. Đám rối thần kinh tử cung âm đạo tách từ đám rối thần kinh hạ vị dưới đi trong dây chằng tử cung – cùng tới tử cung ở eo tử cung.
 
-## 2.2. Mô học của tử cung
+### 2.2. Mô học của tử cung
 Trong độ tuổi sinh sản và khi không có thai, tử cung kích thước trung bình khoảng $2\text{ cm} \times 4\text{ cm} \times 6\text{ cm}$. Ở thời kỳ mãn kinh, tử cung teo nhỏ và trở lại kích thước như trước dậy thì. Từ ngoài vào trong, thành tử cung được cấu tạo bởi ba lớp cấu trúc: lớp vỏ ngoài, lớp cơ và lớp niêm mạc.
 
-### 2.2.1. Lớp vỏ ngoài
+#### 2.2.1. Lớp vỏ ngoài
 Gồm mô liên kết, trung biểu mô, có chứa mạch máu và thần kinh. Ở phần trên tử cung được bao bởi lá phúc mạc, phần dưới tử cung mô liên kết xơ lẫn với mô liên kết của hố chậu.
 
-### 2.2.2. Lớp cơ
+#### 2.2.2. Lớp cơ
 Lớp cơ dày nhất ở thân tử cung, khi không có thai dày tới $1,25\text{ cm}$, cấu tạo bởi các bó cơ trơn xen lẫn với mô liên kết. Các bó cơ trơn xếp thành ba lớp rất sát nhau, gồm có:
 - Lớp ngoài gồm có các bó sợi sắp xếp dọc, mỏng.
 - Lớp giữa gồm có các bó sợi chéo nhau, rất dày, có nhiều mạch máu lớn.
@@ -571,7 +575,7 @@ Trong thai kỳ, cơ tử cung tăng trưởng mạnh cả về kích thước v
 
 Lớp cơ ở cổ tử cung gồm một ít các bó sợi cơ trơn chủ yếu xếp theo hướng vòng và phân tán lẫn vào trong mô liên kết xơ-chun.
 
-### 2.2.3. Nội mạc thân tử cung (endometrium)
+#### 2.2.3. Nội mạc thân tử cung (endometrium)
 **Trước tuổi dậy thì**: nội mạc thân tử cung có cấu trúc đơn giản gồm biểu mô và lớp đệm. Lớp đệm được cấu tạo bởi những tế bào liên kết hình thoi hay hình sao, chứa ít sợi liên kết, không có sợi chun, có các tuyến ngắn (tuyến giả) không hoạt động do biểu mô lõm xuống tạo nên.
 
 **Trong tuổi hoạt động sinh dục**: nội mạc dày, phát triển và biến đổi theo chu kỳ. Biểu mô được cấu tạo bởi những tế bào trụ có và không có lông chuyển cũng như tế bào trung gian. Lớp đệm có cấu tạo là mô liên kết giàu tế bào sợi, nhiều chất nền, ít sợi tạo keo, giàu mạch máu, chứa những tuyến do biểu mô lõm xuống tạo thành. Lớp đệm còn chứa
@@ -592,9 +596,9 @@ Cung cấp máu cho nội mạc tử cung xuất phát từ các động mạch 
 
 [Hình: Cấu trúc mô học của tử cung. (A) Lớp đáy và lớp chức năng x 100; (B) Lớp chức năng x 100.]
 
-## 2.3. Hình ảnh siêu âm và cộng hưởng từ bình thường của tử cung
+### 2.3. Hình ảnh siêu âm và cộng hưởng từ bình thường của tử cung
 
-### 2.3.1. Các phương tiện kỹ thuật hình ảnh
+#### 2.3.1. Các phương tiện kỹ thuật hình ảnh
 
 Các kỹ thuật hình ảnh hiện nay gồm có: X-quang, siêu âm, chụp X-quang cắt lớp vi tính và cộng hưởng từ. Tuy nhiên khi cần khảo sát tại vùng chậu ở phụ nữ, siêu âm sẽ được chọn lựa đầu tiên.
 
@@ -606,7 +610,7 @@ Hai kỹ thuật thường được sử dụng là siêu âm qua ngả bụng (
 
 TAS cung cấp cái nhìn tổng thể về vùng chậu, bao gồm giải phẫu hay các thay đổi sinh lý và bệnh lý. Bệnh nhân cần phải nhịn tiểu, để bàng quang căng, chứa đầy nước tiểu, làm “cửa sổ âm” để quan sát tử cung và hai phần phụ ở phía sau. Giới hạn của TAS là hình ảnh thu được có độ phân giải thấp (do đầu dò phát sóng siêu âm có tần số thấp), bệnh nhân không thoải mái vì phải mất thời gian nhịn tiểu và cảm giác khó chịu do bàng quang căng trong suốt thời gian khảo sát.
 
-[Hình: 
+[Hình:
 - Hình 1.20. Siêu âm ngả bụng.
   - Từ cung
 - Hình 1.21. Siêu âm ngả âm đạo.
@@ -719,7 +723,7 @@ Hình 1.28. Sơ đồ đáp ứng miễn dịch của mẹ trong trường hợp
 
 Ngoài tác động lên nội mạc tử cung, progesterone còn có tác dụng chống co thắt cơ tử cung trong thai kỳ kể cả *in vitro* và *in vivo*. Ở nồng độ progesterone vừa phải, progesterone có khả năng trung hòa tác động của prostaglandin và oxytocin. Progesterone làm giảm nồng độ của thụ thể oxytocin trong cơ tử cung do trung hoà tác động của estrogen. Điều tương tự cũng xảy ra liên quan đến số lượng và chức năng của vùng nối (gap junctions). Hơn nữa, progesterone và các chất chuyển hoá của nó giúp cơ tử cung nghỉ ngơi thông qua sự tương tác giữa các thụ thể progesterone ở nhân và màng tế bào. *In vivo*, progesterone cho thấy tác động của nó phụ thuộc vào nồng độ. Chỉ khi ở liều cao, progesterone mới tạo ra hiệu quả này ngăn ngừa co cơ trong thai kỳ giai đoạn sớm.
 
-## 2.5. Ví dụ về bệnh lý có thể ảnh hưởng đến chức năng của tử cung: u xơ tử cung
+### 2.5. Ví dụ về bệnh lý có thể ảnh hưởng đến chức năng của tử cung: u xơ tử cung
 
 U xơ cơ tử cung là khối u sinh dục thường gặp nhất.
 
@@ -834,7 +838,7 @@ Thành trước và sau âm đạo áp sát vào nhau và thành sau dài hơn t
 
 **Liên quan:** âm đạo có 2 thành: trước và sau, 2 bờ bên, 2 đầu trên và dưới.
 
-### 3.1.1. Thành trước
+#### 3.1.1. Thành trước
 
 Liên quan ở trên với bàng quang và niệu quản và ở dưới với niệu đạo. Giữa âm đạo và các cơ quan này ngăn cách bởi 1 vách mô liên kết.
 
@@ -896,7 +900,7 @@ Trong hơn ¼ phụ nữ bình thường và khỏe mạnh còn lại, tức kh�
 
 Dựa vào phân bố vi khuẩn và pH, có thể chia khuẩn hệ ra thành các kiểu trạng thái khuẩn hệ âm đạo (community state type) (CST) khác nhau.
 
-## 3.3.2. Vai trò của Lactobacillus trong khuẩn hệ âm đạo
+#### 3.3.2. Vai trò của Lactobacillus trong khuẩn hệ âm đạo
 
 Trực khuẩn Lactobacillus sp. có vai trò chính yếu trong sự duy trì pH âm đạo.
 
@@ -989,9 +993,9 @@ Ngoài ra, quá trình đáp ứng miễn dịch còn chế tiết các chất �
 
 Được thực hiện thông qua cơ chế miễn dịch bẩm sinh (innate immunity) với các đại thực bào, tế bào hình răng (DC), tế bào giết tự nhiên (NK) và các cơ chế của miễn dịch thích nghi (adaptive immunity).
 
-# 4. BUỒNG TRỨNG
+## 4. BUỒNG TRỨNG
 
-## 4.1. Giải phẫu học buồng trứng
+### 4.1. Giải phẫu học buồng trứng
 
 Ống nguyên thủy và ụ sinh dục phát triển từ trung bì vào tuần thứ 5 lúc mang thai. Những tế bào mầm nguyên thủy từ túi noãn hoàng (yolk-sac) ở nội bì, di chuyển đến ụ sinh dục để tạo thành những tuyến sinh dục. Trong khoảng tuần thứ 7, giới tính được xác định bởi nhiễm sắc thể XX hoặc XY. Đến tuần thứ 10, buồng trứng đã có hình dạng đại thể. Cần phải có hai nhiễm sắc thể X thì hai buồng trứng mới phát triển hoàn toàn, sự biệt hóa thành giới nữ không phụ thuộc và hormone. Khoảng tuần thứ 12, buồng trứng sẽ nằm ở thành sau của thành chậu. Dây nối của buồng trứng tạo ra dây chằng buồng trứng và dây chằng tròn của tử cung.
 
@@ -1003,7 +1007,7 @@ Bề mặt buồng trứng thường nhẵn nhụi cho tới lúc dậy thì, sa
 
 [Hình: Đầu tử cung, Dây chằng riêng buồng trứng, Tĩnh mạch buồng trứng, Dây chằng treo buồng trứng, Động mạch buồng trứng, **Hình 1.41.** Buồng trứng.]
 
-## 4.1.1. Hình thể ngoài và liên quan
+#### 4.1.1. Hình thể ngoài và liên quan
 
 Buồng trứng có hình hạt đậu dẹt, 1 cm bề dày, 2 cm bề rộng, 3 cm bề cao, có 2 mặt: trong và ngoài.
 
@@ -1025,7 +1029,7 @@ Hố buồng trứng được giới hạn do các thành phần ngoài phúc m�
 - Đầu vòi tròn, hướng lên trên và là nơi bám của dây chằng treo buồng trứng.
 - Đầu tử cung nhỏ hơn, quay xuống, hướng về tử cung và là nơi bám của dây chằng riêng buồng trứng.
 
-## 4.1.2. Phương tiện giữ buồng trứng và các dây chằng
+#### 4.1.2. Phương tiện giữ buồng trứng và các dây chằng
 Buồng trứng treo lơ lửng trong ổ phúc mạc nhờ một hệ thống dây chằng:
 - Mạc treo buồng trứng.
 - Dây chằng treo buồng trứng: bám từ đầu vòi buồng trứng đi giữa 2 lá dây chằng rộng tới thành chậu hông, được tạo chủ yếu bởi mạch và thần kinh ra vào buồng trứng.
@@ -1076,9 +1080,9 @@ Buồng trứng gồm 2 phần cấu tạo: phần vỏ và phần tủy mà ran
 - Phần vỏ buồng trứng là 1 mô liên kết đặc biệt có nhiều nang noãn. Bề mặt buồng trứng được bao bọc bởi biểu mô lát hay biểu mô vuông đơn. Dưới biểu mô buồng trứng có dãy mô liên kết mỏng, khá đặc, được gọi là màng trắng. Do đó, nhìn từ ngoài, buồng trứng có màu hơi trắng đục
 - Phần tủy: nơi không còn nang noãn, cấu tạo bởi mô liên kết thưa, có các sợi chun, sợi cơ trơn, động và tĩnh mạch.
 
-### 4.2.1. Sự phát triển của buồng trứng
+#### 4.2.1. Sự phát triển của buồng trứng
 
-[Hình: 
+[Hình:
 - Hàng 1:
   - Nang noãn nguyên thủy: Nang noãn nguyên thủy, Noãn sơ cấp, Tế bào nang noãn, 500x
   - Nang noãn sơ cấp: Noãn sơ cấp, Tế bào nang noãn, Nang noãn sơ cấp, 500x
@@ -1118,9 +1122,9 @@ Buồng trứng gồm 2 phần cấu tạo: phần vỏ và phần tủy mà ran
 
 Khoảng tháng thứ nhất của thai kỳ, các nguyên noãn bào được hình thành trong các tuyến sinh dục nguyên thủy. Các nguyên bào này phân chia mạnh và tạo hơn bảy triệu nguyên bào noãn vào tháng thứ năm của thai kỳ. Đến tháng thứ 7, hầu hết các nguyên bào này ngừng ở kỳ đầu của giảm phân I và tạo noãn bào I. Chỉ một phần nhỏ các noãn sẽ phát triển và trưởng thành còn phần lớn các noãn này sẽ thoái triển và mất đi, sự thoái triển này gọi là chết chương trình (apoptosis). Cho đến tuổi dậy thì, buồng trứng còn khoảng
 
-30.000 noãn bào. Sự tịt vẫn tiếp tục diễn ra trong suốt độ tuổi hoạt động sinh dục của người phụ nữ và cho đến khi đạt $40-50$ tuổi chỉ còn khoảng $8.000$ noãn. Hầu hết số nang noãn này bị thoái hóa, chỉ có $1$ số ít khoảng $400-450$ nang noãn tiến triển và đạt đến chín. Trong một chu kỳ kinh đôi khi cũng không có phóng noãn và đôi khi có hơn một noãn trưởng thành và được phóng thích.
+30.000 noãn bào. Sự tịt vẫn tiếp tục diễn ra trong suốt độ tuổi hoạt động sinh dục của người phụ nữ và cho đến khi đạt 40-50 tuổi chỉ còn khoảng 8.000 noãn. Hầu hết số nang noãn này bị thoái hóa, chỉ có 1 số ít khoảng 400-450 nang noãn tiến triển và đạt đến chín. Trong một chu kỳ kinh đôi khi cũng không có phóng noãn và đôi khi có hơn một noãn trưởng thành và được phóng thích.
 
-## 4.2.2. Tế bào noãn
+#### 4.2.2. Tế bào noãn
 
 Các tế bào dòng noãn gồm có noãn nguyên bào, noãn bào 1, noãn bào 2 và noãn chín.
 
@@ -1129,17 +1133,17 @@ Các tế bào dòng noãn gồm có noãn nguyên bào, noãn bào 1, noãn bà
 - Noãn bào 2: sau khi được tạo ra, noãn bào 2 tiến hành ngay lần phân chia thứ 2 của quá trình giảm phân nhưng ngừng ở kỳ giữa. Nếu thụ tinh xảy ra thì giảm phân 2 mới hoàn tất tạo noãn chín.
 - Noãn chín: tế bào lớn nhất rong cơ thể người đường kính tới $0,1\text{ mm}$.
 
-## 4.2.3. Sự phát triển của nang noãn
+#### 4.2.3. Sự phát triển của nang noãn
 
 ### Nang noãn nguyên thủy
 
-Là những nang noãn nhỏ nhất nằm ở vùng ngoại vi buồng trứng. Nang noãn này có $1$ noãn bào I và xung quanh noãn bào có $1$ hàng tế bào nang dẹt, tựa trên màng đáy phân cách với các tế bào liên kết xung quanh. Noãn bào của nang noãn nguyên thủy là tế bào lớn hình cầu với đường kính khoảng $25\ \mu$. Nhân ít nhuộm màu có một hạt nhân lớn. Các bào quan trong bào tương (ti thể, lưới nội bào không hạt, bộ Golgi...) thường tập trung quanh nhân.
+Là những nang noãn nhỏ nhất nằm ở vùng ngoại vi buồng trứng. Nang noãn này có 1 noãn bào I và xung quanh noãn bào có 1 hàng tế bào nang dẹt, tựa trên màng đáy phân cách với các tế bào liên kết xung quanh. Noãn bào của nang noãn nguyên thủy là tế bào lớn hình cầu với đường kính khoảng $25\ \mu$. Nhân ít nhuộm màu có một hạt nhân lớn. Các bào quan trong bào tương (ti thể, lưới nội bào không hạt, bộ Golgi...) thường tập trung quanh nhân.
 
 [Hình: Hình 1.46. Nang noãn nguyên thủy.]
 
 ### Nang noãn sơ cấp
 
-Là giai đoạn phát triển tiếp theo của nang noãn nguyên thủy. Lúc đầu nang noãn sơ cấp gồm $1$ noãn bào I và $1$ hàng tế bào nang vuông. Các tế bào nang phát triển nhờ gián phân, tạo thành $1$ lớp gọi là lớp hạt. Giữa lớp hạt và tế bào trứng bắt đầu hình thành màng trong suốt (zona pellucida).
+Là giai đoạn phát triển tiếp theo của nang noãn nguyên thủy. Lúc đầu nang noãn sơ cấp gồm 1 noãn bào I và 1 hàng tế bào nang vuông. Các tế bào nang phát triển nhờ gián phân, tạo thành 1 lớp gọi là lớp hạt. Giữa lớp hạt và tế bào trứng bắt đầu hình thành màng trong suốt (zona pellucida).
 
 [Hình: Hình 1.47. Nang sơ cấp.]
 Nhãn trong hình: UF, G, O, PF
@@ -1168,7 +1172,7 @@ và các tế bào này sẽ theo noãn khi noãn rời khỏi buồng trứng. 
 
 Có kích thước lớn, khoảng 2,5 cm đường kính, đội bề mặt buồng trứng nhô lên. Do chứa nhiều nước nang noãn, hốc nang noãn trương to, làm cho lớp hạt mỏng dần và đẩy khối tế bào nang bọc noãn bào về 1 phía. Khối tế bào đó được gọi là gò noãn. Ở gò noãn lớp tế bào nang nằm sát màng trong suốt trở nên cao hơn, làm cho lớp tế bào đó có hình ảnh giống tia mặt trời được gọi là vành tia. Sau khi noãn thoát nang, vành tia vẫn tồn tại khi trôi về phía dưới. Nước nang noãn chứa đầy trong hốc nang noãn duy nhất là một loại dịch lỏng chứa nhiều glycosaminoglycan, protein gắn steroid, rất nhiều hormone steroids (progesterone, androgen, estrogen) và các thành phần ion vô cơ khác. Dịch nang noãn này gồm dịch thấm từ huyết tương và sản phẩm chế tiết của tế bào nang.
 
-## 4.3. Chức năng của buồng trứng
+### 4.3. Chức năng của buồng trứng
 
 Buồng trứng có 2 chức năng chính là chức năng ngoại tiết (phóng thích các noãn bào trưởng thành) và chức năng nội tiết (bài tiết các hormone steroid sinh dục).
 
@@ -1193,7 +1197,7 @@ Trong mỗi chu kỳ, một tế bào noãn (giao tử cái) sẽ rụng đi t�
 9. Martin DH. The Microbiota of the Vagina and Its Influence on Women's Health and Disease. Am J Med Sci. 2012 Jan.
 10. Beckmann. Obstetrics and gynecology 7th edition. Hợp tác xuất bản với ACOG. Nhà xuất bản Wolters Kluwer Health, 2014.
 
-# ĐƯỜNG SINH DỤC TRÊN Ở NGƯỜI NỮ LÀ CƠ QUAN ĐÍCH CỦA HORMONE STEROID SINH DỤC
+## ĐƯỜNG SINH DỤC TRÊN Ở NGƯỜI NỮ LÀ CƠ QUAN ĐÍCH CỦA HORMONE STEROID SINH DỤC
 
 *Nguyễn Thị Băng Sương, Lê Quốc Tuấn, Đỗ Thị Ngọc Mỹ, Âu Nhựt Luân*
 
@@ -1327,13 +1331,13 @@ Ngoài ra, estrogen còn có thể tác động lên một số tế bào đích
 
 Thụ thể ER-X được phát hiện trong quá trình phát triển của vỏ não, tử cung và phổi. Thời điểm biểu hiện ER-X nhiều nhất là từ 7-10 ngày sau sinh và giảm đi nhanh chóng sau tháng tuổi đầu tiên. Ở người trưởng thành, thụ thể này gần như không được tìm thấy, nhưng lại xuất hiện lại sau các tổn thương thiếu máu cục bộ ở các cơ quan (ischemic injury).
 
-## 3.1. Cơ chế hoạt động của hormone estrogen tại mô đích
+### 3.1. Cơ chế hoạt động của hormone estrogen tại mô đích
 
 Lộ trình tín hiệu của estrogen tại các tế bào đích có thể được phân thành 2 nhóm: (1) lộ trình phụ thuộc thụ thể ER (ER-dependent signaling pathway) xảy ra trong đa số các trường hợp; và (2) lộ trình độc lập với thụ thể ER (ER-independent signaling pathway) xảy ra không thông qua sự gắn kết với các thụ thể ER.
 
 Cho đến nay, có 4 lộ trình tín hiệu nội bào khác nhau trong hoạt động của estrogen và thụ thể ER đã được tìm ra.
 
-### 3.1.1. Lộ trình tín hiệu thông qua thụ thể nhân ER (nuclear-initiated signaling pathway)
+#### 3.1.1. Lộ trình tín hiệu thông qua thụ thể nhân ER (nuclear-initiated signaling pathway)
 
 Lộ trình tín hiệu nội bào thứ nhất của estrogen là con đường tác động kinh điển qua thụ thể nhân ER$\alpha$ và ER$\beta$. Hormone estradiol thuộc nhóm steroid, tan trong lipid, nên có thể dễ dàng đi qua lớp phospholipid kép trên màng tế bào đích, gắn lên và gây phản ứng dimer hóa các thụ thể nhân. Sau đó, phức hợp estradiol-thụ thể sẽ kết nối với DNA ở các vị trí ERE (estrogen responsive element), huy động thêm các đồng yếu tố khác (cofactors), dẫn đến tháo xoắn các gen có liên quan, thúc đẩy quá trình phiên mã và tổng hợp các protein mới, làm thay đổi chức năng của tế bào đích, như làm phát triển nang noãn hay tăng sinh lớp nội mạc tử cung trong nửa đầu chu kỳ kinh nguyệt.
 
@@ -1345,23 +1349,23 @@ Bên cạnh sự tác động trực tiếp lên các vùng ERE trên DNA (ER-DN
 
 Theo Jie Cui, Yong Shen, and Rena Li. Estrogen synthesis and signaling pathways during ageing: from periphery to brain. Trends Mol Med. 2013; 19(3): 197–209.
 
-## 3.1.2. Lộ trình tín hiệu thông qua thụ thể màng (membrane initiated signaling pathway)
+#### 3.1.2. Lộ trình tín hiệu thông qua thụ thể màng (membrane initiated signaling pathway)
 
-Lộ trình tín hiệu nội bào thứ hai của estrogen là con đường tác động thông qua các thụ thể màng chuyên biệt ER. Con đường này cũng có một phần tác động lên sự phiên mã gen trong nhân, nhưng chủ yếu là chịu trách nhiệm cho các hoạt động nhanh tức thời của estrogen trên tế bào đích, đóng vai trò quan trọng trên hệ thần kinh, xương, gan và các mô ngoài đường sinh dục khác. Sau khi gắn lên thụ thể màng, estradiol sẽ tác động lên tế bào thông qua 2 cơ chế chính: (1) hoạt hóa các kênh ion hoặc các thụ thể khác trên màng (như thụ thể tyrosin kinase, thụ thể của glutamate); hoặc (2) hình thành các chất truyền tin thứ hai (second messenger), gây kích hoạt nhiều dòng thác tín hiệu nội bào khác nhau như: MAPK/ERK, PI3K/AKT, cAMP, PKA, PKC ...
+Lộ trình tín hiệu nội bào thứ hai của estrogen là con đường tác động thông qua các thụ thể màng chuyên biệt ER. Con đường này cũng có một phần tác động lên sự phiên mã gen trong nhân, nhưng chủ yếu là chịu trách nhiệm cho các hoạt động nhanh tức thời của estrogen trên tế bào đích, đóng vai trò quan trọng trên hệ thần kinh, xương, gan và các mô ngoài đường sinh dục khác. Sau khi gắn lên thụ thể màng, estradiol sẽ tác động lên tế bào thông qua 2 cơ chế chính: (1) hoạt hóa các kênh ion hoặc các thụ thể khác trên màng (như thụ thể tyrosin kinase, thụ thể của glutamate); hoặc (2) hình thành các chất truyền tin thứ hai (second messenger), gây kích hoạt nhiều dòng thác tín hiệu nội bào khác nhau như: MAPK/ERK, PI3K/AKT, cAMP, PKA, PKC...
 
 Estradiol cũng có thể tác động nhanh chóng lên thần kinh trung ương thông qua các thụ thể màng không chuyên biệt, bao gồm GPR30 và ER-X. Thụ thể ER-X được tìm thấy có vai trò kích thích dòng thác tín hiệu MAPK/ERK, làm tăng trưởng và phát triển tế bào. Thụ thể GPR30 thuộc nhóm liên kết protein G, có chức năng hoạt hóa các tín hiệu qua trung gian enzyme PI3K và calci.
 
-### 3.1.3. Lộ trình chống oxy hóa độc lập với thụ thể ER (antioxidant effect)
+#### 3.1.3. Lộ trình chống oxy hóa độc lập với thụ thể ER (antioxidant effect)
 
 Hormone estradiol có thể ngăn chặn tác hại của các gốc oxy hóa (oxidative stress) bằng cách điều hòa hoạt động của các enzyme theo một con đường độc lập với thụ thể ER. Chức năng chống oxy hóa được cho là có liên quan đến cấu trúc của vòng phenol A trong phân tử estrogen, cung cấp một chất đệm nội sinh cho các phản ứng oxy hoá khử, làm bất hoạt các gốc hydrogen peroxide hoặc superoxide, giúp bảo vệ các tế bào trong cơ thể, nhất là tế bào thần kinh.
 
-### 3.1.4. Tác động trên gen độc lập với estrogen (ligand-independent genomic action)
+#### 3.1.4. Tác động trên gen độc lập với estrogen (ligand-independent genomic action)
 
 Ngoài ra, các thụ thể ER tại tế bào đích cũng có thể được kích hoạt mà không cần có sự hiện diện của hormone estrogen. Điều này xảy ra khi tế bào chịu tác động của một số yếu tố như: dopamine, EGF (epidermal growth factor), IGF-1 (insulin-like growth factor-1)... Các yếu tố này kích hoạt các enzyme protein kinase nội bào như PKC và PKA, dẫn đến phosphoryl hóa trực tiếp lên các thụ thể ER và thúc đẩy hoạt động phiên mã trên đoạn gen tương ứng.
 
-## 3.2. Các thụ thể của hormone progesterone
+### 3.2. Các thụ thể của hormone progesterone
 
-### 3.2.1. Thụ thể nhân hPR (human progesterone receptor)
+#### 3.2.1. Thụ thể nhân hPR (human progesterone receptor)
 
 Lộ trình tín hiệu của progesterone tại tế bào đích được thực hiện chủ yếu thông qua các thụ thể nhân hPR nằm bên trong tế bào.
 
@@ -1375,25 +1379,25 @@ Chú thích: AF-1: activation function; AF-2: activation function 2; DBD: DNA bi
 
 Như vậy, các tác động sinh lý của progesterone phụ thuộc hoàn toàn vào sự có mặt của các nhóm thụ thể progesterone hPRA và hPRB. Trên tử cung, đồng phân hPRA là cần thiết để chống lại sự tăng sinh nội mạc do estrogen và progesterone gây ra (thông qua hPRB). Sự cân bằng của 2 nhóm thụ thể này rất quan trọng cho hoạt động của progesterone cũng như ức chế sự co cơ trơn tử cung trong thai kỳ. Sự thay đổi theo hướng tăng biểu hiện hPRA và giảm biểu hiện hPRB đóng một vai trò then chốt để kích hoạt màng rụng (decidua) và bắt đầu tiến chuyển dạ (labor).
 
-## 3.2.2. Thụ thể màng mPR (membrane progesterone receptor)
+#### 3.2.2. Thụ thể màng mPR (membrane progesterone receptor)
 
 Thụ thể màng của progesterone tại các tế bào đích được phân loại thành 3 nhóm lần lượt là: mPR-alpha, mPR-beta và mPR-gamma. Hiện nay, chức năng sinh lý của các thụ thể này trong cơ thể vẫn đang được tiếp tục làm sáng tỏ.
 
 Các nghiên cứu gần đây cho thấy nhóm thụ thể mPR-alpha có vai trò quan trọng trong nhiều cơ quan trên đường sinh dục nữ như góp phần kích thích sự trưởng thành của tế bào trứng và điều hòa ngược lên sự bài tiết GnRH tại vùng hạ đồi. Trong khi đó, nhóm thụ thể mPR-beta lại có liên quan đến sự phát triển của các tế bào hạt trong phức hợp gò noãn (cumulus expansion). Cuối cùng, nhóm thụ thể mPR-gamma được ghi nhận có chức năng trong việc điều tiết hoạt động của các nhung mao trong vòi trứng, giúp cho sự vận chuyển noãn bào về phía tử cung.
 
-## 3.3. Cơ chế tác động của hormone progesterone tại mô đích
+### 3.3. Cơ chế tác động của hormone progesterone tại mô đích
 
 Tương tự như các hormone steroid khác trong cơ thể, progesterone cũng có 2 kiểu tác động là: tác động trên gen (genomic action) và tác động ngoài gen (nongenomic action), tùy vào vị trí của thụ thể đón nhận là thụ thể nhân hay thụ thể màng.
 
 Các tác động trên gen cần thời gian dài để có hiệu quả, trong khi các tác động ngoài gen chỉ diễn ra nhanh chóng sau vài phút.
 
-### 3.3.1. Các tác động trên gen (genomic action)
+#### 3.3.1. Các tác động trên gen (genomic action)
 
 Lộ trình tín hiệu tác động trên gen của progesterone là con đường tác động kinh điển qua thụ thể nhân hPRA và hPRB. Hormone progesterone thuộc nhóm steroid, tan trong lipid, nên có thể dễ dàng đi qua lớp phospholipid kép trên màng tế bào đích, gắn lên và dimer hóa các thụ thể nhân hPRB. Sau đó, phức hợp progesterone-thụ thể sẽ kết nối với DNA tại các vị trí PRE (progesterone responsive element), dẫn đến tháo xoắn các gen có liên.
 
 quan, thúc đẩy quá trình phiên mã và tổng hợp các protein mới, làm thay đổi chức năng của tế bào đích, điển hình nhất là làm phát triển các mạch xoắn và kích thích bài tiết dịch giàu glycogen của các tuyến từ cung ở nửa sau chu kỳ kinh nguyệt, chuẩn bị cho sự nuôi dưỡng hợp tử. Ngược lại, các thụ thể nhân hPRA có vai trò ức chế sự phiên mã các gen do hPRB chi phối, giúp cân bằng hoạt động của progesterone tại tử cung.
 
-### 3.3.2. Các tác động ngoài gen (non-genomic action) hay tác động không qua gen
+#### 3.3.2. Các tác động ngoài gen (non-genomic action) hay tác động không qua gen
 
 Các thụ thể nhân PR cũng có thể tạo ra tác động ngoài gen bằng cách gắn lên các protein có chứa vùng SH3, như enzyme Src kinase, dẫn đến kích hoạt lộ trình tín hiệu RAS/RAF/MAPK bên trong tế bào. Kết quả của con đường này cũng làm tăng phiên mã một số gen tương ứng trong nhân, nhưng xảy ra nhanh hơn so với tác động kiểu cổ điển.
 
@@ -1527,7 +1531,7 @@ Tác động không qua gen cũng có thể thể hiện qua các hoạt động
 2. Guyton Arthur C., Hall John E. Textbook of Medical Physiology, Elsevier Inc., China, 11th ed., 2006.
 3. Jie Cui, Yong Shen, and Rena Li. Estrogen synthesis and signaling pathways during ageing: from periphery to brain. Trends Mol Med. 2013; 19(3): 197–209.
 
-# TỪ ỐNG MÜLLER ĐẾN ĐƯỜNG SINH DỤC TRÊN Ở NGƯỜI NỮ
+## TỪ ỐNG MÜLLER ĐẾN ĐƯỜNG SINH DỤC TRÊN Ở NGƯỜI NỮ
 
 *Bùi Vô Minh Hoàng, Huỳnh Phượng Hải, Âu Nhựt Luân*
 
@@ -1627,7 +1631,7 @@ Cộng hưởng từ (Magnetic Resonance Imaging - MRI) hiện nay đã được
 4. T.W. Sadler. Langman's Medical Embryology. Nhà xuất bản Wolters Kluwer Health, $13^{\text{th}}$ edition, 2015.
 5. Gary C. Schoenwolf, Steven B. Bleyl, Philip R. Brauer, Philippa H. Francis-West. Larsen's Human Embryology. Nhà xuất bản Elsevier Saunders, $5^{\text{th}}$ edition, 2015.
 
-# CÂU HỎI TỰ LƯỢNG GIÁ
+## CÂU HỎI TỰ LƯỢNG GIÁ
 
 1. Để khảo sát về cấu trúc của tử cung bình thường và bệnh lý, chọn phương tiện khảo sát hình ảnh nào là *đầu tay*?
 
@@ -1776,12 +1780,12 @@ d. Là khuẩn hệ với hoạt động chính là sản xuất ra acid lactic 
 
 Đáp án: 1a, 2d, 3b, 4b, 5b, 6c, 7c, 8b, 9c, 10a, 11b, 12b, 13c, 14d, 15c, 16a, 17d, 18c, 19c, 20a.
 
-# Chương 2
-## Hệ sinh dục nam
+## Chương 2
+# Hệ sinh dục nam
 
 # GIẢI PHẪU, MÔ HỌC VÀ VAI TRÒ SINH LÝ CỦA HỆ SINH DỤC NAM
 
-Nguyễn Phước Vĩnh, Đặng Trần Quân, Đỗ Anh Toàn, Nguyễn Ngọc Thái, Ngô Xuân Thái
+# Nguyễn Phước Vĩnh, Đặng Trần Quân, Đỗ Anh Toàn, Nguyễn Ngọc Thái, Ngô Xuân Thái
 
 Mục tiêu bài giảng
 
@@ -1875,7 +1879,7 @@ b. Mạch máu và thần kinh
 
 - Thần kinh: Gồm các sợi tách từ đám rối thận, đám rối liên mạc treo và đám rối hạ vị đến chi phối cho tinh hoàn và đường tinh.
 
-### 1.1.3. Hệ thống ống
+#### 1.1.3. Hệ thống ống
 
 #### a. Các ống của tinh hoàn
 
@@ -1930,7 +1934,7 @@ Các thành phần chứa trong thừng tinh gồm:
 **Hình 2.7.**
 Tinh hoàn và thừng tinh.
 
-## 1.2. Mô học của tinh hoàn
+### 1.2. Mô học của tinh hoàn
 
 [Hình: Hệ sinh dục nam. Tinh hoàn và mào tinh (được vẽ theo tỷ lệ khác với các cấu trúc khác). Chú ý sự liên thông giữa các tiểu thùy tinh hoàn. Nhãn: Bàng quang, Tuyến tiền liệt, Bóng tinh quản, Túi tinh, Ống phóng tinh, Tuyến hành niệu đạo, Ống tinh, Ống mào tinh, Ống ra, Mào tinh, Trung thất tinh hoàn, Lưới tinh, Ống thẳng, Tinh mạc, Màng trắng, Tiểu thùy tinh hoàn, Quy đầu, Da quy đầu, Thể hang niệu đạo, Thể hang dương vật, Dương vật, Niệu đạo, Niệu đạo màng]
 
@@ -1942,7 +1946,7 @@ Mỗi tinh hoàn (testis) có bao mô liên kết đặc gọi là màng trắng
 
 Ngay từ khi hình thành, các tinh hoàn phát triển tiến ra phía ngoài phúc mạc, nằm trong thành sau phúc mạc. Tinh hoàn di chuyển trong thời kỳ trước sinh và cuối cùng treo lơ lửng bên trong bìu ở đầu cuối thừng tinh. Khi di chuyển về bìu, mỗi tinh hoàn mang theo một túi thanh mạc gọi là **tinh mạc** (tunica vaginalis) có xuất nguồn từ phúc mạc với lớp ngoài cùng là lá thành phúc mạc, lớp trong là lá tạng, bao phủ tinh mạc ở mặt trước và mặt bên của tinh hoàn. Bìu có chức năng quan trọng là giữ cho tinh hoàn ở nhiệt độ thấp hơn nhiệt độ ổ bụng.
 
-## 1.2.1. Các ống sinh tinh
+#### 1.2.1. Các ống sinh tinh
 
 **Tinh trùng** (spermatozoon) được tạo ra từ các ống sinh tinh. Mỗi tinh hoàn có 250-1.000 ống sinh tinh. Mỗi ống sinh tinh có biểu mô tầng hỗn hợp, đường kính khoảng 150-250 µm, chiều dài khoảng 30-70 cm. Tổng chiều dài của các ống sinh tinh của 1 tinh hoàn là khoảng 250 m. Các ống sinh tinh uốn lượn và có đầu nguồn kín. Ở đầu ra, lòng ống sinh tinh hẹp lại và tiếp nối với 1 đoạn ngắn gọi là **ống thẳng** (straight tubule, tubuli recti) nối ống sinh tinh với một mạng lưới các ống phức tạp gọi là **lưới tinh** (rete testis). Trung bình mỗi tinh hoàn có khoảng 10-20 **ống ra** (ductuli efferente) nối lưới tinh với đoạn đầu của **mào tinh** (epididymis).
 
@@ -2033,7 +2037,7 @@ Sự chuyển động của tinh trùng là kết quả của quá trình tươn
 
 **Hình 2.14.** Sự biệt hóa tinh tử và tinh trùng trưởng thành.
 
-## 1.2.2. Tế bào Sertoli
+#### 1.2.2. Tế bào Sertoli
 
 Các **tế bào Sertoli** (Sertoli cell) có vai trò quan trọng đối với hoạt động của tinh hoàn, có hình tháp cao và bao lấy một phần của các tế bào dòng tinh. Đáy tế bào dính vào màng đáy đơn, đỉnh tế bào thường lồi vào lòng ống sinh tinh. Dưới kính hiển vi quang học, ranh giới các tế bào Sertoli khó xác định do chúng có quá nhiều các nhánh bào tương bao quanh các tế bào dòng tinh. Các nghiên cứu dưới kính hiển vi điện tử cho thấy rằng các tế bào Sertoli có nhiều lưới nội bào không hạt, ít lưới nội bào hạt, bộ Golgi phát triển, nhiều ti thể và lysosom. Nhân dài, thường có dạng hình tam giác, nhiều nếp gấp và có hạt nhân rõ; nhân cho thấy có ít nhiễm sắc chất dị sắc.
 
@@ -2063,13 +2067,13 @@ Tế bào dạng cơ
 Tế bào nội mô
 Lòng mao mạch
 
-## 1.2.3. Mô kẽ
+#### 1.2.3. Mô kẽ
 
 Mô kẽ (interstitial tissue) tinh hoàn là nơi quan trọng sản xuất ra các androgen. Trong khoảng giữa các ống sinh tinh có mô liên kết, dây thần kinh, các mạch máu và mạch bạch huyết. Các mao mạch tinh hoàn có lỗ thủng, cho phép các đại phân tử đi qua tự do (như các protein máu). Hệ mạch bạch huyết phong phú nằm trong mô kẽ giải thích sự giống nhau giữa dịch kẽ và bạch huyết của tinh hoàn. Mô liên kết có nhiều loại tế bào như các nguyên bào sợi, các tế bào mô liên kết chưa biệt hóa, masto bào và các đại thực bào. Trong thời kỳ dậy thì, có thêm một số loại tế bào có dạng hình cầu hay đa diện, nhân ở giữa, bào tương ưa màu eosin và có nhiều giọt mỡ nhỏ; đây là các tế bào kẽ (interstitial cell) hay tế bào Leydig (Leydig cell), là tế bào của tinh hoàn có các đặc điểm hình thái của tế bào chế tiết steroid. Các tế bào kẽ chế tiết hormone testosterone có vai trò trong sự phát triển các biểu hiện hình thái giới tính nam thứ phát. Testosterone được tổng hợp bởi các men có trong ti thể và lưới nội bào không hạt, một thí dụ điển hình về sự phối hợp hoạt động của các bào quan.
 
 Mức độ hoạt động và số lượng tế bào kẽ phụ thuộc vào sự kích thích của hormone. Trong thời kỳ mang thai ở người, hormone hướng sinh dục của bánh nhau từ máu mẹ đi qua nhau vào máu con, kích thích nhiều tế bào kẽ của thai sản xuất ra các hormone androgen. Sự hiện diện của các hormone này cần thiết cho quá trình biệt hóa của bộ phận sinh dục ngoài nam. Các tế bào kẽ ở thai duy trì tình trạng biệt hóa đầy đủ cho đến tháng thứ tư của thai kỳ; sau đó chúng thoái triển cùng với việc giảm tổng hợp tetosterone. Các tế bào này ở trong tình trạng nghỉ (không hoạt động) trong suốt thời gian còn lại của thai kỳ và cho tới thời kỳ dậy thì, sau đó có sự tái tổng hợp testosterone do có đáp ứng với kích thích của LH của tuyến yên.
 
-## 1.3. Testosterone
+### 1.3. Testosterone
 
 **Testosterone được tổng hợp từ cholesterol, là steroid chính tạo ra bởi tinh hoàn.** Nhiều steroid C18, C19 và C21 cũng được sản xuất. Cholesterol phải được vận chuyển vào ti thể tế bào Leydig, sau đó cholesterol được men cắt chuỗi phụ chuyển thành pregnenolone. Ba nguồn chính của cholesterol trong tế bào Leydig: (1) bên ngoài, từ máu mang lipoprotein và chuyển hóa nội bộ thành phức hợp thụ thể cholesterol-lipoprotein, (2) tổng hợp từ axetat và (3) cholesterol este được lưu trữ trong các giọt lipid. Duy trì dự trữ cholesterol là một phần chức năng bình thường của tế bào Leydig; LH kích thích huy động cholesterol thông qua hoạt động esterase cholesterol. Pregnenolone được vận chuyển ra khỏi màng ti thể, vận chuyển vào lưới nội chất. Tại đây Pregnenolone được chuyển đổi thành testosterone. Testosterone khuếch tán qua màng tế bào và nằm trong dịch quanh tế bào và huyết tương bằng protein liên kết steroid.
 
@@ -2099,7 +2103,7 @@ Những thay đổi trong sản xuất testosterone trong cuộc sống con ngư
 
 Các đỉnh testosterone tương ứng với thời gian liên quan đến bốn sự kiện phát triển: (1) sự khác biệt và phát triển của tuyến sinh dục thai nhi, (2) tổ chức sơ sinh hoặc "nhấn mạnh" các mô đích phụ thuộc vào androgen, (3) nam tính của nam giới ở tuổi dậy thì và (4) việc duy trì sự tăng trưởng và chức năng của các cơ quan phụ thuộc androgen ở người lớn.
 
-## 1.4. Giảm phân
+### 1.4. Giảm phân
 
 Các tế bào sinh dưỡng tái tạo bằng cách phân bào, trong đó giống hệt nhau về mặt di truyền khi các tế bào con được hình thành. Tế bào sinh dục sao chép bằng phân bào giảm nhiễm, khi đó vật liệu di truyền được giảm đi một nửa để cho phép sinh sản.
 
@@ -2133,7 +2137,7 @@ Trong một nghiên cứu, 10% nam giới vô tinh không tắc có khiếm khuy
 
 Ngoài ra, trong số nam giới trưởng thành được sinh thiết tinh hoàn, sự tái tổ hợp bị lỗi quan sát thấy khoảng một nửa số trường hợp và cho thấy rằng sản xuất tinh trùng kém liên quan đến tái tổ hợp lỗi. Các biến thể của tái tổ hợp cũng có ý nghĩa đối với rối loạn nhiễm sắc thể tinh trùng.
 
-## 1.5. Mô học của mào tinh và ống dẫn tinh
+### 1.5. Mô học của mào tinh và ống dẫn tinh
 
 ### Các ống dẫn tinh bên ngoài tinh hoàn
 
@@ -2232,7 +2236,7 @@ Niệu đạo tuyến tiền liệt
 
 Niệu đạo tuyến tiền liệt nằm ở mặt trước tuyến tiền liệt dọc theo tuyến tiền liệt. Mào niệu đạo (urethral crest) trải dài phía trong từ đường giữa phía sau của niệu đạo tuyến tiền liệt và chạy dọc theo niệu đạo tuyến tiền liệt. Mào niệu đạo kéo dài đến trước cơ thắt tất cả các tuyến của tuyến tiền liệt được dẫn vào trong xoang tuyến tiền liệt, nằm dọc 2 bên mào niệu đạo. Lớp niêm của niêm mạc niệu đạo được tạo thành từ tế bào chuyển tiếp. Lớp tế bào chuyển tiếp này được mở rộng đến ống tuyến tiền liệt. Góc điểm giữa của niệu đạo tuyến tiền liệt 35 độ về phía trước và tách niệu đạo tuyến tiền liệt thành đoạn giải phẫu và chức năng. Đây được gọi là niệu đạo tuyến tiền liệt đoạn gần và đoạn xa. Góc này có thể dao động từ 0 đến 90 độ tùy thuộc vào giải phẫu thay đổi. Tất cả các thành phần tuyến của tuyến tiền liệt đổ vào niệu đạo qua góc này. Ụ núi được hình thành bởi sự mở rộng và nhô ra của mào niệu đạo từ thành sau. Nang nhỏ (utricular orifice) của tuyến tiền liệt là di tích của ống Müller. Hai lỗ nhỏ của hệ thống ống xuất tinh được đặt ở hai bên của lỗ utricular. Sau khi hình thành từ ống dẫn tinh và tinh hoàn, các ống xuất tinh di chuyển khoảng 2 cm qua tuyến tiền liệt bao quanh bởi cơ trơn, cho đến khi chúng mở ra ở đoạn xa niệu đạo tuyến tiền liệt.
 
-[Hình: 
+[Hình:
 - Tam giác bàng quang
 - Miệng niệu quản
 - Vòng niệu đạo (cổ bàng quang)
@@ -2290,7 +2294,7 @@ D2, serotonin ức chế. Các nơ-ron serotonergic được phân bố rộng r
 6. Alan J. Wein, Louis R. Kavoussi, Alan W. Partin và Craig A. Peters. Campbell-Walsh Urology. Nhà xuất bản Elsevier, 11th Edition, 2016.
 7. Junqueira's Basic Histology: Text and Atlas, 13th Edition.
 
-# NHIỄM SẮC THỂ Y
+## NHIỄM SẮC THỂ Y
 *Ấu Nhựt Luân, Trần Nhật Huy*
 
 Mục tiêu bài giảng
@@ -2427,7 +2431,7 @@ Người nữ 45,X khác người nam 46,XY ở chỗ người nữ 45,X không 
 1. Nussbaum. Thompson & Thompson Genetics in Medicine $8^{\text{th}}$ edition. Nhà xuất bản Elsevier, 2016.
 2. The human Y chromosome: the biological role of a "functional wasteland". Journal of Biomedicine and Biotechnology.
 
-# CÂU HỎI TỰ LƯỢNG GIÁ
+## CÂU HỎI TỰ LƯỢNG GIÁ
 
 1. Ở người nữ 46,XX chỉ có một nhiễm sắc thể X hoạt động, nhiễm sắc thể X thứ $2^\text{nd}$ bị bất hoạt bắt buộc. Ở người nam 46,XY nhiễm sắc thể X duy nhất luôn ở trạng thái hoạt động. Ở người nữ 45,X0 cũng có nhiễm sắc thể X duy nhất luôn ở trạng thái hoạt động. Tuy nhiên, người nữ 45,X0 lại mắc những khiếm khuyết thể chất-tâm thần mà người nam 46,XY không mắc? Quan sát này ủng hộ cho lý thuyết nào?
 
@@ -2582,7 +2586,7 @@ d. Các tinh nguyên bào bắt đầu tiến trình sinh tinh khi chúng chịu
 
 Đáp án: 1d, 2a, 3c, 4a, 5c, 6b, 7d, 8b, 9d, 10b, 11c, 12d, 13c, 14c, 15a, 16b, 17d, 18c, 19d, 20a.
 
-# Chương 3
+## Chương 3
 Tế bào đơn bội
 là những tế bào
 duy nhất sẵn sàng
@@ -2714,7 +2718,7 @@ Nếu vì một lý do nào đó, cơ chế đóng ZP sau khi tinh trùng xâm n
 
 **Zona pellucida có vai trò bảo vệ phôi và vai trò điều hòa dinh dưỡng cho phôi ở giai đoạn trước làm tổ.**
 
-Tế bào đơn bội là những tế bào duy nhất sẵn sàng thực hiện tiến trình sinh sản
+# Tế bào đơn bội là những tế bào duy nhất sẵn sàng thực hiện tiến trình sinh sản
 
 Trong những ngày đầu sau thụ tinh, khi đang được vận chuyển trong lòng ống dẫn trứng để vào đến buồng tử cung, phôi ở giai đoạn tiền làm tổ được bảo vệ bởi ZP.
 
@@ -2844,7 +2848,7 @@ Nguồn: embryology.ch.
 1. Beckmann. Obstetrics and gynecology. Hợp tác xuất bản với ACOG. Nhà xuất bản Wolters Kluwer Health, $7^{\text{th}}$ edition, 2014.
 2. Jerome F. Strauss III và Robert L Barbieri. Yen & Jaffe's reproductive endocrinology. Nhà xuất bản Saunders Elsevier, $6^{\text{th}}$ edition, 2010.
 
-# NHIỄM SẮC THỂ VÀ SỰ LỆCH LẠC VỀ DI TRUYỀN
+## NHIỄM SẮC THỂ VÀ SỰ LỆCH LẠC VỀ DI TRUYỀN
 Bùi Võ Minh Hoàng
 
 Mục tiêu bài giảng
@@ -2887,7 +2891,7 @@ Vì vậy, bất thường nhiễm sắc thể có ảnh hưởng quan trọng d
 
 > Bất thường nhiễm sắc thể được chia thành bất thường về số lượng và bất thường về cấu trúc.
 
-### 2.1.1. Bất thường số lượng nhiễm sắc thể
+#### 2.1.1. Bất thường số lượng nhiễm sắc thể
 
 Bất thường số lượng nhiễm sắc thể là thay đổi số lượng của bộ 46 nhiễm sắc thể. Bất thường số lượng nhiễm sắc thể có thể được chia thành: đa bội và lệch bội.
 
@@ -2934,7 +2938,7 @@ Nguồn: Human and Molecular Genetics, 4th edition.
 
 - Thể chuyển đoạn giữa hai nhiễm sắc thể 21 cũng có thể gặp ở trẻ mắc hội chứng Down. Trong trường hợp này, bố hoặc mẹ sẽ là người mang thể chuyển đoạn 21/21, khi đó tất cả tinh trùng hoặc trứng sẽ chứa cả hai nhiễm sắc thể 21 hoặc không chứa nhiễm sắc thể 21 nào. Ở tình huống này, nguy cơ sinh trẻ mắc hội chứng Down rất cao.
 
-## 2.1.2. Bất thường cấu trúc nhiễm sắc thể
+#### 2.1.2. Bất thường cấu trúc nhiễm sắc thể
 
 > Bất thường cấu trúc nhiễm sắc thể do hậu quả của **đứt gãy nhiễm sắc thể**. Các đoạn đứt gãy sau đó được nối lại với nhau không đúng như cũ.
 
@@ -3319,7 +3323,7 @@ Phôi dâu, khi đến cửa ngõ vào tử cung sẽ dừng lại, chờ tác �
 
 Nguồn: liberalvaluesblog.com.
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 
 1. Jerome F. Strauss III và Robert L. Barbieri. Yen & Jaffe's reproductive endocrinology. Nhà xuất bản Saunders Elsevier, $6^{\text{th}}$ edition, 2010.
 2. Beckmann. Obstetrics and gynecology. Hợp tác xuất bản với ACOG. Nhà xuất bản Wolters Kluwer Health, $7^{\text{th}}$ edition, 2014.
@@ -3335,18 +3339,18 @@ a. Các bào quan trong bào tương của noãn bào.
 b. Vật chất di truyền ngoài nhân của noãn bào.
 c. Vật chất di truyền trong nhân của noãn bào.
 d. Vật chất di truyền nói chung của noãn bào.
-3. Chuỗi hemoglobin $\beta$ dài $146$ aa. Tại mRNA mã hóa Hb $\beta$, codon $^{39}\text{CAG}$ mã hóa Gln. Trên lâm sàng, thường thấy có kiểu một đột biến điểm ở codon này, với C bị thay bằng U, tạo codon $^{39}\text{UAG}$. Hệ quả sẽ ra sao?
+3. Chuỗi hemoglobin $\beta$ dài 146 aa. Tại mRNA mã hóa Hb $\beta$, codon $^{39}\text{CAG}$ mã hóa Gln. Trên lâm sàng, thường thấy có kiểu một đột biến điểm ở codon này, với C bị thay bằng U, tạo codon $^{39}\text{UAG}$. Hệ quả sẽ ra sao?
 a. Không ảnh hưởng đến cấu trúc, chức năng của globin.
-b. Tạo $1$ “globin” khác với chuỗi $\beta$ globin ở $108$ aa cuối.
-c. Tạo $1$ “globin” khác với chuỗi $\beta$ với $^{39}\text{Gln}$ bị thay thế.
+b. Tạo 1 “globin” khác với chuỗi $\beta$ globin ở 108 aa cuối.
+c. Tạo 1 “globin” khác với chuỗi $\beta$ với $^{39}\text{Gln}$ bị thay thế.
 d. Phenotype Thalassemia không có chuỗi hemoglobin $\beta$.
-4. Chuỗi hemoglobin $\beta$ dài $146$ aa. Tại mRNA mã hóa Hb $\beta$, có các codon $...^{15}\text{UGG-GGC-AAG-GUG-AAC}^{19}...$ Một số cá thể có đột biến mất một G ở codon $16$, tạo ra $...^{15}\text{UGG-GCA-AGG-UGA}^{18}$. Hệ quả sẽ ra sao?
+4. Chuỗi hemoglobin $\beta$ dài 146 aa. Tại mRNA mã hóa Hb $\beta$, có các codon $...^{15}\text{UGG-GGC-AAG-GUG-AAC}^{19}...$ Một số cá thể có đột biến mất một G ở codon 16, tạo ra $...^{15}\text{UGG-GCA-AGG-UGA}^{18}$. Hệ quả sẽ ra sao?
 a. Không ảnh hưởng đến cấu trúc, chức năng của hemoglobin.
-b. Phenotype Thalassemia $\beta^{+}$ với amino acid $16$ bị thay thế.
+b. Phenotype Thalassemia $\beta^{+}$ với amino acid 16 bị thay thế.
 c. Phenotype Thalassemia không có chuỗi hemoglobin $\beta$.
-d. Tạo $1$ “globin” khác với chuỗi $\beta$ globin ở $131$ aa cuối.
+d. Tạo 1 “globin” khác với chuỗi $\beta$ globin ở 131 aa cuối.
 5. Liên quan đến tiến trình nguyên phân của các tế bào nguồn dòng noãn, phát biểu nào là chính xác?
-a. Ở buồng trứng sơ khai, tiến trình này xảy ra mạnh mẽ, rồi chấm dứt đột ngột và vĩnh viễn ở phôi $8$ tuần.
+a. Ở buồng trứng sơ khai, tiến trình này xảy ra mạnh mẽ, rồi chấm dứt đột ngột và vĩnh viễn ở phôi 8 tuần.
 b. Ở buồng trứng của trẻ gái dậy thì, tiến trình này sẽ được khôi phục lại sau một thời gian dài tạm nghỉ.
 
 c. Ở buồng trứng của người nữ tiền mãn kinh, tiến trình này diễn ra chậm chạp, bù đắp cho apoptosis.
@@ -3444,7 +3448,7 @@ d. Ở buồng trứng của người nữ tiền mãn kinh, vẫn diễn ra ti�
 
 Đáp án: 1d, 2a, 3d, 4c, 5a, 6b, 7d, 8d, 9a, 10d, 11b, 12c, 13c, 14d, 15a, 16c, 17b, 18b, 19d, 20c.
 
-# Chương 4
+## Chương 4
 # Vai trò cốt lõi của hệ trục hạ đồi – tuyến yên – buồng trứng trong sự sinh sản ở loài người
 
 # HẠ ĐỒI VÀ TUYẾN YÊN
@@ -3490,7 +3494,7 @@ Như vậy, trong một chu kỳ kinh nguyệt bình thường, trung tâm “to
 
 **Hình 4.3.** Sự phát triển của vùng hạ đồi trong bào thai ở bé gái (trái) và bé trai (phải).
 
-## 1.3. Sự truyền tín hiệu từ hạ đồi đến tuyến yên
+### 1.3. Sự truyền tín hiệu từ hạ đồi đến tuyến yên
 Vùng hạ đồi - tuyến yên được cung cấp máu từ hai động mạch: động mạch yên trên (superior hypophyseal artery) và động mạch yên dưới (inferior hypophyseal artery). Động mạch yên trên tạo thành mạng lưới mao mạch thứ nhất, sau đó hội tụ lại thành mạch cửa dài (long hypophyseal portal vessel) chạy xuống cuống yên, đổ vào xoang máu tại thùy trước, thay vì mang máu về tim như ở các mạch máu khác. Động mạch yên dưới cung cấp máu cho thùy sau tuyến yên, tạo thành mạng lưới mao mạch thứ hai, sau đó hội tụ lại thành mạch cửa ngắn (short hypophyseal portal vessel), cũng đổ vào xoang máu tại thùy trước. Hệ thống cung cấp máu đặc biệt này được gọi là tuần hoàn cửa tuyến yên (hypophyseal portal circulation).
 
 > Các nơron vùng hạ đồi khi bị kích thích sẽ bài tiết các hormone vào hệ tuần hoàn cửa.
@@ -3507,33 +3511,33 @@ Tuyến yên tuyến và tuyến yên thần kinh có nguồn gốc phôi học 
 
 Thùy trước bao gồm nhiều dòng tế bào tuyến khác biệt về mô học, có khả năng tự tổng hợp và bài tiết hormone vào các xoang máu, từ đó vào hệ thống tĩnh mạch cơ thể. Hiện nay, người ta đã xác định được năm loại tế bào chính sản sinh ra sáu loại hormone tương ứng của tuyến yên trước, bao gồm: tế bào “corticotroph” tiết ACTH, tế bào “thyrotroph” tiết TSH, tế bào “somatotroph” tiết GH, tế bào “lactotroph” tiết PRL, tế bào “gonadotroph” tiết FSH và LH. Các tế bào này không có thần kinh phân bố, do vậy không chịu sự kiểm soát trực tiếp từ hệ thần kinh. Thay vào đó, các neuron vùng hạ đồi sẽ điều hòa hoạt động bài tiết tại tuyến yên trước bằng hình thức liên lạc thể dịch thông qua nhóm hormone điều hòa “hypophysiotropic”. Các túi chứa nhóm hormone điều hòa từ vùng hạ đồi được dự trữ lại tại các đầu tận sợi trục thần kinh, gần mạng lưới mạch cửa (portal vessel) trong vùng cuống yên.
 
-## 2.2. Hormone của tuyến yên: FSH và LH
+### 2.2. Hormone của tuyến yên: FSH và LH
 
 > Cả hai hormone FSH và LH đều có chức năng điều hòa hoạt động sinh sản và phát triển giới tính.
 
 Hormone FSH điều hòa các quá trình: phát triển, tăng trưởng và dậy thì của cơ thể con người. Sau tuổi trưởng thành, ở cả nam và nữ, FSH có vai trò kích thích sự trưởng thành của các tế bào mầm sinh dục (germ cells) và phối hợp đồng bộ với LH để điều hòa hoạt động của hệ sinh sản. Trên buồng trứng, trong các chu kỳ kinh nguyệt hàng tháng, hormone FSH có vai trò kích thích sự chọn lọc và trưởng thành của nang noãn, đặc biệt ảnh hưởng đến chức năng của các tế bào hạt bao quanh noãn bào (granulosa cells); còn hormone LH có vai trò hỗ trợ các tế bào vỏ nằm ở phía ngoài cùng của nang noãn (theca cells). Các tế bào vỏ cung cấp tiền chất androstenedione (androgen) cho sự tổng hợp hormone estradiol (estrogen) diễn ra tại các tế bào hạt. Ngoài ra, đỉnh tiết của hormone LH vào giữa chu kỳ kinh (ngày thứ 14) chính là tác nhân dẫn đến hiện tượng rụng trứng (ovulation), cũng như sự hình thành và phát triển hoàng thể (corpus luteum) từ phần còn lại của nang noãn.
 
-## 2.3. Vai trò của GnRH trong việc kiểm soát hoạt động tuyến yên
+### 2.3. Vai trò của GnRH trong việc kiểm soát hoạt động tuyến yên
 
 GnRH là một hormone decapeptide thuộc vùng hạ đồi, có 10 acid amin (Glu - His - Tryp - Ser - Tyr - Gly - Leu - Arg - Pro - Gly). GnRH được bài tiết ngắt quãng thành nhịp từ 4-8 lần trong 24 giờ, mỗi lần kéo dài khoảng ít phút. Cường độ kích thích của hormone này phụ thuộc vào hai yếu tố: tần số của chu kỳ bài tiết và số lượng GnRH được tiết ra trong mỗi chu kỳ. Do đó, sự bài tiết LH từ tuyến yên trước cũng có chu kỳ theo GnRH. Chính vì sự liên quan chặt chẽ này nên GnRH còn được gọi là hormone giải phóng LH, viết tắt là LHRH. Trong khi đó, sự bài tiết FSH chỉ thay đổi nhẹ theo nhịp phóng thích hàng ngày của GnRH, nghĩa là FSH chủ yếu đáp ứng với sự thay đổi dài hạn của GnRH.
 
-## 2.4. Sự vận chuyển FSH và LH từ tuyến yên đến tuyến sinh dục
+### 2.4. Sự vận chuyển FSH và LH từ tuyến yên đến tuyến sinh dục
 
 Cả hai hormone FSH và LH đều có bản chất hóa học là glycoprotein, được vận chuyển theo đường máu đến buồng trứng. Chúng tác động trên các tuyến sinh dục (buồng trứng) thông qua nhóm thụ thể liên kết protein G, hoạt hóa enzyme adenyl cyclase tạo ra chất truyền tin thứ hai là cAMP. Sau đó, cAMP hoạt hóa enzyme protein kinase A, gây phosphory hóa các enzyme khác trong tế bào, kết quả là kích thích quá trình sản sinh giao tử và làm tăng bài tiết các hormone sinh dục.
 
-# 3. BUỒNG TRỨNG LÀ CƠ QUAN ĐÍCH CỦA CÁC GONADOTROPIN TỪ TUYẾN YÊN
+## 3. BUỒNG TRỨNG LÀ CƠ QUAN ĐÍCH CỦA CÁC GONADOTROPIN TỪ TUYẾN YÊN
 
-## 3.1. Buồng trứng là cơ quan đích của FSH và LH
+### 3.1. Buồng trứng là cơ quan đích của FSH và LH
 
 Cặp hormone FSH và LH từ tuyến yên trước có vai trò kiểm soát các hoạt động của buồng trứng theo chu kỳ hàng tháng, đồng thời kích thích sự tổng hợp các hormone sinh dục nữ là estrogen và progesterone.
 
-## 3.2. FSH là hormone kích thích sự chọn lọc và phát triển nang noãn
+### 3.2. FSH là hormone kích thích sự chọn lọc và phát triển nang noãn
 
 Tế bào hạt và tế bào vỏ tại các nang có hốc đã được chiêu mộ từ trước sẽ phát triển các thụ thể tương ứng dành cho FSH và LH. Từ thời điểm này, sự phối hợp giữa FSH và LH là trở nên cần thiết cho hoạt động của buồng trứng, tuy nhiên FSH chiếm vai trò ưu thế hơn trong sự chọn lọc và phát triển các nang noãn.
 
 Dưới tác động của LH, các tế bào vỏ sẽ tăng sinh và tạo ra tiền chất androstenedione cung cấp cho các tế bào hạt. Dưới tác động của FSH, các tế bào hạt cũng tăng sinh và tiến hành chuyển đổi androstenedione thành hormone estradiol. Để tồn tại, các nang được chiêu mộ sẽ cạnh tranh nhau nguồn FSH từ tuyến yên. Cuối cùng, nang noãn nào có nhiều thụ thể với FSH nhất sẽ phát triển thành nang tiền rụng trứng, các nang còn lại đều đi vào tiến trình thoái hóa. Chính vì điều này, FSH còn được xem là hormone giải cứu nang noãn.
 
-## 3.3. LH là hormone kích thích sự rụng trứng và duy trì hoàng thể
+### 3.3. LH là hormone kích thích sự rụng trứng và duy trì hoàng thể
 
 Mức độ phóng thích hormone LH từ tuyến yên trước biến đổi theo từng giai đoạn trong cuộc đời người phụ nữ và luôn có sự tương quan chặt chẽ với mô hình bài tiết GnRH tại vùng hạ đồi. Vào thời kỳ sơ sinh, LH được sản sinh với mức thấp và không có hiện tượng "phóng thích thành nhịp", do đó tại buồng trứng, sự phát triển nang noãn không diễn ra và sự bài tiết estradiol cũng không đáng kể. Đến tuổi dậy thì, LH bắt đầu phóng thích thành từng nhịp ngắt quãng trong lúc ngủ, kèm theo sự gia tăng một cách không đồng bộ quá trình phát triển nang noãn và sự bài tiết estradiol. Sau đó, trong độ tuổi sinh sản, nhịp phóng thích LH diễn ra liên tục trong suốt 24 giờ, đồng thời có sự biến thiên nồng độ LH đều đặn theo chu kỳ kinh nguyệt hằng tháng, đạt đỉnh cao nhất vào thời điểm ngay trước rụng trứng (giữa kỳ kinh). Sau tuổi mãn kinh, buồng trứng tiết ra rất ít estradiol và inhibin B, làm mất đi sự ức chế ngược lên trục hạ đồi - tuyến yên, do đó sự phóng thích LH luôn được duy trì ở mức cao.
 
@@ -3545,7 +3549,7 @@ Trong mỗi chu kỳ kinh nguyệt, khi nang tiền rụng trứng xuất hiện
 
 Lưu ý sự phóng thích LH thành nhịp bắt đầu xảy ra ở tuổi dậy thì.
 
-## 3.4. Sự điều hòa ngược của buồng trứng lên tuyến yên trước và vùng hạ đồi
+### 3.4. Sự điều hòa ngược của buồng trứng lên tuyến yên trước và vùng hạ đồi
 
 **Sơ đồ: Điều hòa hoạt động của buồng trứng thông qua trục hạ đồi - tuyến yên trước**
 - Vùng hạ đồi --> (1) GnRH --> (2) FSH và LH --> (3) Tăng nhẹ nồng độ estradiol --> Phát triển nang noãn --> Nang chín --> (6) Rụng trứng --> Hoàng thể --> (8) Estradiol, Progesterone, Inhibin --> (Ức chế ngược về Vùng hạ đồi và Tuyến yên)
@@ -3632,7 +3636,7 @@ Cả hai LH và FSH đều bao gồm các tiểu đơn vị alpha và beta, tron
 
 Trong tuần hoàn, LH kích thích tạo ra steroid bên trong của các tế bào Leydig bằng cách thúc đẩy ti thể chuyển đổi cholesterol thành pregnenolone và testosterone. FSH thì gắn kết với các tế bào Sertoli và màng tế bào sinh tinh trong tinh hoàn và kích thích sự tăng trưởng ống sinh tinh trong sự hình thành và phát triển của quá trình sinh tinh kể từ lúc dậy thì. Cả hai FSH và LH đều gắn kết với thụ thể màng tế bào và hoạt hóa men adenylate cyclase, từ đó làm tăng chu trình cyclic adenosine-mono-phosphate (cAMP). Prolactin cũng được sản xuất và phóng thích từ thùy trước tuyến yên và có thể ảnh hưởng lên trục hạ đồi-tuyến yên-tuyến sinh dục và sự sinh sản. Prolactin kích thích quá trình tạo sữa ở phụ nữ khi mang thai. Nó còn có tác động như androgen lên sự phát triển và bài tiết của các tuyến sinh dục ở nam giới. Duy trì nồng độ prolactin có thể quan trọng trong việc duy trì ham muốn tình dục (libido). Sự gia tăng prolactin làm mất sự phóng thích theo nhịp của gonadotropin thông qua sự tác động lên chu trình phóng thích GnRH. Quan trọng hơn là sự gia tăng prolactin có thể là bằng chứng của một adenoma tiết prolactin (prolactinoma) và đòi hỏi cần làm thêm các xét nghiệm bổ sung.
 
-## 6.2.3. Tinh hoàn
+#### 6.2.3. Tinh hoàn
 
 Chức năng sinh sản bình thường ở nam giới đòi hỏi tinh hoàn phải đảm bảo cả hai chức năng nội tiết (sản xuất steroid) và ngoại tiết (sản xuất tinh trùng). Cả hai chức năng này đều chịu sự kiểm soát của trục hạ đồi - tuyến yên -tuyến sinh dục. Quá trình sản xuất steroid xảy ra ở khoảng mô đệm, nơi tập trung các tế bào Leydig. Quá trình sinh tinh xảy ra ở các ống sinh tinh được hỗ trợ bởi tế bào Sertoli.
 
@@ -3668,7 +3672,7 @@ Activin là protein petide với cấu trúc tương đồng với yếu tố t�
 3. Alan J. Wein, Louis R. Kavoussi, Alan W. Partin và Craig A. Peters. Campbell-Walsh Urology. Nhà xuất bản Elsevier, 11th Edition, 2016.
 4. Jack McAninch và Tom F. Lue. Smith and Tanagho's General Urology. Nhà xuất bản McGraw-Hill Medical, 18th Edition, 2012.
 
-# TUYẾN SINH DỤC NỘI TIẾT
+## TUYẾN SINH DỤC NỘI TIẾT
 
 *Lê Quốc Tuấn, Đỗ Thị Ngọc Mỹ, Âu Nhựt Luân, Nguyễn Thành Tuân*
 
@@ -3695,17 +3699,17 @@ Như vậy, 2 nhóm tế bào vỏ và hạt tại nang noãn có mối quan h�
 
 Mức độ tổng hợp estrogen thay đổi theo từng giai đoạn cuộc đời, cao nhất vào độ tuổi sinh sản và giảm dần từ thời kỳ tiền mãn kinh trở đi. Trong một chu kỳ kinh nguyệt bình thường, estradiol có 2 đỉnh tiết: một ở thời điểm trước rụng trứng (lúc kích thước nang noãn đạt mức cực đại) và một ở giữa pha hoàng thể (lúc hoàng thể hoạt động mạnh nhất).
 
-## 1.2. Hai phản hồi của estrogen lên tuyến yên trước
+### 1.2. Hai phản hồi của estrogen lên tuyến yên trước
 
 Các hormone của buồng trứng có 2 chức năng chủ yếu là: (1) tác động lên các cơ quan đích trên đường sinh dục nữ, dẫn đến những biến đổi tương ứng xảy ra trong chu kỳ kinh nguyệt; và (2) phản hồi ngược lên vùng hạ đồi - tuyến yên, góp phần điều hòa hoạt động của trục nội tiết sinh sản trong cơ thể. Phản hồi của estrogen lên vùng tuyến yên bao gồm 2 kiểu: (1) phản hồi ngược âm tính diễn ra trong pha nang noãn và pha hoàng thể và phản hồi ngược dương tính diễn ra tại thời điểm trước rụng trứng.
 
-## 1.3. Phản hồi ngược âm tính lên tuyến yên trước
+### 1.3. Phản hồi ngược âm tính lên tuyến yên trước
 
 Trong pha nang noãn, estradiol tạo ra phản hồi ngược thứ nhất, có chức năng ức chế lên tuyến yên trước (negative-feedback effect), đóng vai trò quan trọng trong sự sụt giảm nồng độ FSH và LH trong huyết tương
 
 Bên cạnh đó, các tế bào hạt tại buồng trứng cũng chế tiết hormone inhibin B, góp phần cùng với estradiol tạo ra hoạt động điều hòa ngược âm tính lên sự phóng thích FSH. Điều này tạo động lực cho sự tranh giành FSH một cách khốc liệt giữa các nang noãn tham gia chiêu mộ trong mỗi chu kỳ kinh nguyệt, quyết định sự tồn tại và trưởng thành đến giai đoạn cuối cùng chỉ xảy ra trên một nang noãn duy nhất.
 
-## 1.4. Phản hồi ngược dương tính lên tuyến yên trước
+### 1.4. Phản hồi ngược dương tính lên tuyến yên trước
 
 Tại thời điểm trước rụng trứng, khi nồng độ estradiol đạt đến ngưỡng cao nhất trong chu kỳ kinh, nó sẽ tạo ra phản hồi ngược thứ hai, có chức năng kích thích lên trung tâm “surge” tại vùng hạ đồi.
 
@@ -3730,7 +3734,7 @@ OC: optic chiasma.
 
 Progesterone thuộc nhóm hormone steroid (tan trong lipid), được tổng hợp chủ yếu tại hoàng thể và nhau thai. Nồng độ progesterone trong huyết tương luôn ở mức thấp đối với trẻ em và phụ nữ sau mãn kinh. Trong một chu kỳ kinh nguyệt bình thường, nồng độ progesterone tương đối thấp ở giai đoạn trước rụng trứng, được bài tiết tăng dần bắt đầu từ lúc thành lập hoàng thể và chỉ có một đỉnh tiết cao nhất vào giữa pha hoàng thể. Nếu có thai, hormone hCG (human chorionic gonadotropin) được giải phóng để duy trì sự tồn tại của hoàng thể, cũng như mức bài tiết của progesterone. Trong thời gian từ tuần 7 đến tuần 9 của thai kỳ, nhau bắt đầu làm việc thay thế cho hoàng thể (luteal-placental shift), dẫn đến sự tăng cao nồng độ progesterone, có thể đạt từ 100-200 ng/ml. Vào cuối thai kỳ, hiện tượng sụt giảm nồng độ progesterone chính là điểm mấu chốt để khởi đầu cho quá trình chuyển dạ. Sau khi sổ nhau và trong toàn bộ thời gian cho con bú, nồng độ progesterone huyết tương trở lại ở mức rất thấp.
 
-## 2.2. Phần hồi của progesterone lên tuyến yên trước
+### 2.2. Phần hồi của progesterone lên tuyến yên trước
 
 Trong pha hoàng thể, buồng trứng bài tiết chủ yếu là hormone progesterone, kèm theo một lượng ít hơn của estradiol và inhibin A. Các hormone này đều có chức năng điều hòa ngược âm tính lên vùng hạ đồi - tuyến yên, gây ức chế lên hoạt động phóng thích LH và FSH.
 
@@ -4068,9 +4072,9 @@ Chỉ có một chu kỳ là có thể quan sát được. Đó là chu kỳ đa
 [Hình: Các chu kỳ buồng trứng nối tiếp nhau.]
 Nguồn: embryology.med.unsw.edu.au
 
-# 4. TESTOSTERONE
+## 4. TESTOSTERONE
 
-## 4.1 Testosterone, tế bào Sertoli và Leydig (xem thêm chương 2)
+### 4.1 Testosterone, tế bào Sertoli và Leydig (xem thêm chương 2)
 
 **Sơ đồ: Hình 4.22. Các thành phần của trục hạ đồi – tuyến yên – tuyến sinh dục và các con đường phản hồi của các hormone.**
 - Các trung tâm cao hơn --> Opioids, Catecholamines
@@ -4130,7 +4134,7 @@ Tinh trùng khi còn trong tinh hoàn thì chưa có khả năng kết hợp v�
 
 5. Jerome F. Strauss III và Robert L. Barbieri. Yen & Jaffe's reproductive endocrinology. Nhà xuất bản Saunders Elsevier, $6^{\text{th}}$ edition, 2010.
 
-# CÂU HỎI TỰ LƯỢNG GIÁ
+## CÂU HỎI TỰ LƯỢNG GIÁ
 
 1. Phương cách nào dưới đây khá dĩ cho biết tổng số lượng nang noãn nguyên thủy ở buồng trứng?
 a. Khảo sát tiêu bản vỏ buồng trứng dưới kính hiển vi.
@@ -4246,10 +4250,10 @@ d. Không ảnh hưởng đến sinh tinh.
 
 Đáp án: 1a, 2b, 3b, 4a, 5d, 6d, 7d, 8b, 9d, 10d, 11c, 12b, 13a, 14b, 15c, 16a, 17a, 18d, 19c, 20b.
 
-# Chương 5
+## Chương 5
 Những đặc trưng của đối thoại hóa học và miễn dịch giữa phôi và nội mạc tử cung trong quá trình làm tổ
 
-# KHÁI NIỆM VỀ "CỬA SỔ LÀM TỔ"
+## KHÁI NIỆM VỀ "CỬA SỔ LÀM TỔ"
 
 Bùi Võ Minh Hoàng, Trần Nguyễn Quốc Vương, Âu Nhựt Luân, Đỗ Thị Ngọc Mỹ
 
@@ -4330,7 +4334,7 @@ Cửa sổ làm tổ
 - Hợp bào nuôi
 
 > **Hình 5.3.** Cửa sổ làm tổ là giai đoạn duy nhất mà phôi có thể làm tổ.
-> 
+>
 > Nguồn: kup.at.
 
 Tại nội mạc tử cung ở thời điểm cửa sổ làm tổ, có sự hiện diện của các tế bào pinopode. Thời gian xuất hiện và tồn tại của các pinopode rất ngắn, chỉ khoảng 5 ngày. Pinopode có vai trò quan trọng trong đối thoại giữa phôi và nội mạc tử cung trước làm tổ.
@@ -4679,7 +4683,7 @@ Kể từ khi nhìn thấy được trên siêu âm, ta gọi là người phụ
 1. Jerome F. Strauss III và Robert L. Barbieri. Yen & Jaffe's reproductive endocrinology. Nhà xuất bản Saunders Elsevier, 6th edition, 2010.
 2. Beckmann. Obstetrics and gynecology. Hợp tác xuất bản với ACOG. Nhà xuất bản Wolters Kluwer Health, 7th edition, 2014.
 
-# CÂU HỎI TỰ LƯỢNG GIÁ
+## CÂU HỎI TỰ LƯỢNG GIÁ
 
 1. Trong các phát biểu sau đây về điều kiện cần và đủ để phôi có thể làm tổ thành công, phát biểu nào là chính xác?
    a. Điều kiện cần và đủ để một phôi làm tổ thành công là nội mạc có một transcriptome phù hợp.
@@ -4799,8 +4803,8 @@ Kể từ khi nhìn thấy được trên siêu âm, ta gọi là người phụ
 
 Đáp án: 1a, 2d, 3d, 4b, 5c, 6c, 7d, 8b, 9d, 10a, 11b, 12a, 13c, 14b, 15b, 16c, 17d, 18b, 19a, 20d.
 
-# Chương 6
-## Sự phát triển của phôi giai đoạn sớm: những vấn đề về di truyền và thượng di truyền
+## Chương 6
+# Sự phát triển của phôi giai đoạn sớm: những vấn đề về di truyền và thượng di truyền
 
 # SỰ PHÁT TRIỂN PHÔI GIAI ĐOẠN SỚM: VẤN ĐỀ THƯỢNG DI TRUYỀN
 
@@ -4827,13 +4831,13 @@ Thượng di truyền có nhiều cơ chế phân tử khác nhau có thể làm
 
 Nguồn: www.whatisepigenetics.com.
 
-## 1.1. Methyl hóa DNA
+### 1.1. Methyl hóa DNA
 
 Sự methyl hóa DNA xảy ra khi những nhóm methyl được gắn thêm vào phân tử DNA. Quá trình này có thể làm thay đổi hoạt động của một phần DNA mà không làm thay đổi trình tự. Khi sự methyl hóa DNA xảy ra ở vùng khởi động gen (gene promoter) sẽ gây ức chế quá trình phiên mã. Sự methyl hóa DNA là cần thiết cho sự phát triển bình thường ở các loài động vật có vú và thường gắn liền với một số tiến trình quan trọng như in dấu hệ gen (genomic imprinting), bất hoạt nhiễm sắc thể X, sự lão hóa và sự sinh ung.
 
 Sự methyl hóa xảy ra chủ yếu trên cytosine trong dinucleotide CG hay còn gọi là CpG ($5'$-C-phosphate-G-$3'$), với ba pha: thiết lập (de novo), duy trì và khử methyl hóa.
 
-### 1.1.1. De novo methyl hóa DNA
+#### 1.1.1. De novo methyl hóa DNA
 
 Methyl hóa cytosine xảy ra do tương tác giữa các DNA methyltransferases (DNMT3A, DNMT3B và DNMT3L) chuyển nhóm methyl của S-adenosyl-L-methionine sang vị trí carbon số 5 trên vòng pyrimidine của cytosine trong dinucleotide CpG để hình thành 5-methylcytosine (5mC).
 
@@ -4843,9 +4847,9 @@ Sự methyl hóa có thể ảnh hưởng đến quá trình phiên mã của ge
 
 Hầu hết các vị trí CpG của chuỗi DNA đều bị methyl hóa, ngoại trừ các đảo CpG (vùng DNA dài hơn 200 bp và có dinucleotide CpG chiếm hơn 50%) trong các mô dòng mầm và các đảo CpG gần vùng khởi động gen ở các tế bào sinh dưỡng vẫn chưa bị methyl hóa. Điều này giúp cho biểu hiện gen vẫn bình thường. Chỉ khi đảo CpG gần vùng khởi động gen bị methyl hóa sẽ làm gián đoạn biểu hiện gen.
 
-### 1.1.2. Duy trì methyl hóa DNA
+#### 1.1.2. Duy trì methyl hóa DNA
 
-[Hình: 
+[Hình:
 - A DNA methylation DNMT Cytosine $\text{NH}_2$ N N H O --> MeC $\text{NH}_2$ N N H O CH
 - B chDNMT CH 5' -- CGCGCG -- 3' 3' -- GCGCGC -- 5' --> De novo methylation --> CH 5' -- CGCGCG -- 3' 3' -- GCGCGC -- 5' mDNMT CH --> Maintenance methylation
 ]
@@ -4860,7 +4864,7 @@ Hầu hết các vị trí CpG của chuỗi DNA đều bị methyl hóa, ngoạ
 
 Khác với DNMT3A và DNMT3B có vai trò trong de novo methyl hóa DNA, DNMT1 chỉ thực hiện methyl hóa trên DNA có 1 mạch đơn đã được methyl hóa. DNMT1 định vị ở chạc ba sao chép DNA (replication fork) để gắn vào DNA mới tổng hợp và tiến hành methyl hóa y như kiểu methyl hóa trên bản DNA gốc trước khi hoàn tất nhân bản DNA. Ngoài ra DNMT1 cũng có khả năng sửa chữa lỗi trong quá trình methyl hóa DNA. Như vậy DNMT1 giúp duy trì kiểu methyl hóa DNA trong một dòng tế bào.
 
-## 1.1.3. Khử methyl hóa DNA
+#### 1.1.3. Khử methyl hóa DNA
 
 Tiến trình loại nhóm methyl khỏi DNA là cần thiết cho quá trình khởi tạo thượng di truyền của gen và cũng trực tiếp liên quan đến nhiều cơ chế bệnh sinh quan trọng như trong tiến triển của khối u.
 
@@ -4868,7 +4872,7 @@ Khử methyl hóa có thể chủ động hay thụ động hoặc kết hợp c
 
 Khử methyl hóa DNA chủ động có thể ở cả tế bào đang phân chia cũng như tế bào không phân chia và để khử methyl cần những phản ứng enzyme của các protein TET để chuyển 5mC trở lại dạng cytosine nguyên bản.
 
-## 1.2. Các biến đổi histone
+### 1.2. Các biến đổi histone
 
 Ở các tế bào có nhân, chuỗi DNA được đóng gói vào chất nhiễm sắc trong nhân. Nucleosome (đơn vị cấu tạo cơ bản của chất nhiễm sắc) bao gồm một đoạn DNA (147 bp) quấn hai lần quanh một bộ tám protein histone (hai phiên bản của mỗi loại H2A, H2B, H3 và H4). Các đầu N tận cùng của các protein histone vẫn còn ở ngoài nucleosome và đây sẽ là những phần được biến đổi sau dịch mã. Hai nucleosome sẽ được nối với nhau bởi một đoạn DNA 20 bp qua tương tác với protein histone H1.
 
@@ -4878,13 +4882,13 @@ Các biến đổi histone bao gồm acetyl hóa, methyl hóa, phosphoryl hóa, 
 
 Trong các loại biến đổi histone đã được mô tả, acetyl hóa và methyl hóa là những biến đổi đã được nghiên cứu nhiều và có liên quan về chức năng với điều hòa biểu hiện gen và cấu trúc chất nhiễm sắc.
 
-## 1.2.1. Acetyl hóa histone
+#### 1.2.1. Acetyl hóa histone
 
 Acetyl hóa histone xảy ra ở vị trí của lysine trên phần đuôi N của histone. Việc thêm nhóm acetyl vào lysine làm mất đặc tính tích điện dương của lysine, qua đó làm lỏng liên kết giữa histone và DNA. Kết quả là DNA dễ được các yếu tố phiên mã tiếp cận và tăng hoạt động phiên mã. Ngược lại, loại nhóm acetyl khỏi lysine sẽ tăng cường liên kết giữa histone và DNA, dẫn đến ức chế hoạt động phiên mã.
 
 Acetyl hóa và khử acetyl hóa histone được duy trì cân bằng bởi các nhóm enzyme histone acetyl transferases (HATs) và histone deacetylases (HDACs).
 
-## 1.2.2. Methyl hóa histone
+#### 1.2.2. Methyl hóa histone
 
 Methyl hóa histone xảy ra ở vị trí của lysine và arginine.
 
@@ -4916,15 +4920,15 @@ Những phân tử RNA không mã hóa được xem như những yếu tố thư
 
 Những phân tử RNA không mã hóa có kích thước ngắn gồm có 3 nhóm chính: microRNAs (miRNAs), RNA can thiệp kích thước ngắn (siRNAs), RNA kích thước ngắn tương tác protein piwi (piRNAs).
 
-### 1.3.1. miRNAs
+#### 1.3.1. miRNAs
 
 miRNAs là những phân tử RNA không mã hóa có kích thước khoảng 22 nucleotides, được hình thành từ các tiền miRNA đã được phiên mã từ DNA bởi RNA polymerase II. Các miRNAs kiểm soát biểu hiện của những gen mã hóa protein bằng cách làm mất chức năng của RNA thông tin (mRNA) hoặc cản trở dịch mã. Mỗi miRNAs có thể chi phối nhiều mRNA, qua đó có thể điều hòa lên đến 30% gen mã hóa protein và định dạng sự tạo protein từ hàng trăm đến hàng nghìn gen.
 
-### 1.3.2. siRNAs
+#### 1.3.2. siRNAs
 
 siRNAs cũng có chức năng tương tự miRNAs gây ngăn cản sau phiên mã bằng việc làm mất chức năng mRNA. Ngoài ra, siRNAs tham gia hình thành vùng dị nhiễm sắc chất bằng gắn với phức hợp RITS thúc đẩy methyl hóa histone H3 ở vị trí lysine K9 (H3K9) và cô đặc chất nhiễm sắc.
 
-### 1.3.3. piRNAs
+#### 1.3.3. piRNAs
 
 piRNAs là những phân tử RNA tương tác với các protein piwi. piRNAs chủ yếu liên quan đến điều hòa chất nhiễm sắc và ức chế các hoạt động chuyển vị trong các tế bào sinh dưỡng và tế bào mầm.
 
@@ -4932,17 +4936,17 @@ piRNAs là những phân tử RNA tương tác với các protein piwi. piRNAs c
 
 Tương tự như các gen mã hóa protein, hầu hết lncRNAs cũng được phiên mã bởi RNA polymerase II, gắn mũ ở đầu 5' và bổ sung chuỗi poly A vào đầu 3'. Các lncRNAs đóng vai trò quan trọng trong nhiều chức năng tế bào khác nhau như đóng gói chất nhiễm sắc, biểu hiện gen, điều hòa gen, tăng trưởng, chuyển hóa, biệt hóa và phát triển. Với những tiến bộ công nghệ về microarray và phân tích trình tự RNA, càng nhiều lncRNAs tiếp tục được phát hiện, tuy nhiên chức năng chuyên biệt cho mỗi lncRNAs vẫn cần được nghiên cứu thêm.
 
-# 3. VAI TRÒ CỦA THƯỢNG DI TRUYỀN TRONG SỰ PHÁT TRIỂN PHÔI Ở GIAI ĐOẠN TIỀN LÀM TỔ
+## 3. VAI TRÒ CỦA THƯỢNG DI TRUYỀN TRONG SỰ PHÁT TRIỂN PHÔI Ở GIAI ĐOẠN TIỀN LÀM TỔ
 
 Tinh trùng và noãn trưởng thành cần những yếu tố thượng di truyền chuyên biệt và khác nhau trong sự hình thành giao tử. Bên cạnh việc in dấu hệ gen, ở tinh trùng còn có sự thay thế các histone bởi protamine (những protein cần thiết cho quá trình cô đặc chất liệu di truyền ở đầu tinh trùng và ổn định DNA), trái lại ở noãn mức độ methyl hóa histone H3 ở vị trí lysine K4 với 3 nhóm amino (H3K4me3) có thể cao hơn vì noãn đã tiến hành giảm phân. Những in dấu gen từ bố mẹ trong quá trình sinh giao tử vẫn được giữ lại trong giao tử cũng như những dấu ấn khác. Tuy nhiên, một số dấu ấn sẽ được lập trình lại để đáp ứng nhu cầu hình thành các tế bào toàn năng (totipotent). Để đáp ứng nhu cầu phát triển, các dấu ấn thượng di truyền cũng được lập trình lại để giúp phôi thực hiện những biệt hóa.
 
-## 3.1. Methyl hóa DNA
+### 3.1. Methyl hóa DNA
 
 Sau thụ tinh, trong phôi bào có sự hình thành tiền nhân đực và tiền nhân cái. Sự khử methyl hóa DNA chủ động sẽ diễn ra ở tiền nhân đực và sau đó sẽ diễn ra sự khử methyl hóa DNA thụ động ở những giai đoạn phân cắt phôi tiếp theo. Phôi sẽ thực hiện quá trình biệt hóa đầu tiên với de novo methyl hóa DNA, nhằm đảm bảo ức chế các gen liên quan đến việc duy trì tính vạn năng. Mức độ methyl hóa DNA ở khối tế bào bên trong (ICM) của phôi nang cao hơn những tế bào ngoại bì lá nuôi. Điều này dẫn đến những biệt hóa khác nhau: các ICM sẽ biệt hóa thành những dòng tế bào sinh dưỡng, còn các tế bào ngoại bì lá nuôi sẽ hình thành bánh nhau.
 
 Methyl hóa DNA là một sự kiện quan trọng và không thể thay thế trong giai đoạn tiền làm tổ. Quá trình methyl hóa DNA thực hiện những thay đổi tổng thể và cả những thay đổi đặc hiệu cho từng vùng. Đặc biệt, những tế bào bảo hóa trong cùng 1 phôi không cùng một phương thức biểu hiện của những gen liên quan đến quá trình methyl hóa. Điều này cho thấy tầm quan trọng của cấu trúc dữ liệu đặc hiệu từng tế bào đơn lẻ so với cấu trúc dữ liệu của toàn thể phôi.
 
-## 3.2. Biến đổi histone
+### 3.2. Biến đổi histone
 
 Sau khi thụ tinh, tiền nhân cái hình thành và có những biến đổi histone gồm acetyl hóa lysine ở đuôi histone H4 (H4ac), methyl hóa lysine ở các đuôi histone H3 và H4 như H3K4me, H3K9me2/3, H3K27me1, H4K20me3. Những biến đổi histone này được ghi nhận có liên hệ với tình trạng chất nhiễm sắc hoạt động hay bị ức chế.
 
@@ -4952,7 +4956,7 @@ Như vậy, các biến đổi histone thay đổi theo từng giai đoạn và 
 
 Các biến đổi histone như acetyl hóa và khử acetyl hóa cũng liên quan đến tiến trình tái cấu trúc chất nhiễm sắc, qua đó giúp các yếu tố khác tiếp cận DNA.
 
-## 3.3. Các RNA không mã hóa
+### 3.3. Các RNA không mã hóa
 
 microRNAs (miRNAs) là những phân tử RNA không mã hóa có kích thước ngắn (20-24 nt) điều hòa biểu hiện gen bằng cách loại bỏ mRNA đích hay ngăn mRNA dịch mã. Từ khi miRNA đầu tiên, lin-4, được xác định có vai trò điều hòa tiến trình phát triển ấu trùng theo thời gian của Caenorhabditis elegans, các miRNAs bắt đầu được ghi nhận có chức năng trong nhiều giai đoạn phát triển, bao gồm cả giai đoạn tiền làm tổ.
 
@@ -4967,7 +4971,7 @@ Ngoài các phân tử RNA không mã hóa có kích thước ngắn, các phân
 1. Cristina Camprubí và Joan Blanco. Epigenetics and Assisted Reproduction – An introductory guide. Nhà xuất bản Taylor & Francis Group, $1^{\text{st}}$ edition, 2019.
 2. Subhrangsu S. Mandal. Gene Regulation, Epigenetics and Hormone Signaling. Nhà xuất bản Wiley-VCH Verlag GmbH & Co. KGaA, $1^{\text{st}}$ edition, 2017.
 
-# NHỮNG SẢN PHẨM CỦA LÁ NUÔI
+## NHỮNG SẢN PHẨM CỦA LÁ NUÔI
 - ỨNG DỤNG TRONG CHẨN ĐOÁN DI TRUYỀN PHÔI TIỀN LÀM TỔ VÀ CHẨN ĐOÁN TIỀN SẢN
 
 *Vương Thị Ngọc Lan*
@@ -5031,7 +5035,7 @@ Nguyên tắc sử dụng DNA tự do trong NIPS là DNA tự do thai được x
 
 [Hình: NIPS chẩn đoán trisomy 21 do số lượng DNA tự do thai của nhiễm sắc thể 21 tăng 10%.]
 
-## 2.5. Ứng dụng của NIPS
+### 2.5. Ứng dụng của NIPS
 
 Phát hiện các loại bất thường NST sau:
 - Dị bội phổ biến: trisomy 21 (hội chứng Down), trisomy 18 (hội chứng Edwards), trisomy 13 (hội chứng Patau).
@@ -5039,7 +5043,7 @@ Phát hiện các loại bất thường NST sau:
 - Các dị bội khác như trisomy 9 và 16.
 - Mất đoạn nhỏ các nhiễm sắc thể thông thường (microdelection) gây ra các dị tật bẩm sinh như mất đoạn 22q11 (DiGeorge), mất đoạn 15q11 (Angelman/Prader-Willi), mất đoạn 1p36, 4p- (Wolf-Hirschlom), mất đoạn 5p- (Cri-du-chat).
 
-## 2.6. Giá trị của NIPS
+### 2.6. Giá trị của NIPS
 
 - Phân biệt giữa xét nghiệm sàng lọc và chẩn đoán.
 
@@ -5107,14 +5111,14 @@ Bánh nhau trưởng thành có một cấu trúc như một cây có giàu mạ
 
 Lớp tế bào nuôi bên ngoài là nguồn của nhiều tác nhân sinh hóa từ nhau và nguồn của các chất nội tiết là các chỉ báo quan trọng của sự phát triển bánh nhau và sức khỏe thai. Các chất này bao gồm human chorionic gonadotropin (hCG), progesterone, human placental lactogen, vascular endothelial growth factor (VEGF), VEGF-receptor (FLT1), placental growth factor (PlGF).
 
-## 3.2. Các chỉ báo sinh hóa từ bánh nhau
+### 3.2. Các chỉ báo sinh hóa từ bánh nhau
 - Các chỉ báo gốc protein gồm: hCG, PAPP-A, PlGF và sFLT1 đã được khảo sát rộng rãi như là các dự báo của kết cục xấu của thai kỳ.
 Dự báo tiền sản giật: dựa trên chỉ báo PlGF và PAPP-A trong một mô hình kết hợp với các yếu tố nguy cơ từ mẹ như tuổi mẹ, béo phì, tình trạng tăng huyết áp, tiền sử gia đình và siêu âm Doppler đo lưu lượng máu vào động mạch tử cung.
 Dự báo sinh non: dựa trên C-reactive protein, CRH, tỷ lệ neutrophil trên lympho bào và kháng thể kháng HLA. Chỉ báo sinh hóa của viêm như IL-6 trong dịch ối giúp tăng độ nhạy của các xét nghiệm.
 - Các chỉ báo gốc DNA: DNA tự do thai từ nguồn gốc lá nuôi đã được sử dụng để sàng lọc lệch bội, nhiễm sắc thể giới tính và yếu tố Rhesus. Ngoài ra DNA tự do nguồn gốc bánh nhau còn được ghi nhận tăng trong các bệnh lý tiền sản giật, thai chậm tăng trưởng trong tử cung và sinh non.
 - Các chỉ báo gốc RNA: Tương tự như DNA tự do, các RNA chuyển mã từ bánh nhau hoạt động như chất truyền tin và là sản phẩm của quá trình chết tế bào có khả năng dự báo tình trạng thai kỳ. Các chất này thanh thải ra khỏi tuần hoàn mẹ nhanh và có thể biểu hiện khác nhau giữa thai kỳ bình thường và thai kỳ có tiền sản giật sớm hay thai chậm tăng trưởng sớm. Ví dụ, IL1RL1 chuyển mã tăng khi có bệnh lý tiền sản giật. Yếu tố tiền viêm cytokine interleukin 1b tăng trong các thai phụ sinh non do viêm màng ối.
 
-# 4. XÉT NGHIỆM DI TRUYỀN PHÔI TIỀN LÀM TỔ
+## 4. XÉT NGHIỆM DI TRUYỀN PHÔI TIỀN LÀM TỔ
 
 Xét nghiệm di truyền phôi tiền làm tổ là kỹ thuật chẩn đoán di truyền của phôi trước khi chuyển phôi vào buồng tử cung người phụ nữ.
 
@@ -5193,7 +5197,7 @@ Tỷ lệ thụ thai sau khi chuyển phôi đã thực hiện PGT là khá cao,
 3. Manokhina et al. Review: placental biomarkers for assessing fetal health. Human Molecular Genetics 2017; 26: R237-R245.
 4. Vermeesch JP et al. Prenatal and pre-implantation genetic diagnosis. Nature Reviews Genetics 2016; 17:643-656.
 
-# CÂU HỎI TỰ LƯỢNG GIÁ
+## CÂU HỎI TỰ LƯỢNG GIÁ
 
 1. Thuật ngữ *"lập trình lại về thượng di truyền"* (epigenetic reprogramming) phải được hiểu một cách đời thường ra sao?
 - a. Là việc đóng tất cả các gen, rồi mở chúng lại một cách chọn lọc.
@@ -5292,7 +5296,7 @@ d. Cả 3 cùng kiểm soát proteome.
   c. Vì (các) nhiễm sắc thể X kia vẫn có sự tương tác với nhiễm sắc thể X hoạt động.
   d. Cả ba lý giải trên cùng được dùng bổ sung cho nhau để giải thích hiện tượng này.
 
-16. Hemoglobin E $\beta$-Thalassemia là một tình trạng bệnh lý phổ biến ở Đông Nam Á. Trong bệnh lý này, một đột biến điểm xảy ra tại codon $26$ của gen quy định chuỗi $\beta$ là $^{26}\text{GAG}$ bị biến thành $^{26}\text{AAG}$, dẫn đến việc thay thế acid glutamic thành lysine. Hiện tượng này gây ra hệ quả gì?
+16. Hemoglobin E $\beta$-Thalassemia là một tình trạng bệnh lý phổ biến ở Đông Nam Á. Trong bệnh lý này, một đột biến điểm xảy ra tại codon 26 của gen quy định chuỗi $\beta$ là $^{26}\text{GAG}$ bị biến thành $^{26}\text{AAG}$, dẫn đến việc thay thế acid glutamic thành lysine. Hiện tượng này gây ra hệ quả gì?
 
 - a. Thay đổi chức năng bắt giữ oxygen của hemoglobin.
 - b. Thay đổi trên 121 acid amin cuối của $\beta$-hemoglobin.
@@ -5311,7 +5315,7 @@ d. Cả 3 cùng kiểm soát proteome.
 - a. Hầu hết các thai kì có monosomy X sẽ vẫn phát triển sau đó.
 - b. Phôi monosomy 21 sẽ ngưng phát triển trước nó khi làm tổ.
 - c. Phôi trisomy 13, 18, 21 sẽ ngưng phát triển trước khi làm tổ.
-- d. Phôi tam bội ($69,--$) sẽ không thể phát triển vượt quá ngày $3^{\text{rd}}$.
+- d. Phôi tam bội (69,--) sẽ không thể phát triển vượt quá ngày $3^{\text{rd}}$.
 
 19. Bạn *nghĩ gì* khi các kỹ thuật hiện đại *đã* có thể thực hiện chỉnh sửa thành công các đột biến của genome người (gene editing)?
 
@@ -5331,260 +5335,260 @@ d. Cả 3 cùng kiểm soát proteome.
 
 # PHỤ LỤC 1. DANH SÁCH HÌNH
 
-Hình 1.1. Vòi trứng ........................................................................................................ 10
+Hình 1.1. Vòi trứng........................................................................................................ 10
 
-Hình 1.2. Vòi trứng nhìn từ trên xuống ........................................................................ 10
+Hình 1.2. Vòi trứng nhìn từ trên xuống........................................................................ 10
 
-Hình 1.3. Động mạch tử cung và buồng trứng ............................................................. 10
+Hình 1.3. Động mạch tử cung và buồng trứng............................................................. 10
 
-Hình 1.4. Cấu tạo biểu mô vòi trứng ............................................................................ 11
+Hình 1.4. Cấu tạo biểu mô vòi trứng............................................................................ 11
 
-Hình 1.5. Cấu tạo mô học của vòi trứng ....................................................................... 11
+Hình 1.5. Cấu tạo mô học của vòi trứng....................................................................... 11
 
-Hình 1.6. Các đoạn của vòi trứng ................................................................................. 12
+Hình 1.6. Các đoạn của vòi trứng................................................................................. 12
 
-Hình 1.7. Hình ảnh siêu âm: vòi trứng, thấy được nhờ có dịch ổ bụng ......................... 12
+Hình 1.7. Hình ảnh siêu âm: vòi trứng, thấy được nhờ có dịch ổ bụng......................... 12
 
-Hình 1.8. Hình X-quang cắt lớp điện toán: vòi trứng, dây chằng tròn, máu trong vùng chậu có đậm độ cao ......................................................................................... 12
+Hình 1.8. Hình X-quang cắt lớp điện toán: vòi trứng, dây chằng tròn, máu trong vùng chậu có đậm độ cao......................................................................................... 12
 
-Hình 1.9. Hình cộng hưởng từ: vòi trứng, dây chằng tròn .............................................. 12
+Hình 1.9. Hình cộng hưởng từ: vòi trứng, dây chằng tròn.............................................. 12
 
-Hình 1.10. HSG đánh giá sự thông thương của vòi trứng ................................................ 13
+Hình 1.10. HSG đánh giá sự thông thương của vòi trứng................................................ 13
 
-Hình 1.11. Hình ảnh vòi trứng bình thường trên HSG .................................................... 13
+Hình 1.11. Hình ảnh vòi trứng bình thường trên HSG.................................................... 13
 
-Hình 1.12. Hình polyp vòi trứng ...................................................................................... 14
+Hình 1.12. Hình polyp vòi trứng...................................................................................... 14
 
-Hình 1.13. Chu kỳ vòng đời của vi khuẩn *C.trachomatis* ............................................. 15
+Hình 1.13. Chu kỳ vòng đời của vi khuẩn *C.trachomatis*............................................. 15
 
-Hình 1.14. Sơ đồ sàng lọc Chlamydia bằng phản ứng PCR (theo CDC) ......................... 16
+Hình 1.14. Sơ đồ sàng lọc Chlamydia bằng phản ứng PCR (theo CDC)......................... 16
 
-Hình 1.15. Liên quan của tử cung và các phần chung quanh ........................................... 18
+Hình 1.15. Liên quan của tử cung và các phần chung quanh........................................... 18
 
-Hình 1.16. Tử cung nhìn từ phía trước ............................................................................. 18
+Hình 1.16. Tử cung nhìn từ phía trước............................................................................. 18
 
-Hình 1.17. Tử cung nhìn từ bên ....................................................................................... 20
+Hình 1.17. Tử cung nhìn từ bên....................................................................................... 20
 
-Hình 1.18. Động mạch tử cung và buồng trứng ............................................................. 21
+Hình 1.18. Động mạch tử cung và buồng trứng............................................................. 21
 
-Hình 1.19. Cấu trúc mô học của tử cung ......................................................................... 23
+Hình 1.19. Cấu trúc mô học của tử cung......................................................................... 23
 
-Hình 1.20. Siêu âm ngả bụng ........................................................................................... 24
+Hình 1.20. Siêu âm ngả bụng........................................................................................... 24
 
-Hình 1.21. Siêu âm ngả âm đạo ....................................................................................... 24
+Hình 1.21. Siêu âm ngả âm đạo....................................................................................... 24
 
-Hình 1.22. Tử cung ở giai đoạn sơ sinh ........................................................................... 25
+Hình 1.22. Tử cung ở giai đoạn sơ sinh........................................................................... 25
 
-Hình 1.23. Tử cung ở tuổi thiếu nhi ................................................................................. 25
+Hình 1.23. Tử cung ở tuổi thiếu nhi................................................................................. 25
 
-Hình 1.24. Tử cung ở 8 tuổi ............................................................................................ 25
+Hình 1.24. Tử cung ở 8 tuổi............................................................................................ 25
 
-Hình 1.25. Hình ảnh siêu âm tử cung .............................................................................. 26
+Hình 1.25. Hình ảnh siêu âm tử cung.............................................................................. 26
 
-Hình 1.26. Hình ảnh cộng hưởng từ tử cung bình thường ................................................ 26
+Hình 1.26. Hình ảnh cộng hưởng từ tử cung bình thường................................................ 26
 
-Hình 1.27. Hình T2W: biểu hiện rõ nhất các lớp giải phẫu của tử cung ............................ 27
+Hình 1.27. Hình T2W: biểu hiện rõ nhất các lớp giải phẫu của tử cung............................ 27
 
-Hình 1.28. Sơ đồ đáp ứng miễn dịch của mẹ trong trường hợp thiết lập thai kỳ hay sẩy thai ...................................................................................................... 29
+Hình 1.28. Sơ đồ đáp ứng miễn dịch của mẹ trong trường hợp thiết lập thai kỳ hay sẩy thai...................................................................................................... 29
 
-Hình 1.29. U xơ cơ tử cung mặt sau thân tử cung ........................................................... 30
+Hình 1.29. U xơ cơ tử cung mặt sau thân tử cung........................................................... 30
 
-Hình 1.30. Nhiều nhân xơ trên trên bệnh phẩm cắt tử cung ............................................ 30
+Hình 1.30. Nhiều nhân xơ trên trên bệnh phẩm cắt tử cung............................................ 30
 
-Hình 1.31. Vị trí u xơ cơ tử cung theo FIGO .................................................................. 31
+Hình 1.31. Vị trí u xơ cơ tử cung theo FIGO.................................................................. 31
 
-Hình 1.32. Các bó tế bào cơ trơn trong u xơ cơ tử cung ................................................ 32
-Hình 1.33. Hóa mô miễn dịch nhuộm thụ thể progesterone ............................................. 32
-Hình 1.34. U xơ cơ tử cung dưới niêm mạc FIGO S2 qua soi buồng tử cung ................. 33
-Hình 1.35. Giải phẫu học của âm đạo .............................................................................. 34
-Hình 1.36. Mô học của âm đạo ........................................................................................ 36
-Hình 1.37. *Lactobacillus* sp. ........................................................................................ 37
-Hình 1.38. Các kiểu trạng thái khuẩn hệ âm đạo .............................................................. 38
-Hình 1.39. *Lactobacillus* sp sản xuất Lactic acid và $H_2O_2$ ức chế các vi sinh vật có hại ...................................................................................... 39
-Hình 1.40. Miễn dịch tại âm đạo ..................................................................................... 40
-Hình 1.41. Buồng trứng .................................................................................................... 41
-Hình 1.42. Buồng trứng – vòi trứng .................................................................................. 41
-Hình 1.43. Các dây chằng cố định tử cung và buồng trứng ............................................. 42
-Hình 1.44. Hệ sinh dục nữ và cấu trúc về buồng trứng .................................................... 43
-Hình 1.45. Sự phát triển của nang và sự thay đổi của buồng trứng ................................. 44
-Hình 1.46. Nang noãn nguyên thủy .................................................................................. 45
-Hình 1.47. Nang sơ cấp .................................................................................................... 46
-Hình 1.48. Nang noãn thứ cấp đặc ................................................................................... 46
-Hình 1.49. Nang noãn có hốc ........................................................................................... 47
-Hình 1.50a. Nhân steroid .................................................................................................. 49
-Hình 1.50b. Cholesterol .................................................................................................... 49
-Hình 1.51ab. Sinh tổng hợp steroid hormones ................................................................ 50-51
-Hình 1.52. (a) Estradiol, (b) Estrone, (c) Estriol ............................................................ 51-52
-Hình 1.53. Cấu trúc hóa học phân tử progesterone .......................................................... 52
-Hình 1.54. Tác động qua gen và tác động không qua gen ................................................ 53
-Hình 1.55. Các loại thụ thể của estrogen tại mô đích: thụ thể nhân ER, thụ thể màng chuyên biệt mER, thụ thể màng không chuyên biệt ................. 54
-Hình 1.56. Bốn lộ trình tín hiệu nội bào (signaling pathway) tại mô đích của estrogen ...................................................................................... 56
-Hình 1.57. Cấu trúc phân tử của 2 nhóm thụ thể hPRA và hPRB .................................... 58
-Hình 1.58. Cơ chế tác động trên gen và cơ chế tác động ngoài gen của progesterone tại mô đích ....................................................................................................... 59
-Hình 1.59. Nội mạc tử cung phản ánh biến động của steroid sinh dục ............................. 61
-Hình 1.60. Thay đổi của chất nhầy cổ tử cung dưới steroid sinh dục ............................... 62
+Hình 1.32. Các bó tế bào cơ trơn trong u xơ cơ tử cung................................................ 32
+Hình 1.33. Hóa mô miễn dịch nhuộm thụ thể progesterone............................................. 32
+Hình 1.34. U xơ cơ tử cung dưới niêm mạc FIGO S2 qua soi buồng tử cung................. 33
+Hình 1.35. Giải phẫu học của âm đạo.............................................................................. 34
+Hình 1.36. Mô học của âm đạo........................................................................................ 36
+Hình 1.37. *Lactobacillus* sp......................................................................................... 37
+Hình 1.38. Các kiểu trạng thái khuẩn hệ âm đạo.............................................................. 38
+Hình 1.39. *Lactobacillus* sp sản xuất Lactic acid và $H_2O_2$ ức chế các vi sinh vật có hại...................................................................................... 39
+Hình 1.40. Miễn dịch tại âm đạo..................................................................................... 40
+Hình 1.41. Buồng trứng.................................................................................................... 41
+Hình 1.42. Buồng trứng – vòi trứng.................................................................................. 41
+Hình 1.43. Các dây chằng cố định tử cung và buồng trứng............................................. 42
+Hình 1.44. Hệ sinh dục nữ và cấu trúc về buồng trứng.................................................... 43
+Hình 1.45. Sự phát triển của nang và sự thay đổi của buồng trứng................................. 44
+Hình 1.46. Nang noãn nguyên thủy.................................................................................. 45
+Hình 1.47. Nang sơ cấp.................................................................................................... 46
+Hình 1.48. Nang noãn thứ cấp đặc................................................................................... 46
+Hình 1.49. Nang noãn có hốc........................................................................................... 47
+Hình 1.50a. Nhân steroid.................................................................................................. 49
+Hình 1.50b. Cholesterol.................................................................................................... 49
+Hình 1.51ab. Sinh tổng hợp steroid hormones................................................................ 50-51
+Hình 1.52. (a) Estradiol, (b) Estrone, (c) Estriol............................................................ 51-52
+Hình 1.53. Cấu trúc hóa học phân tử progesterone.......................................................... 52
+Hình 1.54. Tác động qua gen và tác động không qua gen................................................ 53
+Hình 1.55. Các loại thụ thể của estrogen tại mô đích: thụ thể nhân ER, thụ thể màng chuyên biệt mER, thụ thể màng không chuyên biệt................. 54
+Hình 1.56. Bốn lộ trình tín hiệu nội bào (signaling pathway) tại mô đích của estrogen...................................................................................... 56
+Hình 1.57. Cấu trúc phân tử của 2 nhóm thụ thể hPRA và hPRB.................................... 58
+Hình 1.58. Cơ chế tác động trên gen và cơ chế tác động ngoài gen của progesterone tại mô đích....................................................................................................... 59
+Hình 1.59. Nội mạc tử cung phản ánh biến động của steroid sinh dục............................. 61
+Hình 1.60. Thay đổi của chất nhầy cổ tử cung dưới steroid sinh dục............................... 62
 
-Hình 1.61. Mặt cắt ngang thể hiện sự di chuyển của cặp ống trung thận ............................ 64
+Hình 1.61. Mặt cắt ngang thể hiện sự di chuyển của cặp ống trung thận............................ 64
 
-Hình 1.62. Sự hình thành tử cung và âm đạo ..................................................................... 66
+Hình 1.62. Sự hình thành tử cung và âm đạo..................................................................... 66
 
-Hình 1.63. Hình HSG: chỉ thấy được bờ trong tử cung (bờ nội mạc tử cung) ...................... 67
+Hình 1.63. Hình HSG: chỉ thấy được bờ trong tử cung (bờ nội mạc tử cung)...................... 67
 
-Hình 1.64. Hình MRI: quan sát được cả bờ trong và bờ ngoài của tử cung .......................... 67
+Hình 1.64. Hình MRI: quan sát được cả bờ trong và bờ ngoài của tử cung.......................... 67
 
-Hình 1.65. Hình ảnh tử cung hai sừng ................................................................................. 67
+Hình 1.65. Hình ảnh tử cung hai sừng................................................................................. 67
 
-Hình 1.66. Tử cung hai sừng ............................................................................................... 67
+Hình 1.66. Tử cung hai sừng............................................................................................... 67
 
-Hình 1.67. Hình ảnh tử cung có vách ngăn và không có vách ngăn ................................... 68
+Hình 1.67. Hình ảnh tử cung có vách ngăn và không có vách ngăn................................... 68
 
-Hình 1.68. Tử cung có vách ngăn ....................................................................................... 68
+Hình 1.68. Tử cung có vách ngăn....................................................................................... 68
 
-Hình 2.1. Bìu ...................................................................................................................... 74
+Hình 2.1. Bìu...................................................................................................................... 74
 
-Hình 2.2. Thiết đồ cắt ngang của bìu và tinh hoàn .............................................................. 75
+Hình 2.2. Thiết đồ cắt ngang của bìu và tinh hoàn.............................................................. 75
 
-Hình 2.3. Cấu tạo tinh hoàn ................................................................................................ 76
+Hình 2.3. Cấu tạo tinh hoàn................................................................................................ 76
 
-Hình 2.4. Mạch máu tinh hoàn ........................................................................................... 77
+Hình 2.4. Mạch máu tinh hoàn........................................................................................... 77
 
-Hình 2.5. Tinh hoàn và mào tinh ......................................................................................... 77
+Hình 2.5. Tinh hoàn và mào tinh......................................................................................... 77
 
-Hình 2.6. Ống dẫn tinh ....................................................................................................... 78
+Hình 2.6. Ống dẫn tinh....................................................................................................... 78
 
-Hình 2.7. Tinh hoàn và thừng tinh ....................................................................................... 79
+Hình 2.7. Tinh hoàn và thừng tinh....................................................................................... 79
 
-Hình 2.8. Hệ sinh dục nam ................................................................................................. 79
+Hình 2.8. Hệ sinh dục nam................................................................................................. 79
 
-Hình 2.9. Các ống sinh tinh, xen giữa có các đám tế bào kẽ (tế bào Leydig) ....................... 80
+Hình 2.9. Các ống sinh tinh, xen giữa có các đám tế bào kẽ (tế bào Leydig)....................... 80
 
-Hình 2.10. Biểu mô tinh có các tế bào dạng cơ bao quanh, xen giữa các ống sinh tinh là mô liên kết, mạch máu, mạch bạch huyết, các tế bào kẽ ................................... 80
+Hình 2.10. Biểu mô tinh có các tế bào dạng cơ bao quanh, xen giữa các ống sinh tinh là mô liên kết, mạch máu, mạch bạch huyết, các tế bào kẽ................................... 80
 
-Hình 2.11. Biểu mô tinh với mô liên kết bao quanh ........................................................... 81
+Hình 2.11. Biểu mô tinh với mô liên kết bao quanh........................................................... 81
 
-Hình 2.12. Thành ống sinh tinh ........................................................................................... 81
+Hình 2.12. Thành ống sinh tinh........................................................................................... 81
 
-Hình 2.13. Tế bào kẽ và các tế bào biểu mô tinh ................................................................ 83
+Hình 2.13. Tế bào kẽ và các tế bào biểu mô tinh................................................................ 83
 
-Hình 2.14. Sự biệt hóa tinh tử và tinh trùng trưởng thành ................................................... 83
+Hình 2.14. Sự biệt hóa tinh tử và tinh trùng trưởng thành................................................... 83
 
-Hình 2.15. Các tế bào Sertoli tạo nên hàng rào máu-tinh hoàn ............................................ 85
+Hình 2.15. Các tế bào Sertoli tạo nên hàng rào máu-tinh hoàn............................................ 85
 
-Hình 2.16. Mức testosteron trong máu qua các giai đoạn của đời người ............................... 86
+Hình 2.16. Mức testosteron trong máu qua các giai đoạn của đời người............................... 86
 
-Hình 2.17. Ống mào tinh .................................................................................................... 89
+Hình 2.17. Ống mào tinh.................................................................................................... 89
 
-Hình 2.18. Ống tinh ............................................................................................................ 89
+Hình 2.18. Ống tinh............................................................................................................ 89
 
-Hình 2.19. Các thành phần cân cơ và tổ chức xung quanh tuyến tiền liệt ........................... 90
+Hình 2.19. Các thành phần cân cơ và tổ chức xung quanh tuyến tiền liệt........................... 90
 
-Hình 2.20. Phân chia vùng giải phẫu của tuyến tiền liệt được Mc Neal miêu tả lần đầu tiên (1978) ............................................................... 91
+Hình 2.20. Phân chia vùng giải phẫu của tuyến tiền liệt được Mc Neal miêu tả lần đầu tiên (1978)............................................................... 91
 
-Hình 2.21. Niệu đạo tuyến tiền liệt ..................................................................................... 93
+Hình 2.21. Niệu đạo tuyến tiền liệt..................................................................................... 93
 
-Hình 2.22. Hình ảnh soi bàng quang của ụ núi ................................................................... 93
+Hình 2.22. Hình ảnh soi bàng quang của ụ núi................................................................... 93
 
-Hình 2.23. Hình ảnh soi bàng quang của cơ thắt ................................................................. 93
+Hình 2.23. Hình ảnh soi bàng quang của cơ thắt................................................................. 93
 
-Hình 2.24. Các vùng của hệ thần kinh trung ương liên quan trước, trong và sau xuất tinh ....................................................................................... 94
+Hình 2.24. Các vùng của hệ thần kinh trung ương liên quan trước, trong và sau xuất tinh....................................................................................... 94
 
-Hình 2.25. Cặp nhiễm sắc thể $XY$ .................................................................... 96
+Hình 2.25. Cặp nhiễm sắc thể $XY$.................................................................... 96
 
-Hình 2.26. Cấu tạo của nhiễm sắc thể $Y$ ............................................................. 97
+Hình 2.26. Cấu tạo của nhiễm sắc thể $Y$............................................................. 97
 
-Hình 2.27. $SRY$ gen là một gen chủ của tiến trình xác định giới tính tuyến sinh dục, tác động trực tiếp hay thông qua điều hòa hoạt động các gen ................. 98
+Hình 2.27. $SRY$ gen là một gen chủ của tiến trình xác định giới tính tuyến sinh dục, tác động trực tiếp hay thông qua điều hòa hoạt động các gen................. 98
 
-Hình 2.28. $SRY$ can thiệp vào tiến trình biệt hóa đường sinh dục thông qua hoạt động của tinh hoàn sơ khai ........................................................ 99
+Hình 2.28. $SRY$ can thiệp vào tiến trình biệt hóa đường sinh dục thông qua hoạt động của tinh hoàn sơ khai........................................................ 99
 
-Hình 2.29. Locus $AZF$ ................................................................................... 100
+Hình 2.29. Locus $AZF$................................................................................... 100
 
-Hình 3.1. Đám mây noãn bào .................................................................... 108
+Hình 3.1. Đám mây noãn bào.................................................................... 108
 
-Hình 3.2. Tiến trình sản sinh noãn bào ....................................................... 109
+Hình 3.2. Tiến trình sản sinh noãn bào....................................................... 109
 
-Hình 3.3. Cấu trúc của đám mây noãn bào ................................................ 110
+Hình 3.3. Cấu trúc của đám mây noãn bào................................................ 110
 
-Hình 3.4. Tiến trình sản sinh tinh trùng (spermatogenesis) ............................ 112
+Hình 3.4. Tiến trình sản sinh tinh trùng (spermatogenesis)............................ 112
 
-Hình 3.5. Sự biệt hóa của tinh tử tròn ....................................................... 112
+Hình 3.5. Sự biệt hóa của tinh tử tròn....................................................... 112
 
-Hình 3.6. Tế bào Sertoli .............................................................................. 113
+Hình 3.6. Tế bào Sertoli.............................................................................. 113
 
-Hình 3.7. Sơ đồ cấu tạo của tinh trùng ....................................................... 115
+Hình 3.7. Sơ đồ cấu tạo của tinh trùng....................................................... 115
 
-Hình 3.8. Sự khác nhau giữa nguyên phân và giảm phân ........................... 117
+Hình 3.8. Sự khác nhau giữa nguyên phân và giảm phân........................... 117
 
-Hình 3.9. Những kết quả khác nhau của sự không phân chia ở giảm phân 1 và giảm phân 2 so với sự phân chia bình thường ................................ 118
+Hình 3.9. Những kết quả khác nhau của sự không phân chia ở giảm phân 1 và giảm phân 2 so với sự phân chia bình thường................................ 118
 
-Hình 3.10. Những kết quả giảm phân ở người mang chuyển đoạn Robertson giữa nhiễm sắc thể 14 và nhiễm sắc thể 21 ......................................... 119
+Hình 3.10. Những kết quả giảm phân ở người mang chuyển đoạn Robertson giữa nhiễm sắc thể 14 và nhiễm sắc thể 21......................................... 119
 
-Hình 3.11. Bất thường cấu trúc nhiễm sắc thể ............................................... 120
+Hình 3.11. Bất thường cấu trúc nhiễm sắc thể............................................... 120
 
-Hình 3.12. Sự hình thành giao tử trong đảo đoạn nhiễm sắc thể ....................... 122
+Hình 3.12. Sự hình thành giao tử trong đảo đoạn nhiễm sắc thể....................... 122
 
-Hình 3.13. Khả năng hóa đầu tinh trùng ....................................................... 126
+Hình 3.13. Khả năng hóa đầu tinh trùng....................................................... 126
 
-Hình 3.14. Gắn với màng trong suốt và xuyên qua màng trong suốt ................. 128
+Hình 3.14. Gắn với màng trong suốt và xuyên qua màng trong suốt................. 128
 
-Hình 3.15. 18 giờ sau thụ tinh, noãn bào đang ở giai đoạn 2 tiền nhân ............. 129
+Hình 3.15. 18 giờ sau thụ tinh, noãn bào đang ở giai đoạn 2 tiền nhân............. 129
 
-Hình 3.16. Khử methyl tại các tiền nhân và kích hoạt gen ở hợp tử ................. 130
+Hình 3.16. Khử methyl tại các tiền nhân và kích hoạt gen ở hợp tử................. 130
 
-Hình 3.17. Phôi ngày 2 ................................................................................ 131
+Hình 3.17. Phôi ngày 2................................................................................ 131
 
-Hình 3.18. Phôi ngày 4: Morula .................................................................. 133
+Hình 3.18. Phôi ngày 4: Morula.................................................................. 133
 
-Hình 3.19. Cuộc lữ hành của của hợp tử từ vòi Fallope vào buồng tử cung .......... 133
+Hình 3.19. Cuộc lữ hành của của hợp tử từ vòi Fallope vào buồng tử cung.......... 133
 
-Hình 4.1. Mô hình phóng thích hormone GnRH trong chu kỳ kinh nguyệt ......... 140
+Hình 4.1. Mô hình phóng thích hormone GnRH trong chu kỳ kinh nguyệt......... 140
 
-Hình 4.2. Hai kiểu bài tiết hormone GnRH tại vùng hạ đồi ............................ 140
+Hình 4.2. Hai kiểu bài tiết hormone GnRH tại vùng hạ đồi............................ 140
 
-Hình 4.3. Sự phát triển của vùng hạ đồi trong bào thai ở bé gái và bé trai ............. 141
+Hình 4.3. Sự phát triển của vùng hạ đồi trong bào thai ở bé gái và bé trai............. 141
 
-Hình 4.4. Mức độ phóng thích hormone LH biến đổi theo từng giai đoạn trong cuộc đời người phụ nữ ................................................................ 144
+Hình 4.4. Mức độ phóng thích hormone LH biến đổi theo từng giai đoạn trong cuộc đời người phụ nữ................................................................ 144
 
-Hình 4.5. Điều hòa hoạt động của buồng trứng thông qua trục hạ đồi - tuyến yên trước ................................................................ 144
+Hình 4.5. Điều hòa hoạt động của buồng trứng thông qua trục hạ đồi - tuyến yên trước................................................................ 144
 
-Hình 4.6. Các thành phần của trục hạ đồi-tuyến yên-tuyến sinh dục và các con đường phản hồi của các hormone .............................. 145, 147, 148
+Hình 4.6. Các thành phần của trục hạ đồi-tuyến yên-tuyến sinh dục và các con đường phản hồi của các hormone.............................. 145, 147, 148
 
-Hình 4.7. Hai loại hormone sinh sản bao gồm petide và steroid và tác động của các hormone này lên hoạt động nội bào ............................. 147
+Hình 4.7. Hai loại hormone sinh sản bao gồm petide và steroid và tác động của các hormone này lên hoạt động nội bào............................. 147
 
-Hình 4.8. Giả thuyết 2 hormone - 2 tế bào trong sinh tổng hợp estradiol tại các nang noãn ....................................................................... 150, 157
+Hình 4.8. Giả thuyết 2 hormone - 2 tế bào trong sinh tổng hợp estradiol tại các nang noãn....................................................................... 150, 157
 
-Hình 4.9. Sự tương tác giữa vùng hạ đồi, tuyến yên trước và buồng trứng tại thời điểm trước khi rụng trứng trong chu kỳ kinh nguyệt ............... 152
+Hình 4.9. Sự tương tác giữa vùng hạ đồi, tuyến yên trước và buồng trứng tại thời điểm trước khi rụng trứng trong chu kỳ kinh nguyệt............... 152
 
-Hình 4.10. Sơ đồ bài tiết hormone estradiol và progesterone trong một chu kỳ kinh nguyệt ................................................................ 152
+Hình 4.10. Sơ đồ bài tiết hormone estradiol và progesterone trong một chu kỳ kinh nguyệt................................................................ 152
 
-Hình 4.11. Hoạt động điều hòa ngược của buồng trứng lên tuyến yên và vùng hạ đồi ở các pha khác nhau của chu kỳ kinh nguyệt ................ 153
+Hình 4.11. Hoạt động điều hòa ngược của buồng trứng lên tuyến yên và vùng hạ đồi ở các pha khác nhau của chu kỳ kinh nguyệt................ 153
 
-Hình 4.12. Con đường PTEN/PI3K/AKT ......................................................... 154
+Hình 4.12. Con đường PTEN/PI3K/AKT......................................................... 154
 
-Hình 4.13. Điều hòa chiêu mộ noãn nang qua con đường PTEN/PI3K/Akt và Anti-Mullerian Hormone ........................................ 155
+Hình 4.13. Điều hòa chiêu mộ noãn nang qua con đường PTEN/PI3K/Akt và Anti-Mullerian Hormone........................................ 155
 
-Hình 4.14. Tổng quan về các autocrine và paracrine trong giai đoạn chiêu mộ noãn nang, chưa lệ thuộc gonadotropin ............. 155
+Hình 4.14. Tổng quan về các autocrine và paracrine trong giai đoạn chiêu mộ noãn nang, chưa lệ thuộc gonadotropin............. 155
 
-Hình 4.15. Sự phát triển không thuần nhất của đoàn hệ ................................. 158
+Hình 4.15. Sự phát triển không thuần nhất của đoàn hệ................................. 158
 
-Hình 4.16. Sản xuất AMH và Inhibin B từ tế bào hạt ...................................... 159
+Hình 4.16. Sản xuất AMH và Inhibin B từ tế bào hạt...................................... 159
 
-Hình 4.17. Nang de Graaf ................................................................................ 160
+Hình 4.17. Nang de Graaf................................................................................ 160
 
-Hình 4.18. Hai feed-back của $\text{E}_2$. Cơ chế kiểm soát kép $\text{E}_2$-Inhibin B ................. 161
+Hình 4.18. Hai feed-back của $\text{E}_2$. Cơ chế kiểm soát kép $\text{E}_2$-Inhibin B................. 161
 
-Hình 4.19. Tiến trình phát triển noãn nang trong chu kỳ buồng trứng, từ noãn nguyên thủy đến bạch thể, được trình bày theo chiều kim đồng hồ .......... 162
+Hình 4.19. Tiến trình phát triển noãn nang trong chu kỳ buồng trứng, từ noãn nguyên thủy đến bạch thể, được trình bày theo chiều kim đồng hồ.......... 162
 
-Hình 4.20. Biến động của các hormone tuyến yên và của các hormone steroid sinh dục trong chu kỳ buồng trứng ...................... 163
+Hình 4.20. Biến động của các hormone tuyến yên và của các hormone steroid sinh dục trong chu kỳ buồng trứng...................... 163
 
-Hình 4.21. Các chu kỳ buồng trứng nối tiếp nhau ........................................... 164
+Hình 4.21. Các chu kỳ buồng trứng nối tiếp nhau........................................... 164
 
-Hình 4.22. Các thành phần của trục hạ đồi – tuyến yên – tuyến sinh dục và các con đường phản hồi của các hormone ........................................ 165
+Hình 4.22. Các thành phần của trục hạ đồi – tuyến yên – tuyến sinh dục và các con đường phản hồi của các hormone........................................ 165
 
-Hình 4.23. Cấu trúc vi thể của tế bào Leydig .................................................. 165
+Hình 4.23. Cấu trúc vi thể của tế bào Leydig.................................................. 165
 
-Hình 5.1. Sự thay đổi của nội mạc tử cung trong kỳ chế tiết ......................... 173
+Hình 5.1. Sự thay đổi của nội mạc tử cung trong kỳ chế tiết......................... 173
 
-Hình 5.2. Hình ảnh kính hiển vi điện tử cho thấy các Pinopode trên nội mạc tử cung ............................................................ 173
+Hình 5.2. Hình ảnh kính hiển vi điện tử cho thấy các Pinopode trên nội mạc tử cung............................................................ 173
 
 216
 
@@ -5595,7 +5599,7 @@ VPGD: 139A Triệu Quang Phục - Phường 11 - Quận 5
 Điện thoại: 028-39235648
 Email: cnxuatbanyhoc@gmail.com
 
-# Y HỌC SINH SẢN ĐẠI CƯƠNG
+## Y HỌC SINH SẢN ĐẠI CƯƠNG
 **Giáo trình dành cho chương trình đào tạo Bác sĩ Y khoa**
 
 Chịu trách nhiệm xuất bản

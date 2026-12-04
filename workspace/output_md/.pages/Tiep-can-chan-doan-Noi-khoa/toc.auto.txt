@@ -1,0 +1,27 @@
+1	Lời giới thiệu	5
+1	Lời nói đầu	7
+1	Danh mục từ viết tắt	8
+1	**Chương 1. TIM MẠCH**	1
+1	- Bài 1. Tiếp cận chẩn đoán âm thổi ở tim	2
+1	- Bài 2. Tiếp cận chẩn đoán tăng huyết áp	15
+1	- Bài 3. Tiếp cận chẩn đoán suy tim	47
+1	- Bài 4. Tiếp cận chẩn đoán hội chứng mạch vành cấp	69
+1	- Bài 5. Tiếp cận chẩn đoán hội chứng mạch vành mạn	92
+1	**Chương 2. HÔ HẤP**	109
+1	- Bài 6. Tiếp cận chẩn đoán ho ra máu	110
+1	- Bài 7. Tiếp cận chẩn đoán tràn dịch màng phổi	119
+1	- Bài 8. Tiếp cận chẩn đoán hội chứng tắc nghẽn hô hấp dưới	138
+1	- Bài 9. Tiếp cận chẩn đoán nhiễm khuẩn hô hấp dưới cấp tính mắc phải trong cộng đồng	162
+1	**Chương 3. TIÊU HÓA**	183
+1	- Bài 10. Cận lâm sàng trong chẩn đoán bệnh tiêu hóa gan – mật	184
+1	- Bài 11. Tiếp cận chẩn đoán viêm gan	213
+1	- Bài 12. Tiếp cận chẩn đoán xơ gan	226
+1	- Bài 13. Tiếp cận chẩn đoán các bệnh tiêu hóa liên quan acid dịch vị	244
+1	**Chương 4. THẬN**	269
+1	- Bài 14. Mười hội chứng trong thận học	270
+1	- Bài 15. Tiếp cận chẩn đoán nhiễm khuẩn đường tiết niệu	287
+1	- Bài 16. Tiếp cận chẩn đoán bệnh cầu thận	303
+1	- Bài 17. Tiếp cận chẩn đoán tổn thương thận cấp	336
+1	- Bài 18. Tiếp cận chẩn đoán bệnh thận mạn	349
+1	**BẢNG TRA TỪ**	358
+1	# Chương	1

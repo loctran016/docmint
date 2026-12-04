@@ -1,41 +1,45 @@
 {
   "version": 1,
-  "settings_key": "f5a85c347c746315f636af8eb5bcffe4ba1de72a9011ec17ad4eaabe00be6d8e",
+  "settings_key": "6eb51f177da40b5c0fde8c29ef51a890642c5caacbabb222149b288d1df2bd6e",
   "pages": {
     "1": {
       "hash": "55fe762dd2708ae5f618c628db33163080e0cfd6",
       "len": 1885,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T14:58:02+00:00"
+      "checked_at": "2026-12-04T17:11:47+00:00"
     },
     "2": {
       "hash": "d8eb4da38bb3578e60030c0a7e4cf34c05f1237c",
       "len": 2481,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "iii→wii",
         "vii→via"
       ],
-      "checked_at": "2026-12-02T14:58:02+00:00"
+      "checked_at": "2026-12-04T17:11:47+00:00"
     },
     "3": {
       "hash": "0064af992bc92e84bb408bc1687d7c89637aae82",
       "len": 2537,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T14:58:02+00:00"
+      "checked_at": "2026-12-04T17:11:47+00:00"
     },
     "4": {
       "hash": "59b990fb19b65765a1f99920bbb94c7ff0de0bc6",
       "len": 1660,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cyclase→cycle",
         "deoxynucleotid",
@@ -45,13 +49,14 @@
         "prostaglandin",
         "eosinophilia→eosinophil"
       ],
-      "checked_at": "2026-12-02T14:58:06+00:00"
+      "checked_at": "2026-12-04T17:11:52+00:00"
     },
     "5": {
       "hash": "54f1b086797bb52d7d4a013cf0ccd3d32b4cc9e3",
       "len": 1754,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "aminobutyric",
         "cyclase→cycle",
@@ -63,13 +68,14 @@
         "muscarinic→muscarine",
         "monoamin→monoacid"
       ],
-      "checked_at": "2026-12-02T14:58:09+00:00"
+      "checked_at": "2026-12-04T17:11:56+00:00"
     },
     "6": {
       "hash": "454f7117adf1f2ac0b7b679d776c27eeb7ad0342",
       "len": 1927,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "aspartate→aspartame",
         "tractus→tracts",
@@ -83,13 +89,14 @@
         "adrenergic",
         "muscarinic→muscarine"
       ],
-      "checked_at": "2026-12-02T14:58:11+00:00"
+      "checked_at": "2026-12-04T17:11:58+00:00"
     },
     "7": {
       "hash": "fa332e9b0d63837c67dc75abbcbb611fb2ca7f81",
       "len": 983,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "reuptake→retake",
         "nhibitor→inhibitor",
@@ -97,126 +104,137 @@
         "tyrosin→tyrosine",
         "tegmental→segmental"
       ],
-      "checked_at": "2026-12-02T14:58:11+00:00"
+      "checked_at": "2026-12-04T17:11:59+00:00"
     },
     "8": {
       "hash": "b060c30595510b4f5b246172377a58264cd1fb7a",
       "len": 21,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T14:58:11+00:00"
+      "checked_at": "2026-12-04T17:11:59+00:00"
     },
     "9": {
       "hash": "e63746be4fb4864fcc240dff32ca023c05b67b97",
       "len": 1903,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pharmacodynamics",
         "pharmacokinetics",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:58:13+00:00"
+      "checked_at": "2026-12-04T17:12:01+00:00"
     },
     "10": {
       "hash": "81e577901ecc5bffcef6a19d1bf8e8a2f7fa3524",
       "len": 2417,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hydroxyphenyl",
         "panadol→paradox"
       ],
-      "checked_at": "2026-12-02T14:58:14+00:00"
+      "checked_at": "2026-12-04T17:12:03+00:00"
     },
     "11": {
       "hash": "a2d9b27d26b3aabf339d8b75e0f63ac2e80a87ce",
       "len": 1796,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sushruta",
         "shénnóng",
         "schmiedeberg"
       ],
-      "checked_at": "2026-12-02T14:58:15+00:00"
+      "checked_at": "2026-12-04T17:12:04+00:00"
     },
     "12": {
       "hash": "5f552cb9510c2504abcc42a0cf8cc2e5425f1ced",
       "len": 2775,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "morphin→morphine",
         "pharmacokinetics",
         "pharmacodynamics"
       ],
-      "checked_at": "2026-12-02T14:58:15+00:00"
+      "checked_at": "2026-12-04T17:12:04+00:00"
     },
     "13": {
       "hash": "d3d36d68133a9f0e63ac5db472eac0b2e27cbcea",
       "len": 1412,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pharmacodynamics",
         "pharmacokinetics",
         "panadol→paradox",
         "efferalgan"
       ],
-      "checked_at": "2026-12-02T14:58:16+00:00"
+      "checked_at": "2026-12-04T17:12:04+00:00"
     },
     "14": {
       "hash": "4229f1ae54dfce02136e8a4e244af273c1760fd7",
       "len": 1330,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hormon→hormone",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:58:16+00:00"
+      "checked_at": "2026-12-04T17:12:04+00:00"
     },
     "15": {
       "hash": "7731eb09e40f9870960ce9a1c5444d119fae735e",
       "len": 1926,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trasducer→transducer",
         "enzym→enzyme",
         "hormon→hormone"
       ],
-      "checked_at": "2026-12-02T14:58:16+00:00"
+      "checked_at": "2026-12-04T17:12:04+00:00"
     },
     "16": {
       "hash": "ac474b4ffc5be3393ad2576abae549491f98992b",
       "len": 1929,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "der→her",
         "aspartat→spartan"
       ],
-      "checked_at": "2026-12-02T14:58:16+00:00"
+      "checked_at": "2026-12-04T17:12:05+00:00"
     },
     "17": {
       "hash": "0738d7e9aa6b3444dab38f4c714985a10c457cd9",
       "len": 1911,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "cannabinoid"
       ],
-      "checked_at": "2026-12-02T14:58:17+00:00"
+      "checked_at": "2026-12-04T17:12:06+00:00"
     },
     "18": {
       "hash": "9dff5b5941708041e597b7e46920666997d1be8a",
       "len": 2756,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "ketamin→retain",
@@ -226,34 +244,37 @@
         "leukotrien",
         "salbutamol"
       ],
-      "checked_at": "2026-12-02T14:58:19+00:00"
+      "checked_at": "2026-12-04T17:12:09+00:00"
     },
     "19": {
       "hash": "cb510ccc9fcfa3fe97cd38a16357875ce40a5192",
       "len": 2288,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "statin→station"
       ],
-      "checked_at": "2026-12-02T14:58:19+00:00"
+      "checked_at": "2026-12-04T17:12:09+00:00"
     },
     "20": {
       "hash": "1414ab934a709cfe74b91255f11c4c8a59670791",
       "len": 1820,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:58:19+00:00"
+      "checked_at": "2026-12-04T17:12:09+00:00"
     },
     "21": {
       "hash": "6f89634835d0ed08589055ffb4ae111de7457f07",
       "len": 1942,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transcriptase→transcripts",
         "topoisomerase",
@@ -271,38 +292,41 @@
         "dapagliflozin",
         "furosemid"
       ],
-      "checked_at": "2026-12-02T14:58:27+00:00"
+      "checked_at": "2026-12-04T17:12:19+00:00"
     },
     "22": {
       "hash": "4d61e98030d9f4690bcedae33f2f92600fc76c27",
       "len": 706,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:58:27+00:00"
+      "checked_at": "2026-12-04T17:12:19+00:00"
     },
     "23": {
       "hash": "8d9b5bd7975278235d9b346981f568db74f17743",
       "len": 1711,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "nicotin→nicotine",
         "benzodiazepin"
       ],
-      "checked_at": "2026-12-02T14:58:27+00:00"
+      "checked_at": "2026-12-04T17:12:19+00:00"
     },
     "24": {
       "hash": "262235fdcce597df445df83cd4e5ede9aa162247",
       "len": 2447,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glutamat→glutamate",
-        "guanosine→guanidine",
+        "guanosine→guanine",
         "diphosphate→phosphate",
         "phosphoryl→phosphorus",
         "adenylyl",
@@ -310,13 +334,14 @@
         "phospholipase→phospholipide",
         "monophosphate"
       ],
-      "checked_at": "2026-12-02T14:58:29+00:00"
+      "checked_at": "2026-12-04T17:12:22+00:00"
     },
     "25": {
       "hash": "032522523d64fc489f1915979f7264642772f742",
       "len": 1130,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adenylyl",
         "cyclase→cycle",
@@ -326,33 +351,35 @@
         "vasopressin",
         "prostaglandin"
       ],
-      "checked_at": "2026-12-02T14:58:29+00:00"
+      "checked_at": "2026-12-04T17:12:22+00:00"
     },
     "26": {
       "hash": "f49fcd84b342581b8b3cb3dd9df253fe141a15a9",
       "len": 2380,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "guanylyl",
         "cyclase→cycle",
         "phosphoryl→phosphorus",
         "kinases→kinase",
-        "guanosine→guanidine",
+        "guanosine→guanine",
         "triphosphate",
         "monophosphate",
         "gluanylyl",
         "oxid→oxide",
-        "cytokin→cyton"
+        "cytokin→catkin"
       ],
-      "checked_at": "2026-12-02T14:58:31+00:00"
+      "checked_at": "2026-12-04T17:12:24+00:00"
     },
     "27": {
       "hash": "a9274ba55bdff219f9ca33e016213006c770dbb8",
       "len": 1366,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "guanylyl",
         "cyclase→cycle",
@@ -365,13 +392,14 @@
         "natriuretic",
         "nesiritid"
       ],
-      "checked_at": "2026-12-02T14:58:33+00:00"
+      "checked_at": "2026-12-04T17:12:28+00:00"
     },
     "28": {
       "hash": "1321b56a1916643eba6317ebf57d16d7e1c20619",
       "len": 1406,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glucocorticoid",
         "methylprednisolon",
@@ -379,13 +407,14 @@
         "testosteron→testosterone",
         "mannitol→manitou"
       ],
-      "checked_at": "2026-12-02T14:58:36+00:00"
+      "checked_at": "2026-12-04T17:12:31+00:00"
     },
     "29": {
       "hash": "0032172184930bb7d6fa47b01dfcf8943d4a8311",
       "len": 1544,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "der→her",
@@ -402,13 +431,14 @@
         "phospholipase→phospholipide",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T14:58:37+00:00"
+      "checked_at": "2026-12-04T17:12:32+00:00"
     },
     "30": {
       "hash": "f7477d66c5c6af4ce069b6a9930e3138d108236e",
       "len": 1990,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "diphospho",
@@ -416,37 +446,40 @@
         "glucuronic",
         "bilirubin"
       ],
-      "checked_at": "2026-12-02T14:58:40+00:00"
+      "checked_at": "2026-12-04T17:12:36+00:00"
     },
     "31": {
       "hash": "fc6e68b18c78ed32690556344f34c18609d9eedd",
       "len": 2005,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "microsom→microsome"
       ],
-      "checked_at": "2026-12-02T14:58:40+00:00"
+      "checked_at": "2026-12-04T17:12:36+00:00"
     },
     "32": {
       "hash": "ffbb6d9fc63921daf9270dd6b64c8901bf2f3bb8",
       "len": 2552,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "ketoconazol",
         "hormon→hormone",
         "digoxin→dioxin"
       ],
-      "checked_at": "2026-12-02T14:58:41+00:00"
+      "checked_at": "2026-12-04T17:12:37+00:00"
     },
     "33": {
       "hash": "a9d5b549a6960b7c52e4a53fc98b4c9853b7c397",
       "len": 2758,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "statin→station",
         "omeprazol",
@@ -455,78 +488,84 @@
         "oxy→ox",
         "digoxin→dioxin"
       ],
-      "checked_at": "2026-12-02T14:58:41+00:00"
+      "checked_at": "2026-12-04T17:12:38+00:00"
     },
     "34": {
       "hash": "8899b992dbe13f2c054a084e658b9527520b8a1b",
       "len": 2710,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "cytokin→cyton",
+        "cytokin→catkin",
         "verapamil",
         "ptotein→protein",
         "tyramin→train",
         "histamin→histamine",
         "hormon→hormone"
       ],
-      "checked_at": "2026-12-02T14:58:42+00:00"
+      "checked_at": "2026-12-04T17:12:38+00:00"
     },
     "35": {
       "hash": "1910d655760aa5f80a9b0287dbacf3ebf0aaf651",
       "len": 2958,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "enzym→enzyme",
         "glutathion→glutathione",
-        "cytokin→cyton",
+        "cytokin→catkin",
         "hormon→hormone",
         "angiotensin",
         "aldosteron→aldosterone"
       ],
-      "checked_at": "2026-12-02T14:58:42+00:00"
+      "checked_at": "2026-12-04T17:12:38+00:00"
     },
     "36": {
       "hash": "aefdf414cb31ac16249c1488bdaa681b03eb5641",
       "len": 2314,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "cytokin→cyton"
+        "cytokin→catkin"
       ],
-      "checked_at": "2026-12-02T14:58:42+00:00"
+      "checked_at": "2026-12-04T17:12:38+00:00"
     },
     "37": {
       "hash": "6783760c160b350a92aa7f851509bb9a3af07acc",
       "len": 2198,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodizepin",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:58:42+00:00"
+      "checked_at": "2026-12-04T17:12:39+00:00"
     },
     "38": {
       "hash": "350674924ff10f44d8d5c25cfcf772fc6d9aecbd",
       "len": 2205,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lorazepam"
       ],
-      "checked_at": "2026-12-02T14:58:43+00:00"
+      "checked_at": "2026-12-04T17:12:40+00:00"
     },
     "39": {
       "hash": "29ccfaaac1cfb67b5cd52c61078fcb208f023427",
       "len": 1733,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "morphin→morphine",
-        "enkephalin→encephalic",
+        "enkephalin→encephalon",
         "dopamin→dopamine",
         "glutamat→glutamate",
         "cannabinoid",
@@ -536,13 +575,14 @@
         "cocain→cocaine",
         "monoaminergic"
       ],
-      "checked_at": "2026-12-02T14:58:45+00:00"
+      "checked_at": "2026-12-04T17:12:42+00:00"
     },
     "40": {
       "hash": "0f56ef1cf4a65faf5f7b99ead0f45b338830ba78",
       "len": 1571,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sulfonamid→sulfonamide",
         "infliximab",
@@ -550,13 +590,14 @@
         "hydralazin",
         "allopurinol"
       ],
-      "checked_at": "2026-12-02T14:58:46+00:00"
+      "checked_at": "2026-12-04T17:12:44+00:00"
     },
     "41": {
       "hash": "c19c14368b3ef309b8f04451fcd13370d78a3dff",
       "len": 1838,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "quincke→quince",
         "eosinophilia→eosinophil",
@@ -565,54 +606,59 @@
         "trimethoprim",
         "sulfamethoxazol"
       ],
-      "checked_at": "2026-12-02T14:58:48+00:00"
+      "checked_at": "2026-12-04T17:12:46+00:00"
     },
     "42": {
       "hash": "b89ecd40a163b3b506080500cf89c9d4e88676a9",
       "len": 1762,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cephalosporin",
         "histamin→histamine",
         "digoxin→dioxin"
       ],
-      "checked_at": "2026-12-02T14:58:48+00:00"
+      "checked_at": "2026-12-04T17:12:47+00:00"
     },
     "43": {
       "hash": "946cc43f2d5188cdea9910e39bbecdfae2342329",
       "len": 548,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:58:48+00:00"
+      "checked_at": "2026-12-04T17:12:47+00:00"
     },
     "44": {
       "hash": "55deaf9bec3efc51afbfaabcffd2672a22fdc3e3",
       "len": 53,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T14:58:48+00:00"
+      "checked_at": "2026-12-04T17:12:47+00:00"
     },
     "45": {
       "hash": "a74eb1a13a78cbaaed1eaa64c80acc6c03a11d58",
       "len": 2108,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T14:58:48+00:00"
+      "checked_at": "2026-12-04T17:12:47+00:00"
     },
     "46": {
       "hash": "532f440fcca0fcb3b999656f3881c4d0cb579521",
       "len": 1825,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nicotinic→nicotine",
         "muscarinic→muscarine",
@@ -624,25 +670,27 @@
         "dopamin→dopamine",
         "catecholamin"
       ],
-      "checked_at": "2026-12-02T14:58:49+00:00"
+      "checked_at": "2026-12-04T17:12:48+00:00"
     },
     "47": {
       "hash": "cdeab6db8c85665c2e2c77930cdd574f749cde3e",
       "len": 1408,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "acetylcholin→acetylcholine",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T14:58:49+00:00"
+      "checked_at": "2026-12-04T17:12:48+00:00"
     },
     "48": {
       "hash": "2eab75fb42644651154eb52aa27ad8cbc48ddf9b",
       "len": 1649,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "cholinergic",
@@ -653,23 +701,25 @@
         "hexamethonium",
         "trimethaphan"
       ],
-      "checked_at": "2026-12-02T14:58:51+00:00"
+      "checked_at": "2026-12-04T17:12:51+00:00"
     },
     "49": {
       "hash": "cef178c0e161fc496e0c525406841d9fc55f21d9",
       "len": 1951,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T14:58:51+00:00"
+      "checked_at": "2026-12-04T17:12:51+00:00"
     },
     "50": {
       "hash": "c5ccb8884dd72e340389afd31811de14ad72e7f3",
       "len": 2622,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "salbutamol",
         "adrenergic",
@@ -686,26 +736,28 @@
         "bretylium",
         "reserpin→reserpine"
       ],
-      "checked_at": "2026-12-02T14:58:55+00:00"
+      "checked_at": "2026-12-04T17:12:55+00:00"
     },
     "51": {
       "hash": "83340108b5cef03ba7d9229eacf89799132dc941",
       "len": 1765,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "acetylcholinesterase",
         "acetylcholin→acetylcholine",
         "dopamin→dopamine"
       ],
-      "checked_at": "2026-12-02T14:58:56+00:00"
+      "checked_at": "2026-12-04T17:12:58+00:00"
     },
     "52": {
       "hash": "090c88bbb5f820a729ce0700b381f505637b94ea",
       "len": 2046,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "muscarin→muscarine",
         "nicotin→nicotine",
@@ -719,13 +771,14 @@
         "acetylcholinesterase",
         "butyrylcholinesterase"
       ],
-      "checked_at": "2026-12-02T14:58:58+00:00"
+      "checked_at": "2026-12-04T17:13:00+00:00"
     },
     "53": {
       "hash": "61ebbb76e1bbcdfc1dc672fcd4e892b8dd2482d5",
       "len": 1754,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "cholin→colin",
@@ -740,13 +793,14 @@
         "biphosphat",
         "phospholipase→phospholipide"
       ],
-      "checked_at": "2026-12-02T14:59:00+00:00"
+      "checked_at": "2026-12-04T17:13:02+00:00"
     },
     "54": {
       "hash": "afed24842e038bde183f481d4c9c3d6687ecdc54",
       "len": 1912,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "muscarin→muscarine",
         "acetylcholin→acetylcholine",
@@ -754,13 +808,14 @@
         "muscarinic→muscarine",
         "nicotinic→nicotine"
       ],
-      "checked_at": "2026-12-02T14:59:00+00:00"
+      "checked_at": "2026-12-04T17:13:02+00:00"
     },
     "55": {
       "hash": "3bab786207f8ffc2f9c04c1483ea04589375cab0",
       "len": 2237,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cholin→colin",
         "muscarin→muscarine",
@@ -773,13 +828,14 @@
         "enzym→enzyme",
         "acetylcholinesterase"
       ],
-      "checked_at": "2026-12-02T14:59:01+00:00"
+      "checked_at": "2026-12-04T17:13:04+00:00"
     },
     "56": {
       "hash": "8ef5d228dc179abcfd74c4eebfef88b7afd6852e",
       "len": 2449,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "cholin→colin",
@@ -794,13 +850,14 @@
         "hydroclorid→hydrochloric",
         "nitrat→nitrate"
       ],
-      "checked_at": "2026-12-02T14:59:02+00:00"
+      "checked_at": "2026-12-04T17:13:05+00:00"
     },
     "57": {
       "hash": "52361491713130bbcda35beb096ea8b2a07f083b",
       "len": 2238,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pilocarpin→pilocarpine",
         "cevimelin",
@@ -809,18 +866,19 @@
         "alcaloid→alkaloid",
         "muscarin→muscarine",
         "acetylcholin→acetylcholine",
-        "arecolin→aureolin",
+        "arecolin→recoin",
         "enzym→enzyme",
         "cholinergic",
         "phospho→phosphor"
       ],
-      "checked_at": "2026-12-02T14:59:03+00:00"
+      "checked_at": "2026-12-04T17:13:06+00:00"
     },
     "58": {
       "hash": "f70e1cb1bd11a66eeca3a99d5cbdc5d06f9f0d4d",
       "len": 2217,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "neostigmin",
@@ -831,13 +889,14 @@
         "nicotinic→nicotine",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T14:59:03+00:00"
+      "checked_at": "2026-12-04T17:13:07+00:00"
     },
     "59": {
       "hash": "cbc78b3353b46a78c39f013eb01f4e3eb7f99abb",
       "len": 2653,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phospho→phosphor",
         "physostigmin",
@@ -849,19 +908,20 @@
         "donepezil",
         "rivastigmin",
         "galantamin",
-        "eserin→serin",
+        "eserin→eserine",
         "alcaloid→alkaloid",
         "venenosum→venenose",
         "salicylat→salicylate",
         "phenothiazin→phenothiazine"
       ],
-      "checked_at": "2026-12-02T14:59:06+00:00"
+      "checked_at": "2026-12-04T17:13:10+00:00"
     },
     "60": {
       "hash": "1b054e5e4699252b007931f38106e9a05c4b2a71",
       "len": 2220,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rivastigmin",
         "galantamin",
@@ -877,20 +937,21 @@
         "enzym→enzyme",
         "acetylcholin→acetylcholine"
       ],
-      "checked_at": "2026-12-02T14:59:08+00:00"
+      "checked_at": "2026-12-04T17:13:13+00:00"
     },
     "61": {
       "hash": "c8960fd915c3e4f939f82a5dbb0aa3a7274d9b5a",
       "len": 1395,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "echothiopat",
         "pilocarpin→pilocarpine",
         "paraoxon→paragon",
         "diazinon→diazine",
         "chlorpyrifos",
-        "tabun→tabu",
+        "tabun→tabus",
         "enzym→enzyme",
         "muscarin→muscarine",
         "pralidoxim",
@@ -903,13 +964,14 @@
         "phospho→phosphor",
         "cholin→colin"
       ],
-      "checked_at": "2026-12-02T14:59:11+00:00"
+      "checked_at": "2026-12-04T17:13:17+00:00"
     },
     "62": {
       "hash": "c389246116c1dbe176bbd568c6a0b4e514bced1f",
       "len": 1215,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ambenonium",
         "neostigmin",
@@ -927,13 +989,14 @@
         "echothiopat",
         "rivastigmin"
       ],
-      "checked_at": "2026-12-02T14:59:11+00:00"
+      "checked_at": "2026-12-04T17:13:17+00:00"
     },
     "63": {
       "hash": "4b73177b3ec8aff03539ad1d7e88284d52949a67",
       "len": 2165,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "scopolamin→scopolamine",
         "cholinergic",
@@ -944,13 +1007,14 @@
         "metel→metal",
         "ipratropium"
       ],
-      "checked_at": "2026-12-02T14:59:12+00:00"
+      "checked_at": "2026-12-04T17:13:18+00:00"
     },
     "64": {
       "hash": "55a9bd22b6b863c387b4709ea87d9ce15651c6f0",
       "len": 2226,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hyoscyamin→hyoscyamine",
         "scopolamin→scopolamine",
@@ -962,13 +1026,14 @@
         "muscarinic→muscarine",
         "cholin→colin"
       ],
-      "checked_at": "2026-12-02T14:59:12+00:00"
+      "checked_at": "2026-12-04T17:13:18+00:00"
     },
     "65": {
       "hash": "678f8861003689bd40470fe72cdc2774a26fae4f",
       "len": 2494,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "scopolamin→scopolamine",
         "cholin→colin",
@@ -977,13 +1042,14 @@
         "adrenergic",
         "diethyl→methyl"
       ],
-      "checked_at": "2026-12-02T14:59:12+00:00"
+      "checked_at": "2026-12-04T17:13:18+00:00"
     },
     "66": {
       "hash": "52282deb69c3cbb947f40389e4ea1b36c8cbb651",
       "len": 2509,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "peptid→peptic",
@@ -992,13 +1058,14 @@
         "muscarin→muscarine",
         "scopolamin→scopolamine"
       ],
-      "checked_at": "2026-12-02T14:59:12+00:00"
+      "checked_at": "2026-12-04T17:13:18+00:00"
     },
     "67": {
       "hash": "24fde0f70216b8e4c8f1e81b020ff8255f0ea32a",
       "len": 2293,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "scopolamin→scopolamine",
         "sulfat→sulfate",
@@ -1006,13 +1073,14 @@
         "propofol→proposal",
         "muscarin→muscarine"
       ],
-      "checked_at": "2026-12-02T14:59:12+00:00"
+      "checked_at": "2026-12-04T17:13:19+00:00"
     },
     "68": {
       "hash": "4215734fe0ba87a96d785c9cd94950f1b20eb740",
       "len": 2308,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "muscarin→muscarine",
         "muscarinic→muscarine",
@@ -1024,13 +1092,14 @@
         "scopolamin→scopolamine",
         "physostigmin"
       ],
-      "checked_at": "2026-12-02T14:59:13+00:00"
+      "checked_at": "2026-12-04T17:13:20+00:00"
     },
     "69": {
       "hash": "9f24cb5b9c1bc5ab1ef17528883118e338582146",
       "len": 2604,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ipratropium",
         "tiotropium",
@@ -1041,13 +1110,14 @@
         "propanthelin",
         "muscarin→muscarine"
       ],
-      "checked_at": "2026-12-02T14:59:16+00:00"
+      "checked_at": "2026-12-04T17:13:24+00:00"
     },
     "70": {
       "hash": "b32a4d160e626fd5fd0e4344fa0fa9e14d0a71ee",
       "len": 2243,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ipratropium",
         "mcg→mug",
@@ -1067,13 +1137,14 @@
         "imipramin",
         "telenzepin"
       ],
-      "checked_at": "2026-12-02T14:59:20+00:00"
+      "checked_at": "2026-12-04T17:13:29+00:00"
     },
     "71": {
       "hash": "030b1b1625c0730ea6025a35837f35e4b1200fad",
       "len": 1352,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "scopolamin→scopolamine",
@@ -1087,13 +1158,14 @@
         "levodopa",
         "ipratropium"
       ],
-      "checked_at": "2026-12-02T14:59:21+00:00"
+      "checked_at": "2026-12-04T17:13:31+00:00"
     },
     "72": {
       "hash": "4c4452568659d9f7f7a8e047dd26906d0631b1d7",
       "len": 1879,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "papaverin→papaverine",
         "spasmolytic→plasmolytic",
@@ -1110,13 +1182,14 @@
         "enzym→enzyme",
         "phosphodiesterase"
       ],
-      "checked_at": "2026-12-02T14:59:26+00:00"
+      "checked_at": "2026-12-04T17:13:37+00:00"
     },
     "73": {
       "hash": "fce31dbcd84fc1546ad6d8ebcaf22c8ca29fdd90",
       "len": 1496,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "papaverin→papaverine",
         "ach (thiếu dấu?)",
@@ -1126,13 +1199,14 @@
         "phospholipase→phospholipide",
         "glucuronid"
       ],
-      "checked_at": "2026-12-02T14:59:27+00:00"
+      "checked_at": "2026-12-04T17:13:38+00:00"
     },
     "74": {
       "hash": "e50a27cf04c5ab3bd28515184af1a6b4f127dd3e",
       "len": 1969,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "papaverin→papaverine",
         "dopamin→dopamine",
@@ -1141,13 +1215,14 @@
         "dipropylin",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T14:59:27+00:00"
+      "checked_at": "2026-12-04T17:13:39+00:00"
     },
     "75": {
       "hash": "36c5ce20187d0362a5d21e57194c2b747b799ef2",
       "len": 1969,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "alverin→altering",
         "citrat→citrate",
@@ -1157,13 +1232,14 @@
         "papaverin→papaverine",
         "acetylcolin→acetylcholine"
       ],
-      "checked_at": "2026-12-02T14:59:29+00:00"
+      "checked_at": "2026-12-04T17:13:41+00:00"
     },
     "76": {
       "hash": "2d99d6c2e923f2b2edf909d11eea3801570d0558",
       "len": 988,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "papaverin→papaverine",
         "acetylcholin→acetylcholine",
@@ -1173,13 +1249,14 @@
         "calci→cali",
         "aminopromazin"
       ],
-      "checked_at": "2026-12-02T14:59:29+00:00"
+      "checked_at": "2026-12-04T17:13:41+00:00"
     },
     "77": {
       "hash": "21141162aaed7d90a0faaf135067f702dd387215",
       "len": 1495,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "nicotin→nicotine",
@@ -1189,26 +1266,28 @@
         "trimethaphan",
         "mecamylamin"
       ],
-      "checked_at": "2026-12-02T14:59:30+00:00"
+      "checked_at": "2026-12-04T17:13:43+00:00"
     },
     "78": {
       "hash": "53643e1f705fb57ec5e16036f78b934b6db2d251",
       "len": 1972,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "trimethaphan",
         "sulfonium",
         "mecamylamin",
         "pempidin→empirin"
       ],
-      "checked_at": "2026-12-02T14:59:31+00:00"
+      "checked_at": "2026-12-04T17:13:43+00:00"
     },
     "79": {
       "hash": "09d6cef9afdeb9ac76cba78bdbadf95149091846",
       "len": 2007,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nicotin→nicotine",
         "alcaloid→alkaloid",
@@ -1225,13 +1304,14 @@
         "acetylcholin→acetylcholine",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:59:36+00:00"
+      "checked_at": "2026-12-04T17:13:50+00:00"
     },
     "80": {
       "hash": "271912e6a6d81488e9755aa0432151e8b35f4279",
       "len": 2009,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "tubocurarin",
@@ -1246,13 +1326,14 @@
         "metocurin",
         "doxacurium"
       ],
-      "checked_at": "2026-12-02T14:59:38+00:00"
+      "checked_at": "2026-12-04T17:13:53+00:00"
     },
     "81": {
       "hash": "caab134779eee5a1f98daccdc8dca79a3c0eb74b",
       "len": 2012,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "halothan→halothane",
@@ -1270,13 +1351,14 @@
         "vecuronium",
         "gantacurium"
       ],
-      "checked_at": "2026-12-02T14:59:38+00:00"
+      "checked_at": "2026-12-04T17:13:53+00:00"
     },
     "82": {
       "hash": "8b2ea6ba820d3548fea685658b11836c855e8790",
       "len": 1744,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "aminoglycosid",
@@ -1290,13 +1372,14 @@
         "histamin→histamine",
         "terbutalin"
       ],
-      "checked_at": "2026-12-02T14:59:39+00:00"
+      "checked_at": "2026-12-04T17:13:55+00:00"
     },
     "83": {
       "hash": "edfaf115f29d8e4305f6e72d4981ecfbc4af1077",
       "len": 1723,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "dopamin→dopamine",
@@ -1305,13 +1388,14 @@
         "enzym→enzyme",
         "norepinephrin→norepinephrine"
       ],
-      "checked_at": "2026-12-02T14:59:40+00:00"
+      "checked_at": "2026-12-04T17:13:56+00:00"
     },
     "84": {
       "hash": "8ec74fea13d4db8961bd6ccc4040f99c0b17a40f",
       "len": 1441,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "catecholamin",
         "tyrosin→tyrosine",
@@ -1325,13 +1409,14 @@
         "adenlylcyclase",
         "phospholipase→phospholipide"
       ],
-      "checked_at": "2026-12-02T14:59:41+00:00"
+      "checked_at": "2026-12-04T17:13:58+00:00"
     },
     "85": {
       "hash": "2c4be3c1da0f95a6abf34a31cca4fe9880eec164",
       "len": 2219,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "adenylcyclase",
@@ -1343,26 +1428,28 @@
         "hormon→hormone",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T14:59:42+00:00"
+      "checked_at": "2026-12-04T17:13:59+00:00"
     },
     "86": {
       "hash": "6e5c5a5a29e041cfb95519c5e387dcb5417ac015",
       "len": 2585,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "ritodrin",
         "terbutalin",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T14:59:42+00:00"
+      "checked_at": "2026-12-04T17:13:59+00:00"
     },
     "87": {
       "hash": "99e7c2b854639a0b7a06d589614eab17b6cd3d66",
       "len": 2441,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "propranolol",
@@ -1371,13 +1458,14 @@
         "isofluran",
         "diethyl→methyl"
       ],
-      "checked_at": "2026-12-02T14:59:43+00:00"
+      "checked_at": "2026-12-04T17:14:00+00:00"
     },
     "88": {
       "hash": "5b8441ed0d82dc14b287ad99e989d0183709d51d",
       "len": 2303,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "halothan→halothane",
         "enfluran",
@@ -1386,13 +1474,14 @@
         "norepinephrin→norepinephrine",
         "levarterenol"
       ],
-      "checked_at": "2026-12-02T14:59:44+00:00"
+      "checked_at": "2026-12-04T17:14:01+00:00"
     },
     "89": {
       "hash": "bbb4f38c734b25a936a4c8e97460253f964c46c7",
       "len": 2105,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "cyclopropan→cyclopropane",
@@ -1400,13 +1489,14 @@
         "dopamin→dopamine",
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T14:59:44+00:00"
+      "checked_at": "2026-12-04T17:14:01+00:00"
     },
     "90": {
       "hash": "fe1e25b011752a233119c11dac73b7630c480002",
       "len": 2286,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "natri→nature",
@@ -1414,13 +1504,14 @@
         "fenoldopam",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T14:59:44+00:00"
+      "checked_at": "2026-12-04T17:14:02+00:00"
     },
     "91": {
       "hash": "a532ef31382505cec3c67aa615ce193da7e341c0",
       "len": 2203,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "isoproterenol",
         "isoprenalin",
@@ -1429,13 +1520,14 @@
         "leucotrien",
         "bêta"
       ],
-      "checked_at": "2026-12-02T14:59:46+00:00"
+      "checked_at": "2026-12-04T17:14:04+00:00"
     },
     "92": {
       "hash": "4cb85857be714e19d056d51cbe661d4f51a417d0",
       "len": 2202,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "isoproterenol",
         "dobutamin",
@@ -1444,13 +1536,14 @@
         "adrenergic",
         "methyldobutamin"
       ],
-      "checked_at": "2026-12-02T14:59:47+00:00"
+      "checked_at": "2026-12-04T17:14:06+00:00"
     },
     "93": {
       "hash": "0c9e6b6bf1818666ad2b9918504418375ff834e1",
       "len": 2697,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dobutamin",
         "oxy→ox",
@@ -1462,13 +1555,14 @@
         "acetylcholin→acetylcholine",
         "lactat→lactate"
       ],
-      "checked_at": "2026-12-02T14:59:49+00:00"
+      "checked_at": "2026-12-04T17:14:08+00:00"
     },
     "94": {
       "hash": "eb44f029d28007093b53b89c1de4d81a68cd1806",
       "len": 2036,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "salbutamol",
         "albuterol",
@@ -1484,13 +1578,14 @@
         "ritodrin",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T14:59:51+00:00"
+      "checked_at": "2026-12-04T17:14:11+00:00"
     },
     "95": {
       "hash": "c2b164b66206cc8001db9d8927a5e6649567ba13",
       "len": 2269,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "methoxamin",
         "phenylephrin",
@@ -1500,13 +1595,14 @@
         "tetrahydrozolin",
         "sympatholytics"
       ],
-      "checked_at": "2026-12-02T14:59:56+00:00"
+      "checked_at": "2026-12-04T17:14:17+00:00"
     },
     "96": {
       "hash": "235ec8f7e7a5bddcae96ff8c4dfbb5fe2e001aaa",
       "len": 2046,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clonidin→conidia",
         "methyldopa",
@@ -1521,13 +1617,14 @@
         "pseudoephedrin",
         "isoephedrin"
       ],
-      "checked_at": "2026-12-02T14:59:58+00:00"
+      "checked_at": "2026-12-04T17:14:21+00:00"
     },
     "97": {
       "hash": "ed8160baef03e89b8f4ef33eebbb081128b31c1c",
       "len": 1678,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pseudoephedrin",
         "ephedrin→ephedrine",
@@ -1545,25 +1642,27 @@
         "salmeterol",
         "timolol"
       ],
-      "checked_at": "2026-12-02T15:00:00+00:00"
+      "checked_at": "2026-12-04T17:14:23+00:00"
     },
     "98": {
       "hash": "fbb436a81818776bd2bc8e0db75073887b7a0ee3",
       "len": 458,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ritodrin",
         "formoterol",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T15:00:00+00:00"
+      "checked_at": "2026-12-04T17:14:23+00:00"
     },
     "99": {
       "hash": "3d809e2e51f9769816cf79d204eaad2796c5294f",
       "len": 2029,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "sympatholytics",
@@ -1572,13 +1671,14 @@
         "phentolamin",
         "catecholamin"
       ],
-      "checked_at": "2026-12-02T15:00:01+00:00"
+      "checked_at": "2026-12-04T17:14:24+00:00"
     },
     "100": {
       "hash": "dd81bd35a9f718a3be4f5a2e34a1f32bb26c7b9d",
       "len": 2516,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phenylephrin",
         "adrenergic",
@@ -1587,13 +1687,14 @@
         "tolazolin",
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T15:00:01+00:00"
+      "checked_at": "2026-12-04T17:14:25+00:00"
     },
     "101": {
       "hash": "21f1c8cd89fa3d784cd4f95e82472055b51c1053",
       "len": 2321,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prazosin",
         "doxazosin",
@@ -1618,25 +1719,27 @@
         "celiprolol",
         "nebivolol"
       ],
-      "checked_at": "2026-12-02T15:00:02+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "102": {
       "hash": "ea4270803f9cffacb3784ba77bcbd4817cc9eee1",
       "len": 2760,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "propranolol",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T15:00:02+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "103": {
       "hash": "73020534cbbad163b13848b06d655047bded7f83",
       "len": 2370,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "propranolol",
@@ -1647,13 +1750,14 @@
         "blốc",
         "amiodaron"
       ],
-      "checked_at": "2026-12-02T15:00:02+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "104": {
       "hash": "31efb6396efd26ef499138032dc275292ba7acfe",
       "len": 2350,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nadolol",
         "timolol",
@@ -1669,13 +1773,14 @@
         "serpentina",
         "verticillata"
       ],
-      "checked_at": "2026-12-02T15:00:02+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "105": {
       "hash": "509a7e9c47caa0b78fa14296442f2155e1b285af",
       "len": 2192,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "reserpin→reserpine",
         "guanethidin",
@@ -1683,13 +1788,14 @@
         "clonidin→conidia",
         "morphin→morphine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "106": {
       "hash": "7bad4ae70be5f81d0544b10c6504f8ec2321516b",
       "len": 1966,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "guanfacin",
         "clonidin→conidia",
@@ -1705,13 +1811,14 @@
         "timolol",
         "esmolol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "107": {
       "hash": "57587bbacd2f009b6c0bd7f091d7dba994712aad",
       "len": 1085,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prazosin",
         "isoprenalin",
@@ -1726,21 +1833,23 @@
         "clonidin→conidia",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "108": {
       "hash": "47c71c96b22a46efa6f1bf5fa71cebf398155e02",
       "len": 52,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "109": {
       "hash": "d6229fe4e9dabf46d61989d75bbb06d5a514272e",
       "len": 1799,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "morphin→morphine",
         "nociceptin",
@@ -1751,13 +1860,14 @@
         "naloxon",
         "naltrexon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "110": {
       "hash": "2e95f925e75fce49c4817a977a94641bc851c80d",
       "len": 1086,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fentanyl",
         "hydromorphon",
@@ -1774,13 +1884,14 @@
         "glutamat→glutamate",
         "synap"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "111": {
       "hash": "048817910dac9e44ae8e2fcc8e84f48e978caef0",
       "len": 1830,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "synap",
         "glutamat→glutamate",
@@ -1792,26 +1903,28 @@
         "hydrocodon",
         "oximorphon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "112": {
       "hash": "8bd47fcc1623eb960cceba38e66ca6a98b9ea495",
       "len": 1925,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glucuronic",
         "morphin→morphine",
         "siro",
         "hydromorphon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "113": {
       "hash": "26e2de5497def251fb37c1501c24019a4d3a830e",
       "len": 1638,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxycodon",
         "hydrocodon",
@@ -1826,13 +1939,14 @@
         "loperamid",
         "glutamat→glutamate"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "114": {
       "hash": "85135bf715a5886622c60ecfef8ab5cb5d26e219",
       "len": 1691,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "meperidin",
         "morphin→morphine",
@@ -1841,13 +1955,14 @@
         "ramifentanil",
         "tramadol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "115": {
       "hash": "1fc4f252412e0ae5b7fdbeaf2b25faeb6d718448",
       "len": 1532,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "morphin→morphine",
         "demethyl",
@@ -1855,26 +1970,28 @@
         "phenytoin",
         "tramadol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "116": {
       "hash": "9fece8cfbcd2cf30c7e7e8aa109754881c4d3687",
       "len": 1348,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tramadol",
         "pentazocin",
         "nalbuphin",
         "naloxon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "117": {
       "hash": "a5d0b8c9a5f94f890ebe16710c1911f3e65fdda6",
       "len": 1405,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "buprenorphin",
         "morphin→morphine",
@@ -1882,13 +1999,14 @@
         "azol",
         "butorphanol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "118": {
       "hash": "ee660763fd267f180410960ce2a2479b300bcc35",
       "len": 1664,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "butorphanol",
@@ -1897,13 +2015,14 @@
         "metylnaltrexon",
         "morphin→morphine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "119": {
       "hash": "d80dca22aea104ae7df797532e7c529eec21e4e9",
       "len": 1684,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "metylnaltrexon",
         "naloxegol",
@@ -1912,13 +2031,14 @@
         "naloxon",
         "naltrexon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "120": {
       "hash": "9a8976d3a3bb540dc16571c7646a342af7442d56",
       "len": 1123,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "naloxon",
         "naltrexon",
@@ -1935,13 +2055,14 @@
         "butorphanol",
         "hydromorphon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "121": {
       "hash": "7ba7c7b5cd9b33ae18f6a94eec09c7bc05147220",
       "len": 543,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxymorphon",
         "naloxon",
@@ -1951,39 +2072,43 @@
         "fentanyl",
         "pentazocin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "122": {
       "hash": "8009efb517222ed76023cd091c8dc1ae90e29359",
       "len": 1980,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "123": {
       "hash": "ccf63604fb9ab30075d718b5db92258261a91baf",
       "len": 1815,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "124": {
       "hash": "5fb80f143a3dd9b7715d40ee673fae09224ef75f",
       "len": 2476,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nicotin→nicotine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "125": {
       "hash": "5f3304aa398d0030ae0bc13a5e6491a4b74865d5",
       "len": 2387,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "barbiturat",
@@ -1994,26 +2119,28 @@
         "metylprylon",
         "meprobamat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "126": {
       "hash": "d16f42de68c90bb0a69ace1f4c7266b6058260ee",
       "len": 1780,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "barbiturat",
         "aminobutyric",
         "glutamat→glutamate",
         "benzodiazepin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "127": {
       "hash": "0f1a4b35ff559fb80ed4d1afdf94c0ab6a6f8cf1",
       "len": 2387,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "barbiturat",
         "strychnin",
@@ -2030,13 +2157,14 @@
         "thiopental",
         "methohexital"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "128": {
       "hash": "a089294d316ce5709e02cab596258be23fe87ab9",
       "len": 1807,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "barbiturat",
         "enzym→enzyme",
@@ -2047,13 +2175,14 @@
         "butabarbital",
         "secobarbital"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "129": {
       "hash": "93e6b36f867b36c9082d851dce97fcdcd6ab1cd8",
       "len": 2366,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "ergic",
@@ -2065,13 +2194,14 @@
         "clonazepam",
         "nitrazepam"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "130": {
       "hash": "57c24d171725519c9215a90b6cd060151a71e1a8",
       "len": 1996,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "synap",
@@ -2090,13 +2220,14 @@
         "demethylmedazepam",
         "lorazepam"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "131": {
       "hash": "258fd8d5736fd06426ec0f81e22b47a1ef3453d5",
       "len": 2299,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lorazepam",
         "midazolam",
@@ -2113,13 +2244,14 @@
         "barbiturat",
         "methaqualon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "132": {
       "hash": "b252202107aad0aab2e81fc63adaf6daa09d1590",
       "len": 1927,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "phenothiazin→phenothiazine",
@@ -2140,13 +2272,14 @@
         "clonazepam",
         "nordazepam"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "133": {
       "hash": "7d45151e27ede668b221cc6bc706115a07ca36c6",
       "len": 2303,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "zolpidem",
@@ -2157,13 +2290,14 @@
         "demethyl",
         "rifampicin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "134": {
       "hash": "bee6b470993c8a1f68387ed82bf2a733a1b565ed",
       "len": 1926,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "eszopiclon",
         "zolpidem",
@@ -2182,25 +2316,27 @@
         "ramelteon",
         "suprachiasmatic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "135": {
       "hash": "13373c7c9bc65e75e68739654c63972ebe408e61",
       "len": 1588,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ramelteon",
         "oxy→ox",
         "testosteron→testosterone"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "136": {
       "hash": "74ddb9624dda162b607aac131d053f7758375257",
       "len": 1948,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ramelteon",
         "fluvoxamin",
@@ -2220,13 +2356,14 @@
         "quinazolon",
         "methaqualon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "137": {
       "hash": "d1d456ab782250c6889b7ca87b54ca4dfa519010",
       "len": 1993,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clomethiazol",
         "meprobamat",
@@ -2250,13 +2387,14 @@
         "nitrazepam",
         "triazolam"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "138": {
       "hash": "e10166012d3ee02f30a160ec840c6329afcc7390",
       "len": 1106,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "barbiturat",
         "amobarbital",
@@ -2271,49 +2409,53 @@
         "metylprylon",
         "methaqualon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "139": {
       "hash": "5053a700c670edfffbf2c32a3f5af157465da792",
       "len": 1876,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ete",
         "ceton"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "140": {
       "hash": "e67785084eb2b78412e3c1e4579467cd45280b6e",
       "len": 2101,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "calci→cali",
         "aminobutyric"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "141": {
       "hash": "895a4ff739db814bbd7043f245a2515c30898eca",
       "len": 2286,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cocain→cocaine",
         "prilocain",
         "toluidin",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "142": {
       "hash": "1a98ae4c84c13d53975ad9ec6818bb5a7566f79b",
       "len": 2386,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "butyryl",
@@ -2327,13 +2469,14 @@
         "toluidin",
         "metylen"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "143": {
       "hash": "ebce3b0c1f17bda57c637ec39f3b8a6cd055a215",
       "len": 1974,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "corticoid→cricoid",
@@ -2350,36 +2493,39 @@
         "sulfamid",
         "procain"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "144": {
       "hash": "4299c1507efd25066224fe1ce2dafb96e8274888",
       "len": 1740,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "garô"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "145": {
       "hash": "83570f845cfc27a75528dcceaf5e0b4ee2e0645e",
       "len": 1135,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lidocain→lidocaine",
         "bupivacain",
         "cocain→cocaine",
         "alcaloid→alkaloid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "146": {
       "hash": "f08e1dc1c24050e96a6d1670bbd9a41385813feb",
       "len": 2067,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cocain→cocaine",
         "catecholamin",
@@ -2389,13 +2535,14 @@
         "tetracain",
         "lidocain→lidocaine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "147": {
       "hash": "e8478454f1d04d9531883b9df821152f0879e727",
       "len": 2269,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "procain",
         "diethyl→methyl",
@@ -2404,13 +2551,14 @@
         "lidocain→lidocaine",
         "sulfamid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "148": {
       "hash": "1de7bc68bc5247135ded6760f5c37f53f77afd77",
       "len": 2440,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prilocain",
         "lidocain→lidocaine",
@@ -2418,13 +2566,14 @@
         "tetracain",
         "mepivacain"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "149": {
       "hash": "aaf3546d8779e50bd927357c838c859e537a94a9",
       "len": 2269,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mepivacain",
         "lidocain→lidocaine",
@@ -2438,13 +2587,14 @@
         "hidroquinon",
         "isoquinolin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "150": {
       "hash": "6c43be1c3e6c8af928499553ebb817af004fce8b",
       "len": 1155,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "procain",
         "pramoxin",
@@ -2456,23 +2606,25 @@
         "prilocain",
         "ete"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "151": {
       "hash": "160268e96fa24d4068d491b41962410c59e3404d",
       "len": 2082,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "152": {
       "hash": "57842caa8368daa160f520373b131f2152214c4a",
       "len": 1356,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "synap",
         "acetylcholin→acetylcholine",
@@ -2489,24 +2641,26 @@
         "aminobutyric",
         "aspartat→spartan"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "153": {
       "hash": "e16c0bcb1ded652676e1fb927db0bfa38221a371",
       "len": 2221,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "neron",
         "ete"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "154": {
       "hash": "4b452492aef15706f568cd595d1ebacf4e381ea7",
       "len": 1710,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cloroform",
         "ete",
@@ -2524,13 +2678,14 @@
         "cafein",
         "ephedrin→ephedrine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "155": {
       "hash": "70a7a985609e321495b752f05b6942845cf1ad20",
       "len": 1960,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ete",
         "neuroleptanalgesia",
@@ -2542,13 +2697,14 @@
         "aspartat→spartan",
         "glutamat→glutamate"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "156": {
       "hash": "1b8cc14260a45a54b51beba968aaf1ecdbb97223",
       "len": 2462,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clonidin→conidia",
         "reserpin→reserpine",
@@ -2561,13 +2717,14 @@
         "halothan→halothane",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "157": {
       "hash": "c3c9cb5dc59890bff06ed9054a16297db1f2355f",
       "len": 2458,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "isofluran",
         "desfluran",
@@ -2578,13 +2735,14 @@
         "oxy→ox",
         "fluorid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "158": {
       "hash": "719fda526e2bf79c52100c3371e04e11c14ac3af",
       "len": 1867,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "halothan→halothane",
         "enfluran",
@@ -2592,13 +2750,14 @@
         "isofluran",
         "desfluran"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "159": {
       "hash": "7556c7d8ee491adb7f8f6a36dcccc627e7abf27b",
       "len": 2195,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "isofluran",
         "sevofluran",
@@ -2609,13 +2768,14 @@
         "cloroform",
         "phosgen"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "160": {
       "hash": "da5d85191b5633ea893a1e1b5bd2d13b72eb9d6e",
       "len": 2405,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cloroform",
         "halothan→halothane",
@@ -2625,13 +2785,14 @@
         "oxid→oxide",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "161": {
       "hash": "3979586a7417bf814f876c2824968748e3134e01",
       "len": 2663,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "enzym→enzyme",
@@ -2643,13 +2804,14 @@
         "isoflurạn",
         "aminophyllin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "162": {
       "hash": "f92062bdea85dcb2d98b826195af21958b94df90",
       "len": 2412,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "desfluran",
         "glycin→glycine",
@@ -2665,13 +2827,14 @@
         "phosphokinase",
         "sevofluran"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "163": {
       "hash": "deb85a0d2f95c530058c0f63d7e8d03b2994c391",
       "len": 2222,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sevofluran",
         "isupren",
@@ -2684,13 +2847,14 @@
         "hynotic",
         "etomidat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "164": {
       "hash": "ca617dd287e9c27d74bc35a10ceb8fae97b4fde3",
       "len": 2451,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "biazepam",
@@ -2708,13 +2872,14 @@
         "ketamin→retain",
         "glutamat→glutamate"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "165": {
       "hash": "3b96d5c23f401098661dc63484ea472450ac217e",
       "len": 2692,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "ketamin→retain",
@@ -2723,13 +2888,14 @@
         "midazolam",
         "propofol→proposal"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "166": {
       "hash": "c36619750d5ce5230f82a426fe9f44cf669f4837",
       "len": 2600,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "propofol→proposal",
         "fentanyl",
@@ -2738,13 +2904,14 @@
         "morphin→morphine",
         "aldosteron→aldosterone"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "167": {
       "hash": "b3e3c1da4da0b0adb46a33f23ce83d6a3e5eba7d",
       "len": 1441,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "halothan→halothane",
         "ete",
@@ -2758,37 +2925,40 @@
         "ketamin→retain",
         "procainamid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "168": {
       "hash": "5c8f7ea868f06f2c2c0eddf94090811f53e3913e",
       "len": 1995,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "idiopatic",
         "aminobutyric"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "169": {
       "hash": "eced4aaee10a91d568a06255153659c512d25299",
       "len": 2112,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mal",
         "myoclonic",
         "epilepticus",
         "soượt"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "170": {
       "hash": "ece7199ecc9d0fb378e262eec11b319ef660c3e5",
       "len": 1928,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "natri→nature",
         "phenytoin",
@@ -2811,13 +2981,14 @@
         "perampanel",
         "levetiracetam"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "171": {
       "hash": "b0267a3c88b3c63a4dd30f68a456b8163d165594",
       "len": 1804,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "barbiturat",
         "glutamat→glutamate",
@@ -2845,13 +3016,14 @@
         "transaminase",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "172": {
       "hash": "f833d291c4f99fd8e907c0e94afb6991b7a63699",
       "len": 2115,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "folic",
         "enzym→enzyme",
@@ -2862,13 +3034,14 @@
         "methylphenobarbital",
         "desoxybarbiturat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "173": {
       "hash": "c23bb4a8841fb44323cdc7d1a11a82cb53f8e67d",
       "len": 1955,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phenylethyl",
         "malonamid",
@@ -2892,13 +3065,14 @@
         "primaclon",
         "natri→nature"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "174": {
       "hash": "bf4ec74aff665398392e2bdeb0325598c9e509b8",
       "len": 2052,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "phenytoin",
         "fosphenytoin",
@@ -2908,13 +3082,14 @@
         "valproic",
         "cytochrom→cytochrome"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "175": {
       "hash": "3829b09144ebfe5ede53cf654f0b5d1781c16c29",
       "len": 1985,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxazolidin",
         "calci→cali",
@@ -2929,13 +3104,14 @@
         "paramethadion",
         "phensuximid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "176": {
       "hash": "16997780c28dc3c55c1a50af4b482858f04d4ec3",
       "len": 2282,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ethosuximid",
         "calci→cali",
@@ -2945,13 +3121,14 @@
         "primidon",
         "phensuximid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "177": {
       "hash": "b4e9237d508ae8960733dabb334dd67e97999dd3",
       "len": 2502,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ethosuximid",
         "valproic",
@@ -2966,26 +3143,28 @@
         "synap",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "178": {
       "hash": "43ded105137d6acfeac663b0139e56dfc5492195",
       "len": 2343,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carbamazepin",
         "epoxid",
         "enzym→enzyme",
         "oxygenase"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "179": {
       "hash": "c623d2151da070f9a7814fda0179e8feb9957fbf",
       "len": 2239,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carbamazepin",
         "troleandomycin",
@@ -3017,13 +3196,14 @@
         "oxy→ox",
         "dihydroxy"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "180": {
       "hash": "7c29797b17a4c9a0244afff5eb70274c1b52f5e2",
       "len": 2053,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxcarbazepin",
         "natri→nature",
@@ -3036,13 +3216,14 @@
         "transaminase",
         "synap"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "181": {
       "hash": "002c290cabf73a1a260da61555b408264aca29af",
       "len": 2252,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "valproic",
         "valproat",
@@ -3054,13 +3235,14 @@
         "pentanoic",
         "hydroxypentanoic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "182": {
       "hash": "eb34c1db48a3b8681cc5b60bd1e27818a44426e5",
       "len": 2360,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "valproat",
         "benzodiazepin",
@@ -3073,13 +3255,14 @@
         "nitrazepam",
         "aminobutyric"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "183": {
       "hash": "d10f50b8519d86382f3c0a8d4214ddb4edb20aa2",
       "len": 2168,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzodiazepin",
         "clonazepam",
@@ -3094,13 +3277,14 @@
         "histamin→histamine",
         "glaucom"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "184": {
       "hash": "73261a378e1ce5e51a302b97333b7bae5be4b7da",
       "len": 2214,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clobazam",
         "nitrazepam",
@@ -3120,13 +3304,14 @@
         "metronidazol",
         "vincristin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "185": {
       "hash": "7007f9f03b0b7494ef406f07d620bb7d7484eca2",
       "len": 1860,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "levetiracetam",
         "pyrolidon",
@@ -3152,13 +3337,14 @@
         "secukinumab",
         "anakinra"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "186": {
       "hash": "2ae0145885680a2761840893c648253e0998753b",
       "len": 1778,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lamotrigin",
         "natri→nature",
@@ -3181,13 +3367,14 @@
         "lacosamid",
         "rufinamid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "187": {
       "hash": "3a4d2c7e3258a8fa0552fc87bf79651377de2258",
       "len": 2242,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "carbamazepin",
         "phenytoin",
@@ -3196,13 +3383,14 @@
         "theophyllin",
         "valproic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "188": {
       "hash": "53038650707f458b49799f5d05522f0375c79c5b",
       "len": 1133,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ethosuximid",
         "mephenytoin",
@@ -3219,25 +3407,27 @@
         "glutarat",
         "gabapentin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "189": {
       "hash": "d7384c65aad837bf8de011cda8ea133774f00d31",
       "len": 1908,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hormon→hormone",
         "progesteron",
         "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "190": {
       "hash": "3c379c2ba85006e0c3c16f1dff21a63c92ef1cb5",
       "len": 2006,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "monoamin→monoacid",
@@ -3247,25 +3437,27 @@
         "testosteron→testosterone",
         "hormon→hormone"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "191": {
       "hash": "0d30d2ee1602af588b63a553622c5f1d809c1e98",
       "len": 2429,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "norepinephrin→norepinephrine",
         "electroconvulsive"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "192": {
       "hash": "1b670bb653e5e4ad51c4c3740f267d08a70a0fcd",
       "len": 2177,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "reuptake→retake",
         "monoamin→monoacid",
@@ -3279,13 +3471,14 @@
         "oxy→ox",
         "synap"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "193": {
       "hash": "13137161ebd4c22724d09b9c98c546fb0be3b713",
       "len": 2111,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "amitriptylin",
         "clomipramin",
@@ -3298,13 +3491,14 @@
         "muscarinic→muscarine",
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "194": {
       "hash": "4187a5cb1985b4f530297e37a6bffb47a779cc25",
       "len": 2219,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cholinergic",
         "histamin→histamine",
@@ -3324,13 +3518,14 @@
         "imipramin",
         "lofepramin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "195": {
       "hash": "8f8a62eb2b004530fa41fa6166b38d29aeb61fa2",
       "len": 2244,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glaucom",
         "amitriptylin",
@@ -3347,13 +3542,14 @@
         "trimipramin",
         "protriptylin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "196": {
       "hash": "63f7df429a03e6140f8d5845c2703d2ce59830d8",
       "len": 2284,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sinap",
         "synap",
@@ -3371,13 +3567,14 @@
         "moclobemid",
         "reboxetin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "197": {
       "hash": "c374920431cc093fa3f3d905ff791103c6251dcd",
       "len": 2096,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "fluoxetin",
         "olanzapin",
@@ -3400,13 +3597,14 @@
         "escitalopram",
         "fluvoxamin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "198": {
       "hash": "467c08b1ac0a32512064268d24df36316ce2bc2f",
       "len": 2212,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "monoamine",
         "monoamin→monoacid",
@@ -3421,13 +3619,14 @@
         "reserpin→reserpine",
         "barbiturat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "199": {
       "hash": "9568c44071789991dfba958dfcfca6c7c4e336be",
       "len": 2015,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "moclobemid",
         "phenelzin",
@@ -3443,13 +3642,14 @@
         "dopaminergic",
         "histaminergic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "200": {
       "hash": "bff974090a05813a45cfd59d137f491ca11d752b",
       "len": 2122,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "duloxetin",
         "desvenlafaxin",
@@ -3457,13 +3657,14 @@
         "milnacipran",
         "levomilnacipran"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "201": {
       "hash": "103d1edf3bcfa86aa8ec2c4936b9825bd92ff35b",
       "len": 2040,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mirtazapin",
         "agomelatin",
@@ -3478,13 +3679,14 @@
         "serotonergic",
         "nefazodon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "202": {
       "hash": "b8d66e959ff496f629f8b57c1e32823f25dd45a1",
       "len": 1576,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "norepinephrin→norepinephrine",
         "trazodon",
@@ -3501,13 +3703,14 @@
         "mirtazapin",
         "bupropion"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "203": {
       "hash": "f92bee53bf6280eea009b8eb8c7b14e587355bbe",
       "len": 925,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "monoamin→monoacid",
         "muscarinic→muscarine",
@@ -3519,32 +3722,35 @@
         "venlafaxin",
         "bupropion"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "204": {
       "hash": "19fbdb8e43bf7a62688afa070bddf1ae55ccaa7d",
       "len": 1965,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "205": {
       "hash": "b8900a493a8dfdf3a0840af17ddb08344612c8c2",
       "len": 2409,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "glutamat→glutamate"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "206": {
       "hash": "8ead98afe90b7b00bd74abd3cd5bb8683aa3d789",
       "len": 2027,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "mesolimbic",
@@ -3559,13 +3765,14 @@
         "dorsolateral",
         "ventromedial"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "207": {
       "hash": "6903897279af0b59ac19bc1629d612d914bfcd4f",
       "len": 2521,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nigrostriatal",
         "substantia",
@@ -3579,25 +3786,27 @@
         "mesolimbic",
         "mesocortical"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "208": {
       "hash": "ed54f6745b517343dfbcfea76ca86a5e62c0a485",
       "len": 2277,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "clozapin",
         "mesolimbic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "209": {
       "hash": "32bd909537e1e8c1f25cda10750b45542b6f5814",
       "len": 1644,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "mesocortical",
@@ -3607,13 +3816,14 @@
         "adrenergic",
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "210": {
       "hash": "5320d52fcdff07ca447ff3012c910e32c20ccfa3",
       "len": 2163,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cholinergic",
         "muscarinic→muscarine",
@@ -3641,13 +3851,14 @@
         "modecat",
         "piportil"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "211": {
       "hash": "5621097ee7bacda64890e640d7ed03523fe693ce",
       "len": 2353,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clozapin",
         "risperidon",
@@ -3668,13 +3879,14 @@
         "muscarinic→muscarine",
         "dopamin→dopamine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "212": {
       "hash": "bc4836cf16db71c213963a17ca9614c3aad4feac",
       "len": 2321,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "histamin→histamine",
@@ -3688,13 +3900,14 @@
         "paliperidon",
         "pipotiazin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "213": {
       "hash": "22fa6d7e634ebfb475357856aad1eb03270873b9",
       "len": 1876,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clozapin",
         "clopromazin",
@@ -3703,13 +3916,14 @@
         "haloperidol",
         "flupenxitol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "214": {
       "hash": "471189bdb871f0af9eaceb676ab8e744f8fd8e79",
       "len": 1257,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sulpirid",
         "clozapin",
@@ -3719,13 +3933,14 @@
         "aripiprazol",
         "ziprasidon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "215": {
       "hash": "dfc825f39730bf2b6f4c868b1a73bb33bc389dac",
       "len": 1513,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clorpromazin",
         "clozapin",
@@ -3734,33 +3949,36 @@
         "flupentixol",
         "fluphenazin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "216": {
       "hash": "996b562a29d44ca7b14407d028675311f5e24431",
       "len": 791,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "histamin→histamine",
         "muscarinic→muscarine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "217": {
       "hash": "6063845c1b3adeb08f45c4b19ea33b5cd86f13e9",
       "len": 1969,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "218": {
       "hash": "b21668485392ae6c2ec960e41922452646eb7280",
       "len": 2156,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "cafein",
@@ -3768,13 +3986,14 @@
         "amphetamin→amphetamine",
         "pipradrol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "219": {
       "hash": "5559319a4b0858cdce39ad4ec3e9c8f40895c7e5",
       "len": 1535,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "niketamid",
         "pentylentetrazol",
@@ -3794,25 +4013,27 @@
         "dopamin→dopamine",
         "monoamine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "220": {
       "hash": "93e5a5ed0cdfafaaddd3529f9bc1eacec2c624ce",
       "len": 2265,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "amphetamin→amphetamine",
         "dextroamphetamin",
         "methylphenidat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "221": {
       "hash": "9565f738c27bb0453a2e8b788983c82d2fdb99ba",
       "len": 1738,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "amphetamin→amphetamine",
         "methylphenidat",
@@ -3827,13 +4048,14 @@
         "adenosin",
         "adenylcyclase"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "222": {
       "hash": "d078702d68063a8da1aebac83d190127186eb912",
       "len": 2367,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cafein",
         "theophylin",
@@ -3845,13 +4067,14 @@
         "aminophylin",
         "theobromin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "223": {
       "hash": "0ecfdc4d111dcb4aaa6528e6b6017e28d9108b08",
       "len": 1509,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "niketamid",
         "diethylamid",
@@ -3861,13 +4084,14 @@
         "natri→nature",
         "calci→cali"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "224": {
       "hash": "87323da9275ed5a0ef4ec4886923b2ede78aa7f3",
       "len": 1946,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pentylentetrazol",
         "bemegrid",
@@ -3877,13 +4101,14 @@
         "glycosid",
         "reserpin→reserpine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "225": {
       "hash": "4e24b05053717ab55c89164a37e55b01141bfcd0",
       "len": 1296,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bemegrid",
         "barbiturat",
@@ -3895,13 +4120,14 @@
         "nux",
         "vomica"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "226": {
       "hash": "a619d6bd3d98d2cba0ab253e78f6cdd3ac63a5f9",
       "len": 2042,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "strychnin",
         "barbituric",
@@ -3910,13 +4136,14 @@
         "pentetrazol",
         "niketamid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "227": {
       "hash": "352969ed76063be6de5da1a34451bd2cd34954b5",
       "len": 848,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "metylphenidat",
         "amphetamin→amphetamine",
@@ -3925,21 +4152,23 @@
         "niketamid",
         "bemegrid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "228": {
       "hash": "8e44f8f0377913ce5607d851da3a209108bf7dc3",
       "len": 43,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "229": {
       "hash": "ff3a6d1385a022985652c314398edc6e9cdfc52f",
       "len": 2123,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcholin→acetylcholine",
         "histamin→histamine",
@@ -3947,24 +4176,26 @@
         "prostaglandin",
         "oxyd"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "230": {
       "hash": "3b44356112d075e3d5f9081c0f0af6174e27bda9",
       "len": 2300,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prostaglandin",
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "231": {
       "hash": "fe4de5eac6b682fe0d796a8f524047cdece671bf",
       "len": 2775,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cimetidin",
         "nizatidin",
@@ -3977,13 +4208,14 @@
         "cyclophosphamid",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "232": {
       "hash": "a83dbed3185d1256e5fd0c85c7eb5c91be0f47e1",
       "len": 1160,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cimetidin",
         "ranitidin",
@@ -3993,13 +4225,14 @@
         "sulfenamid",
         "sulfhydryl"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "233": {
       "hash": "413b1b154b1e8c57b9a8bc15f1a8ce3868b9f95d",
       "len": 2559,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "omeprazol",
         "esomeprazol",
@@ -4010,13 +4243,14 @@
         "clopidogrel",
         "methotrexat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "234": {
       "hash": "91429f5aba314dd69b810a7094ae2669d8cce664",
       "len": 1858,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "benzimidazol",
         "esomeprazol",
@@ -4031,13 +4265,14 @@
         "vonoprazan",
         "rilpivirin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "235": {
       "hash": "383d7a60c5a1dc4ef34ca835eb050d0e16cf6513",
       "len": 2275,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "vonoprazan",
         "magie",
@@ -4053,13 +4288,14 @@
         "quinolon",
         "tetracyclin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "236": {
       "hash": "ff9d5c03d96c1433d57c231e152aceda5d09f09e",
       "len": 2016,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "magie",
         "hydroxyd",
@@ -4071,13 +4307,14 @@
         "bicarbonat",
         "mifepriston"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "237": {
       "hash": "06641be29cf69b35472e06a7a720df2facb0c1a8",
       "len": 1631,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mifepriston",
         "misoprostol",
@@ -4086,13 +4323,14 @@
         "sulfat→sulfate",
         "hydroxid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "238": {
       "hash": "b7564baeb872bc032f581a8f7923032606ab2b34",
       "len": 2084,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sucralfat",
         "digoxin→dioxin",
@@ -4111,13 +4349,14 @@
         "subcitrat",
         "prostaglandin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "239": {
       "hash": "e20aec9a89e9b978ca33c46c2c95887336dcc5e9",
       "len": 2384,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "salicylat→salicylate",
         "sulfid",
@@ -4126,13 +4365,14 @@
         "enzym→enzyme",
         "ure"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "240": {
       "hash": "91fcc783bc69b0b5d7c59cdfcf9066a3f37ead38",
       "len": 2127,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clarithromycin",
         "metronidazol",
@@ -4148,13 +4388,14 @@
         "lansoprazol",
         "pantoprazol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "241": {
       "hash": "9eb739c6b91e85ad96f9e31cfbe1a401c625dad4",
       "len": 1315,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "clopidogrel",
         "pantoprazol",
@@ -4166,26 +4407,28 @@
         "sucralfat",
         "misoprostol"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "242": {
       "hash": "3d51b1ac8e4880a907510e3b8340b8588698936f",
       "len": 2035,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "coli",
         "cholerae",
         "dysenteria",
         "jejuni"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "243": {
       "hash": "7485078caa883ab818e1e1bb632d6f4ae878a71b",
       "len": 1988,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mol",
         "bicarbonat",
@@ -4195,13 +4438,14 @@
         "natri→nature",
         "clorid→florid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "244": {
       "hash": "9450341752dd8a54ac56e55ab1b64812066d595d",
       "len": 2235,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "difenoxin",
         "diphenoxylat",
@@ -4211,13 +4455,14 @@
         "meperidin",
         "diphenoxylic"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "245": {
       "hash": "f2b546e9a1ec58debed8e3211ec8195863ad048d",
       "len": 1956,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "diphenoxin",
         "diphenoxylat",
@@ -4227,13 +4472,14 @@
         "hydroclorid→hydrochloric",
         "sulfat→sulfate"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "246": {
       "hash": "124ec36c22c1c14e8ec53a4b6bc00739c0319c80",
       "len": 2109,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "digoxin→dioxin",
         "attapulgit",
@@ -4248,28 +4494,30 @@
         "acetorphan",
         "thiorphan",
         "enkephalinase",
-        "enkephalin→encephalic"
+        "enkephalin→encephalon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "247": {
       "hash": "335e3c9716e57ea6a2af18bde528e85574075389",
       "len": 1468,
       "repeat": false,
       "unclear": true,
+      "section": 0,
       "spell": [
         "racecadotril",
         "enkephalinase",
         "thiorphan",
         "loperamid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "248": {
       "hash": "54ccddcf5a510e83d13d95d1ec1044b80e41843c",
       "len": 1895,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "octreotid",
         "octapeptid",
@@ -4284,13 +4532,14 @@
         "thioridazin",
         "ziprasidon"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "249": {
       "hash": "5debf1d2f48626bec4987e020ff28dc108f988e5",
       "len": 2033,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "subsalicylat",
         "salicylat→salicylate",
@@ -4299,13 +4548,14 @@
         "boulardii",
         "crofelemer"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "250": {
       "hash": "f5dd4f9320339dfd507c5904d5faf438de56c2eb",
       "len": 1975,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "azithromycin",
         "ceftriaxon",
@@ -4327,48 +4577,52 @@
         "loperamid",
         "dipeptid",
         "enkephalinase",
-        "enkephalin→encephalic",
+        "enkephalin→encephalon",
         "diphenoxin",
         "somatostatin",
         "racecadotril"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "251": {
       "hash": "eb213f14a113ad052fb042f5294ff1a2402ca8e1",
       "len": 534,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "loperamid",
         "racedotril",
         "octreotid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "252": {
       "hash": "aee35ee84aaa4ce4b3e9450c9ca62b667f55978c",
       "len": 1919,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "polysaccharid"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "253": {
       "hash": "ac84f591bbcd27a61078cea079d852e3e2f37299",
       "len": 1341,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "254": {
       "hash": "d7f09ccb77c12dfb21e5df4ad158f39a6b588964",
       "len": 1881,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "digoxin→dioxin",
         "salicylat→salicylate",
@@ -4387,13 +4641,14 @@
         "hydroxyd",
         "cholecystokinin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "255": {
       "hash": "ea53645636c601ebc7d492fce1ea5458603ad0a8",
       "len": 2190,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lactulose",
         "mannitol→manitou",
@@ -4406,13 +4661,14 @@
         "citrat→citrate",
         "docusat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "256": {
       "hash": "0e35fefe1fa6f2e4581019e1818b5bb4e2cdb682",
       "len": 2054,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "docusat",
         "natri→nature",
@@ -4422,13 +4678,14 @@
         "bisacodyl",
         "picosulfat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "257": {
       "hash": "abbcfa0516968248a27dbd64f199ec9fb6fa0c55",
       "len": 1470,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "anthraquinon",
         "sagrada",
@@ -4439,13 +4696,14 @@
         "halofantrin",
         "quinidin"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "258": {
       "hash": "3c85de4476ad6264ef0f72552c22d21e973cd807",
       "len": 1588,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bisacodyl",
         "lubiproston",
@@ -4456,44 +4714,47 @@
         "cyclase→cycle",
         "bicarbonat"
       ],
-      "checked_at": "2026-12-02T15:00:03+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "259": {
       "hash": "80f279a2897f2dab6a8337182fad1bc31188f677",
       "len": 1443,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "linaclotid",
         "plecanatid",
         "peptid→peptic",
         "lubiproston",
-        "psyllium→pallium",
+        "psyllium",
         "polycarbophil",
-        "lactulose→lactose",
-        "docusat→locust"
+        "lactulose",
+        "docusat"
       ],
-      "checked_at": "2026-12-02T15:15:55+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "260": {
       "hash": "aa33cc3be23d9c459e999ad55e0d86ea93f7d474",
       "len": 743,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "magie→magic",
+        "magie",
         "sulfat→sulfate",
         "linaclotid",
         "lubiprostol",
-        "psyllium→pallium"
+        "psyllium"
       ],
-      "checked_at": "2026-12-02T15:15:56+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "261": {
       "hash": "3551073da52c72f299d57b344ff802333ee1b174",
       "len": 2331,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tractus→tracts",
         "solitarius→solitaries",
@@ -4504,13 +4765,14 @@
         "cannabinoid",
         "muscarinic→muscarine"
       ],
-      "checked_at": "2026-12-02T15:15:58+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "262": {
       "hash": "b61c9afefb21deca4982ba6e76c6323e9e4b95f6",
       "len": 1798,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "histamin→histamine",
@@ -4530,30 +4792,32 @@
         "palonosetron",
         "enzym→enzyme"
       ],
-      "checked_at": "2026-12-02T15:16:04+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "263": {
       "hash": "52e108fb72d8c31aeeea18e7c78647bffadb71bb",
       "len": 2120,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dolasetron",
         "hydrodolasetron",
         "palonosetron",
         "glucocorticoid",
-        "dexamethason→dexamethasone",
+        "dexamethason",
         "ondansetron",
-        "apomorphin→apomorphine",
+        "apomorphin",
         "granisetron"
       ],
-      "checked_at": "2026-12-02T15:16:05+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "264": {
       "hash": "f4c95d74c125e0d2d48d9b38ff62934d47dea5e7",
       "len": 2245,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dopamin→dopamine",
         "clopromazin",
@@ -4570,29 +4834,31 @@
         "digoxin→dioxin",
         "levodopa"
       ],
-      "checked_at": "2026-12-02T15:16:11+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "265": {
       "hash": "1ed15eadf6fb6a6ea1aa140349eef42859b68e57",
       "len": 2038,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "metoclopramid",
-        "crom→from",
-        "siro→sir",
+        "crom",
+        "siro",
         "domperidon",
         "cholinergic"
       ],
-      "checked_at": "2026-12-02T15:16:11+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "266": {
       "hash": "4c2c46492ef7ed9536d26c13866b9e428d2bc32e",
       "len": 2317,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "cimetidin→cimetidine",
+        "cimetidin",
         "ketoconazol",
         "neurokinin",
         "histamin→histamine",
@@ -4600,45 +4866,47 @@
         "meclizin",
         "promethazin",
         "diphehydramin",
-        "aprepitant→crepitant",
+        "aprepitant",
         "rolapitant",
-        "pyrrolidin→pyrrolidine",
-        "hydroxylat→hydroxyl"
+        "pyrrolidin",
+        "hydroxylat"
       ],
-      "checked_at": "2026-12-02T15:16:14+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "267": {
       "hash": "e1c845d3f011bb282c756f357e02a070ce6715e0",
       "len": 2087,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rolapitant",
         "thioridazin",
         "pimozid",
-        "aprepitant→crepitant",
-        "dexamethason→dexamethasone",
+        "aprepitant",
+        "dexamethason",
         "terfenadin",
         "astemizol",
         "cisaprid",
         "neurokinin",
         "cannabinoid",
         "dronabinol",
-        "nabilon→nation",
-        "sativa→saliva"
+        "nabilon",
+        "sativa"
       ],
-      "checked_at": "2026-12-02T15:16:16+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "268": {
       "hash": "db9c65614a0b8b0b46ea112111a4c446cbb704a8",
       "len": 2253,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dronabinol",
-        "nabilon→nation",
-        "tetrahydro→tetrahedron",
-        "cannabinol→cannabins",
+        "nabilon",
+        "tetrahydro",
+        "cannabinol",
         "cannabinoid",
         "cholinergic",
         "histamin→histamine",
@@ -4646,33 +4914,34 @@
         "amitriptilin",
         "amoxapin",
         "despramin",
-        "cyclosporin→cyclosporine",
-        "amphotericin→amphoteric",
+        "cyclosporin",
+        "amphotericin",
         "metronidazol",
         "muscarin→muscarine",
         "hyoscin→hyoscine"
       ],
-      "checked_at": "2026-12-02T15:16:20+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "269": {
       "hash": "6a5b3cdbe0a4812713592a9ada6d7021cf7fc1be",
       "len": 1910,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
-        "pyridoxin→pyridoxine",
+        "pyridoxin",
         "doxylamin",
         "glucocorticoid",
-        "dexamethason→dexamethasone",
+        "dexamethason",
         "phenothiazin→phenothiazine",
         "ondansetron",
-        "aprepitant→crepitant",
+        "aprepitant",
         "palonosetron",
         "metoclopramid",
         "haloperidol",
         "domperidol",
-        "clorpromazin→chlorpromazine",
+        "clorpromazin",
         "muscarinic→muscarine",
         "dopamin→dopamine",
         "neurokinin",
@@ -4681,70 +4950,76 @@
         "domperidon",
         "scopolamin→scopolamine"
       ],
-      "checked_at": "2026-12-02T15:16:21+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "270": {
       "hash": "5f943b0660b8660f23d218b3e13843823f68d840",
       "len": 41,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:16:21+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "271": {
       "hash": "c34554c41d4d75674588741c23e5715641a9ef78",
       "len": 2235,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:16:21+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "272": {
       "hash": "a9244cb2ff71f9fed9d2ce82a9a276f519e3bdd9",
       "len": 1839,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "prostaglandin",
         "lympho→lymph",
-        "cytokin→cyton",
-        "cysteinyl→cysteine",
+        "cytokin→catkin",
+        "cysteinyl",
         "leukotrien"
       ],
-      "checked_at": "2026-12-02T15:16:23+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "273": {
       "hash": "28f07b44759fa4e535ecaf37a4c7e3205c8558e7",
       "len": 2546,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "lympho→lymph",
-        "cytokin→cyton",
+        "cytokin→catkin",
         "leukotrien",
         "adrenergic"
       ],
-      "checked_at": "2026-12-02T15:16:24+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "274": {
       "hash": "e3c288736519aa93e257b9d775942e619e019f92",
       "len": 2060,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrnergic",
-        "tartrazin→tartrazine",
+        "tartrazin",
         "coronavirus"
       ],
-      "checked_at": "2026-12-02T15:16:25+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "275": {
       "hash": "cdc592362583191eebe91322595739bb16a78607",
       "len": 2127,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "salbutamol",
@@ -4772,15 +5047,16 @@
         "prednison",
         "prednisolon"
       ],
-      "checked_at": "2026-12-02T15:16:35+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "276": {
       "hash": "47a9307de87b058a8956a207b51066b71a78e23d",
       "len": 2260,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "clorofluorocarbon→chlorofluorocarbon",
+        "clorofluorocarbon",
         "hydrofluorocarbon",
         "adrenergic",
         "salbutamol",
@@ -4798,44 +5074,47 @@
         "indacaterol",
         "olodaterol"
       ],
-      "checked_at": "2026-12-02T15:16:40+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "277": {
       "hash": "f1f6713a09dc81195807f365da825b666d1b28ae",
       "len": 2003,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
         "phospholipase→phospholipide",
-        "phosphat→phosphate",
-        "synap→snap"
+        "phosphat",
+        "synap"
       ],
-      "checked_at": "2026-12-02T15:16:40+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "278": {
       "hash": "6edcff5b1321b8ce95787a19e7f22f969303065a",
       "len": 2194,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adrenergic",
-        "thiazid→thiamin",
+        "thiazid",
         "digoxin→dioxin",
-        "monoamine→monocline",
+        "monoamine",
         "albuterol",
         "mcg→mug",
         "levalbuterol",
         "pirbuterol",
         "terbutalin"
       ],
-      "checked_at": "2026-12-02T15:16:41+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "279": {
       "hash": "bbbb7e8a0fe4cb782239ceb13e84c64fb4811d5e",
       "len": 2567,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "formoterol",
         "mcg→mug",
@@ -4848,36 +5127,38 @@
         "dipropionate",
         "mometason",
         "fluticason",
-        "propionate→propitiate",
-        "furoat→front",
+        "propionate",
+        "furoat",
         "vilanterol",
         "glucocorticoid",
-        "histon→piston",
+        "histon",
         "acetyltransferase",
         "deacetylase",
-        "cytokin→cyton",
+        "cytokin→catkin",
         "chemokin"
       ],
-      "checked_at": "2026-12-02T15:16:45+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "280": {
       "hash": "1e2ba219a99b50319d8d397fb15ada7f581ea0f2",
       "len": 1430,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lympho→lymph",
-        "cytokin→cyton",
+        "cytokin→catkin",
         "adrenergic",
         "formoterol"
       ],
-      "checked_at": "2026-12-02T15:16:45+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "281": {
       "hash": "20020c00cdba9897a8dbfa6211f68e0a396686cd",
       "len": 2176,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ketoconazol",
         "ritonavir",
@@ -4888,18 +5169,19 @@
         "budesonid",
         "ciclesonid",
         "flucicason",
-        "furoat→front",
+        "furoat",
         "fluticason",
         "propionat",
         "mometason"
       ],
-      "checked_at": "2026-12-02T15:16:48+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "282": {
       "hash": "d9b824d47095fa3dabaeb00559e171a40cd80afc",
       "len": 2005,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mcg→mug",
         "beclometason",
@@ -4907,7 +5189,7 @@
         "budesonid",
         "ciclesonid",
         "flucicason",
-        "furoat→front",
+        "furoat",
         "fluticason",
         "propionat",
         "mometason",
@@ -4919,28 +5201,30 @@
         "aclidinium",
         "glycopyrrolat",
         "acetylcholin→acetylcholine",
-        "synap→snap"
+        "synap"
       ],
-      "checked_at": "2026-12-02T15:16:49+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "283": {
       "hash": "a99ff082e705e8dc187d4c7fab764bf8c35dc42f",
       "len": 1143,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "muscarinic→muscarine"
       ],
-      "checked_at": "2026-12-02T15:16:49+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "284": {
       "hash": "e1f284c831f8f763e3e36e6d449628c66e4057ee",
       "len": 1712,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "ipratropium",
-        "bromid→bromide",
+        "bromid",
         "mcg→mug",
         "albuterol",
         "tiotropium",
@@ -4955,17 +5239,18 @@
         "beclometason",
         "formoterol"
       ],
-      "checked_at": "2026-12-02T15:16:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "285": {
       "hash": "5525f4129532c8e98b22929d18771b2a90bed8b0",
       "len": 1707,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "leukotrien",
         "montelukast",
-        "cromon→croon",
+        "cromon",
         "cromolyn",
         "nedocromil",
         "zileuton",
@@ -4973,33 +5258,35 @@
         "zafirlukast",
         "lipoxygenase"
       ],
-      "checked_at": "2026-12-02T15:16:53+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "286": {
       "hash": "af3f563b7c64ca4bf234d6851db21e657750a905",
       "len": 1264,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "leukotrien",
         "arachidonic",
         "lipoxygenase",
-        "cysteinyl→cysteine",
-        "cys→cos"
+        "cysteinyl",
+        "cys"
       ],
-      "checked_at": "2026-12-02T15:16:54+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "287": {
       "hash": "2cc6b1489fcfd4fdff6c0279f4b4a93e34218776",
       "len": 2036,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "leukotrien",
         "montelukast",
         "enzym→enzyme",
         "leucotrien",
-        "cromon→croon",
+        "cromon",
         "zafirlukast",
         "cromolyn",
         "nedocromil",
@@ -5007,13 +5294,14 @@
         "zileuton",
         "omalizumab"
       ],
-      "checked_at": "2026-12-02T15:16:54+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "288": {
       "hash": "471cc5f75aae72377f83d54d0260089faf0eb1ea",
       "len": 1510,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cytokinin",
         "lympho→lymph",
@@ -5023,17 +5311,18 @@
         "cylokin",
         "omalizumab"
       ],
-      "checked_at": "2026-12-02T15:16:55+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "289": {
       "hash": "d1f7ac5b4ae9adb2426ada50709a02387a17f93b",
       "len": 2220,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "omalizumab",
         "lympho→lymph",
-        "cytokin→cyton",
+        "cytokin→catkin",
         "dupizumab",
         "tyrosin→tyrosine",
         "duplizumab",
@@ -5041,27 +5330,29 @@
         "reslizumab",
         "benralizumab"
       ],
-      "checked_at": "2026-12-02T15:16:56+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "290": {
       "hash": "7b50390a6127d56c15189a6380d47cc406000eba",
       "len": 1143,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "eotaxin→eltanin",
+        "eotaxin",
         "dupizumab",
         "mepolizumab",
         "benralizumab",
         "reslizumab"
       ],
-      "checked_at": "2026-12-02T15:16:56+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "291": {
       "hash": "00734c2a7ca542cad366e611133179396ad00f56",
       "len": 1884,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dupilumab",
         "benralizumab",
@@ -5069,29 +5360,31 @@
         "reslizumab",
         "lymphopoietin",
         "tezepelumab",
-        "cytokin→cyton",
+        "cytokin→catkin",
         "lympho→lymph",
-        "hiatamin→vitamin",
+        "hiatamin",
         "leukotrien"
       ],
-      "checked_at": "2026-12-02T15:16:56+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "292": {
       "hash": "ad498423f499d09a0e422959dcbccb635dada306",
       "len": 1147,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tezepelumab",
-        "cytokin→cyton"
+        "cytokin→catkin"
       ],
-      "checked_at": "2026-12-02T15:16:56+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "293": {
       "hash": "ec10c8a7b8579f4200a848ca4402110153e71d5f",
       "len": 1768,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "tezepelumab",
         "adrenergic",
@@ -5103,7 +5396,7 @@
         "indacaterol",
         "bambuterol",
         "olodaterol",
-        "histon→piston",
+        "histon",
         "acetyltransferase",
         "deacetylase",
         "phosphodiesterase",
@@ -5116,17 +5409,18 @@
         "glycopyrronium",
         "ciclesonid",
         "tiotropium",
-        "hydrocortison→hydrocortisone",
+        "hydrocortison",
         "umeclidinium",
         "montelukast"
       ],
-      "checked_at": "2026-12-02T15:16:58+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "294": {
       "hash": "e02da975fcbc6be0c0992f0c250ce30fb0372392",
       "len": 372,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "mepolizumab",
         "dupilumab",
@@ -5134,21 +5428,23 @@
         "tezepelumab",
         "reslizumab"
       ],
-      "checked_at": "2026-12-02T15:16:58+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "295": {
       "hash": "43a0ab635e6462f34910bfdfcdba105a08042146",
       "len": 1932,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:16:58+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "296": {
       "hash": "f14d1afcd3ad25ed453e875595a1a10b998ea972",
       "len": 2043,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "pholcodin",
@@ -5157,55 +5453,59 @@
         "salbutamol",
         "terfenadin",
         "acetylcystein",
-        "terpin→turpin",
-        "vanilloid→varioloid",
+        "terpin",
+        "vanilloid",
         "leukotrien"
       ],
-      "checked_at": "2026-12-02T15:17:00+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "297": {
       "hash": "c3b6b8325e50732e2dc493423df39f13aaf67e99",
       "len": 1599,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prostaglandin",
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T15:17:00+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "298": {
       "hash": "30c1181e00ba8ab080f9286fc4cf3e52dd72c1c0",
       "len": 1764,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "eucaplytol→eucalyptol",
-        "cineol→cinema",
+        "eucaplytol",
+        "cineol",
         "lidocain→lidocaine",
         "sirô",
-        "siro→sir",
-        "pectol→sector"
+        "siro",
+        "pectol"
       ],
-      "checked_at": "2026-12-02T15:17:01+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "299": {
       "hash": "21e8bf9141903a60180043e8e4af2e10f33302f2",
       "len": 1336,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lidocain→lidocaine",
         "morphin→morphine",
-        "terpin→turpin"
+        "terpin"
       ],
-      "checked_at": "2026-12-02T15:17:01+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "300": {
       "hash": "40e76fa5a2663087982296cf0832c6c5accd1e92",
       "len": 1778,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "dextromethorphan",
         "sirô",
@@ -5213,19 +5513,20 @@
         "levopropoxyphen",
         "noscarpin",
         "histamin→histamine",
-        "benzoat→benzoate",
+        "benzoat",
         "cholinergic",
         "chlorpheniramin",
         "alimemazin",
         "promethazin"
       ],
-      "checked_at": "2026-12-02T15:17:04+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "301": {
       "hash": "c6ca716055fc3731b2672d866b0754b7dda321bd",
       "len": 1393,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "carbinoxamin",
@@ -5236,100 +5537,106 @@
         "promethazin",
         "diphenhydramin"
       ],
-      "checked_at": "2026-12-02T15:17:06+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "302": {
       "hash": "1dfb34f1f62d343986b64cf31fb524f92d029cf7",
       "len": 1315,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "guaifenesin",
         "glucuronic",
         "sirô"
       ],
-      "checked_at": "2026-12-02T15:17:07+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "303": {
       "hash": "6afd2ab7f3daef27ea2be940adc5e0d2123d794f",
       "len": 1506,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "cystein→cysteine",
+        "cystein",
         "benzylamin",
         "acetylcystein",
         "peptid→peptic",
-        "dornase→donate",
-        "alfa→alma",
-        "disufid→disused",
-        "disulfid→disulfide",
+        "dornase",
+        "alfa",
+        "disufid",
+        "disulfid",
         "ambroxol",
         "bromhexin",
         "oxid→oxide",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T15:17:08+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "304": {
       "hash": "53ce6646edb87f887794d506080fa2ae32c7bd85",
       "len": 1722,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "macrolid",
         "cephalosporin",
         "acetylcystein",
         "ifosfamid",
-        "mesna→mesa",
-        "cystein→cysteine",
+        "mesna",
+        "cystein",
         "carbocystein",
         "sirô",
         "benzylamin",
         "ambroxol",
         "bromhexin"
       ],
-      "checked_at": "2026-12-02T15:17:10+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "305": {
       "hash": "db0d43306fc3964438adeb1b96b0e0efc7ca1d63",
       "len": 1125,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "diphenhydramin",
-        "hydroxyzin→hydrolyzing",
+        "hydroxyzin",
         "acrivastin",
         "loratadin",
         "acetylcystein",
         "cyclophosphamid",
         "ambroxol",
-        "eucalytol→eucalyptol",
+        "eucalytol",
         "guaifenesin",
         "carbocystein",
-        "dornase→donate",
-        "alfa→alma",
+        "dornase",
+        "alfa",
         "alimemazin",
-        "mesna→mesa",
+        "mesna",
         "pholcodin",
         "bromhexin"
       ],
-      "checked_at": "2026-12-02T15:17:12+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "306": {
       "hash": "08175deff23005e57bc203e2a0078dd68e08cfe2",
       "len": 44,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:17:12+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "307": {
       "hash": "5b79b202c351f99d152b0105fb5326d02f6d85ed",
       "len": 2351,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "prostaglandin",
         "enzym→enzyme",
@@ -5337,16 +5644,17 @@
         "histamin→histamine",
         "bradykinin",
         "leucotrien",
-        "synap→snap",
-        "cytokin→cyton"
+        "synap",
+        "cytokin→catkin"
       ],
-      "checked_at": "2026-12-02T15:17:14+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "308": {
       "hash": "0b12b7c456f61ec694f6c17ccca612f3f4c84906",
       "len": 2738,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "arachidonic",
         "histamin→histamine",
@@ -5359,13 +5667,14 @@
         "prostacyclin",
         "cyclooxygenase"
       ],
-      "checked_at": "2026-12-02T15:17:15+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "309": {
       "hash": "a6347fb023bc393d5c63dfcbba35f0011cb5cbd5",
       "len": 2256,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "indomethacin",
         "ketoprofen",
@@ -5373,26 +5682,27 @@
         "celecoxib",
         "valdecoxib",
         "rofecoxib",
-        "vitro→nitro",
+        "vitro",
         "dilofenac",
         "meloxicam",
         "naproxen",
-        "propionic→protonic",
-        "fenamic→dynamic",
-        "oxicam→occam",
-        "enolic→eolic",
+        "propionic",
+        "fenamic",
+        "oxicam",
+        "enolic",
         "sulfonamid→sulfonamide",
-        "sulfon→summon",
+        "sulfon",
         "enzym→enzyme",
-        "cytokin→cyton"
+        "cytokin→catkin"
       ],
-      "checked_at": "2026-12-02T15:17:19+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "310": {
       "hash": "02e73e14c0b950a3ad9cad35b1b27d03832b088b",
       "len": 2551,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "thromboxan",
@@ -5403,44 +5713,47 @@
         "celecoxib",
         "oxy→ox",
         "glucoronid",
-        "triptan→tristan"
+        "triptan"
       ],
-      "checked_at": "2026-12-02T15:17:20+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "311": {
       "hash": "ede136d26c1b4d434c58281f080b6402c6fddbc4",
       "len": 2500,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "indomethacin",
-        "ductus→ducts",
-        "arteriosus→arterioles",
+        "ductus",
+        "arteriosus",
         "spironolacton",
         "nitơ",
         "natri→nature",
-        "urat→rat"
+        "urat"
       ],
-      "checked_at": "2026-12-02T15:17:22+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "312": {
       "hash": "087d9e246aaa9949df50e7b1fbff82483aeffc7f",
       "len": 2130,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "methotrexat",
         "diflunisal",
         "salicylat→salicylate",
         "thromboxan"
       ],
-      "checked_at": "2026-12-02T15:17:23+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "313": {
       "hash": "b2749c5b3e90bb018b37c8cc8adf60b738af40ac",
       "len": 2044,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "salicylat→salicylate",
         "indomethacin",
@@ -5448,7 +5761,7 @@
         "fenoprofen",
         "sulfonylure",
         "phenytoin",
-        "valproic→valeric",
+        "valproic",
         "diflunisal",
         "metyl→metal",
         "diclofenac",
@@ -5458,52 +5771,55 @@
         "ketorolac",
         "nabumeton"
       ],
-      "checked_at": "2026-12-02T15:17:26+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "314": {
       "hash": "a8ac4cf367263d33967f21041e418f996da536ef",
       "len": 1904,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "indomethacin",
         "diclofenac",
-        "lithi→lithe",
+        "lithi",
         "digoxin→dioxin"
       ],
-      "checked_at": "2026-12-02T15:17:26+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "315": {
       "hash": "b05393dc55e144d5c6e166e639b74711933cfd40",
       "len": 2100,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "diclofenac",
         "celecoxib",
         "enzym→enzyme",
         "transaminase"
       ],
-      "checked_at": "2026-12-02T15:17:26+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "316": {
       "hash": "548ca24ad7f4c2a5a41e5533f943e9932726847f",
       "len": 2416,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glucocorticoid",
         "diclofenac",
-        "lithi→lithe",
+        "lithi",
         "digoxin→dioxin",
         "sulindac",
-        "sulfid→sulfide",
+        "sulfid",
         "indomethacin",
         "etodolac",
-        "vitro→nitro",
+        "vitro",
         "ketorolac",
         "nabumeton",
-        "propionic→protonic",
+        "propionic",
         "naproxen",
         "flurbiprofen",
         "fenoprofen",
@@ -5513,26 +5829,28 @@
         "arachidonic",
         "prostacyclin"
       ],
-      "checked_at": "2026-12-02T15:17:27+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "317": {
       "hash": "29fa921ad554387b1528cf13c3cde23bbf039a31",
       "len": 1814,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "quinolon→quinol",
+        "quinolon",
         "methotrexat",
         "digoxin→dioxin",
         "naproxen"
       ],
-      "checked_at": "2026-12-02T15:17:27+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "318": {
       "hash": "faba9e964f05708362f16f34626d56cd1e567e01",
       "len": 1953,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "naproxen",
         "methotrexate",
@@ -5541,23 +5859,24 @@
         "flurbiprofen",
         "fenoprofen"
       ],
-      "checked_at": "2026-12-02T15:17:28+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "319": {
       "hash": "9b77331f89ea22d07fee3abd3f5ddd9277ac9fd5",
       "len": 2250,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "fenamic→dynamic",
-        "fenamat→fermat",
+        "fenamic",
+        "fenamat",
         "mefenamic",
         "flufenamic",
         "meclofenamat",
         "phenylantranilic",
         "enzym→enzyme",
-        "enolic→eolic",
-        "oxicam→occam",
+        "enolic",
+        "oxicam",
         "piroxicam",
         "meloxicam",
         "celecoxib",
@@ -5566,13 +5885,14 @@
         "arachidonic",
         "hematocrit"
       ],
-      "checked_at": "2026-12-02T15:17:31+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "320": {
       "hash": "b3ffe3ac2db4346b119872496cc30a1be801cabf",
       "len": 1683,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "piroxicam",
         "meloxicam",
@@ -5581,32 +5901,34 @@
         "valdecoxib",
         "lumiracoxib"
       ],
-      "checked_at": "2026-12-02T15:17:33+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "321": {
       "hash": "1fbd53fff4b23312ca2b44928650b4113c192540",
       "len": 1857,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "celecoxib",
         "etoricoxib",
         "sulfonamid→sulfonamide",
-        "creatinin→creatinine",
+        "creatinin",
         "fluconazol",
-        "lithi→lithe"
+        "lithi"
       ],
-      "checked_at": "2026-12-02T15:17:34+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "322": {
       "hash": "7d5704709ded6689d9139da58de2c1ac0dd7e134",
       "len": 2198,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "etoricoxib",
         "benzoxazocin",
-        "peroxid→peroxide",
+        "peroxid",
         "prostaglandin",
         "enzym→enzyme",
         "glucuronic",
@@ -5616,29 +5938,31 @@
         "glutathion→glutathione",
         "sulfhydryl"
       ],
-      "checked_at": "2026-12-02T15:17:36+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "323": {
       "hash": "4dabc440ced2e0ff3f8cd8da654b9e27f2e37773",
       "len": 1983,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "acetylcystein",
         "probenecid",
-        "antipyrin→antipyrine",
-        "amidopyrin→aminopyrine",
+        "antipyrin",
+        "amidopyrin",
         "metamizol",
         "phenylbutazon",
         "floctafenin"
       ],
-      "checked_at": "2026-12-02T15:17:38+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "324": {
       "hash": "7e3f76484ad85e2e28700edb2d8bddba297eea17",
       "len": 1232,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "piroxicam",
         "naproxen",
@@ -5646,71 +5970,75 @@
         "meloxicam",
         "benzoquinonimin",
         "rifampin",
-        "cystein→cysteine",
+        "cystein",
         "levofloxacin",
         "diclofenac",
         "indomethacin"
       ],
-      "checked_at": "2026-12-02T15:17:40+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "325": {
       "hash": "768eba5ed24be03af073d93b0306eb9e7997e9e1",
       "len": 1796,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "leucotrien",
         "enzym→enzyme",
-        "perforin→perform",
-        "granzym→granny"
+        "perforin",
+        "granzym"
       ],
-      "checked_at": "2026-12-02T15:17:41+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "326": {
       "hash": "dbd851689dc4dce1fb5b0e46f1cbd6da784899ae",
       "len": 1896,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
-        "carboxyl→carbonyl",
-        "histidin→histidine",
+        "carboxyl",
+        "histidin",
         "enzym→enzyme",
         "decarboxylase→carboxylase",
         "histaminergic"
       ],
-      "checked_at": "2026-12-02T15:17:42+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "327": {
       "hash": "ca21672c2fee8ba611c8b0f22513f2537091134d",
       "len": 2202,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "synap→snap",
+        "synap",
         "histamin→histamine",
-        "cytokin→cyton"
+        "cytokin→catkin"
       ],
-      "checked_at": "2026-12-02T15:17:42+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "328": {
       "hash": "185da65978bbd2fca359287c03f6852f45d94689",
       "len": 1690,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
-        "clemastin→clematis",
+        "clemastin",
         "dexchlorpheniramin",
         "ketotifen",
         "alimemazin",
         "dimenhydrin",
-        "hydroxyzin→hydrolyzing",
+        "hydroxyzin",
         "doxylamin",
         "cetirizin",
         "loratadin",
-        "ebastin→elastin",
+        "ebastin",
         "rupatadin",
         "desloratadin",
         "fexofenadin",
@@ -5720,28 +6048,30 @@
         "adenylyl",
         "cyclase→cycle"
       ],
-      "checked_at": "2026-12-02T15:17:48+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "329": {
       "hash": "8c463c69d75eb2fbf364c6a81f07c96779948880",
       "len": 1946,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "ethanolamin",
         "diphenhydramin",
         "cholinergic",
         "scopolamin→scopolamine",
-        "hydroxyzin→hydrolyzing"
+        "hydroxyzin"
       ],
-      "checked_at": "2026-12-02T15:17:49+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "330": {
       "hash": "c954187637c0173649b7a15d1e97e90feed757e1",
       "len": 1809,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "terfenadin",
         "astemizol",
@@ -5750,27 +6080,28 @@
         "ethanolamin",
         "carbinoxamin",
         "sirô",
-        "clemastin→clematis",
+        "clemastin",
         "diphenhydramin",
-        "dimenhydrinat→dimenhydrinate",
+        "dimenhydrinat",
         "doxylamin",
         "ethylendiamin",
         "tripelennamin",
         "antazolin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "331": {
       "hash": "8c715797018f065d6a2a69aace84ca140a22c34b",
       "len": 1749,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "alkylamin",
         "chlopheniramin",
         "sirô",
         "piperazin",
-        "hydroxyzin→hydrolyzing",
+        "hydroxyzin",
         "cyclizin",
         "meclizin",
         "cinnarizin",
@@ -5781,13 +6112,14 @@
         "cyproheptadin",
         "phenindamin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "332": {
       "hash": "184dc071bbb86b2d33db150cb3f1250768cb346f",
       "len": 1625,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "acrivastin",
@@ -5797,19 +6129,20 @@
         "azelastin",
         "cabastin",
         "loratadin",
-        "siro→sir",
+        "siro",
         "desloratadin",
-        "ebastin→elastin",
+        "ebastin",
         "mizolastin",
         "fexofenadin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "333": {
       "hash": "05b3b07d1c356d2216635d5e7b620e282d324590",
       "len": 952,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine",
         "desloratadin",
@@ -5820,49 +6153,53 @@
         "loratadin",
         "diphenhydramin",
         "azelastin",
-        "hydroxyzin→hydrolyzing"
+        "hydroxyzin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "334": {
       "hash": "b0b42531e67ae42eddd6f3390e1d6eeacfc8a59f",
       "len": 37,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "335": {
       "hash": "8eadf56bda68f6a2b2d7dc6ec3694ad34d7bf5eb",
       "len": 1757,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "coenzym",
+        "coenzym→coenzyme",
         "enzym→enzyme",
         "oxy→ox",
-        "hormon"
+        "hormon→hormone"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "336": {
       "hash": "1bdebf3a1d899d68cf3e3fa5aa537c63ef5bd733",
       "len": 2198,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
-        "phosphoryl",
+        "phosphoryl→phosphorus",
         "oxy→ox",
         "carbohydrat"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "337": {
       "hash": "f3c66d9943ac38e73d0ca0617f41f208a57f213f",
       "len": 2075,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "carbohydrat",
@@ -5880,16 +6217,17 @@
         "pyruvat",
         "methionin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "338": {
       "hash": "3bfa2f07a7e1bbb443007000baf663edabce1336",
       "len": 2632,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pyrophosphat",
-        "coenzym",
+        "coenzym→coenzyme",
         "carbohydrat",
         "decarboxyl",
         "cetonic",
@@ -5899,40 +6237,42 @@
         "calo",
         "nicotinamid"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "339": {
       "hash": "297830c5fd9fa07ae1c420451cc09ec011138f8b",
       "len": 2254,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "nicotinamid",
-        "coenzym",
+        "coenzym→coenzyme",
         "adenin",
         "dinucleotid",
         "nicotiamid",
-        "phosphat→phosphate",
+        "phosphat",
         "oxy→ox",
-        "nicotinic",
+        "nicotinic→nicotine",
         "enzym→enzyme",
         "adrenergic",
         "carbamazepin",
-        "pyridoxin→pyridoxine",
+        "pyridoxin",
         "pyridoxal",
         "pyridoxamin",
         "hydralazin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "340": {
       "hash": "7c688ab01d9938243699599492676c2b58b45c55",
       "len": 2316,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "pyridoxal",
-        "coenzym",
+        "coenzym→coenzyme",
         "transaminase",
         "decarboxylase→carboxylase",
         "cynreninase",
@@ -5941,7 +6281,7 @@
         "pyridoxic",
         "aldehyd",
         "oxydase",
-        "phosphat→phosphate",
+        "phosphat",
         "hydralazin",
         "ethionamid",
         "capecitabin",
@@ -5952,18 +6292,19 @@
         "folic",
         "folat"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "341": {
       "hash": "463d03df3a01508ca7af7d4abb3c6d4c4ef127a6",
       "len": 2331,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "folic",
-        "histidin→histidine",
+        "histidin",
         "glutamic",
-        "glycin",
+        "glycin→glycine",
         "homocystein",
         "methionin",
         "polyglutamat",
@@ -5972,15 +6313,16 @@
         "cotrimoxazol",
         "hydroxocobalamin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "342": {
       "hash": "b4767cd7e30daae7f62ee348f3d70eb7b1a8528c",
       "len": 2371,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "coenzym",
+        "coenzym→coenzyme",
         "folat",
         "folic",
         "succinyl",
@@ -5990,13 +6332,14 @@
         "cobalamin",
         "scorbut"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "343": {
       "hash": "4ae699d47fd3876ef37bf7158b65c298d186b28e",
       "len": 1749,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "cofactor",
         "prolinhydroxylase",
@@ -6006,7 +6349,7 @@
         "tropocollagen",
         "oxy→ox",
         "tyrosin→tyrosine",
-        "norepinephrin",
+        "norepinephrin→norepinephrine",
         "carnitrin",
         "oxid→oxide",
         "peroxyl",
@@ -6014,23 +6357,24 @@
         "peroxynitrit",
         "nitroxid",
         "oxalat",
-        "urat→rat",
+        "urat",
         "enzym→enzyme",
         "scorbut",
         "desferrioxamin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "344": {
       "hash": "042047627b4ef778be6dfcbba3a1c8477dbf6e63",
       "len": 2014,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxalat",
-        "hydroclorid",
+        "hydroclorid→hydrochloric",
         "nicotinamid",
-        "pyridoxin→pyridoxine",
+        "pyridoxin",
         "aicd",
         "folic",
         "natri→nature",
@@ -6038,13 +6382,14 @@
         "hydeoxocobalamin",
         "hydroxocobalamin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "345": {
       "hash": "a5c33e9377d6c7019523d9b8cb9ae4bfbdc22f84",
       "len": 1957,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "caroten",
         "rhodopsin",
@@ -6055,13 +6400,14 @@
         "metarhodopsin",
         "transducin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "346": {
       "hash": "88fdd34dcbe95dbe848ce7b891267e7a0e52de3d",
       "len": 2309,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "rhodopsin",
         "caroten",
@@ -6069,44 +6415,47 @@
         "glucuronid",
         "isotretinoin",
         "tretinoin",
-        "calci"
+        "calci→cali"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "347": {
       "hash": "f4623bd0519993f23e5561acb1c49bbf8e33d5e5",
       "len": 1748,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calbindin",
-        "hormon",
+        "hormon→hormone",
         "chylomicron",
         "dihydroxy",
         "calcitriol",
-        "hydroxylase"
+        "hydroxylase→hydroxyls"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "348": {
       "hash": "1773acd608e5be1661ee5df48394fbc63951a25c",
       "len": 1962,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calcipotriol",
-        "calci",
+        "calci→cali",
         "glycosid",
         "tocoferol",
         "oxy→ox"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "349": {
       "hash": "ad9ec22779b19c943222855bd5dc59d48e881614",
       "len": 1693,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "tocoferol",
@@ -6116,17 +6465,18 @@
         "colestipol",
         "orlistat"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "350": {
       "hash": "a1470b6448eff0dcf13530a618b909b3e030a70d",
       "len": 2236,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "epoxidase",
         "epoxid",
-        "carboxyl→carbonyl",
+        "carboxyl",
         "glutamic",
         "chylomicron",
         "phylloquinon",
@@ -6134,52 +6484,56 @@
         "gentamicin",
         "clindamycin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "351": {
       "hash": "4cde5af5a9b2b2ec4ecf0fa87f09c16efc5a4de5",
       "len": 1898,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bilirubin",
         "dicumarol",
         "đvqt",
         "pytonadion"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "352": {
       "hash": "2deaae3adb9c6fb691513521d3f19ebcf8aed810",
       "len": 1363,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "coenzym",
-        "hormon",
+        "coenzym→coenzyme",
+        "hormon→hormone",
         "rhodopsin",
         "homocystein"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "353": {
       "hash": "1ede9a818bf2a49712de6bb3a664e60711525351",
       "len": 2041,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "oxy→ox",
         "folic",
         "hypoplastic",
         "erythropoietin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "354": {
       "hash": "8805fbff107f2b27b108343dbd12ff10172c6b45",
       "len": 1656,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "transferrin",
         "haemosiderin",
@@ -6188,13 +6542,14 @@
         "enzym→enzyme",
         "cytochrom→cytochrome"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "355": {
       "hash": "cd0ed943055486d1c44cbe7bf3fefe6184226b24",
       "len": 2207,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "enzym→enzyme",
         "transferin",
@@ -6202,7 +6557,7 @@
         "transferrin",
         "reticuloendothelial",
         "haem",
-        "quinolon→quinol",
+        "quinolon",
         "ofloxacin",
         "ciprofloxacin",
         "norfloxacin",
@@ -6210,22 +6565,23 @@
         "canxi",
         "carbonat",
         "natri→nature",
-        "magie→magic",
+        "magie",
         "trisilicat",
         "tanin",
         "penicilamin",
         "carbidopa",
         "levodopa",
         "methyldopa",
-        "hormon"
+        "hormon→hormone"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "356": {
       "hash": "09517d1b0148150370dcbaa8ad1a8091a017b480",
       "len": 1974,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "sulfat→sulfate",
         "gluconat",
@@ -6237,13 +6593,14 @@
         "methylen",
         "methionin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "357": {
       "hash": "c3e62671b64e56b693961b92745ff803771116a2",
       "len": 2480,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "methionin",
         "methylmalonyl",
@@ -6256,33 +6613,35 @@
         "cotrimoxazol",
         "omeprazol"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "358": {
       "hash": "f3f3bc7af832b8ea4e3c873bebbdcf5f189cdf94",
       "len": 1389,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "hydroxocobalamin",
         "folic",
         "natri→nature",
         "folat",
         "erythropoietin",
-        "hormon",
+        "hormon→hormone",
         "oxy→ox",
         "epoetin",
         "darbepoetin",
         "oligosacharid",
-        "alfa→alma"
+        "alfa"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "359": {
       "hash": "fc237b1eb652900685103244e3b020c7728c9931",
       "len": 2264,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "erythropoietin",
         "darbepoietin",
@@ -6290,13 +6649,14 @@
         "zidovudin",
         "hematocrit"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "360": {
       "hash": "5ef32158135923d7e5a8db4f2ecdc58ea2848c90",
       "len": 1354,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "epoetin",
         "darbepoetin",
@@ -6309,81 +6669,86 @@
         "methylcobalamin",
         "methyldopa",
         "ofloxacin",
-        "calci",
+        "calci→cali",
         "carbonat",
         "cotrimoxazol"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "361": {
       "hash": "a738fa93d1461fd1bc5d29e2d8dd5bd5ab506397",
       "len": 1229,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "362": {
       "hash": "c99484608ca2b8825f2be809a8518ebdf92087ef",
       "len": 1497,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "glucocorticoid",
         "phenytoin",
-        "calci",
-        "hormon",
+        "calci→cali",
+        "hormon→hormone",
         "lympho→lymph"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "363": {
       "hash": "a136df350973317683470184e1c048735f5298cf",
       "len": 2110,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "calci",
+        "calci→cali",
         "bisphosphonat",
-        "hormon",
+        "hormon→hormone",
         "calcitonin",
         "denosumab",
         "hydrochlorothiazid",
         "strontiumranelat"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "364": {
       "hash": "5a860fd7a61e7c798ce11ed52e5ff64b13b5ed83",
       "len": 2085,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "calci",
-        "hormon",
-        "corticoid",
-        "thiazid→thiamin",
+        "calci→cali",
+        "hormon→hormone",
+        "corticoid→cricoid",
+        "thiazid",
         "biphosphonat",
         "alendronat",
         "etidronat",
         "ibandronat",
         "risedronat",
         "glycosid",
-        "quinolon→quinol",
+        "quinolon",
         "tetracyclin",
-        "lactat",
+        "lactat→lactate",
         "carbonat",
-        "phosphat→phosphate",
-        "citrat",
+        "phosphat",
+        "citrat→citrate",
         "gluconat"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "365": {
       "hash": "3510bb622f1cb2303ea12c022bc1d35ceb881dea",
       "len": 1999,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "colecalciferol",
         "alfacalcidol",
@@ -6394,47 +6759,49 @@
         "dihydrotachysterol",
         "dihydroxyergocalciferol",
         "hydroxydihydrotachysterol",
-        "hormon",
+        "hormon→hormone",
         "calcitonin",
-        "calci",
+        "calci→cali",
         "dehydrocholesterol",
         "pre",
         "prohormon",
-        "phosphat→phosphate",
+        "phosphat",
         "hydroxyvitamin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "366": {
       "hash": "23f78c43f46fef57e94bbe082820643d9ae1776e",
       "len": 2259,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "hydroxylase",
+        "hydroxylase→hydroxyls",
         "calcitriol",
         "dihydroxycolecalciferol",
-        "calci",
+        "calci→cali",
         "photpho",
         "prohormon",
-        "hormon",
-        "phosphat→phosphate",
+        "hormon→hormone",
+        "phosphat",
         "calcifediol",
         "colecalciferol",
         "lobulin",
         "dihydroxyergocalciferol",
         "trihydroxy"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "367": {
       "hash": "a90d577f3683919e4b62bf45ba5fe02cc13762d3",
       "len": 2021,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "calci",
-        "thiazid→thiamin",
+        "calci→cali",
+        "thiazid",
         "phenytoin",
         "hydroxyergocalciferol",
         "colecalciferol",
@@ -6444,15 +6811,16 @@
         "dihydrotachysterol",
         "fluorid"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "368": {
       "hash": "e6ed4613873d5bf40136107e58db019de9a5d170",
       "len": 1561,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "calci",
+        "calci→cali",
         "bisphosphonat",
         "pyrophosphat",
         "alendronat",
@@ -6467,35 +6835,37 @@
         "farnesyl",
         "geranylgeranyl",
         "mevalonat",
-        "statin"
+        "statin→station"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "369": {
       "hash": "06056545fa3a34840bcfb3d6c3877f414d960def",
       "len": 1684,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bisphosphonat",
         "alendronat",
         "risedronat",
         "etidronat",
         "tiludronat",
-        "calci",
-        "creatinin→creatinine",
-        "corticoid",
+        "calci→cali",
+        "creatinin",
+        "corticoid→cricoid",
         "aminoglycosid",
         "thalidomid",
-        "lactat"
+        "lactat→lactate"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "370": {
       "hash": "e495c6ddc1bc4a832aa169e39e01af00b378ff31",
       "len": 2214,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "bisphosphonat",
         "etidronat",
@@ -6505,30 +6875,31 @@
         "glucocorrticoid",
         "zoledronat",
         "ibandronat",
-        "hormon",
+        "hormon→hormone",
         "polypeptid",
-        "calci",
-        "phosphat→phosphate",
+        "calci→cali",
+        "phosphat",
         "teriparatid"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "371": {
       "hash": "fdfc28a14132fcf70a9fa634b8a7570f524c512b",
       "len": 2020,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "adenylyl",
         "cyclase→cycle",
         "phospholipase→phospholipide",
         "abaloparatid",
         "teriparatid",
-        "hormon",
-        "calci",
-        "phosphat→phosphate",
+        "hormon→hormone",
+        "calci→cali",
+        "phosphat",
         "procollagen",
-        "propeptid",
+        "propeptid→proleptic",
         "telopeptid",
         "glucocorticoid",
         "mcg→mug",
@@ -6536,43 +6907,46 @@
         "doxofyllin",
         "theodrenalin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "372": {
       "hash": "f2d0b71e1fac89de206c00c85518c4f6b88417be",
       "len": 1801,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "paget",
         "alkalin",
         "abaloparatid",
         "mcg→mug",
-        "hormon",
-        "cytokin→cyton"
+        "hormon→hormone",
+        "cytokin→catkin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "373": {
       "hash": "acbf4b668359fd4ab77dee64ce4aa8ae7cbeac04",
       "len": 1702,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
-        "hormon",
+        "hormon→hormone",
         "sulfat→sulfate",
         "glucuronid",
         "enzym→enzyme",
         "lympho→lymph",
         "fms"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "374": {
       "hash": "d8a5a91ca044b23b2f737b4a0f42f8be0948517e",
       "len": 2115,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "valerat",
         "ethinyl",
@@ -6580,18 +6954,19 @@
         "estron",
         "sulfat→sulfate",
         "equilin",
-        "hormon",
+        "hormon→hormone",
         "raloxifen",
         "toremifen",
         "lasofoxifen"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "375": {
       "hash": "4661e390ad237a15f8402796973dbedd23a5fb1e",
       "len": 1914,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "raloxifen",
         "osteocalcin",
@@ -6602,64 +6977,68 @@
         "lidocain→lidocaine",
         "cholestyramin"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "376": {
       "hash": "74c3cc1e1ec8fde0ab22a5ee6424f62ade2d2267",
       "len": 1819,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "lasofoxifen",
         "mcg→mug",
         "fluoroestradiol",
         "ospemifen",
         "calcitonin",
-        "hormon",
-        "calci"
+        "hormon→hormone",
+        "calci→cali"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "377": {
       "hash": "b5c3a659afe20ba13462a1a5a5512f20d8a5b7fd",
       "len": 2393,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calcitonin",
-        "calci",
-        "phosphat→phosphate",
+        "calci→cali",
+        "phosphat",
         "natri→nature",
         "magnesi",
-        "clorid",
+        "clorid→florid",
         "polypeptid",
         "nanogam",
         "đvqt",
-        "lithi→lithe"
+        "lithi"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "378": {
       "hash": "cd3ec68f17f4f753b99b0fd1f326f1a2159dd1af",
       "len": 2018,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "calcitonin",
-        "calci",
+        "calci→cali",
         "đvqt",
         "denosumab",
         "hydrochlorothiazid",
         "strontiumranelat",
-        "corticoid"
+        "corticoid→cricoid"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "379": {
       "hash": "c139ea515232bb8f4c2d97e604104c22e2484dd7",
       "len": 1105,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "biphosphonat",
         "strontiumranelat",
@@ -6668,49 +7047,53 @@
         "etidronat",
         "hydrochlorothiazid",
         "calcitonin",
-        "calci",
-        "lactat",
+        "calci→cali",
+        "lactat→lactate",
         "tiludronat",
         "risedronat",
         "clodronat",
         "medronat",
         "teriparatid"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "380": {
       "hash": "d7799e07a1fce3b5f9b22b4a835f93b28d66e372",
       "len": 1861,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "381": {
       "hash": "60cd71283224436f6e7c4e410eb6508a3f8be77f",
       "len": 1923,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "382": {
       "hash": "8613b1513c196285aa580492100b3d8fe366f3e4",
       "len": 1772,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [
         "histamin→histamine"
       ],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     },
     "383": {
       "hash": "ee34a8b5a3695c1118ef7a035ca2f7ddaab6efa8",
       "len": 850,
       "repeat": false,
       "unclear": false,
+      "section": 0,
       "spell": [],
-      "checked_at": "2026-12-02T15:17:50+00:00"
+      "checked_at": "2026-12-04T17:14:27+00:00"
     }
   }
 }

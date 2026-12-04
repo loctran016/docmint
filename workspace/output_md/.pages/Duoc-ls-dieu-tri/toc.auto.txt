@@ -1,0 +1,70 @@
+1	Lời mở đầu	3
+1	Danh mục các chữ viết tắt	4
+1	**Chương 1. Tiêu hóa**	1
+1	**Bài 1. Loét dạ dày - tá tràng**	2
+1	Nguyễn Thị Mai Hoàng **Bài 2. Tiêu chảy**	38
+1	Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng **Bài 3. Táo bón**	64
+1	Nguyễn Tuấn Dũng, Nguyễn Minh Hà, Nguyễn Hương Thảo **Chương 2. Tim mạch**	87
+1	**Bài 4. Tăng huyết áp**	88
+1	Nguyễn Thị Mai Hoàng **Bài 5. Rối loạn chuyển hóa lipid máu**	129
+1	Nguyễn Như Hồ **Bài 6. Suy tim mạn tính**	162
+1	Bùi Thị Hương Quỳnh **Bài 7. Hội chứng mạch vành cấp**	198
+1	Bùi Thị Hương Quỳnh **Chương 3. Huyết học**	237
+1	**Bài 8. Thiếu máu**	238
+1	Nguyễn Hương Thảo **Bài 9. Huyết khối tĩnh mạch**	261
+1	Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi **Chương 4. Hô hấp**	293
+1	**Bài 10. Hen phế quản**	294
+1	Nguyễn Viết Ngọc, Nguyễn Tuấn Dũng, Nguyễn Ngọc Khôi **Bài 11. Bệnh phổi tắc nghẽn mạn tính (COPD)**	324
+1	Nguyễn Ngọc Khôi Chương 5. Thần kinh - tâm thần	345
+1	Bài 12. Alzheimer	346
+1	Nguyễn Ngọc Khôi Bài 13. Parkinson	364
+1	Nguyễn Như Hồ, Nguyễn Ngọc Khôi Bài 14. Trầm cảm	385
+1	Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi Bài 15. Mất ngủ	411
+1	Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi Bài 16. Động kinh	430
+1	Nguyễn Thái Thiên Kim, Nguyễn Như Hồ Chương 6. Nội tiết	467
+1	Bài 17. Đái tháo đường	468
+1	Đặng Nguyễn Đoan Trang Bài 18. Rối loạn tuyến giáp và tuyến cận giáp	506
+1	Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi Bài 19. Sử dụng thuốc trong ngừa thai	542
+1	Nguyễn Như Hồ Chương 7. Xương khớp	569
+1	Bài 20. Thoái hóa khớp	570
+1	Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng Bài 21. Loãng xương	596
+1	Nguyễn Ngọc Khôi Bài 22. Bệnh gout và tăng acid uric máu	616
+1	Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng Chương 8. Nhiễm trùng	645
+1	Bài 23. Viêm phổi	646
+1	Đặng Nguyễn Đoan Trang Bài 24. Nhiễm trùng đường tiểu	677
+1	Nguyễn Minh Hà, Nguyễn Hương Thảo Bài 25. Lao	703
+1	Lời mở đầu	3
+1	Danh mục các chữ viết tắt	4
+1	**Chương 1. Tiêu hóa**	1
+1	**Bài 1. Loét dạ dày - tá tràng**	2
+1	*Nguyễn Thị Mai Hoàng* **Bài 2. Tiêu chảy**	38
+1	*Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng* **Bài 3. Táo bón**	64
+1	*Nguyễn Tuấn Dũng, Nguyễn Minh Hà, Nguyễn Hương Thảo* **Chương 2. Tim mạch**	87
+1	**Bài 4. Tăng huyết áp**	88
+1	*Nguyễn Thị Mai Hoàng* **Bài 5. Rối loạn chuyển hóa lipid máu**	129
+1	*Nguyễn Như Hồ* **Bài 6. Suy tim mạn tính**	162
+1	*Bùi Thị Hương Quỳnh* **Bài 7. Hội chứng mạch vành cấp**	198
+1	*Bùi Thị Hương Quỳnh* **Chương 3. Huyết học**	237
+1	**Bài 8. Thiếu máu**	238
+1	*Nguyễn Hương Thảo* **Bài 9. Huyết khối tĩnh mạch**	261
+1	*Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi* **Chương 4. Hô hấp**	293
+1	**Bài 10. Hen phế quản**	294
+1	*Nguyễn Viết Ngọc, Nguyễn Tuấn Dũng, Nguyễn Ngọc Khôi* **Bài 11. Bệnh phổi tắc nghẽn mạn tính (COPD)**	324
+1	*Nguyễn Ngọc Khôi* Chương 5. Thần kinh - tâm thần	345
+1	Bài 12. Alzheimer	346
+1	Nguyễn Ngọc Khôi Bài 13. Parkinson	364
+1	Nguyễn Như Hồ, Nguyễn Ngọc Khôi Bài 14. Trầm cảm	385
+1	Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi Bài 15. Mất ngủ	411
+1	Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi Bài 16. Động kinh	430
+1	Nguyễn Thái Thiên Kim, Nguyễn Như Hồ Chương 6. Nội tiết	467
+1	Bài 17. Đái tháo đường	468
+1	Đặng Nguyễn Đoan Trang Bài 18. Rối loạn tuyến giáp và tuyến cận giáp	506
+1	Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi Bài 19. Sử dụng thuốc trong ngừa thai	542
+1	Nguyễn Như Hồ Chương 7. Xương khớp	569
+1	Bài 20. Thoái hóa khớp	570
+1	Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng Bài 21. Loãng xương	596
+1	Nguyễn Ngọc Khôi Bài 22. Bệnh gout và tăng acid uric máu	616
+1	Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng Chương 8. Nhiễm trùng	645
+1	Bài 23. Viêm phổi	646
+1	Đặng Nguyễn Đoan Trang Bài 24. Nhiễm trùng đường tiểu	677
+1	Nguyễn Minh Hà, Nguyễn Hương Thảo Bài 25. Lao	703

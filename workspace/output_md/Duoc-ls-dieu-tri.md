@@ -3,7 +3,7 @@ BỘ MÔN DƯỢC LÂM SÀNG
 
 GIÁO TRÌNH GIẢNG DẠY ĐẠI HỌC
 
-# Dược lâm sàng và điều trị
+## Dược lâm sàng và điều trị
 
 (Tái bản lần thứ nhất)
 
@@ -17,100 +17,104 @@ BỘ MÔN DƯỢC LÂM SÀNG
 
 Giáo trình giảng dạy đại học
 
-# DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ
+## DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ
 *(Tái bản lần thứ nhất)*
 
-**Chủ biên: Nguyễn Ngọc Khôi**  
+**Chủ biên: Nguyễn Ngọc Khôi**
 **Đặng Nguyễn Đoan Trang**
 
 NHÀ XUẤT BẢN Y HỌC
 
 2023
 
+<!-- toc:start -->
+
 # MỤC LỤC
 
-Lời mở đầu ................................................................................................................. iii  
-Danh mục các chữ viết tắt ........................................................................................... iv  
+Lời mở đầu................................................................................................................. iii
+Danh mục các chữ viết tắt........................................................................................... iv
 
-**Chương 1. Tiêu hóa** ................................................................................................... 1  
-**Bài 1. Loét dạ dày - tá tràng** ..................................................................................... 2  
-Nguyễn Thị Mai Hoàng  
-**Bài 2. Tiêu chảy** ....................................................................................................... 38  
-Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng  
-**Bài 3. Táo bón** .......................................................................................................... 64  
-Nguyễn Tuấn Dũng, Nguyễn Minh Hà, Nguyễn Hương Thảo  
+**Chương 1. Tiêu hóa**................................................................................................... 1
+**Bài 1. Loét dạ dày - tá tràng**..................................................................................... 2
+Nguyễn Thị Mai Hoàng
+**Bài 2. Tiêu chảy**....................................................................................................... 38
+Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng
+**Bài 3. Táo bón**.......................................................................................................... 64
+Nguyễn Tuấn Dũng, Nguyễn Minh Hà, Nguyễn Hương Thảo
 
-**Chương 2. Tim mạch** ................................................................................................ 87  
-**Bài 4. Tăng huyết áp** ................................................................................................ 88  
-Nguyễn Thị Mai Hoàng  
-**Bài 5. Rối loạn chuyển hóa lipid máu** .................................................................... 129  
-Nguyễn Như Hồ  
-**Bài 6. Suy tim mạn tính** .......................................................................................... 162  
-Bùi Thị Hương Quỳnh  
-**Bài 7. Hội chứng mạch vành cấp** ........................................................................... 198  
-Bùi Thị Hương Quỳnh  
+**Chương 2. Tim mạch**................................................................................................ 87
+**Bài 4. Tăng huyết áp**................................................................................................ 88
+Nguyễn Thị Mai Hoàng
+**Bài 5. Rối loạn chuyển hóa lipid máu**.................................................................... 129
+Nguyễn Như Hồ
+**Bài 6. Suy tim mạn tính**.......................................................................................... 162
+Bùi Thị Hương Quỳnh
+**Bài 7. Hội chứng mạch vành cấp**........................................................................... 198
+Bùi Thị Hương Quỳnh
 
-**Chương 3. Huyết học** .............................................................................................. 237  
-**Bài 8. Thiếu máu** ..................................................................................................... 238  
-Nguyễn Hương Thảo  
-**Bài 9. Huyết khối tĩnh mạch** ................................................................................... 261  
-Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi  
-
-**Chương 4. Hô hấp** ................................................................................................... 293  
-**Bài 10. Hen phế quản** ............................................................................................. 294  
-Nguyễn Viết Ngọc, Nguyễn Tuấn Dũng, Nguyễn Ngọc Khôi  
-**Bài 11. Bệnh phổi tắc nghẽn mạn tính (COPD)** ...................................................... 324  
-Nguyễn Ngọc Khôi
-
-Chương 5. Thần kinh - tâm thần .................................................................................... 345
-
-Bài 12. Alzheimer ............................................................................................................. 346
-Nguyễn Ngọc Khôi
-
-Bài 13. Parkinson ............................................................................................................. 364
-Nguyễn Như Hồ, Nguyễn Ngọc Khôi
-
-Bài 14. Trầm cảm ............................................................................................................. 385
-Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi
-
-Bài 15. Mất ngủ ............................................................................................................... 411
-Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi
-
-Bài 16. Động kinh ............................................................................................................ 430
-Nguyễn Thái Thiên Kim, Nguyễn Như Hồ
-
-Chương 6. Nội tiết ............................................................................................................. 467
-
-Bài 17. Đái tháo đường ..................................................................................................... 468
-Đặng Nguyễn Đoan Trang
-
-Bài 18. Rối loạn tuyến giáp và tuyến cận giáp .................................................................. 506
+**Chương 3. Huyết học**.............................................................................................. 237
+**Bài 8. Thiếu máu**..................................................................................................... 238
+Nguyễn Hương Thảo
+**Bài 9. Huyết khối tĩnh mạch**................................................................................... 261
 Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi
 
-Bài 19. Sử dụng thuốc trong ngừa thai ............................................................................. 542
-Nguyễn Như Hồ
-
-Chương 7. Xương khớp ................................................................................................... 569
-
-Bài 20. Thoái hóa khớp .................................................................................................... 570
-Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng
-
-Bài 21. Loãng xương ....................................................................................................... 596
+**Chương 4. Hô hấp**................................................................................................... 293
+**Bài 10. Hen phế quản**............................................................................................. 294
+Nguyễn Viết Ngọc, Nguyễn Tuấn Dũng, Nguyễn Ngọc Khôi
+**Bài 11. Bệnh phổi tắc nghẽn mạn tính (COPD)**...................................................... 324
 Nguyễn Ngọc Khôi
 
-Bài 22. Bệnh gout và tăng acid uric máu ........................................................................... 616
-Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng
+Chương 5. Thần kinh - tâm thần.................................................................................... 345
 
-Chương 8. Nhiễm trùng ................................................................................................... 645
+Bài 12. Alzheimer............................................................................................................. 346
+Nguyễn Ngọc Khôi
 
-Bài 23. Viêm phổi ............................................................................................................. 646
+Bài 13. Parkinson............................................................................................................. 364
+Nguyễn Như Hồ, Nguyễn Ngọc Khôi
+
+Bài 14. Trầm cảm............................................................................................................. 385
+Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi
+
+Bài 15. Mất ngủ............................................................................................................... 411
+Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi
+
+Bài 16. Động kinh............................................................................................................ 430
+Nguyễn Thái Thiên Kim, Nguyễn Như Hồ
+
+Chương 6. Nội tiết............................................................................................................. 467
+
+Bài 17. Đái tháo đường..................................................................................................... 468
 Đặng Nguyễn Đoan Trang
 
-Bài 24. Nhiễm trùng đường tiểu ........................................................................................ 677
+Bài 18. Rối loạn tuyến giáp và tuyến cận giáp.................................................................. 506
+Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi
+
+Bài 19. Sử dụng thuốc trong ngừa thai............................................................................. 542
+Nguyễn Như Hồ
+
+Chương 7. Xương khớp................................................................................................... 569
+
+Bài 20. Thoái hóa khớp.................................................................................................... 570
+Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng
+
+Bài 21. Loãng xương....................................................................................................... 596
+Nguyễn Ngọc Khôi
+
+Bài 22. Bệnh gout và tăng acid uric máu........................................................................... 616
+Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng
+
+Chương 8. Nhiễm trùng................................................................................................... 645
+
+Bài 23. Viêm phổi............................................................................................................. 646
+Đặng Nguyễn Đoan Trang
+
+Bài 24. Nhiễm trùng đường tiểu........................................................................................ 677
 Nguyễn Minh Hà, Nguyễn Hương Thảo
 
-Bài 25. Lao ....................................................................................................................... 703
+Bài 25. Lao....................................................................................................................... 703
 Lý Nguyễn Hải Du, Nguyễn Hương Thảo
+
+<!-- toc:end -->
 
 # DANH MỤC CÁC CHỮ VIẾT TẮT
 
@@ -223,7 +227,7 @@ MSSA | Methicillin-susceptible *Staphylococcus aureus* | *Staphylococcus aureus*
 MTC | *Mycobacterium tuberculosis complex* | Phức hợp *Mycobacterium tuberculosis*
 MUPS | Multi unit pellet system | Hệ cấu trúc đa tiểu vi hạt
 NBRA | Non-benzodiazepine receptor agonist | Thuốc chủ vận thụ thể không phải benzodiazepin (non - benzodiazepin)
-NGAL | Neutrophil Gelatinase-Associated Lipocalin | 
+NGAL | Neutrophil Gelatinase-Associated Lipocalin |
 NMDA | N-methyl-D-aspartate | N-methyl-D-aspartate
 NOAC | Non-vitamin K antagonist oral anticoagulant/novel oral anticoagulant | Thuốc chống đông đường uống mới, không kháng vitamin K
 Non-DHP | Non-dihydropyridine | Không có cấu trúc dihydropyridin
@@ -231,7 +235,7 @@ NREM | Non Rapid Eye Movement | Ngủ không có chuyển động mắt nhanh
 NSAID | Non-steroidal Anti-inflammatory Drug | Thuốc kháng viêm không steroid
 NSTE-ACS | Non–ST segment elevation acute coronary syndrome | Hội chứng mạch vành cấp không có ST chênh lên
 NSTEMI | Non–ST segment elevation myocardial infarction | Nhồi máu cơ tim không ST chênh lên
-NT-proBNP | N-terminal pro b-type natriuretic peptide | 
+NT-proBNP | N-terminal pro b-type natriuretic peptide |
 NTĐT | | Nhiễm trùng đường tiểu
 NYHA | New York Heart Association | Hiệp hội tim mạch New York
 OAC | Oral anticoagulant | Thuốc chống đông đường uống
@@ -248,11 +252,11 @@ PAI-1 | Plasminogen activator inhibitor-1 | Chất ức chế hoạt hóa plasmi
 PCE | Pooled Cohort Equations | Công cụ PCE
 PCI | Percutaneous Coronary Intervention | Can thiệp mạch vành qua da
 PCR | Polymerase Chain Reaction | Phản ứng khuếch đại chuỗi
-PCSK9 | Proprotein Convertase Subtilisin-like/Kexin Type 9 | 
+PCSK9 | Proprotein Convertase Subtilisin-like/Kexin Type 9 |
 PDE-4 | Phosphodiesterase-4 | Enzym Phosphodiesterase-4
 PEF | Peak expiratory flow | Lưu lượng đỉnh
-PEG | Polyethylene glycol | 
-PG | Prostaglandin | 
+PEG | Polyethylene glycol |
+PG | Prostaglandin |
 PHPT | Primary hyperparathyroidism | Cường tuyến cận giáp nguyên phát
 PMDD | Premenstrual dysphoric disorder | Rối loạn tâm thần tiền kinh nguyệt
 PPAR-alpha | Peroxisome proliferator-activated receptor-alpha | Thụ thể được hoạt hóa bởi peroxisome proliferator alpha
@@ -313,7 +317,7 @@ TRL | Toll-like receptors | Các thụ thể giống Toll
 TSH | Thyroid stimulating hormone | Hormon kích thích tuyến giáp
 TST | Tuberculine skin test | Test lao tố trên da
 TTP | | Thuyên tắc phổi
-TZD | Thiazolidinedione | 
+TZD | Thiazolidinedione |
 UA | Unstable angina | Đau thắt ngực không ổn định
 UBT | Urea breath test | Test urea hơi thở
 UFH | Unfractionated heparin | Heparin không phân đoạn
@@ -334,78 +338,82 @@ WHR | Waist-to-hip ratio | Chỉ số eo-hông
 XDR-TB | Extensively drug-resistant tuberculosis | Lao siêu kháng
 XOI | Xanthine oxidase inhibitor | Chất ức chế xanthin oxidase
 
+<!-- toc:start -->
+
 # MỤC LỤC
 
-Lời mở đầu ................................................................................................................................. iii
+Lời mở đầu................................................................................................................................. iii
 Danh mục các chữ viết tắt............................................................................................................ iv
 
-**Chương 1. Tiêu hóa** .............................................................................................................. 1
-**Bài 1. Loét dạ dày - tá tràng** ................................................................................................... 2  
+**Chương 1. Tiêu hóa**.............................................................................................................. 1
+**Bài 1. Loét dạ dày - tá tràng**................................................................................................... 2
 *Nguyễn Thị Mai Hoàng*
-**Bài 2. Tiêu chảy** ................................................................................................................... 38  
+**Bài 2. Tiêu chảy**................................................................................................................... 38
 *Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng*
-**Bài 3. Táo bón** ..................................................................................................................... 64  
+**Bài 3. Táo bón**..................................................................................................................... 64
 *Nguyễn Tuấn Dũng, Nguyễn Minh Hà, Nguyễn Hương Thảo*
 
-**Chương 2. Tim mạch** ........................................................................................................... 87
-**Bài 4. Tăng huyết áp** ............................................................................................................ 88  
+**Chương 2. Tim mạch**........................................................................................................... 87
+**Bài 4. Tăng huyết áp**............................................................................................................ 88
 *Nguyễn Thị Mai Hoàng*
-**Bài 5. Rối loạn chuyển hóa lipid máu** ................................................................................. 129  
+**Bài 5. Rối loạn chuyển hóa lipid máu**................................................................................. 129
 *Nguyễn Như Hồ*
-**Bài 6. Suy tim mạn tính** ...................................................................................................... 162  
+**Bài 6. Suy tim mạn tính**...................................................................................................... 162
 *Bùi Thị Hương Quỳnh*
-**Bài 7. Hội chứng mạch vành cấp** ........................................................................................ 198  
+**Bài 7. Hội chứng mạch vành cấp**........................................................................................ 198
 *Bùi Thị Hương Quỳnh*
 
-**Chương 3. Huyết học** .......................................................................................................... 237
-**Bài 8. Thiếu máu** ................................................................................................................ 238  
+**Chương 3. Huyết học**.......................................................................................................... 237
+**Bài 8. Thiếu máu**................................................................................................................ 238
 *Nguyễn Hương Thảo*
-**Bài 9. Huyết khối tĩnh mạch** ............................................................................................... 261  
+**Bài 9. Huyết khối tĩnh mạch**............................................................................................... 261
 *Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi*
 
-**Chương 4. Hô hấp** ............................................................................................................... 293
-**Bài 10. Hen phế quản** ......................................................................................................... 294  
+**Chương 4. Hô hấp**............................................................................................................... 293
+**Bài 10. Hen phế quản**......................................................................................................... 294
 *Nguyễn Viết Ngọc, Nguyễn Tuấn Dũng, Nguyễn Ngọc Khôi*
-**Bài 11. Bệnh phổi tắc nghẽn mạn tính (COPD)** ................................................................. 324  
+**Bài 11. Bệnh phổi tắc nghẽn mạn tính (COPD)**................................................................. 324
 *Nguyễn Ngọc Khôi*
 
-Chương 5. Thần kinh - tâm thần ................................................................................... 345
-Bài 12. Alzheimer ............................................................................................................ 346
+Chương 5. Thần kinh - tâm thần................................................................................... 345
+Bài 12. Alzheimer............................................................................................................ 346
 Nguyễn Ngọc Khôi
-Bài 13. Parkinson ............................................................................................................ 364
+Bài 13. Parkinson............................................................................................................ 364
 Nguyễn Như Hồ, Nguyễn Ngọc Khôi
-Bài 14. Trầm cảm ............................................................................................................ 385
+Bài 14. Trầm cảm............................................................................................................ 385
 Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi
-Bài 15. Mất ngủ .............................................................................................................. 411
+Bài 15. Mất ngủ.............................................................................................................. 411
 Nguyễn Viết Ngọc, Nguyễn Ngọc Khôi
-Bài 16. Động kinh ........................................................................................................... 430
+Bài 16. Động kinh........................................................................................................... 430
 Nguyễn Thái Thiên Kim, Nguyễn Như Hồ
 
-Chương 6. Nội tiết ............................................................................................................ 467
-Bài 17. Đái tháo đường .................................................................................................. 468
+Chương 6. Nội tiết............................................................................................................ 467
+Bài 17. Đái tháo đường.................................................................................................. 468
 Đặng Nguyễn Đoan Trang
-Bài 18. Rối loạn tuyến giáp và tuyến cận giáp .............................................................. 506
+Bài 18. Rối loạn tuyến giáp và tuyến cận giáp.............................................................. 506
 Nguyễn Quốc Hòa, Nguyễn Ngọc Khôi
-Bài 19. Sử dụng thuốc trong ngừa thai .......................................................................... 542
+Bài 19. Sử dụng thuốc trong ngừa thai.......................................................................... 542
 Nguyễn Như Hồ
 
-Chương 7. Xương khớp .................................................................................................. 569
-Bài 20. Thoái hóa khớp .................................................................................................. 570
+Chương 7. Xương khớp.................................................................................................. 569
+Bài 20. Thoái hóa khớp.................................................................................................. 570
 Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng
-Bài 21. Loãng xương ....................................................................................................... 596
+Bài 21. Loãng xương....................................................................................................... 596
 Nguyễn Ngọc Khôi
-Bài 22. Bệnh gout và tăng acid uric máu ........................................................................ 616
+Bài 22. Bệnh gout và tăng acid uric máu........................................................................ 616
 Nguyễn Quốc Hòa, Nguyễn Tuấn Dũng
 
-Chương 8. Nhiễm trùng .................................................................................................. 645
-Bài 23. Viêm phổi ............................................................................................................ 646
+Chương 8. Nhiễm trùng.................................................................................................. 645
+Bài 23. Viêm phổi............................................................................................................ 646
 Đặng Nguyễn Đoan Trang
-Bài 24. Nhiễm trùng đường tiểu ..................................................................................... 677
+Bài 24. Nhiễm trùng đường tiểu..................................................................................... 677
 Nguyễn Minh Hà, Nguyễn Hương Thảo
-Bài 25. Lao ...................................................................................................................... 703
+Bài 25. Lao...................................................................................................................... 703
 Lý Nguyễn Hải Du, Nguyễn Hương Thảo
 
-# Chương 1.
+<!-- toc:end -->
+
+## Chương 1.
 TIÊU HÓA
 
 # Bài 1. LOÉT DẠ DÀY - TÁ TRÀNG
@@ -478,9 +486,9 @@ Hàng rào chất nhầy - bicarbonat với độ nhớt và pH gần trung tín
 
 Prostaglandin $\text{E}_2$ ($\text{PGE}_2$) nội sinh có vai trò thúc đẩy bài tiết chất nhầy và bicarbonat bởi các tế bào biểu mô, hạn chế tổn thương sâu, tạo điều kiện thuận lợi cho sự sửa chữa và phục hồi của những tế bào này. Ngoài ra, prostaglandin (PG) cũng có tác dụng ức chế tiết acid ở tế bào viền thông qua ức chế AMP vòng (*cyclic adenosine monophosphate* - $\text{cAMP}$). Khi có yếu tố gây kích ứng niêm mạc dạ dày, cơ thể có sự đáp ứng bằng cách tăng tưới máu đến lớp niêm mạc, từ đó thúc đẩy sản xuất prostaglandin, làm gia tăng hàng rào bảo vệ để chống lại các tác nhân gây kích ứng. Quá trình đáp ứng này thường chỉ ngắn hạn và không đủ hiệu quả với tác nhân kích ứng mạnh hoặc trong thời gian dài như sử dụng NSAID...
 
-## 2.2.2. Các yếu tố hủy hoại
+#### 2.2.2. Các yếu tố hủy hoại
 
-### 2.2.2.1. Acid dịch vị
+##### 2.2.2.1. Acid dịch vị
 
 Acid dịch vị, được sản xuất bởi các tế bào viền của dạ dày, là một yếu tố gây tổn thương, làm mất đi tính toàn vẹn của lớp tế bào niêm mạc dạ dày - tá tràng. Quá trình tiết acid được kích thích bởi 3 thụ thể trên tế bào viền, gồm: (1) thụ thể gastrin, (2) thụ thể histamin $\text{H}_2$ và (3) thụ thể muscarinic $\text{M}_3$. Khi các thụ thể này được kích thích sẽ hoạt hóa bơm $\text{H}^+/\text{K}^+$-ATPase (bơm proton) thông qua con đường $\text{Ca}^{2+}$ hoặc $\text{cAMP}$ để bơm $\text{H}^+$ vào lòng dạ dày (Hình 1.3).
 
@@ -503,11 +511,11 @@ Tăng tiết acid dịch vị thường gặp ở bệnh nhân loét tá tràng.
 $M_3$: thụ thể muscarinic; $G$: thụ thể gastrin; $H_2$: thụ thể của histamin;
 $EP_3$: thụ thể của prostaglandin)
 
-## 2.2.2.2. Pepsin
+##### 2.2.2.2. Pepsin
 
 Pepsin là một protease quan trọng của ống tiêu hóa, giúp ly giải protein từ thực phẩm thành acid amin để cơ thể hấp thu và sử dụng. Tuy nhiên, khi được sản xuất quá mức, pepsin lại là một yếu tố gây tổn thương cho lớp niêm mạc dạ dày. Bình thường, pepsin được hoạt hóa từ pepsinogen ở môi trường acid với mức pH tối ưu khoảng 1,8-3,5. Quá trình hoạt hóa này bị ức chế ở $\text{pH}\ge 4$ và sự bất hoạt này không thể hồi phục ở $\text{pH}>7$. Do đó, làm giảm tiết acid dịch vị có vai trò quan trọng trong việc ngăn hoạt hóa pepsinogen thành pepsin, từ đó giảm bớt yếu tố gây tổn thương niêm mạc dạ dày.
 
-## 2.2.2.3. Helicobacter pylori
+##### 2.2.2.3. Helicobacter pylori
 
 *Helicobacter pylori* (*H. pylori*) là tác nhân gây viêm loét dạ dày - tá tràng phổ biến, với hơn 50% dân số thế giới nhiễm vi khuẩn này. Tỷ lệ nhiễm *H. pylori* ở các nước phát triển thấp hơn so với các nước đang hoặc kém phát triển. Tại Việt Nam, tỷ lệ nhiễm *H. pylori* trong dân số ước tính khoảng 70,3% vào năm 2015.
 
@@ -517,7 +525,7 @@ Mặc dù *H. pylori* gây viêm dạ dày mạn tính ở tất cả bệnh nh�
 
 Hoạt động của *H. pylori* phụ thuộc vào pH dạ dày. Khi gặp điều kiện không thuận lợi như pH dạ dày tăng hay sự hiện diện của tác nhân ức chế như kháng sinh, vi khuẩn co lại thành thể không hoạt động gọi là thể hạt hay thể ngủ. Ở trạng thái ngủ, *H. pylori* không gây tổn thương niêm mạc dạ dày - tá tràng nhưng vi khuẩn sẽ hoạt động lại khi gặp điều kiện thuận lợi. Đây là một trong những nguyên nhân quan trọng gây tái phát loét dạ dày - tá tràng.
 
-## 2.2.2.4. Thuốc kháng viêm không steroid (NSAID)
+##### 2.2.2.4. Thuốc kháng viêm không steroid (NSAID)
 
 NSAID được sử dụng rộng rãi trong điều trị các bệnh lý cơ xương khớp. Tác dụng không mong muốn thường gặp nhất của nhóm thuốc này là các biến cố trên đường tiêu hóa. Khoảng 50% bệnh nhân dùng NSAID gặp tác dụng có hại như khó tiêu, buồn nôn. Tỷ lệ bệnh nhân loét dạ dày - tá tràng sau khi dùng NSAID lâu ngày khoảng 25% và tỷ lệ bệnh nhân gặp biến chứng như xuất huyết tiêu hóa hoặc thủng dạ dày khoảng 2-4%.
 
@@ -558,24 +566,24 @@ Hiện tại, vẫn chưa có đầy đủ bằng chứng để xác định nhi
 
 NSAID đều là những yếu tố nguy cơ quan trọng của loét dạ dày - tá tràng cũng như xuất huyết tiêu hóa. Hai yếu tố này có tác dụng hiệp đồng, nghĩa là sự hiện diện đồng thời cả 2 sẽ làm gia tăng đáng kể nguy cơ loét và biến chứng do loét dạ dày - tá tràng. Việc điều trị tiệt trừ *H. pylori* trước khi bắt đầu sử dụng NSAID đã được báo cáo là giúp làm giảm tần số loét dạ dày - tá tràng. Tuy nhiên, tiệt trừ *H. pylori* không làm giảm nguy cơ loét dạ dày - tá tràng ở những bệnh nhân đã sử dụng NSAID trước đó.
 
-## 2.2.2.5. Stress
+##### 2.2.2.5. Stress
 
 Các stress tâm lý có thể làm tăng tiết acid ở dạ dày. Mặc dù có mối liên quan giữa stress với loét dạ dày - tá tràng, mối quan hệ nhân - quả giữa 2 yếu tố này chưa được xác định. Stress có thể dẫn đến tăng nguy cơ loét dạ dày - tá tràng thông qua việc gia tăng các yếu tố nguy cơ khác như uống rượu bia, hút thuốc lá hoặc thay đổi đáp ứng viêm của cơ thể. ***Loét do stress* hay chính xác hơn là *tổn thương niêm mạc do stress* (stress-related mucosal damage - SRMD)** là tình trạng niêm mạc dạ dày bị tổn thương do tăng acid dịch vị và giảm tưới máu. SRMD là hậu quả của stress về sinh lý, là biến chứng thường gặp ở những bệnh nhân mắc bệnh nặng, đặc biệt là bệnh nhân phải điều trị ở đơn vị hồi sức tích cực (*intensive care unit* - ICU). Các stress sinh lý có thể gây SRMD gồm nhiễm trùng huyết, suy tạng, thở máy kéo dài, bỏng diện rộng và đại phẫu.
 
-## 2.2.2.6. Bệnh lý
+##### 2.2.2.6. Bệnh lý
 
 Hội chứng Zollinger - Ellison do khối u gây tăng tiết gastrin dẫn đến tăng tiết acid. Bệnh nhân mắc hội chứng Zollinger - Ellison thường có nhiều vết loét ở dạ dày và nguy cơ biến chứng như xuất huyết tiêu hóa hay thủng dạ dày cao.
 
 Dựa trên các nghiên cứu dịch tễ, một số bệnh lý khác cũng cho thấy có mối liên quan với tăng nguy cơ loét dạ dày - tá tràng bao gồm xơ gan, bệnh thận mạn, bệnh phổi tắc nghẽn mạn tính (COPD), bệnh tim mạch hay ghép tạng...
 
-## 2.2.2.7. Yếu tố khác
+##### 2.2.2.7. Yếu tố khác
 
 - Hút thuốc lá: nguy cơ loét dạ dày - tá tràng tăng gấp đôi ở người đã hoặc đang hút thuốc lá so với người không hút thuốc. Các nghiên cứu cho thấy nguy cơ loét dạ dày - tá tràng tăng ở những người hút thuốc lá nhiều (hơn 10 điếu thuốc/ngày). Hút thuốc lá làm tăng nguy cơ loét dạ dày - tá tràng, làm chậm lành loét và tăng nguy cơ tái phát. Cơ chế chính xác chưa được hiểu rõ ràng, có thể do thuốc lá gây giảm tưới máu niêm mạc dạ dày, ức chế tiết bicarbonat và tăng tiết acid.
 - Uống rượu bia: có thể làm tăng tiết acid dịch vị. Việc uống nhiều rượu bia trong 1 lần có thể làm tăng nguy cơ tổn thương niêm mạc dạ dày cấp và xuất huyết tiêu hóa. Tuy nhiên, hiện chưa có đủ chứng cứ chứng minh rượu bia là tác nhân gây ra loét dạ dày - tá tràng.
 
 - Thực phẩm: nước uống có gas, cà phê, trà, thức ăn cay có thể làm tăng nguy cơ khó tiêu. Tuy nhiên, các loại thực phẩm này không làm tăng nguy cơ loét dạ dày - tá tràng.
 
-## 2.3. Biến chứng
+### 2.3. Biến chứng
 
 - **Xuất huyết tiêu hóa trên:** là biến chứng phổ biến nhất của loét dạ dày - tá tràng do vết loét ăn sâu đến các động mạch dưới niêm mạc. Đa số trường hợp xuất huyết tiêu hóa trên có thể tự giới hạn và khoảng 50% bệnh nhân không có bất kỳ triệu chứng hay dấu hiệu cảnh báo nào. Xuất huyết tiêu hóa nặng có thể gây ra các biểu hiện như phân đen, nôn ra máu (máu đỏ tươi hoặc nâu đen như bã cà phê, có thể lợn cợn thức ăn). Mất máu cấp trong xuất huyết tiêu hóa nặng có thể dẫn đến giảm thể tích tuần hoàn, shock giảm thể tích với các biểu hiện như mệt, đổ mồ hôi, chóng mặt, hạ huyết áp và tim nhanh. Các bệnh nhân này có nguy cơ bị suy thận cấp. Nhồi máu cơ tim, đột quỵ có thể xảy ra ở bệnh nhân có bệnh tim mạch kèm theo. Sử dụng NSAID, đặc biệt trên bệnh nhân cao tuổi, là yếu tố nguy cơ quan trọng nhất của xuất huyết tiêu hóa trên do loét dạ dày - tá tràng. Bệnh nhân xuất huyết tiêu hóa trên mức độ nặng hoặc xuất huyết tái phát có nguy cơ tử vong.
 - **Thủng dạ dày:** là tình trạng vết loét ăn sâu vào lớp cơ của dạ dày và mở ra khoang rỗng như phúc mạc hoặc tạng liền kề như tụy, gan. Đây là biến chứng phổ biến thứ 2 của loét dạ dày - tá tràng với tỷ lệ tử vong có thể lên đến 20%, tùy theo tuổi và các bệnh đồng mắc của bệnh nhân. Thủng dạ dày thường gây ra triệu chứng đau đột ngột, dữ dội như dao đâm ở thượng vị và nhanh chóng lan ra toàn vùng bụng. Phần lớn bệnh nhân thủng dạ dày có triệu chứng. Tuy nhiên, triệu chứng có thể không xuất hiện hoặc không rõ ràng ở những bệnh nhân lớn tuổi bị thủng dạ dày liên quan đến việc sử dụng NSAID mặc dù đây là nhóm đối tượng có nguy cơ thủng dạ dày cao nhất.
@@ -607,7 +615,7 @@ Ngoài ra, bệnh nhân loét dạ dày còn thường có các triệu chứng 
 | Độ sâu vết loét | Nông | Sâu | Tổn thương bề mặt |
 | Nguy cơ xuất huyết tiêu hóa | Ít nghiêm trọng, thường tổn thương 1 mạch máu | Nghiêm trọng, thường tổn thương 1 mạch máu | Nghiêm trọng, tổn thương nhiều mạch máu nhỏ ở niêm mạc dạ dày |
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Loét dạ dày - tá tràng không thể chỉ được chẩn đoán dựa vào triệu chứng và khám lâm sàng. Nội soi thực quản - dạ dày - tá tràng (oesophago-gastroduodenoscopy - OGD) là biện pháp cần thiết để xác định tình trạng loét, mức độ cũng như vị trí loét. Ngoài ra, nội soi còn giúp cung cấp mẫu sinh thiết niêm mạc tại vết loét để làm xét nghiệm tìm *H. pylori*.
 
@@ -652,7 +660,7 @@ Mục tiêu điều trị chung cho bệnh nhân loét dạ dày - tá tràng l�
 | Không liên quan NSAID và *H. pylori* (-) | Làm lành vết loét |
 | Có biến chứng | Điều trị các biến chứng<br>Làm lành vết loét<br>Xác định và loại bỏ các yếu tố nguy cơ (*H. pylori*, NSAID...) |
 
-## 4.2. Điều trị không dùng thuốc
+### 4.2. Điều trị không dùng thuốc
 
 Bệnh nhân loét dạ dày - tá tràng nên tránh tiếp xúc với các tác nhân có thể gây ra hay làm nặng thêm triệu chứng hoặc gây tái phát, bao gồm: không hút thuốc lá (kể cả hút thuốc lá thụ động), không uống rượu bia, giảm stress tâm lý và không được tự ý sử dụng NSAID.
 
@@ -662,7 +670,7 @@ Ngoài ra, bệnh nhân loét dạ dày - tá tràng cần ăn uống điều đ
 
 Một số bệnh nhân loét dạ dày - tá tràng có biến chứng có thể cần can thiệp phẫu thuật.
 
-## 4.3. Điều trị bằng thuốc
+### 4.3. Điều trị bằng thuốc
 
 Để điều trị lành vết loét, cần thiết lập lại cân bằng giữa yếu tố bảo vệ và yếu tố hủy hoại, bao gồm:
 
@@ -704,9 +712,9 @@ Trong đó, diệt *H. pylori*, giảm thiểu việc sử dụng NSAID, sử d�
 
 [Hình: Hình 1.4. Các thuốc điều trị loét dạ dày - tá tràng (mũi tên nét liền: kích thích; mũi tên nét đứt: ức chế; $M_3$: thụ thể muscarinic; G: thụ thể gastrin; $H_2$: thụ thể của histamin; $EP_3$: thụ thể của prostaglandin)]
 
-## 4.3.1. Các thuốc làm giảm acid dịch vị
+#### 4.3.1. Các thuốc làm giảm acid dịch vị
 
-### 4.3.1.1. Thuốc ức chế bơm proton (PPI)
+##### 4.3.1.1. Thuốc ức chế bơm proton (PPI)
 
 PPI là thuốc kháng tiết acid bằng cách ức chế không thuận nghịch bơm $H^+/K^+$-ATPase (bơm proton) dẫn đến ngăn tiết acid vào lòng dạ dày. Đây là nhóm thuốc có bằng chứng về hiệu quả kháng tiết acid mạnh nhất hiện nay và cũng là nhóm thuốc được sử dụng rộng rãi nhất.
 
@@ -763,7 +771,7 @@ Bảng 1.8. Ảnh hưởng giữa CYP2C19 và PPI
 | Dexlansoprazol | > 80% | Không |
 | Rabeprazol | Rất ít | Không |
 
-## 4.3.1.2. Thuốc kháng histamin $H_2$
+##### 4.3.1.2. Thuốc kháng histamin $H_2$
 
 Thuốc kháng histamin $H_2$ ức chế tiết acid bằng cách cạnh tranh gắn trên thụ thể $H_2$ ở tế bào viền dạ dày. So với PPI, các thuốc kháng histamin $H_2$ có hiệu lực giảm tiết acid yếu hơn và hiện ít được sử dụng trong điều trị loét dạ dày - tá tràng.
 
@@ -800,7 +808,7 @@ Do có cơ chế tác dụng gần giống PPI, vonoprazan cũng gây ra các t�
 
 (* phác đồ được khuyến cáo tại Nhật Bản)
 
-### 4.3.1.4. Thuốc kháng acid (antacid)
+##### 4.3.1.4. Thuốc kháng acid (antacid)
 
 Antacid là các thuốc có tính kiềm yếu, có tác dụng trung hòa môi trường acid ở dạ dày mà không ảnh hưởng đến sự tiết acid. Nhóm thuốc này khởi phát tác dụng nhanh, giúp giảm nhanh triệu chứng đau thượng vị do tăng tiết acid, thường kèm theo ợ nóng. Tuy nhiên, do thời gian tác dụng của thuốc ngắn nên muốn duy trì hiệu quả thường phải dùng thuốc 4-7 lần/ngày vào khoảng 1 giờ, 2 giờ sau bữa ăn, có thể bổ sung 1 liều trước khi đi ngủ. Điều này gây bất tiện cho bệnh nhân và vì vậy, antacid không được khuyến cáo dùng thường xuyên trong điều trị loét dạ dày - tá tràng.
 
@@ -808,13 +816,13 @@ Các antacid được sử dụng phổ biến hiện nay là dạng muối củ
 
 Tác dụng không mong muốn chủ yếu của antacid là tiêu chảy thẩm thấu (muối $\text{Mg}^{2+}$), táo bón (muối $\text{Al}^{3+}$). Chế phẩm chứa $\text{Al}^{3+}$, ngoại trừ $\text{AlPO}_4$, có thể làm tăng nguy cơ thiếu phosphat nếu sử dụng trong thời gian dài, đặc biệt ở bệnh nhân suy dinh dưỡng hay nghiện rượu. Ngoài ra, thành phần kim loại đa hóa trị trong antacid có thể tạo phức với một số thuốc như tetracyclin, fluoroquinolon, warfarin, digoxin, isoniazid... và làm giảm hấp thu các thuốc này. Tương tác loại này có thể được phòng tránh bằng cách dùng các thuốc này cách xa antacid ít nhất 2 giờ.
 
-### 4.3.2. Các thuốc bảo vệ niêm mạc dạ dày - tá tràng
+#### 4.3.2. Các thuốc bảo vệ niêm mạc dạ dày - tá tràng
 
-#### 4.3.2.1. Sucralfat
+##### 4.3.2.1. Sucralfat
 
 Sucralfat là polymer của $\text{Al(OH)}_3$ và saccharose, có tác dụng tạo lớp màng bảo vệ niêm mạc dạ dày, đặc biệt tại vị trí loét, tạo điều kiện cho quá trình lành loét dạ dày - tá tràng. Tuy nhiên, hiện nay thuốc này ít được sử dụng trong điều trị loét dạ dày - tá tràng do một số nhược điểm như: phải uống thuốc nhiều lần/ngày (2-4 lần/ngày), liều cao (4 g/ngày) làm tăng nguy cơ tác dụng không mong muốn như táo bón, thiếu phosphat... Ngoài ra, cơ chế tạo màng bảo vệ của sucralfat cũng gây hấp phụ dẫn đến cản trở hấp thu các thuốc đường uống dùng đồng thời. Do đó, bệnh nhân phải uống các thuốc khác ít nhất 2 giờ trước khi uống sucralfat. Điều này cũng là trở ngại đáng kể đối với việc sử dụng sucralfat do đa số bệnh nhân thường phải uống nhiều thuốc trong ngày.
 
-#### 4.3.2.2. Misoprostol
+##### 4.3.2.2. Misoprostol
 
 Misoprostol là một chất đồng vận $\text{PGE}_1$, có tác dụng ức chế tiết acid trung bình và kích thích tiết chất nhầy, bicarbonat làm tăng yếu tố bảo vệ niêm mạc dạ dày - tá tràng. Ở liều 200 mcg x 4 lần/ngày, misoprostol có tác dụng làm lành vết loét tương đương thuốc kháng histamin $\text{H}_2$ hay sucralfat. Ngoài ra, misoprostol còn có chỉ định phòng ngừa loét dạ dày - tá tràng ở bệnh nhân sử dụng NSAID với tổng liều 600-800 mcg/ngày, chia làm 3-4 lần.
 Tác dụng không mong muốn chủ yếu của misoprostol là tiêu chảy (10-30%), thường kèm theo đau bụng, buồn nôn, đầy hơi và nhức đầu. Các rối loạn tiêu hóa này có thể được giảm thiểu khi uống thuốc cùng với thức ăn và tránh dùng chung với chế phẩm có chứa $\text{Mg}^{2+}$. Do có tác dụng kích thích co bóp tử cung, misoprostol bị chống chỉ định trong phòng ngừa hay điều trị loét dạ dày - tá tràng ở phụ nữ có thai. Những phụ nữ trong độ tuổi sinh đẻ, nếu dùng misoprostol cần được tư vấn sử dụng biện pháp tránh thai hiệu quả.
@@ -845,11 +853,11 @@ Bảng 1.11. Lưu ý khi sử dụng các thuốc điều trị loét dạ dày 
 | Bismuth | Phân đen | Uống thuốc sau khi ăn và trước khi đi ngủ.<br>Thận trọng khi dùng cho bệnh nhân cao tuổi hoặc suy thận.<br>Không nên dùng chung Bi subsalicylat và các dẫn chất salicylat khác. |
 | Rebamipid | Khó tiêu, khô miệng | Thận trọng ở phụ nữ có thai, người cao tuổi.<br>Dữ kiện an toàn trên trẻ em, phụ nữ cho con bú chưa đầy đủ. |
 
-## 4.3.3. Điều trị tiệt trừ H. pylori
+#### 4.3.3. Điều trị tiệt trừ H. pylori
 
 *H. pylori* là tác nhân gây loét dạ dày - tá tràng thường gặp. Do đó, tất cả bệnh nhân nghi ngờ loét dạ dày - tá tràng đều cần làm xét nghiệm kiểm tra xem có nhiễm *H. pylori* hay không. Nếu kết quả dương tính, bệnh nhân cần được điều trị bằng phác đồ tiệt trừ *H. pylori* thích hợp.
 
-### 4.3.1. Các phác đồ tiệt trừ H. pylori
+#### 4.3.1. Các phác đồ tiệt trừ H. pylori
 
 Để tiệt trừ *H. pylori*, cần phối hợp hiệu quả giữa kháng sinh và thuốc kháng tiết acid. Một số phác đồ còn có sự hiện diện của Bi (Bảng 1.12). Các phác đồ tiệt trừ *H. pylori* được khuyến cáo khi có hiệu quả điều trị thành công tối thiểu là 90%.
 
@@ -889,7 +897,7 @@ Kháng sinh nhóm 5-nitroimidazol có thể dùng gồm metronidazol, tinidazol 
 
 Do khả năng đề kháng cao của vi khuẩn, cần phối hợp ít nhất 2 kháng sinh trong phác đồ tiệt trừ *H. pylori*. Ngoài kháng sinh, Bi cũng có hoạt tính ức chế sự phát triển của *H. pylori* và được dùng trong một số phác đồ. Để kéo dài thời gian lưu của kháng sinh cũng như Bi tại dạ dày nhằm tăng hiệu quả ức chế *H. pylori* tại chỗ, các thuốc này nên được uống ngay sau bữa ăn và trước khi đi ngủ (nếu cần dùng 4 lần/ngày).
 
-## 4.3.3.2. Chọn lựa phác đồ tiệt trừ *H. pylori*
+##### 4.3.3.2. Chọn lựa phác đồ tiệt trừ *H. pylori*
 
 Để đảm bảo được hiệu quả tiệt trừ *H. pylori* cao, cần đảm bảo chọn lựa được phác đồ thích hợp dựa trên tình hình đề kháng kháng sinh tại khu vực, tối ưu hóa hiệu quả kháng tiết acid (liều cao PPI hoặc vonoprazan) và đảm bảo khả năng tuân thủ của bệnh nhân.
 
@@ -971,7 +979,7 @@ Sau thời gian điều trị tiệt trừ *H. pylori*, bệnh nhân cần đư�
 
 **Hình 1.7.** Theo dõi và kiểm tra hiệu quả tiệt trừ *H. pylori*
 
-## 4.3.4. Điều trị loét dạ dày - tá tràng do NSAID
+#### 4.3.4. Điều trị loét dạ dày - tá tràng do NSAID
 
 Lựa chọn điều trị loét dạ dày - tá tràng do NSAID phụ thuộc vào 2 yếu tố: (1) bệnh nhân có đồng thời nhiễm *H. pylori* hay không và (2) có giải pháp điều trị thay thế NSAID hay không. Trong mọi trường hợp, cần cố gắng tìm giải pháp thay thế để ngưng NSAID cho bệnh nhân. Tuy nhiên, nếu không có lựa chọn thay thế và bệnh nhân vẫn phải sử dụng NSAID dù bị loét dạ dày - tá tràng, cần cố gắng giảm liều NSAID hoặc thay thế bằng thuốc ức chế chọn lọc trên COX-2 hơn để hạn chế tối đa tác hại của thuốc trên niêm mạc dạ dày - tá tràng, tạo điều kiện thuận lợi hơn cho quá trình lành vết loét.
 
@@ -984,7 +992,7 @@ Lựa chọn điều trị loét dạ dày - tá tràng do NSAID phụ thuộc v
 
 Để điều trị lành vết loét dạ dày - tá tràng do NSAID, có thể dùng các thuốc kháng tiết acid hay sucralfat. Trong đó, PPI được ưu tiên chọn lựa hơn vì tác dụng giảm tiết acid mạnh và thúc đẩy lành vết loét nhanh hơn. Đặc biệt, nếu không tìm được giải pháp thay thế cho NSAID, PPI là lựa chọn duy nhất có thể đảm bảo hiệu quả điều trị. Trong trường hợp này, thời gian điều trị với PPI có thể kéo dài hơn.
 
-## 4.3.5. Điều trị loét dạ dày - tá tràng không liên quan H. pylori và NSAID
+#### 4.3.5. Điều trị loét dạ dày - tá tràng không liên quan H. pylori và NSAID
 
 Với bệnh nhân loét dạ dày - tá tràng không sử dụng NSAID và H. pylori (-), điều quan trọng nhất cần thực hiện là kiểm tra xem bệnh nhân có đang dùng thuốc kháng tiết acid hay không. Nếu cần thiết, có thể làm lại xét nghiệm tìm H. pylori để đảm bảo không bỏ sót nguyên nhân.
 
@@ -994,7 +1002,7 @@ Loét dạ dày - tá tràng không liên quan đến NSAID và H. pylori có th
 
 Tái phát là một vấn đề thường gặp đối với bệnh nhân loét dạ dày - tá tràng dạng này. Phần lớn bệnh nhân sẽ tái phát sau khi ngưng thuốc điều trị loét dạ dày - tá tràng. Vì vậy, những bệnh nhân này thường cần điều trị lâu hơn và có thể phải duy trì thuốc kháng tiết acid để ngăn tái phát.
 
-### 4.3.6. Điều trị loét dạ dày - tá tràng kháng trị
+#### 4.3.6. Điều trị loét dạ dày - tá tràng kháng trị
 
 Loét dạ dày - tá tràng được xem là kháng trị nếu vết loét không lành hay triệu chứng vẫn còn sau 8-12 tuần điều trị với PPI. Khoảng 5-10% bệnh nhân loét dạ dày - tá tràng đề kháng với điều trị. Có nhiều yếu tố có thể dẫn đến loét dạ dày - tá tràng kháng trị, bao gồm:
 
@@ -1023,9 +1031,9 @@ Do đó, để điều trị bệnh nhân bị loét dạ dày - tá tràng khá
     - Hút thuốc lá? --> nếu có, ngưng thuốc lá
     - Bệnh kèm? --> nếu có, điều trị tích cực các bệnh kèm
 
-## 4.4. Phòng ngừa
+### 4.4. Phòng ngừa
 
-### 4.4.1. Phòng ngừa tái phát loét dạ dày - tá tràng
+#### 4.4.1. Phòng ngừa tái phát loét dạ dày - tá tràng
 
 Loét dạ dày - tá tràng là bệnh lý có thể điều trị khỏi. Tuy nhiên, bệnh có nguy cơ tái phát cao với tỷ lệ tái phát trong năm đầu tiên có thể đến 30%. Tiệt trừ *H. pylori* không thành công và sử dụng NSAID là những nguyên nhân quan trọng nhất gây tái phát loét dạ dày - tá tràng. Các yếu tố nguy cơ khác tương tự yếu tố gây loét dạ dày - tá tràng kháng trị.
 Để phòng ngừa tái phát loét dạ dày - tá tràng, cần tối ưu hóa điều trị tiệt trừ *H. pylori* và ngưng NSAID (kể cả aspirin liều kháng kết tập tiểu cầu). Một số bệnh nhân cần duy trì sử dụng PPI trong thời gian dài, bao gồm:
@@ -1036,7 +1044,7 @@ Loét dạ dày - tá tràng là bệnh lý có thể điều trị khỏi. Tuy 
 - Bệnh nhân tái phát loét dạ dày - tá tràng > 2 lần/năm.
 - Bệnh nhân vẫn tiếp tục sử dụng NSAID.
 
-## 4.4.2. Phòng ngừa loét dạ dày - tá tràng ở bệnh nhân sử dụng NSAID
+#### 4.4.2. Phòng ngừa loét dạ dày - tá tràng ở bệnh nhân sử dụng NSAID
 
 Do NSAID có nguy cơ cao gây loét dạ dày - tá tràng và các biến chứng trên đường tiêu hóa trên, việc sử dụng nhóm thuốc này luôn cần được đánh giá cẩn thận và chỉ duy trì nếu lợi ích vượt trội so với nguy cơ tác dụng không mong muốn. Tuy nhiên, NSAID thường là lựa chọn khó có thể thay thế và có thể được sử dụng lâu dài trong một số trường hợp như viêm khớp dạng thấp, thoái hóa khớp hay sử dụng aspirin liều thấp để phòng ngừa các biến cố tim mạch liên quan đến huyết khối ở bệnh nhân có nguy cơ cao. Trong trường hợp này, cần có các giải pháp phòng ngừa loét dạ dày - tá tràng do việc sử dụng NSAID cho bệnh nhân, bao gồm:
 - Tầm soát và điều trị tiệt trừ *H. pylori*.
@@ -1074,7 +1082,7 @@ Việc sử dụng kháng histamin H₂ có thể làm giảm các triệu chứ
 
 Điều cần lưu ý là dù chọn lựa thuốc ức chế chọn lọc trên COX-2 hay phối hợp PPI thì cũng không thể ngăn ngừa hoàn toàn nguy cơ loét dạ dày - tá tràng ở bệnh nhân dùng NSAID lâu ngày. Tối ưu hóa liều NSAID và cố gắng sử dụng thuốc trong thời gian ngắn nhất vẫn là các biện pháp quan trọng không thể bỏ qua.
 
-## 4.4.3. Phòng ngừa SRMD
+#### 4.4.3. Phòng ngừa SRMD
 
 SRMD trên những bệnh nhân nặng, đặc biệt là bệnh nhân điều trị tại ICU, có thể làm gia tăng nguy cơ xuất huyết tiêu hóa. Bệnh nhân xuất huyết tiêu hóa do SRMD có tỷ lệ tử vong lên đến $50\%$ tùy thuộc vào mức độ nghiêm trọng của SRMD và các bệnh đồng mắc. Do đó, phòng ngừa SRMD trên những bệnh nhân điều trị tại ICU có thể giúp giảm nguy cơ tử vong.
 
@@ -1125,17 +1133,17 @@ Dược sĩ cần khai thác và ghi nhận các thông tin:
 - Tránh các thuốc bệnh nhân bị dị ứng và các thuốc có thể gây tương tác nghiêm trọng với thuốc bệnh nhân đang sử dụng.
 - Nếu bệnh nhân đang dùng NSAID, cân nhắc sự cần thiết và đưa ra lựa chọn thay thế hoặc chọn lựa NSAID an toàn nhất cho bệnh nhân.
 
-## 5.4. Thực hiện
+### 5.4. Thực hiện
 - Cảnh báo với bệnh nhân về tác dụng không mong muốn của thuốc và nguy cơ tương tác thuốc (nếu có).
 - Giáo dục bệnh nhân về tầm quan trọng của tuân thủ điều trị.
 - Tư vấn bệnh nhân các biện pháp điều trị không dùng thuốc thích hợp.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 - Đánh giá mức độ tuân thủ của bệnh nhân và hiệu quả điều trị, mức độ nghiêm trọng của tác dụng không mong muốn (nếu có).
 - Định kỳ theo dõi các dấu hiệu của biến chứng do loét dạ dày - tá tràng như phân đen, sụt cân không chủ đích...
 - Đánh giá sự cần thiết sử dụng thuốc phòng ngừa loét dạ dày - tá tràng ở bệnh nhân cần sử dụng NSAID.
 
-# 6. KẾ LUẬN
+## 6. KẾ LUẬN
 Loét dạ dày - tá tràng là một bệnh lý tiêu hóa phổ biến, có thể chữa khỏi, nhưng nguy cơ tái phát cao. Tác nhân gây bệnh thường gặp là vi khuẩn *H. pylori*, sử dụng NSAID. Những bệnh nhân mắc bệnh nặng điều trị tại ICU còn có nguy cơ SRMD.
 
 Mục tiêu điều trị loét dạ dày - tá tràng bao gồm điều trị lành vết loét, loại trừ tác nhân gây bệnh và giảm thiểu các yếu tố nguy cơ để ngăn ngừa tái phát. Để đạt được hiệu quả điều trị tốt, bệnh nhân cần tuân thủ điều trị, đặc biệt là tuân thủ dùng thuốc. Sự tham gia của dược sĩ lâm sàng trong đội ngũ điều trị giúp tối ưu hóa lựa chọn điều trị, liều dùng, đặc biệt là cải thiện tuân thủ của bệnh nhân giữ vai trò quan trọng trong việc đảm bảo hiệu quả và an toàn trong điều trị loét dạ dày - tá tràng.
@@ -1215,7 +1223,7 @@ D. 3 thuốc có vonoprazan
 **ĐÁP ÁN**
 *Câu 1: D; Câu 2: C; Câu 3: D; Câu 4: D; Câu 5: A; Câu 6: D; Câu 7: D; Câu 8: C; Câu 9: C; Câu 10: B*
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 
 1. Bộ Y Tế, Quyết định số 708/QĐ-BYT ban hành ngày 02/03/2015. Hướng dẫn sử dụng kháng sinh.
 2. Chey W.D., Mégraud F., *et al*. Vonoprazan triple and dual therapy for *Helicobacter pylori* infection in the United States and Europe: Randomized clinical trial. *Gastroenterology* 2022; 163(3): 608-619.
@@ -1239,7 +1247,7 @@ D. 3 thuốc có vonoprazan
 19. Vakil N.B, Feldman M, Grover S. Peptic ulcer disease: Treatment and secondary prevention. UptoDate 2020. Available at: https://www.uptodate.com/contents/peptic-ulcer-disease-treatment-and-secondary-prevention?search=peptic%20ulcer&source=search_result&selectedTitle=1~150&usage_type=default&display_rank=1#H6
 20. Vu V.K, Duong M.T, *et al*. Management of antibiotic-resistant *Helicobacter pylori* infection: Perspectives from Vietnam. *Gut and Liver* 2019; 13: 483-497.
 
-# Bài 2. TIÊU CHẢY
+## Bài 2. TIÊU CHẢY
 
 **MỤC TIÊU**
 
@@ -1273,9 +1281,9 @@ Quá trình hấp thu dịch từ lòng ruột vào máu xảy ra theo ba cơ ch
 
 Gian bào là con đường di chuyển chủ yếu của các ion trong quá trình hấp thu. Quá trình các ion, đường đơn (hay monosaccarid) và acid amin được vận chuyển tích cực sẽ tạo ra áp suất thẩm thấu và lôi kéo nước cũng như điện giải thấm qua thành ruột. Quá trình này xảy ra chủ yếu với các ion, đặc biệt là natri. Natri cũng đóng vai trò quan trọng trong quá trình hấp thu glucose. Glucose và các acid amin được vận chuyển chủ động vào máu thông qua cơ chế đồng vận chuyển phụ thuộc natri. Cơ chế hấp thu đồng vận chuyển glucose-natri và acid amin-natri có vai trò rất quan trọng trong điều trị tiêu chảy. Nhu động ruột cũng ảnh hưởng đến quá trình hấp thu và bài tiết của hệ tiêu hóa. Khoảng thời gian thức ăn lưu tại lòng ruột được kiểm soát thông qua cơ chế thần kinh và thể dịch (hormon). Các chất dẫn truyền thần kinh, angiotensin, vasopressin, glucocorticoid và aldosteron cũng tham gia điều hòa quá trình tiêu hóa.
 
-## 2.3. Nguyên nhân và phân loại
+### 2.3. Nguyên nhân và phân loại
 
-### 2.3.1. Nguyên nhân
+#### 2.3.1. Nguyên nhân
 
 Lượng dịch trong phân gia tăng có thể dẫn đến tiêu chảy. Tiêu chảy với một lượng lớn phân thường liên quan đến ruột non, trong khi tiêu chảy kèm lượng phân ít thường bắt nguồn từ ruột già. Dựa vào cơ chế bệnh sinh, tiêu chảy có thể được chia thành những loại sau: do tăng áp lực thẩm thấu, do tăng bài tiết dịch, do viêm đường tiêu hóa và do thay đổi nhu động tiêu hóa (Hình 2.2).
 
@@ -1313,7 +1321,7 @@ Thuốc cũng là một trong những nguyên nhân phổ biến gây tiêu ch�
 | Thuốc cường cholinergic | Bethanechol, neostigmin... |
 | Một số thuốc khác | Auranofin (muối vàng), metformin, colchicin... |
 
-## 2.3.2. Phân loại
+#### 2.3.2. Phân loại
 
 Dựa vào thời gian diễn tiến, tiêu chảy được chia làm ba loại: tiêu chảy cấp (kéo dài dưới 2 tuần), tiêu chảy bán cấp (kéo dài từ 2 đến 4 tuần), tiêu chảy mạn (kéo dài trên 4 tuần). Dù vậy, tiêu chảy bán cấp thường ít được phân loại trên lâm sàng mà tùy vào đặc điểm bệnh nhân có thể điều trị theo hướng tiêu chảy cấp hoặc tiêu chảy mạn.
 
@@ -1347,9 +1355,9 @@ Hội chứng không dung nạp lactose cũng là một nguyên nhân dẫn đ�
 
 Tiêu chảy mạn thường ít liên quan đến nhiễm trùng và thường do rối loạn chức năng hoặc viêm ở ruột, rối loạn nội tiết, hội chứng kém hấp thu hoặc do thuốc (như lạm dụng thuốc nhuận tràng). Thể chất phân trong trường hợp này thường không lỏng như nước trong trường hợp tiêu chảy cấp. Tiêu chảy mạn có thể xảy ra liên tục hoặc gián đoạn.
 
-# 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN TIÊU CHẢY
+## 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN TIÊU CHẢY
 
-## 3.1. Triệu chứng
+### 3.1. Triệu chứng
 
 ### Tiêu chảy cấp
 
@@ -1376,7 +1384,7 @@ Tiêu chảy cấp thường xảy ra đột ngột và phân có thể chất s
 
 Dấu hiệu và triệu chứng của tiêu chảy mạn có thể tương tự như tiêu chảy cấp nhưng thời gian kéo dài hơn (từ 4 tuần trở lên). Bệnh nhân có thể sụt cân hoặc suy nhược. Tình trạng mất nước có thể quan sát với dấu hiệu và triệu chứng tương tự như tiêu chảy cấp (Bảng 2.3). Tiêu chảy mạn thường liên quan đến một số bệnh lý khác (như IBS), chế độ ăn (như tiêu thụ nhiều rượu bia) hoặc thuốc (như thuốc chứa magnesi).
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Đối với tiêu chảy, đặc biệt là tiêu chảy cấp, quan trọng nhất là đánh giá tình trạng mất nước. Bệnh nhân tiêu chảy cần được xác định thời điểm khởi phát triệu chứng, chế độ ăn, nguồn gốc thực phẩm, thuốc sử dụng và tiền sử đi du lịch hoặc đi công tác gần đây. Ngoài ra, cần lưu ý thêm về khoảng thời gian có triệu chứng và độ nặng của tiêu chảy, cũng như sự hiện diện của những dấu hiệu hoặc triệu chứng khác như đau bụng, nôn ói, có máu trong phân, thể chất phân, tần suất đại tiện và thay đổi cân nặng. Đa số các trường hợp tiêu chảy có thể tự khỏi; dù vậy cần lưu ý những đối tượng dễ bị tổn thương như trẻ sơ sinh, trẻ em, người cao tuổi hay bệnh nhân suy giảm miễn dịch vì có thể gặp biến chứng nguy hiểm.
 
@@ -1458,7 +1466,7 @@ Mục tiêu của điều trị dùng thuốc là kiểm soát triệu chứng n
 \* Liều sử dụng trong thử nghiệm lâm sàng
 SC: tiêm dưới da; IV: tiêm tĩnh mạch
 
-## 4.3.1. Nhóm thuốc hấp phụ và tạo khối
+#### 4.3.1. Nhóm thuốc hấp phụ và tạo khối
 
 Nhóm hấp phụ và tạo khối được cho là có tác dụng hấp phụ các chất trong lòng ruột, kể cả nước hay độc tố, góp phần tạo khối cho phân. Attapulgit hấp phụ lượng dịch dư thừa trong phân và ít gây tác dụng không mong muốn. Calci polycarbophil, một loại resin polyacrylic có tính thân nước, có thể hấp phụ lượng nước gấp 60 lần khối lượng của thuốc và chuyển thành dạng gel, thúc đẩy quá trình tạo khối của phân. Cả hai thuốc này không hấp thu qua đường tiêu hóa. Cần lưu ý là khi sử dụng các thuốc này thì các thuốc khác dùng kèm cũng có thể bị hấp phụ và giảm tác dụng. Vì vậy, các thuốc hấp phụ cần uống cách xa các thuốc khác từ 2-3 giờ. Một số chế phẩm khác chứa psyllium và methylcellulose có thể sử dụng để giảm lượng dịch trong phân và giảm triệu chứng tiêu chảy mạn.
 
@@ -1492,7 +1500,7 @@ Nhóm hấp phụ và tạo khối được cho là có tác dụng hấp phụ 
 
 Dioctahedral smectit, hay diosmectit, cũng được sử dụng trong điều trị tiêu chảy. Diosmectit có thành phần gồm nhôm và magnesi silicat (cấu trúc của đất sét tự nhiên), được cho là có tác dụng kháng viêm, thay đổi lớp chất nhầy tại ruột ngăn độc tố tác động và có khả năng hấp phụ. Về mặt lý thuyết, diosmectit làm giảm lượng phân thải ra, qua đó giảm triệu chứng và ngăn ngừa mất dịch. Tác dụng của diosmectit trong điều trị tiêu chảy cấp ở người lớn vẫn chưa rõ ràng. Một nghiên cứu tổng quan về tác dụng của diosmectit trong điều trị tiêu chảy nhiễm trùng ở trẻ em cho thấy thuốc có hiệu quả trong việc làm giảm triệu chứng tiêu chảy nhưng có mức chứng cứ thấp. Hiệp hội Tiêu hóa Gan mật và Dinh dưỡng Nhi khoa châu Âu và Hiệp hội Nhiễm trùng Nhi khoa châu Âu *(European Society for Pediatric Gastroenterology, Hepatology, and Nutrition/European Society for Pediatric Infectious Diseases – ESPGHAN/ESPID)* có gợi ý cân nhắc dùng diosmectit kiểm soát triệu chứng tiêu chảy trong điều trị viêm đường tiêu hóa cấp ở trẻ em. Vào năm 2019, cơ quan quản lý dược của Pháp (ANSM) khuyến nghị không dùng thuốc có nguồn gốc từ đất sét, bao gồm diosmectit, cho trẻ dưới 2 tuổi vì khả năng nhiễm một lượng nhỏ chì trong sản phẩm.
 
-## 4.3.2. Nhóm thuốc giảm nhu động ruột
+#### 4.3.2. Nhóm thuốc giảm nhu động ruột
 
 Các thuốc giảm nhu động ruột có tác dụng kéo dài thời gian di chuyển dưỡng trấp trong lòng ruột, tăng thời gian tái hấp thu nước, qua đó giảm lượng phân và lượng dịch mất qua phân. Các thuốc trong nhóm này chủ yếu thuộc nhóm opiat và dẫn chất, bao gồm loperamid và phối hợp diphenoxylat với atropin sulfat. Khác với diphenoxylat có cơ chế trên thần kinh trung ương và ngoại biên, loperamid chỉ có tác dụng ở ngoại biên. Loperamid và diphenoxylat đều hiệu quả trong việc làm giảm triệu chứng tiêu chảy cấp không do nhiễm trùng, thuốc an toàn với hầu hết bệnh nhân bị tiêu chảy mạn. Nên ngừng các thuốc này nếu bệnh nhân bị tiêu chảy nặng hơn khi dùng thuốc. Các thuốc này không nên dùng trong tiêu chảy do vi khuẩn, đặc biệt khi nghi ngờ nhiễm *C. difficile* hoặc có sốt, có máu trong phân. Trong một số trường hợp như tiêu chảy du lịch mức độ vừa đến nặng, loperamid có thể sử dụng kết hợp với kháng sinh. Loperamid chống chỉ định cho trẻ < 12 tuổi; diphenoxylat chống chỉ định cho trẻ < 6 tuổi.
 
@@ -1518,7 +1526,7 @@ Tổ chức Tiêu hóa Thế giới (*World Gastroenterology Organisation*) kế
 
 Ngoài ra, phương pháp cấy ghép vi sinh vật trong phân để điều trị tiêu chảy hiện đang được nghiên cứu. Phương pháp cấy ghép vi sinh vật trong phân (*Fecal microbiota transplantation*) là quá trình đưa hệ vi sinh vật tách từ phân người khỏe mạnh (đã được kiểm tra và sàng lọc) vào hệ tiêu hóa người nhận. Phương pháp này được khuyến cáo áp dụng cho bệnh nhân bị tái nhiễm *C. difficile* nhiều lần dù đã điều trị trước đó. Vào tháng 11/2022, một chế phẩm thuộc loại này (150 mL dùng qua đường trực tràng) là thuốc đầu tiên được Cục Quản lý Thuốc và Thực phẩm Hoa Kỳ (FDA) chấp thuận trong phòng ngừa tái phát *C. difficile*. Tuy nhiên, hiện chưa có bằng chứng về hiệu quả của phương pháp này trong điều trị tiêu chảy thông thường.
 
-## 4.3.5. Kháng sinh
+#### 4.3.5. Kháng sinh
 
 Kháng sinh kinh nghiệm không nên được sử dụng trong điều trị tiêu chảy cấp, trừ khi đã xác định được nguyên nhân dẫn đến tiêu chảy (Bảng 2.5) hoặc tiêu chảy du lịch. Đa số các trường hợp tiêu chảy nhiễm trùng là do virus (như norovirus, rotavirus hay adenovirus), vì vậy kháng sinh không được khuyến cáo sử dụng vì không có hiệu quả, trừ khi xác định được tiêu chảy do vi khuẩn gây ra. Kháng sinh cũng nên tránh dùng trong trường hợp nghi ngờ nhiễm *E. coli* tiết độc tố Shiga (*Shiga toxin*) do nguy cơ dẫn đến hội chứng tán huyết tăng urê huyết (*Hemolytic uremic syndrome*).
 
@@ -1538,15 +1546,15 @@ SMX-TMP: sulfamethoxazol-trimethoprim
 
 Theo hướng dẫn của Hiệp hội Bệnh nhiễm Hoa Kỳ (*Infectious Diseases Society of America - IDSA*) năm 2017, khi chưa xác định được tác nhân gây bệnh, không nên dùng kháng sinh kinh nghiệm trong trường hợp tiêu chảy chỉ có phân lỏng như nước cũng như tiêu chảy kéo dài hơn 14 ngày. Cân nhắc dùng kháng sinh kinh nghiệm trong trường hợp bệnh nhân bị suy giảm miễn dịch có sốt và triệu chứng khác kèm theo (như đau bụng, tiêu chảy lẫn máu) hoặc trẻ nhỏ < 3 tháng tuổi bị tiêu chảy nặng. Ở cả trẻ em và người lớn, tiêu chảy có máu có thể do nhiễm trùng hoặc không; triệu chứng sốt, đau bụng hoặc nôn ói có thể gợi ý là tình trạng nhiễm trùng nhưng cần xét nghiệm chuyên sâu xác định. Kháng sinh kinh nghiệm ở người lớn thường là fluoroquinolon (như ciprofloxacin) hoặc azithromycin; ở trẻ em thường dùng cephalosporin thế hệ 3 (trẻ < 3 tháng tuổi) hoặc azithromycin. Khi đã xác định được nguyên nhân, cần ngừng kháng sinh kinh nghiệm hoặc điều chỉnh cho phù hợp với tác nhân gây bệnh (Bảng 2.5).
 
-## 4.3.6. Các thuốc khác
+#### 4.3.6. Các thuốc khác
 
 Các thuốc kháng cholinergic như atropin có tác dụng chống tiết dịch và kéo dài thời gian lưu phân tại ruột. Dù vậy, hiệu quả của nhóm này trong điều trị tiêu chảy rất hạn chế do có nhiều tác dụng có hại kèm theo. Bên cạnh đó, các sản phẩm chứa enzym lactase có thể mang lại lợi ích cho bệnh nhân bị tiêu chảy do không dung nạp lactose.
 
 Ngoài ra, một số chất/thuốc khác cũng được nghiên cứu và/hoặc sử dụng trong kiểm soát tiêu chảy như than hoạt dược dụng, tannin và dẫn chất hay ethacridin lactat. Than hoạt dược dụng được cho là có khả năng hấp phụ các chất độc, sử dụng rộng rãi trong sơ cứu ngộ độc thuốc và có thể dùng kiểm soát triệu chứng tiêu chảy trong một số trường hợp dù hiệu quả vẫn chưa rõ. Tannin và dẫn chất (như albumin tannat, gelatin tannat) có cấu trúc polyphenol cũng cho thấy hiệu quả trong điều trị tiêu chảy. Ngoài ra, phối hợp albumin tannat và ethacridin lactat cũng được thử nghiệm và cho thấy hiệu quả trên bệnh nhân bị tiêu chảy du lịch.
 
-## 4.4. Điều trị tiêu chảy cho các đối tượng đặc biệt
+### 4.4. Điều trị tiêu chảy cho các đối tượng đặc biệt
 
-### 4.4.1. Trẻ em
+#### 4.4.1. Trẻ em
 
 Trẻ em bị tiêu chảy cần bổ sung đủ nước và điện giải kèm duy trì dinh dưỡng (như bú sữa mẹ hoặc thức ăn phù hợp). WHO và Tổ chức Tiêu hóa Thế giới (*World Gastroenterology Organisation* - WGO) còn khuyến cáo về việc bổ sung vitamin và khoáng chất cho trẻ em bị tiêu chảy kéo dài. Vitamin và khoáng chất nên được bổ sung mỗi ngày với liều tối thiểu gấp 2 lần so với liều khuyến cáo tiêu chuẩn mỗi ngày (Bảng 2.6) và duy trì trong vòng 2 tuần.
 
@@ -1576,7 +1584,7 @@ Bảng 2.7. Phác đồ xử lý mất nước ở trẻ (Theo Bộ Y Tế: Hư�
 
 Theo hướng dẫn của ESPGHAN/ESPID, nhóm thuốc giảm nhu động ruột (như loperamid), một số thuốc nhóm hấp phụ (kaolin-pectin và attapulgit) và bismuth subsalicylat không nên dùng trong điều trị tiêu chảy ở trẻ em; trong khi đó, có thể cân nhắc sử dụng diosmectit (trừ trẻ $< 2$ tuổi), racecadotril và probiotic. Kháng sinh không nên sử dụng thường quy mà chỉ dùng trong trường hợp có bằng chứng nhiễm khuẩn.
 
-## 4.4.2. Phụ nữ mang thai và cho con bú
+#### 4.4.2. Phụ nữ mang thai và cho con bú
 
 Ưu tiên trong điều trị tiêu chảy cấp ở phụ nữ mang thai là bù nước và điện giải kèm duy trì dinh dưỡng. Kháng sinh có thể được kê trong trường hợp đã xác định tiêu chảy do nhiễm trùng.
 
@@ -1584,7 +1592,7 @@ Nghiên cứu trên phụ nữ có thai cho thấy loperamid hấp thu rất ít
 
 Tương tự với phụ nữ mang thai, các thuốc như than hoạt dược dụng, pectin, dẫn chất tannin và ethacridin lactat không hấp thu và được cho không gây hại cho trẻ bú mẹ. Loperamid có thể dùng cho phụ nữ cho con bú trong thời gian ngắn nếu tình trạng tiêu chảy không thể kiểm soát bằng các biện pháp không dùng thuốc. Nếu nghi ngờ tiêu chảy do nhiễm trùng, cần lưu ý nhằm tránh lây nhiễm tác nhân gây bệnh từ mẹ sang trẻ (nhất là *Shigella*).
 
-# 5. PHÒNG NGỪA
+## 5. PHÒNG NGỪA
 
 Trong trường hợp xác định tiêu chảy nhiễm trùng có khả năng lây nhiễm, khuyến cáo bệnh nhân và người chăm sóc vệ sinh cơ thể (như rửa tay bằng xà phòng hoặc dung dịch rửa tay khô) và cần thực hiện tẩy trùng khu vực sinh hoạt (như nhà ở, bệnh viện) thường xuyên; người có nguy cơ cao gặp biến chứng tiêu chảy (như trẻ em, người cao tuổi) nên hạn chế tiếp xúc gần với người bệnh. Cần lưu ý thực phẩm tiêu thụ vì có thể bị nhiễm mầm bệnh hoặc chất gây hại cho tiêu hóa.
 
@@ -1767,7 +1775,7 @@ Infectious Diseases evidence-based guidelines for the management of acute gastro
 32. World Health Organization. The treatment of diarrhoea, a manual for physicians and other senior health workers. 4th revision. Geneva, Switzerland: World Health Organization, 2005.
 33. World Health Organization. WHO methods and data sources for global burden of disease estimates 2000–2015. Available from: https://www.who.int/healthinfo/global_burden_disease/GlobalDALYmethods_2000 _2015.pdf
 
-# Bài 3. TÁO BÓN
+## Bài 3. TÁO BÓN
 
 ## MỤC TIÊU
 
@@ -1826,7 +1834,7 @@ Thói quen nín đại tiện trong thời gian dài làm tổn hại dây thầ
 
 Nước chiếm hơn 70% cấu tạo của phân, chất xơ hòa tan và không tan chiếm phần lớn trọng lượng của phân. Mất nước, không uống đủ nước, tăng thời gian chuyển động của thức ăn trong hệ tiêu hóa và/hoặc không ăn đủ chất xơ là những nguyên nhân chính dẫn đến táo bón.
 
-## 2.3. Nguyên nhân và phân loại táo bón
+### 2.3. Nguyên nhân và phân loại táo bón
 
 Táo bón có thể phân loại theo “nguồn gốc gây bệnh” (nguyên phát/thứ phát) và “thời gian bị bệnh” (cấp/mạn). Người bệnh được chẩn đoán táo bón cấp tính khi triệu chứng táo bón xảy ra không thường xuyên, kéo dài vài ngày và sẽ cải thiện với chế độ ăn uống đủ nước, giàu chất xơ và/hoặc thuốc nhuận tràng. Người bệnh được chẩn đoán táo bón mạn tính khi triệu chứng kéo dài ít nhất 3 tháng.
 
@@ -1881,13 +1889,13 @@ SSRI: *selective serotonin reuptake inhibitor* (ức chế tái thu hồi chọn
 NSAID: *non-steroidal anti-inflammatory drug* (thuốc kháng viêm không steroid)
 COX-2: *cyclooxygenase-2*, PPI: *proton pump inhibitor* (thuốc ức chế bơm proton)
 
-# 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN
+## 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN
 
-## 3.1. Triệu chứng
+### 3.1. Triệu chứng
 
 Bệnh nhân bị táo bón thường than phiền giảm tần suất, khó hay cần gắng sức khi đại tiện. Các mô tả khác của bệnh nhân bao gồm: phân nhỏ, khô, cứng và cảm giác đi đại tiện không hết. Bệnh nhân cũng có thể có triệu chứng đau bụng, chướng bụng và khó tiêu. Ở trẻ nhỏ (dưới 3 tuổi), triệu chứng thường thấy là em bé hay quấy và biếng ăn. Có thể thấy vết máu trong phân, do gắng sức khi đi đại tiện. Trong đa số các trường hợp, sự xuất hiện máu ở trong phân không phải là dấu hiệu của các bệnh lý nguy hiểm. Tuy nhiên, trong trường hợp bệnh nhân mất nhiều máu (phân có màu đỏ hoặc đen) hoặc kèm sốt nên được thăm khám chuyên khoa để loại trừ nhiễm trùng hoặc các bệnh lý nguy hiểm như ung thư đại/trực tràng.
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Việc chẩn đoán cần xác định nguyên nhân của táo bón, vì tình trạng này có thể gặp trong nhiều bệnh lý. Thông thường, đầu tiên cần so sánh tần suất đi đại tiện hiện tại với tần suất thông thường của bệnh nhân. Trong nhiều trường hợp, tần suất đi ngoài của bệnh nhân vẫn bình thường nhưng bệnh nhân than phiền phân khô cứng, gây đau và khó đi đại tiện. Bệnh nhân bị táo bón có thể bị đau và/hoặc chướng bụng, nhưng không phải là triệu chứng phổ biến. Tiêu chí Rome IV thường được dùng để chẩn đoán táo bón nguyên phát. Táo bón được chẩn đoán dựa trên sự hiện diện của các dấu hiệu/triệu chứng sau trong ít nhất 3 tháng (và các triệu chứng khởi phát trong ít nhất 6 tháng trước thời điểm chẩn đoán).
 
@@ -1937,7 +1945,7 @@ Chế độ ăn uống:
 
 Khi tư vấn về các biện pháp điều trị táo bón không dùng thuốc, cần lưu ý với bệnh nhân là cần từ 3 đến 5 ngày để thấy được hiệu quả của các biện pháp này.
 
-## 4.3. Điều trị dùng thuốc
+### 4.3. Điều trị dùng thuốc
 
 Thuốc nhuận tràng được dùng để điều trị táo bón ở mọi lứa tuổi. Bảng 3.2 và 3.3 trình bày tóm tắt các thuốc/nhóm thuốc và các đặc điểm tương ứng. Việc lựa chọn thuốc nhuận tràng cho bệnh nhân phụ thuộc vào đối tượng bệnh nhân, tình trạng bệnh, phản ứng có hại của thuốc và giá thành. Hình 3.11 trình bày việc lựa chọn thuốc cho từng đối tượng bệnh nhân.
 
@@ -1976,12 +1984,12 @@ Có nhiều hàm lượng cho các lứa tuổi khác nhau: $1\text{ g}$ cho tr�
 Thuốc nhuận tràng làm mềm phân | | |
 Natri docusat | Người lớn và trẻ em trên 12 tuổi: từ 50-360 mg/ngày, có thể dùng tới 500 mg/ngày, chia thành 1-3 liều
 Trẻ em từ 2-12 tuổi: 40-150 mg/ngày, chia thành 1-4 liều
-Trẻ em từ 6 tháng đến 2 tuổi: $12,5\text{ mg} \times 3\text{ lần/ngày}$ | Hầu như không có | 
+Trẻ em từ 6 tháng đến 2 tuổi: $12,5\text{ mg} \times 3\text{ lần/ngày}$ | Hầu như không có |
 Thuốc nhuận tràng làm trơn | | |
 Paraffin lỏng | Người lớn: 10-30 mL khi cần, dùng vào buổi tối. | Ngứa hậu môn, ngứa da | CCĐ cho trẻ em $< 6\text{ tuổi}$, phụ nữ có thai, bệnh nhân nằm lâu, người lớn tuổi, sử dụng $> 1\text{ tuần}$ hoặc có khó khăn khi nuốt.
 Không nên nằm ngay sau khi uống thuốc.
 
-### 4.3.1. Các loại thuốc nhuận tràng
+#### 4.3.1. Các loại thuốc nhuận tràng
 
 **Thuốc nhuận tràng tạo khối (ispaghula husk, methylcellulose và sterculia)**
 
@@ -2083,14 +2091,14 @@ Hình 3.11. Phác đồ điều trị táo bón cho người lớn (trừ phụ 
 
 \#\# Cần theo dõi đáp ứng lâm sàng và định kỳ đánh giá việc dùng thuốc.
 
-## 4.4. Điều trị tắc ruột do phân
+### 4.4. Điều trị tắc ruột do phân
 
 Tắc ruột do phân là một biến chứng của táo bón mạn tính. Nguyên tắc điều trị là làm cho phân mềm ra đồng thời cắt nhỏ phân ra để dễ dàng tống xuất. Lựa chọn biện pháp điều trị tùy vào thể chất của phân là mềm hay cứng.
 
 - Phân mềm: có thể điều trị bằng thuốc nhuận tràng kích thích.
 - Phân cứng: bắt đầu điều trị với macrogol (PEG 3350) ở liều cao. Sau vài ngày nếu phân không mềm có thể chuyển qua hoặc thêm vào thuốc nhuận tràng kích thích. Nếu điều trị bằng đường uống không đạt được hiệu quả lâm sàng mong muốn, có thể dùng viên đạn bisacodyl (nếu phân mềm) hay glycerol ± bisacodyl (nếu phân cứng).
 
-## 4.5. Điều trị táo bón ở các đối tượng đặc biệt
+### 4.5. Điều trị táo bón ở các đối tượng đặc biệt
 
 *Táo bón ở trẻ em*
 
@@ -2124,17 +2132,17 @@ Một nghiên cứu tổng quan vào năm 2018 (Nee *J et al.*) chỉ ra các th
 
 5. CHĂM SÓC DƯỢC
 
-## 5.1. Thu thập thông tin
+### 5.1. Thu thập thông tin
 Cần thu thập thông tin để tìm nguyên nhân và phân loại táo bón. Hỏi bệnh nhân về những phương cách đã áp dụng giúp cải thiện (hoặc làm xấu đi) tình trạng táo bón ở bệnh nhân. Khai thác thói quen ăn uống, lượng nước uống mỗi ngày và việc tập thể dục của bệnh nhân. Đối với bệnh nhân có nhiều bệnh kèm, khuyến khích bệnh nhân ghi nhật ký về thói quen đi đại tiện và các loại thuốc thường dùng để hỗ trợ quá trình chẩn đoán. Khai thác thông tin về triệu chứng của bệnh nhân để đánh giá hiệu quả điều trị hoặc khuyên bệnh nhân gặp bác sĩ chuyên khoa. Xác định nguồn gốc, tần suất và thời gian xuất hiện táo bón; đồng thời cần xem bệnh nhân có đau bụng hay không và đảm bảo không có triệu chứng của các bệnh lý nguy hiểm (ví dụ như ung thư đại tràng).
 Tổng hợp tiền sử dùng thuốc của bệnh nhân, bao gồm các thuốc kê đơn, thuốc không kê đơn và các thực phẩm bổ sung.
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 Đánh giá tiền sử điều trị và sử dụng thuốc: ghi chú lại các phương pháp điều trị có hiệu quả, tìm các thuốc gây táo bón, đánh giá chế độ ăn uống và lượng nước uống. Cần đánh giá xem bệnh nhân có bị phản ứng có hại của thuốc, tiền sử dị ứng và các tương tác thuốc có thể xảy ra.
 Nếu táo bón đi kèm với các triệu chứng đau bụng, phân biệt giữa táo bón nguyên phát và hội chứng ruột kích thích - thể táo bón (*Irritable Bowel Syndrome with Constipation* - IBS-C).
 Đối với những nhóm bệnh nhân đặc biệt sau đây, việc sử dụng thuốc nhuận tràng cần có chỉ định của bác sĩ chuyên khoa: (1) bệnh nhân với hậu môn nhân tạo, (2) bệnh nhân đái tháo đường, (3) bệnh nhân có tiền sử bệnh tim mạch, (4) bệnh nhân suy thận và (5) bệnh nhân bị khó khăn khi nuốt thức ăn.
 Cần lưu ý các phản ứng có hại khi sử dụng thuốc nhuận tràng, đặc biệt là bệnh nhân cao tuổi vì thường bị táo bón và cần dùng thuốc nhuận tràng.
 
-## 5.3. Lập kế hoạch
+### 5.3. Lập kế hoạch
 Đưa ra các lựa chọn điều trị phù hợp với từng đối tượng bệnh nhân, bao gồm cả điều trị không dùng thuốc. Cần có kế hoạch để tư vấn bệnh nhân về sự quan trọng của chế độ dinh dưỡng, lối sống và lượng nước cần thiết cho cơ thể. Việc dùng thuốc thường bắt đầu với thuốc nhuận tràng tạo khối, nếu không hiệu quả chuyển qua hoặc dùng phối hợp với thuốc nhuận tràng thẩm thấu và cuối cùng là thuốc nhuận tràng kích thích. Đồng thời, xây dựng kế hoạch về đánh giá hiệu quả và an toàn của điều trị bằng thuốc nhuận tràng.
 
 5.4. Thực hiện
@@ -2241,7 +2249,7 @@ D. Paraffin lỏng
 15. www.uptodate.com. Management of chronic constipation in adults (Truy cập ngày 27/12/2022).
 16. www.uptodate.com. Etiology and evaluation of chronic constipation in adults (Truy cập ngày 27/12/2022).
 
-# CHƯƠNG 2: TIM MẠCH
+## CHƯƠNG 2: TIM MẠCH
 
 # Bài 4. TĂNG HUYẾT ÁP
 
@@ -2299,9 +2307,9 @@ Trên lâm sàng, tăng huyết áp được chẩn đoán dựa trên ngưỡng
 | Trung bình ban đêm (khi ngủ) | $\ge 120$ | và/hoặc | $\ge 70$ |
 | Trung bình 24 giờ | $\ge 130$ | và/hoặc | $\ge 80$ |
 
-## 2.2. Phân loại
+### 2.2. Phân loại
 
-### 2.2.1. Phân loại tăng huyết áp theo nguyên nhân
+#### 2.2.1. Phân loại tăng huyết áp theo nguyên nhân
 
 Dựa vào nguyên nhân gây bệnh, tăng huyết áp được phân thành 2 loại:
 - Tăng huyết áp vô căn hay tăng huyết áp nguyên phát: là tình trạng huyết áp tăng cao nhưng không xác định được nguyên nhân. Hầu hết bệnh nhân tăng huyết áp ở thể này.
@@ -2317,7 +2325,7 @@ Bảng 4.2. Các nguyên nhân gây tăng huyết áp thứ phát
 | --- | --- | --- |
 | - Bệnh thận mạn<br>- Bệnh lý động mạch thận<br>- Hội chứng Cushing<br>- Hẹp eo động mạch chủ<br>- Chứng ngưng thở khi ngủ<br>- Cường giáp<br>- Cường cận giáp<br>- U tế bào ưa crom<br>- Cường aldosteron nguyên phát | - Thuốc kháng viêm không steroid (NSAID), corticosteroid<br>- Thuốc ngừa thai chứa estrogen<br>- Thuốc kích thích tạo hồng cầu: erythropoietin<br>- Thuốc chống sung huyết: pseudoephedrin, phenylephrin<br>- Dẫn chất nấm cựa gà: bromocriptin, dihydroergotamin...<br>- Thuốc ức chế calcineurin: cyclosporin, tacrolimus<br>- Các dẫn chất amphetamin: amphetamin, methylphenidat, phentermin...<br>- Thuốc ức chế yếu tố tăng trưởng nội mô mạch máu: bevacizumab, sorafenib, sunitinib<br>- Thuốc trị trầm cảm: desvenlafaxin, venlafaxin, bupropion<br>- Ngưng đột ngột thuốc chẹn beta hay thuốc chủ vận alpha-2 trung ương<br>- Các tương tác thuốc gây tăng serotonin | - Cocain và các chất kích thích khác<br>- Nicotin<br>- Dược liệu: ma hoàng, nhân sâm, cam thảo...<br>- Nghiện rượu<br>- Chế độ ăn giàu natri |
 
-## 2.2.2. Phân độ tăng huyết áp theo trị số huyết áp
+#### 2.2.2. Phân độ tăng huyết áp theo trị số huyết áp
 
 Đối với bệnh nhân là người trưởng thành ($\ge 18$ tuổi) được xác định tăng huyết áp vô căn và chưa dùng thuốc hạ áp, dựa vào trị số huyết áp đo được tại phòng khám, có thể phân tăng huyết áp theo các mức độ như bảng sau:
 
@@ -2336,7 +2344,7 @@ Trường hợp HATT và HATTr ở 2 phân độ khác nhau, phân loại tăng 
 
 Người có huyết áp ở mức bình thường - cao, còn gọi là tiền tăng huyết áp, có nguy cơ bị tăng huyết áp cao hơn trong tương lai so với người có huyết áp bình thường. Do đó, những bệnh nhân này cần tích cực tầm soát tăng huyết áp cũng như tích cực điều chỉnh các yếu tố nguy cơ (điều trị không dùng thuốc) để phòng ngừa bệnh. Những người này cũng sẽ cần được dùng thuốc hạ áp nếu có chỉ định (nguy cơ bệnh tim mạch cao).
 
-## 2.2.3. Các dạng đặc biệt của tăng huyết áp
+#### 2.2.3. Các dạng đặc biệt của tăng huyết áp
 
 Ngoài các thể tăng huyết áp thường gặp, có hai thể tăng huyết áp dựa trên sự khác biệt giữa huyết áp đo tại phòng khám và đo tại nhà ở những bệnh nhân chưa được chẩn đoán và điều trị tăng huyết áp trước đó:
 
@@ -2345,7 +2353,7 @@ Ngoài các thể tăng huyết áp thường gặp, có hai thể tăng huyết
 
 Cần phân biệt tăng huyết áp áo choàng trắng và *hiệu ứng áo choàng trắng (white-coated effect)* - là tình trạng huyết áp tại phòng khám tăng cao (thường > 20 mmHg với HATT và > 10 mmHg với HATTr) so với huyết áp tại nhà ở những bệnh nhân tăng huyết áp đang điều trị. Hiệu ứng áo choàng trắng là một trong những yếu tố dẫn đến đánh giá sai lệch về kiểm soát huyết áp của bệnh nhân, dẫn đến gia tăng nguy cơ điều trị quá mức và tác dụng không mong muốn của thuốc.
 
-## 2.2.4. Cơn tăng huyết áp
+#### 2.2.4. Cơn tăng huyết áp
 
 Cơn tăng huyết áp là tình trạng huyết áp tăng rất cao ($\ge$ 180/120 mmHg) và có thể có hay không có tổn thương cơ quan đích cấp tính. Cơn tăng huyết áp gồm 2 loại:
 - **Tăng huyết áp khẩn cấp**: là tình trạng huyết áp tăng cao đơn thuần, không kèm tổn thương cơ quan đích cấp tính. Trong trường hợp này, bệnh nhân có thể điều trị bằng thuốc hạ áp đường uống và không cần nhập viện.
@@ -2361,15 +2369,15 @@ Cơn tăng huyết áp là tình trạng huyết áp tăng rất cao ($\ge$ 180/
 | Tim mạch | - Suy tim cấp<br>- Hội chứng mạch vành cấp (đau thắt ngực không ổn định, nhồi máu cơ tim có/không có ST chênh lên)<br>- Phù phổi cấp kèm suy hô hấp<br>- Phình bóc tách động mạch chủ |
 | Mắt | - Tăng tiết dịch<br>- Phù gai thị<br>- Xuất huyết võng mạc |
 
-## 2.3. Cơ chế bệnh sinh của tăng huyết áp vô căn
+### 2.3. Cơ chế bệnh sinh của tăng huyết áp vô căn
 
 Huyết áp phụ thuộc vào cung lượng tim và kháng lực ngoại biên. Do đó, bất kỳ cơ chế nào làm tăng ít nhất một trong hai thành tố trên có thể dẫn đến tăng huyết áp. Có 3 nhóm cơ chế điều hòa huyết áp, gồm (1) cơ chế thể dịch, (2) cơ chế thần kinh và (3) cơ chế tự điều hòa của các mô. Rối loạn ít nhất 1 trong 3 cơ chế này sẽ dẫn đến gia tăng nguy cơ tăng huyết áp.
 
-### 2.3.1. Cơ chế thể dịch
+#### 2.3.1. Cơ chế thể dịch
 
 Có nhiều yếu tố thể dịch tham gia điều hòa huyết áp, quan trọng nhất là hệ renin-angiotensin-aldosteron (*Renin-Angiotensin-Aldosterone - RAA*) và hormon chống bài niệu (*Antidiuretic hormone - ADH* hay *vasopressin*).
 
-#### 2.3.1.1. Hệ renin-angiotensin-aldosteron (RAA)
+##### 2.3.1.1. Hệ renin-angiotensin-aldosteron (RAA)
 
 Hệ RAA giữ vai trò quan trọng trong cơ chế điều hòa huyết áp của cơ thể.
 
@@ -2396,13 +2404,13 @@ Khi có kích thích của thần kinh giao cảm hay khi có sự giảm huyế
 
 AngII là một chất gây co mạch mạnh, đặc biệt trên các tiểu động mạch. Do đó, hormon này là yếu tố quan trọng tham gia vào cơ chế điều hòa huyết áp. Bằng cách gắn trên thụ thể $AT_1$, hiện diện chủ yếu ở não, cơ tim, thận, mạch máu ngoại vi và vỏ thượng thận, AngII nhanh chóng gây co các tiểu động mạch, làm tăng kháng lực ngoại vi dẫn đến tăng huyết áp. Ngoài ra, AngII còn kích thích tiết aldosteron dẫn đến tăng giữ muối và nước ở thận, góp phần nâng trị số huyết áp trong thời gian dài hơn.
 
-### 2.3.1.2. Hormon chống bài niệu (ADH hay vasopressin)
+##### 2.3.1.2. Hormon chống bài niệu (ADH hay vasopressin)
 
 ADH là một hormon được tiết ra ở vùng dưới đồi và dự trữ ở thùy sau tuyến yên. ADH được phóng thích khi có tình trạng giảm thể tích tuần hoàn, hạ huyết áp hay tăng áp suất thẩm thấu của dịch ngoại bào. Khi được phóng thích vào máu, ADH sẽ gắn trên thụ thể $V_1$ ở cơ trơn mạch máu gây co mạch và thụ thể $V_2$ ở tế bào ống thận gây tăng tái hấp thu nước ở ống lượn xa và ống góp. Chính nhờ cơ chế điều hòa tái hấp thu nước ở thận mà ADH giúp duy trì áp lực thẩm thấu của dịch ngoại bào.
 
 Sự gia tăng tổng hợp và phóng thích ADH bất thường dẫn đến tăng huyết áp có thể xảy ra trong một số trường hợp như stress, đau mức độ nặng, nôn, chấn thương hay phẫu thuật. Một số thuốc gây mê và thuốc giảm đau gây ngủ như morphin, meperidin có thể làm tăng ADH.
 
-### 2.3.2. Cơ chế thần kinh
+#### 2.3.2. Cơ chế thần kinh
 
 Hệ thần kinh trung ương và thần kinh tự động tham gia vào quá trình điều hòa huyết áp trong cơ thể thông qua điều chỉnh nhịp tim, sức co bóp cơ tim và tình trạng co dãn của động mạch ngoại biên. Trung khu vận mạch ở não giúp dẫn truyền xung động phó giao cảm đến tim thông qua thần kinh phế vị gây giảm nhịp tim. Ngược lại, xung động giao cảm được dẫn truyền đến tim thông qua tủy sống gây tăng nhịp tim, tăng co bóp cơ tim. Mạch máu chịu sự kiểm soát chủ yếu bởi thần kinh giao cảm thông qua tác dụng của norepinephrin lên các thụ thể thần kinh giao cảm ở ngoại biên. Tăng kích thích thần kinh giao cảm gây ra co các động mạch và hệ quả là làm tăng kháng lực ngoại biên.
 
@@ -2484,9 +2492,9 @@ Nghiên cứu đã chỉ ra tình trạng tăng insulin máu, hậu quả của 
 - Tăng hoạt tính của tim --> Tăng huyết áp
 - Bệnh thận tiền triển --> Tăng huyết áp
 
-## 2.4.2. Các yếu tố nguy cơ có thể điều chỉnh
+#### 2.4.2. Các yếu tố nguy cơ có thể điều chỉnh
 
-### 2.4.2.1. Chế độ ăn
+##### 2.4.2.1. Chế độ ăn
 
 Chế độ ăn giàu natri từ lâu đã được xem như là một trong những nguyên nhân gây ra tăng huyết áp mặc dù chưa xác định được cơ chế thật sự. Tuy nhiên, nhiều nghiên cứu đã chỉ ra việc giảm tiêu thụ natri có thể giúp hạ huyết áp. Một số nhóm bệnh nhân nhạy cảm hơn với natri (huyết áp tăng đáng kể dù chỉ tiêu thụ một lượng natri nhỏ) như người cao tuổi, người da đen, bệnh nhân tăng huyết áp mức độ nặng hoặc có bệnh kèm là đái tháo đường hay bệnh thận mạn.
 
@@ -2610,7 +2618,7 @@ So với đo huyết áp tại phòng khám, đo huyết áp tại nhà có đ�
 - Tầm soát tăng huyết áp ẩn giấu ở bệnh nhân có huyết áp đo tại phòng khám < 140/90 mmHg nhưng có nguy cơ tim mạch cao.
 - Tầm soát tăng huyết áp không kiểm soát ẩn giấu ở bệnh nhân có huyết áp đo tại phòng khám đạt mục tiêu điều trị nhưng có nguy cơ tim mạch cao.
 
-### 3.2.1.3. Thiết bị đo
+##### 3.2.1.3. Thiết bị đo
 
 Hiện tại, trên thị trường có nhiều loại máy đo huyết áp. Trong đó, huyết áp kế đồng hồ (hay huyết áp kế cơ) thường được sử dụng tại phòng khám và các loại huyết áp kế điện tử có thể giúp bệnh nhân tự theo dõi huyết áp tại nhà.
 
@@ -2656,7 +2664,7 @@ Sau khi đo huyết áp, bệnh nhân nên ghi nhận lại giá trị vào sổ
 
 Để chẩn đoán tăng huyết áp dựa trên huyết áp đo tại nhà cũng như theo dõi hiệu quả kiểm soát huyết áp, bệnh nhân nên đo và ghi nhận huyết áp tại 2 thời điểm trong ngày, vào buổi sáng và buổi tối. Bệnh nhân nếu đang dùng thuốc hạ áp thì nên đo huyết áp trước khi dùng thuốc.
 
-## 3.3. Đánh giá lâm sàng và tổn thương cơ quan đích
+### 3.3. Đánh giá lâm sàng và tổn thương cơ quan đích
 
 Sau khi đo huyết áp, bác sĩ sẽ khai thác các yếu tố tiền sử bệnh, tiền sử gia đình, tiến hành thăm khám và thực hiện các xét nghiệm nhằm:
 
@@ -2667,7 +2675,7 @@ Sau khi đo huyết áp, bác sĩ sẽ khai thác các yếu tố tiền sử b�
 - Lựa chọn các can thiệp điều trị.
 - Đánh giá kiểm soát huyết áp ở những bệnh nhân đang điều trị để có điều chỉnh phù hợp (nếu cần). Trong bước đánh giá này, dược sĩ có thể hỗ trợ khai thác tiền sử dùng thuốc hạ áp, đánh giá tuân thủ dùng thuốc của bệnh nhân cũng như rà soát dấu hiệu tác dụng không mong muốn của thuốc.
 
-## 3.4. Phân tầng nguy cơ tim mạch
+### 3.4. Phân tầng nguy cơ tim mạch
 
 Bệnh nhân tăng huyết áp có thể có các bệnh hoặc rối loạn chuyển hóa kèm theo như rối loạn lipid huyết, đái tháo đường hoặc các bệnh lý mạn tính khác như bệnh phổi tắc nghẽn mạn tính (*Chronic obstructive pulmonary disease - COPD*), bệnh thận mạn, suy giảm chức năng gan... Các bệnh đồng mắc này có thể ảnh hưởng đến nguy cơ tim mạch tổng thể cũng như tình trạng sức khỏe chung của bệnh nhân. Một số trường hợp bệnh nhân đã có các biến chứng hay tổn thương cơ quan đích, thậm chí là có bệnh tim mạch có triệu chứng hay đã được xác định. Do đó, bệnh nhân tăng huyết áp cần được phân tầng các mức nguy cơ để làm cơ sở chọn lựa biện pháp điều trị tối ưu. Bệnh nhân tăng huyết áp được phân tầng nguy cơ tim mạch vào các nhóm thấp, trung bình, cao và phản ánh nguy cơ tử vong do tim mạch trong 10 năm. Sự phân tầng nguy cơ tim mạch này dựa vào trị số HATT và HATTr, các yếu tố nguy cơ tim mạch, tổn thương cơ quan đích và bệnh tim mạch (Hình 4.8).
 
@@ -2695,11 +2703,11 @@ Ngoài bảng phân tầng trên, có thể đánh giá nguy cơ tim mạch bằ
 4. ĐIỀU TRỊ
 Tăng huyết áp là một trong các yếu tố nguy cơ tim mạch chính, việc điều trị tăng huyết áp cùng với các yếu tố nguy cơ khác giúp giảm thiểu nguy cơ bệnh tim mạch, giảm từ vong do tim mạch và tử vong chung. Giảm mỗi 2 mmHg HATT giúp giảm 7% tử vong do bệnh mạch vành và 10% tử vong do đột quỵ. Về lâu dài, giảm mỗi 10 mmHg HATT hay 5 mmHg HATTr giúp giảm 40% tử vong do đột quỵ và 30% tử vong do bệnh mạch vành ở nhóm dân số tuổi trung niên.
 
-## 4.1. Nguyên tắc điều trị
+### 4.1. Nguyên tắc điều trị
 Tăng huyết áp vô căn được xếp vào nhóm bệnh mạn tính và là một bệnh không thể điều trị khỏi hoàn toàn. Tuy nhiên, có thể dùng thuốc và các biện pháp thay đổi lối sống thích hợp để kiểm soát huyết áp trong giới hạn an toàn, từ đó giảm thiểu nguy cơ tổn thương cơ quan đích và các biến chứng cũng như từ vong do tim mạch. Song song với việc kiểm soát huyết áp, cần điều trị và kiểm soát tất cả các yếu tố nguy cơ tim mạch và các bệnh đồng mắc theo các khuyến cáo hiện hành.
 Để đảm bảo hiệu quả kiểm soát huyết áp, cần kết hợp các biện pháp thay đổi lối sống (điều trị không dùng thuốc) và sử dụng thuốc hạ áp (điều trị dùng thuốc). Ngưỡng huyết áp cần bắt đầu điều trị bằng thuốc cũng như mức huyết áp mục tiêu cần được cá thể hóa dựa vào tuổi, mức độ tăng huyết áp, bệnh kèm, khả năng dung nạp thuốc và phân tầng nguy cơ tim mạch của bệnh nhân.
 
-### 4.1.1. Ngưỡng huyết áp cần điều trị bằng thuốc
+#### 4.1.1. Ngưỡng huyết áp cần điều trị bằng thuốc
 Các khuyến cáo hiện nay thống nhất về việc dùng thuốc hạ áp song song với thay đổi lối sống cho bệnh nhân có chẩn đoán tăng huyết áp (độ 1 hoặc độ 2).
 Đối với bệnh nhân có huyết áp bình thường - cao (tiền tăng huyết áp), cần thay đổi lối sống tích cực và chỉ dùng thuốc khi bệnh nhân có nguy cơ tim mạch cao, ASCVD, đái tháo đường, bệnh thận mạn hay khi huyết áp vẫn duy trì ở mức bình thường - cao dù đã thay đổi lối sống tích cực từ 3-6 tháng.
 
@@ -2727,7 +2735,7 @@ Bảng 4.8. Ngưỡng huyết áp phòng khám cần điều trị bằng thuố
 
 \* Có thể hạ thấp hơn nếu bệnh nhân dung nạp.
 \** Với bệnh nhân tăng huyết áp kèm đái tháo đường type 2 hoặc bệnh mạch vành trên 65 tuổi và không điều trị tái tưới máu, HATTr mục tiêu là 70-79 mmHg.
-# Bệnh đồng mắc: bệnh mạch vành, đái tháo đường, suy tim, bệnh thận mạn, thiếu máu não thoáng qua (TIA)
+## Bệnh đồng mắc: bệnh mạch vành, đái tháo đường, suy tim, bệnh thận mạn, thiếu máu não thoáng qua (TIA)
 
 4.2. Điều trị không dùng thuốc
 
@@ -2752,7 +2760,7 @@ Các biện pháp thay đổi lối sống được khuyến cáo chủ yếu g�
 
 Ngoài ra, mặc dù chưa có nhiều bằng chứng về ảnh hưởng của căng thẳng (stress) kéo dài lên huyết áp, một số nghiên cứu cho thấy ngồi thiền hoặc tập yoga có tác dụng giảm huyết áp.
 
-## 4.3. Điều trị dùng thuốc
+### 4.3. Điều trị dùng thuốc
 
 [Hình: Sơ đồ vị trí tác dụng của các thuốc hạ huyết áp]
 
@@ -2774,13 +2782,13 @@ Hình 4.9. Sơ đồ vị trí tác dụng của các thuốc hạ huyết áp
 Bên cạnh thay đổi lối sống, hầu hết bệnh nhân tăng huyết áp cần dùng thuốc để tối ưu hóa hiệu quả kiểm soát huyết áp. Dựa trên kết quả các thử nghiệm lâm sàng đối chứng giả dược về khả năng hạ huyết áp, giảm biến chứng và giảm tử vong tim mạch, các nhóm thuốc chính được khuyến cáo sử dụng trong điều trị tăng huyết áp gồm: (1) nhóm thuốc ức chế hệ RAA gồm ức chế men chuyển (*angiotensin converting enzyme inhibitors* - ACEI) và đối kháng thụ thể AngII (*Angiotensin II receptor blockers* - ARB), (2) nhóm thuốc chẹn kênh calci (*calcium channel blocker* - CCB), (3) nhóm thuốc lợi tiểu thiazid hoặc giống thiazid và (4) nhóm thuốc chẹn thụ thể beta adrenergic (chẹn beta hay $\beta$-blocker).
 Một số nhóm thuốc khác ít được nghiên cứu hơn và thường kèm theo nhiều tác dụng không mong muốn hơn như thuốc chẹn thụ thể alpha-1 ($\alpha_1$-blocker), chủ vận alpha-2 hay thuốc đối kháng aldosteron... Do vậy, các thuốc này được xem như thuốc hỗ trợ và chỉ dùng khi bệnh nhân tăng huyết áp không kiểm soát được bằng các thuốc chính hoặc khi có chỉ định bắt buộc.
 
-## 4.3.1. Thuốc ức chế hệ RAA
+#### 4.3.1. Thuốc ức chế hệ RAA
 
-### 4.3.1.1. Tác dụng
+##### 4.3.1.1. Tác dụng
 Các thuốc ức chế men chuyển (ACEI) và thuốc đối kháng thụ thể AngII (ARB) là các nhóm thuốc được sử dụng phổ biến nhất. Hiệu quả hạ huyết áp và giảm biến chứng cũng như tử vong tim mạch của ACEI và ARB là tương đương nhau và tương đương với các nhóm thuốc hạ áp chính khác trong các thử nghiệm lâm sàng. Song song với tác dụng hạ huyết áp, thuốc ức chế hệ RAA cũng giúp giảm tình trạng tái cấu trúc mạch máu và cơ tim (dày thất trái). Do đó, các thuốc này còn được chỉ định cho bệnh nhân sau nhồi máu cơ tim và bệnh nhân suy tim phân suất tống máu giảm, vốn là những biến chứng thường gặp của tăng huyết áp.
 Đối với biến chứng trên thận của tăng huyết áp, các thuốc ức chế hệ RAA có bằng chứng về hiệu quả giảm albumin niệu tốt hơn các thuốc hạ áp khác và có hiệu quả làm chậm tiến triển suy thận ở những bệnh nhân mắc bệnh thận mạn có hay không có đái tháo đường kèm theo. Đây là nhóm thuốc hạ áp duy nhất có bằng chứng giúp làm giảm nguy cơ bệnh thận mạn giai đoạn cuối.
 
-### 4.3.1.2. Tác dụng không mong muốn
+##### 4.3.1.2. Tác dụng không mong muốn
 - Hạ huyết áp quá mức: với các biểu hiện như mệt, chóng mặt hoặc ngất. Hạ huyết áp liều đầu có thể xuất hiện ở những bệnh nhân có giảm thể tích dịch ngoại bào kèm hoạt tính renin cao, có thể phòng ngừa bằng cách tránh sử dụng thuốc hoặc giảm 50% liều khởi đầu ở bệnh nhân có giảm thể tích tuần hoàn (nôn, tiêu chảy, xuất huyết...) hoặc ngưng lợi tiểu 2-3 ngày trước khi bắt đầu dùng thuốc ức chế RAA ở những bệnh nhân đang dùng lợi tiểu trước đó. Hạ huyết áp liều đầu cũng có thể gặp ở
 
 bệnh nhân suy tim mới khởi đầu điều trị. Do đó, với những bệnh nhân suy tim, cần khởi đầu điều trị từ liều thấp nhất và tăng liều từ từ.
@@ -2794,9 +2802,9 @@ So với ACEI, các ARB được dung nạp tốt hơn do ít tác dụng không
 
 Các thuốc ACEI và ARB ít bài tiết trong sữa mẹ. Tuy nhiên, do trẻ sơ sinh thường nhạy cảm hơn với tác dụng hạ huyết áp của thuốc, có thể đưa đến thiểu niệu hay co giật, cần cân nhắc về việc sử dụng thuốc ở phụ nữ cho con bú, tùy theo tầm quan trọng của thuốc đối với mẹ.
 
-### 4.3.2. Thuốc chẹn kênh calci
+#### 4.3.2. Thuốc chẹn kênh calci
 
-#### 4.3.2.1. Tác dụng
+##### 4.3.2.1. Tác dụng
 
 Nhóm chẹn kênh calci (CCB) gồm 2 phân nhóm dựa theo cấu trúc:
 - **Nhóm dẫn chất dihydropyridin (DHP):** tác động chủ yếu ở kênh calci trên cơ trơn mạch máu gây giãn mạch, giảm huyết áp do giảm kháng lực ngoại biên. Các DHP ít hoặc không có tác động trên cung lượng tim. Đây là nhóm thuốc có nhiều bằng chứng về hiệu quả trong điều trị tăng huyết áp, giảm các biến chứng tim mạch, đặc biệt là đột quỵ.
@@ -2804,7 +2812,7 @@ Nhóm chẹn kênh calci (CCB) gồm 2 phân nhóm dựa theo cấu trúc:
 
 Các CCB DHP là thuốc hạ áp được dùng phổ biến hơn trong điều trị tăng huyết áp. Các CCB DHP tác dụng nhanh, ngắn như nifedipin, nicardipin có thể được dùng trong một số trường hợp cơn tăng huyết áp. Tuy nhiên, trong điều trị tăng huyết áp mạn, đã có ghi nhận từ các nghiên cứu lâm sàng về tăng nguy cơ nhồi máu cơ tim cấp và tử vong sau nhồi máu cơ tim ở những bệnh nhân dùng CCB DHP tác dụng nhanh. Do đó, chỉ có các CCB DHP loại khởi phát chậm và tác dụng dài được khuyến cáo trong kiểm soát tăng huyết áp mạn. Chính vì vậy, các CCB DHP tác dụng nhanh như nifedipin, felodipin hiện đều được bào chế dưới dạng viên phóng thích biến đổi (*modified release - MR*). Dược sĩ cần lưu ý khuyến cáo bác sĩ và hướng dẫn bệnh nhân cách sử dụng vì các thuốc này đôi khi không có ký hiệu dạng bào chế đặc biệt để nhận diện, ví dụ như biệt dược Plendil® 5 mg có thành phần felodipin được bào chế dạng phóng thích kéo dài (*extended release*).
 
-#### 4.3.2.2. Tác dụng không mong muốn
+##### 4.3.2.2. Tác dụng không mong muốn
 
 Tác dụng không mong muốn của CCB thay đổi phụ thuộc cấu trúc và liều dùng.
 - **Nhóm DHP:** nhức đầu, chóng mặt, đỏ bừng mặt và phù ngoại biên, có thể gặp ở 20-30% bệnh nhân. Cơ chế gây phù ngoại biên của CCB là do tác động giãn mạch dẫn đến tăng áp lực và tính thấm của tuần hoàn mao mạch. Phù ngoại biên không giảm khi dùng lợi tiểu nhưng có thể cải thiện khi phối hợp với một thuốc ức chế hệ RAA.
@@ -2813,31 +2821,31 @@ Tác dụng không mong muốn của CCB thay đổi phụ thuộc cấu trúc v
 Các tác dụng không mong muốn của CCB đều phụ thuộc liều dùng. Do đó, giảm liều là một cách hiệu quả để cải thiện dung nạp với thuốc. Bệnh nhân không dung nạp với CCB DHP có thể sử dụng non-DHP và ngược lại.
 Các CCB được chuyển hóa qua CYP3A4, riêng diltiazem và verapamil ức chế CYP3A4. Do đó, cần lưu ý nguy cơ tương tác giữa các thuốc CCB và các thuốc dùng kèm cũng tác động trên cytocrom này (như các azol, statin, thuốc ức chế protease...).
 
-### 4.3.3. Lợi tiểu
+#### 4.3.3. Lợi tiểu
 
-#### 4.3.3.1. Tác dụng
+##### 4.3.3.1. Tác dụng
 
 Lợi tiểu thiazid và giống thiazid (*thiazide-like diuretics*) là thuốc được khuyến cáo sử dụng trong điều trị tăng huyết áp nhờ hiệu quả phòng ngừa các biến chứng và tử vong tim mạch đã được chứng minh qua các thử nghiệm lâm sàng ngẫu nhiên có đối chứng, đặc biệt là hiệu quả phòng ngừa suy tim. So với hydrochlorothiazid, các thuốc lợi tiểu giống thiazid như indapamid và chlorthalidon có hiệu quả hạ áp tốt hơn và thời gian tác dụng dài hơn.
 Hiệu quả của các thuốc lợi tiểu thiazid hay giống thiazid giảm ở bệnh nhân suy thận có GFR < 45 mL/phút và gần như không còn tác dụng khi GFR < 30 mL/phút. Trong trường hợp này, nếu bệnh nhân cần tác dụng lợi tiểu, có thể sử dụng lợi tiểu quai như furosemid.
 Các thuốc lợi tiểu quai không được khuyến cáo sử dụng lâu dài trong điều trị tăng huyết áp, trừ khi bệnh nhân có phù do bệnh thận hoặc suy tim. Lợi tiểu quai cũng có thể được chỉ định trong điều trị tăng huyết áp kháng trị.
 Các thuốc lợi tiểu giữ kali (hay còn gọi là lợi tiểu tiết kiệm kali) như triamteren hay amilorid có tác dụng lợi tiểu và tác dụng hạ huyết áp yếu. Các thuốc này có thể được dùng phối hợp với lợi tiểu thiazid để cải thiện hiệu quả hạ huyết áp. Spironolacton và eplerenon là các thuốc kháng aldosteron, cũng có tác dụng lợi tiểu và trước đây cũng được xếp cùng nhóm lợi tiểu tiết kiệm kali.
 
-#### 4.3.3.2. Tác dụng không mong muốn
+##### 4.3.3.2. Tác dụng không mong muốn
 
 Lợi tiểu thiazid và giống thiazid có tác dụng gây mất kali, giảm natri, tăng calci máu. Ngoài ra, sử dụng thuốc lợi tiểu làm tăng nguy cơ các rối loạn chuyển hóa như đề kháng insulin, tăng đường huyết, tăng cholesterol huyết và tăng acid uric huyết. Phối hợp lợi tiểu thiazid và lợi tiểu giữ kali giúp hạn chế nguy cơ giảm kali máu, có thể làm giảm nguy cơ các rối loạn chuyển hóa do thiazid.
 Tác dụng không mong muốn của thuốc lợi tiểu phụ thuộc liều dùng. Đối với lợi tiểu thiazid hoặc giống thiazid, tăng liều sẽ làm tăng nguy cơ rối loạn điện giải và rối loạn chuyển hóa trong khi tác dụng hạ huyết áp không tăng đáng kể. Do đó, khi sử dụng các thuốc này để điều trị tăng huyết áp, chỉ nên sử dụng liều thấp nhất.
 
 Việc sử dụng thuốc lợi tiểu tiết kiệm kali/đối kháng aldosteron có thể làm tăng nguy cơ tăng kali máu khi phối hợp các thuốc ức chế hệ RAA hay thuốc bổ sung kali, đặc biệt ở bệnh nhân suy thận. Cần lưu ý theo dõi nồng độ kali máu nếu phối hợp. Các thuốc lợi tiểu quai có tác dụng không mong muốn tương tự lợi tiểu thiazid, ngoại trừ tác dụng làm tăng thanh thải calci ở thận dẫn đến hạ calci máu.
 
-### 4.3.4. Thuốc chẹn beta
+#### 4.3.4. Thuốc chẹn beta
 
-#### 4.3.4.1. Tác dụng
+##### 4.3.4.1. Tác dụng
 
 Hiệu quả hạ huyết áp, phòng ngừa các biến cố đột quỵ, suy tim và các biến chứng tim mạch nghiêm trọng của thuốc chẹn beta đã được chứng minh qua các thử nghiệm lâm sàng ngẫu nhiên có đối chứng giả dược. Tuy nhiên, nếu so với các thuốc hạ áp chính khác, thuốc chẹn beta có hiệu quả phòng ngừa đột quỵ kém hơn. Một số nghiên cứu cũng cho thấy thuốc chẹn beta kém hơn so với thuốc ức chế hệ RAA và CCB trong ngăn ngừa tiến triển dày thất trái, xơ cứng động mạch chủ và tái cấu trúc các tiểu động mạch. Điều này giới hạn việc sử dụng thuốc chẹn beta trong điều trị tăng huyết áp. Cụ thể, nhóm thuốc này chỉ được ưu tiên sử dụng khi bệnh nhân có bệnh kèm mà việc thêm thuốc chẹn beta trong điều trị đem lại lợi ích như đau thắt ngực, kiểm soát nhịp tim trong suy tim phân suất tống máu giảm hay sau nhồi máu cơ tim. Ngoài ra, thuốc chẹn beta có thể được dùng ở những bệnh nhân nữ đang có dự định mang thai thay cho những nhóm thuốc bị chống chỉ định hay có tác dụng bất lợi trong thai kỳ (như ACEI, ARB).
 
 Các thuốc trong nhóm chẹn beta không phải đều có hiệu quả như nhau. Các nghiên cứu gần đây về nebivolol, một thuốc chẹn beta có hoạt tính giãn mạch kiểu nitrat, đã cho thấy hiệu quả tốt hơn trong kiểm soát huyết áp trung tâm, giảm xơ cứng động mạch chủ cũng như các rối loạn của nội mô mạch máu so với các thuốc chẹn beta cổ điển khác. Bisoprolol, carvedilol và nebivolol cũng cải thiện được kết cuộc ở bệnh nhân suy tim. Kết quả này khiến các thuốc chẹn beta mới này ngày càng được sử dụng rộng rãi hơn. Tuy nhiên, bằng chứng về lợi ích trên bệnh nhân tăng huyết áp vẫn còn thiếu và các bằng chứng hiện nay chỉ cho thấy thuốc chẹn beta có tác động giảm biến cố tim mạch trong 1 năm đầu sau nhồi máu cơ tim, rối loạn chức năng tâm thu hay có suy tim kèm theo.
 
-#### 4.3.4.2. Tác dụng không mong muốn
+##### 4.3.4.2. Tác dụng không mong muốn
 
 Mặc dù có tác dụng kiểm soát nhịp và có lợi ích khi sử dụng cho bệnh nhân suy tim tâm thu, thuốc chẹn beta có thể làm nặng thêm tiến triển suy tim ở những bệnh nhân suy tim cấp, suy tim mất bù hoặc nhồi máu cơ tim. Vì vậy, cần tránh sử dụng thuốc chẹn beta cho những bệnh nhân này. Ngoài ra, sử dụng thuốc chẹn beta có thể gây chậm nhịp tim quá mức, block nhĩ thất, đặc biệt ở những bệnh nhân đang điều trị bằng các thuốc ức chế dẫn truyền nhĩ - thất khác như digoxin hay CCB non-DHP.
 
@@ -2926,7 +2934,7 @@ Một số tác dụng không mong muốn khác của thuốc chẹn beta đã �
 | Carteolol | 2,5-10 | 1 | - Không có bằng chứng rõ ràng về lợi ích. |
 | Pindolol | 10-60 | 2 | - Chống chỉ định ở bệnh nhân sau nhồi máu cơ tim. |
 
-## 4.3.5. Các thuốc hạ huyết áp khác
+#### 4.3.5. Các thuốc hạ huyết áp khác
 
 Ngoài 5 nhóm thuốc nêu trên thường được chỉ định trong điều trị tăng huyết áp, một số thuốc khác cũng có thể chỉ định trong một số tình huống đặc biệt trong điều trị tăng huyết áp.
 
@@ -2952,7 +2960,7 @@ Ngoài 5 nhóm thuốc nêu trên thường được chỉ định trong điều
 | **Ức chế renin** | | | |
 | Aliskiren | 150-300 | 1 | - Tăng kali máu ở bệnh nhân đái tháo đường, bệnh thận mạn hoặc dùng kèm thuốc gây tăng kali.<br>- Nguy cơ suy thận cấp ở bệnh nhân hẹp động mạch thận.<br>- Chống chỉ định ở phụ nữ có thai.<br>- Chống chỉ định phối hợp thuốc ức chế hệ RAA khác. |
 
-## 4.3.6. Chọn lựa thuốc
+#### 4.3.6. Chọn lựa thuốc
 
 Ngoài trừ thuốc chẹn beta, các nhóm thuốc ACEI, ARB, CCB và lợi tiểu thiazid hay giống thiazid có hiệu quả hạ huyết áp và phòng ngừa các biến chứng cũng như tử vong tim mạch như nhau và là thuốc đầu tay trong điều trị tăng huyết áp vô căn. Riêng nhóm chẹn beta chỉ nên được thêm vào chế độ điều trị khi có các chỉ định bắt buộc như đau thắt ngực, sau nhồi máu cơ tim, suy tim mạn hoặc khi cần kiểm soát nhịp tim.
 Chọn lựa thuốc cần được cá thể hóa dựa trên đặc điểm bệnh nhân, bệnh mắc kèm, nguy cơ tim mạch và chống chỉ định của thuốc.
@@ -2996,7 +3004,7 @@ Chọn lựa thuốc cần được cá thể hóa dựa trên đặc điểm b�
 | Đái tháo đường type 2 nguy cơ cao | ACEI/ARB + CCB/Lợi tiểu thiazid/giống thiazid + Thuốc ức chế thụ thể SGLT2/Đồng vận GLP-1 |
 | Phụ nữ có thai | Methyldopa, labetalol, CCB |
 
-## 4.3.7. Chiến lược dùng thuốc
+#### 4.3.7. Chiến lược dùng thuốc
 
 Mặc dù có nhiều loại thuốc hạ áp đã được chứng minh lợi ích trên lâm sàng, tỷ lệ bệnh nhân kiểm soát được huyết áp vẫn khá thấp với chỉ dưới 50% bệnh nhân được điều trị kiểm soát được huyết áp ở mức < 140/90 mmHg. Một trong những nguyên nhân là chế độ dùng thuốc chưa được tối ưu như chọn lựa thuốc chưa phù hợp với đối tượng bệnh nhân, liều dùng thấp hoặc chậm trễ trong việc phối hợp thuốc dù huyết áp chưa được kiểm soát.
 
@@ -3021,7 +3029,7 @@ Bệnh nhân tăng huyết áp cần tuân thủ điều trị trong thời gian
 
 Với bệnh nhân có biến chứng hoặc tổn thương cơ quan đích, vẫn áp dụng nguyên tắc trên nhưng cần chọn lựa phối hợp thuốc khởi đầu tối ưu theo bệnh kèm. Chống chỉ định phối hợp các thuốc ức chế hệ RAA với nhau trong điều trị tăng huyết áp do không cải thiện đáng kể hiệu quả điều trị và gia tăng nguy cơ tác dụng không mong muốn.
 
-## 4.4. Theo dõi điều trị
+### 4.4. Theo dõi điều trị
 
 Bệnh nhân tăng huyết áp đang dùng thuốc điều trị cần được khám và theo dõi, đánh giá kiểm soát huyết áp hàng tháng cho đến khi đạt huyết áp mục tiêu. Ngoài ra, cần đánh giá lại các yếu tố nguy cơ và tổn thương cơ quan đích không triệu chứng mỗi 2 năm.
 
@@ -3049,20 +3057,20 @@ nhân chưa kiểm soát được huyết áp, điều chỉnh lại chế độ
 - Tư vấn cho bệnh nhân: thảo luận với bệnh nhân về các biện pháp điều trị không dùng thuốc, xác định các biện pháp thay đổi lối sống phù hợp với bệnh nhân cũng như theo dõi trong quá trình điều trị (huyết áp, tác dụng không mong muốn của thuốc). Đặc biệt, cần nhấn mạnh tầm quan trọng của việc tuân thủ điều trị.
 - Sau khi lập kế hoạch, dược sĩ cần trao đổi với bác sĩ để thống nhất về các biện pháp điều trị, kế hoạch theo dõi và tiến hành cấp phát thuốc, tư vấn cho bệnh nhân.
 
-## 5.4. Thực hiện
+### 5.4. Thực hiện
 
 - Hướng dẫn bệnh nhân cách thực hiện các biện pháp thay đổi lối sống, cách sử dụng thuốc, tác dụng không mong muốn của thuốc và cách xử trí nếu gặp phải.
 - Hướng dẫn bệnh nhân chọn lựa và sử dụng một thiết bị theo dõi huyết áp tại nhà, thời điểm đo huyết áp thích hợp và cách ghi nhận kết quả.
 - Lưu ý bệnh nhân những tình huống cần đến bệnh viện ngay, không chậm trễ.
 - Trả lời các thắc mắc của bệnh nhân về điều trị tăng huyết áp.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 - Đánh giá lại tình trạng của bệnh nhân trong từng lần tái khám, bao gồm: huyết áp, mức độ kiểm soát huyết áp, các thay đổi về tình trạng bệnh kèm hay tổn thương cơ quan đích.
 - Tại mỗi lần khám, cần ghi nhận lại thuốc điều trị và mức độ tuân thủ dùng thuốc cũng như các biện pháp thay đổi lối sống bệnh nhân đã thực hiện.
 - Xác định xem bệnh nhân có đang gặp tác dụng không mong muốn của thuốc hay tương tác thuốc bất lợi hay không. Từ đó, đề xuất hướng xử trí và tham vấn với bác sĩ điều trị.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 Tăng huyết áp là một bệnh lý phổ biến trên thế giới và là yếu tố nguy cơ hàng đầu của bệnh lý tim mạch. Kiểm soát tốt huyết áp giúp phòng ngừa biến chứng và giảm tỷ lệ tử vong do tim mạch. Để kiểm soát tốt huyết áp, cần cá thể hóa trị liệu trên cơ sở kết hợp sử dụng thuốc và các biện pháp thay đổi lối sống. Bên cạnh việc chọn lựa được chế độ điều trị tối ưu, tuân thủ điều trị, đặc biệt là tuân thủ dùng thuốc của bệnh nhân giữ vai trò quan trọng. Do đó, để có thể gia tăng hiệu quả kiểm soát huyết áp, cần có sự phối hợp giữa các nhân viên y tế. Trong đó, dược sĩ lâm sàng giữ vai trò quan trọng trong việc đánh giá sử dụng thuốc hợp lý, theo dõi hiệu quả và tác dụng không mong muốn của thuốc cũng như tư vấn bệnh nhân nhằm đảm bảo tuân thủ điều trị tốt.
 
@@ -3168,7 +3176,7 @@ D. $\text{HATT} \ge 135\text{ mmHg}$ hoặc $\text{HATT}_r \ge 85\text{ mmHg}$
 
 15. World Health Organization. Hypertension. Available at: _https://www.who.int/news-room/fact-sheets/detail/hypertension_, truy cập ngày 5/6/2020.
 
-# Bài 5. RỐI LOẠN CHUYỂN HÓA LIPID MÁU
+## Bài 5. RỐI LOẠN CHUYỂN HÓA LIPID MÁU
 
 **MỤC TIÊU**
 
@@ -3211,7 +3219,7 @@ Lipoprotein a [Lp(a)] là một phân tử lipoprotein có cấu trúc tương t
 
 Proprotein convertase subtilisin-like/kexin type 9 (PCSK9) là một enzym được tiết bởi tế bào gan. PCSK9 tạo phức hợp với thụ thể LDL và ngăn thụ thể quay vòng trở lại bề mặt tế bào gan, làm tăng thoái giáng thụ thể bởi lysosom dẫn đến tăng LDL-C. Thiếu hụt PCSK9 ở người có liên quan đến nồng độ LDL thấp và ít BTMXV. Điều trị với các thuốc ức chế PCSK9 giúp giảm đáng kể LDL-C, đặc biệt ở người đang dùng statin.
 
-## 2.3. Sinh bệnh học bệnh tim mạch xơ vữa
+### 2.3. Sinh bệnh học bệnh tim mạch xơ vữa
 
 Xơ vữa động mạch (*arteriosclerosis*) là tình trạng thành động mạch bị dày lên và xơ cứng bởi các mảng xơ vữa (*plaque*) được tạo nên từ cholesterol và các lipid khác, các tế bào viêm và calci lắng đọng. Giai đoạn sớm của xơ vữa động mạch là sự tạo thành các vệt mỡ, có thể thấy trong động mạch vành ngay cả ở trẻ em, đặc biệt là ở những nước có tỷ lệ bệnh tim mạch cao. Các lipoprotein di chuyển giữa các tế bào nội mạch vào thành động mạch sẽ trải qua những sự biến đổi như bị oxy hóa. Khi bị oxy hóa, lipoprotein làm trầm trọng thêm tình trạng rối loạn chức năng nội mô do làm ảnh hưởng đến quá trình sản xuất nitric oxid (chất giãn mạch nội sinh giúp duy trì vận mạch), làm tăng trìn diện các phân tử có tính kết dính trên bề mặt tế bào nội mạch mạch máu, tăng tập hợp các bạch cầu đơn nhân vào lớp trung mạc (lớp trong của thành tế bào). Sau đó, các đại thực bào (*macrophage*), biệt hóa từ các bạch cầu đơn nhân, sẽ bắt giữ các lipoprotein bị oxy hóa. Quá trình bắt giữ không được kiểm soát làm tích lũy lipoprotein và cuối cùng tạo thành các tế bào bọt (*foam cell*) ở lớp trung mạc. Ngoài ra ở giai đoạn sớm, các tế bào cơ trơn bị hoạt hóa và di chuyển từ lớp trung mạc đến lớp nội mạc (*intima*), giúp tạo một matrix collagen bao phủ tổn thương. Các metalloproteinase do đại thực bào sản xuất ra có thể gây phân hủy matrix collagen dẫn đến mảng xơ vữa không ổn định (Hình 5.1).
 
@@ -3251,9 +3259,9 @@ Sự tích lũy tế bào bọt dẫn đến việc hình thành các lõi giàu
 
 **Hình 5.2.** Tiến triển tổn thương xơ vữa động mạch
 
-## 2.4. Nguyên nhân gây rối loạn lipid máu
+### 2.4. Nguyên nhân gây rối loạn lipid máu
 
-### 2.4.1. Rối loạn lipid máu nguyên phát
+#### 2.4.1. Rối loạn lipid máu nguyên phát
 
 RLLM nguyên phát do đột biến gen làm tổng hợp quá mức hoặc giảm thanh thải cholesterol toàn phần, LDL-C và TG hoặc giảm tổng hợp HDL-C.
 RLLM nguyên phát có thể chia thành các loại sau:
@@ -3288,7 +3296,7 @@ Tỷ lệ FH trong cộng đồng không cao, chỉ khoảng 15-20% bệnh nhân
 
 *ADN: acid deoxyribonucleic; (*) sớm là khi bệnh xảy ra ở nam < 55 tuổi, nữ < 60 tuổi*
 
-## 2.4.2. Rối loạn lipid máu thứ phát
+#### 2.4.2. Rối loạn lipid máu thứ phát
 
 RLLM có thể xảy ra do nhiều nguyên nhân khác nhau như liên quan đến tác dụng không mong muốn của thuốc, các tình trạng bệnh lý hoặc chế độ ăn uống. Các bất thường chỉ số lipid máu có thể được điều chỉnh nếu ngưng thuốc ảnh hưởng, điều trị các bệnh nền và thực hiện chế độ ăn uống hợp lý. Đái tháo đường (ĐTĐ), béo phì, suy giáp và uống rượu quá mức là những nguyên nhân thường gặp dẫn đến bất thường chuyển hóa lipid.
 
@@ -3316,9 +3324,9 @@ Bảng 5.2. Các nguyên nhân gây RLLM thứ phát
 | Béo phì | Thường tăng TG và giảm HDL-C; LDL-C có thể tăng ở 1 số người và giảm khi giảm cân. Người béo bụng (béo phì trung tâm) có thể có nguy cơ cao hơn do cũng liên quan đến hội chứng chuyển hóa. |
 | Rượu | Tăng tổng hợp TG và làm tăng TG máu. Việc uống rượu ở mức độ ít-trung bình (1-3 đơn vị/ngày, tối đa 14 đơn vị/tuần) có liên quan đến nguy cơ bệnh tim mạch thấp hơn so với không uống. Tác dụng bảo vệ này có thể do HDL-C tăng. Nên có ít nhất 2 ngày trong tuần không uống rượu. |
 
-# 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN RỐI LOẠN LIPID MÁU
+## 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN RỐI LOẠN LIPID MÁU
 
-## 3.1. Triệu chứng lâm sàng
+### 3.1. Triệu chứng lâm sàng
 
 RLLM thường không có triệu chứng lâm sàng đặc trưng. Phần lớn RLLM chỉ được phát hiện khi xảy ra các biến cố trên lâm sàng của xơ vữa mạch máu như nhồi máu cơ tim, tai biến mạch máu não hoặc xuất hiện một số dấu chứng đặc hiệu ở người bị rối loạn di truyền như ban vàng ở mi mắt, khuỷu tay, đầu gối hoặc bị viêm tụy cấp do TG tăng cao.
 
@@ -3342,7 +3350,7 @@ Một số dấu chứng nội tạng của tình trạng tăng lipid máu:
 
 **Hình 5.3.** Một số dấu chứng của tình trạng tăng lipid máu
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 *Đánh giá kết quả xét nghiệm lipid máu*
 
@@ -3391,7 +3399,7 @@ Thang điểm SCORE2 và SCORE2-OP được trình bày thành 4 biểu đồ ri
 
 Với tất cả các kế hoạch điều trị RLLM, nhân viên y tế đều cần tư vấn bệnh nhân thay đổi lối sống như ngưng hút thuốc lá, điều chỉnh cân nặng, tập thể dục và ăn uống lành mạnh (Bảng 5.4). Cũng cần cân nhắc các nguyên nhân gây RLLM thứ phát như thuốc, bệnh lý hay hội chứng chuyển hóa. Ngoài điều trị RLLM, việc tiếp cận toàn diện để làm giảm nguy cơ BTMXV còn bao gồm sử dụng thuốc chống kết tập tiểu cầu, kiểm soát huyết áp và đường huyết.
 
-### 4.2.1. Thay đổi chế độ ăn
+#### 4.2.1. Thay đổi chế độ ăn
 
 Các nghiên cứu tổng quan về can thiệp dinh dưỡng trong cộng đồng cho thấy làm giảm cholesterol có liên quan đến nguy cơ tim mạch thấp hơn. Cần khuyến khích tất cả bệnh nhân điều chỉnh chế độ ăn hợp lý mặc dù việc này có thể không cải thiện các chỉ số lipid một cách tối ưu nhất nếu chưa dùng thuốc. Chế độ ăn lành mạnh không phải là kiêng khem hoàn toàn chất béo. Tổng lượng chất béo từ thức ăn có thể chiếm khoảng 30% tổng năng lượng ăn vào nhưng nên giảm lượng chất béo bão hòa còn $\le 7\%$, thay bằng chất béo không bão hòa đơn hoặc đa nối đôi và giảm lượng cholesterol $<200\text{ mg/ngày}$. Người Eskimo có mức độ nguy cơ bệnh mạch vành thấp, có thể do thường xuyên ăn các loại cá béo hoặc dầu cá giàu acid béo omega-3, chủ yếu là acid eicosapentaenoic (EPA) và acid docosahexaenoic (DHA). Nguồn thực phẩm này có khả năng giúp giảm TG, giảm huyết áp, nhịp tim, kích thích NO từ nội bào, tăng tính nhạy cảm với insulin, giảm kết tập tiểu cầu và giảm eicosanoid tiền viêm.
 
@@ -3399,7 +3407,7 @@ Bệnh nhân nên hạn chế các loại thức ăn chứa nhiều chất béo 
 
 Ngoài ra, các thành phần khác của bữa ăn cũng nên có tỷ lệ phù hợp. Chế độ ăn Địa Trung Hải được nhắc đến nhiều trong y văn vì quan sát thấy những người theo chế độ ăn này có tỷ lệ biến cố tim mạch thấp. Một bữa ăn Địa Trung Hải điển hình bao gồm ăn nhiều thực vật (trái cây, rau, ngũ cốc, bánh mì, đậu, hạt, khoai) theo mùa và ít chế biến, xử lý; dầu oliu (nguồn chất béo chính), các sản phẩm từ sữa (chủ yếu là phô mai và yogurt) dùng với lượng từ ít đến trung bình hàng ngày; 0-4 quả trứng mỗi tuần và thịt đỏ với lượng ít đến trung bình.
 
-## 4.2.2. Tập thể dục
+#### 4.2.2. Tập thể dục
 
 Tập thể dục các bài tập/môn thể thao có cường độ từ trung bình trở lên như đi bộ nhanh, chạy bộ, bơi, chạy xe đạp đều đặn có lợi cho bệnh nhân bị RLLM. Ở người có nguy cơ tim mạch cao, khuyến khích tập các bài tập cường độ trung bình trong ít nhất 150 phút hoặc cường độ mạnh trong ít nhất 75 phút mỗi tuần. Cũng nên tập thêm các bài tập kháng lực (các cơ lớn như đùi, hông, lưng, bụng, ngực, vai, cánh tay) từ 2 ngày trở lên/tuần. Nếu không thể tập các bài tập cường độ trung bình trở lên do bệnh kèm hoặc tình trạng sức khỏe thì nên tập thể dục ở mức tối đa có thể. Ảnh hưởng quan trọng nhất của việc tập luyện đều đặn là tăng nồng độ HDL-C (tùy thuộc vào năng lượng tiêu thụ).
 
@@ -3419,9 +3427,9 @@ Tập thể dục các bài tập/môn thể thao có cường độ từ trung 
 | Thay chất béo bão hòa bằng không bão hòa | 5-10% | < 5% | |
 | Cai thuốc lá | | | < 5% |
 
-## 4.3. Điều trị dùng thuốc
+### 4.3. Điều trị dùng thuốc
 
-### 4.3.1. Các nhóm thuốc sử dụng trong điều trị rối loạn lipid máu
+#### 4.3.1. Các nhóm thuốc sử dụng trong điều trị rối loạn lipid máu
 
 **Statin**
 
@@ -3537,7 +3545,7 @@ Vào tháng 12 năm 2019, FDA Hoa Kỳ chấp thuận chỉ định của icosap
 
 5 nối đôi) là thuốc điều trị hỗ trợ để giảm nguy cơ tim mạch ở người có tăng TG máu (từ 150 mg/dL trở lên). Bệnh nhân là những người đã có bệnh tim mạch hoặc bị ĐTĐ kèm với ít nhất 2 yếu tố nguy cơ của bệnh tim mạch đã sử dụng statin ở liều tối đa dung nạp được. Tác dụng bất lợi quan trọng của icosapent ethyl là tăng nguy cơ rung nhĩ loạn nhịp cần nhập viện, đặc biệt ở người có tiền sử rung nhĩ và tăng nguy cơ chảy máu. Nguy cơ chảy máu cao hơn ở người đang dùng thuốc chống huyết khối như aspirin, clopidogrel hay warfarin. Người bị dị ứng với cá hoặc hải sản cần được tư vấn về khả năng dị ứng thuốc. Một số tác dụng không mong muốn thường gặp (> 3%) trong thử nghiệm lâm sàng gồm đau cơ, phù ngoại biên (bàn tay, chân), táo bón và gout.
 
-## 4.3.2. Một số thuốc khác
+#### 4.3.2. Một số thuốc khác
 
 Lomitapid ức chế MTP (*microsomal TG transfer protein*) là protein vận chuyển TG và phospholipid từ lưới nội chất đến apoB để tạo VLDL, do đó ngăn tạo VLDL ở gan và chylomicron ở ruột. Chỉ định của lomitapid là thuốc điều trị hỗ trợ cho bệnh nhân HoFH cùng với statin. Thuốc có thể làm giảm LDL-C 50% sau 26 tuần, khoảng 44% sau 56 tuần và giúp giảm tần suất phân tách máu (*apheresis*). Tuy nhiên, chưa có bằng chứng rõ về hiệu quả của thuốc trên việc làm giảm biến cố tim mạch. Tác dụng không mong muốn thường gặp nhất là trên đường tiêu hóa và tăng men gan.
 
@@ -3831,7 +3839,7 @@ TÀI LIỆU THAM KHẢO
 7. Mach F, Baigent C, Catapano AL, 2019 ESC/EAS Guidelines for the management of dyslipidemias: lipid modification to reduce cardiovascular risk. European Heart Journal (2020) 41,111-188
 8. Wells BG, Schwinghammer T. Pharmacotherapy Handbook, Tenth Edition. McGraw-Hill Education: New York, 2017
 
-# Bài 6. SUY TIM MẠN TÍNH
+## Bài 6. SUY TIM MẠN TÍNH
 
 MỤC TIÊU
 Sau khi đọc xong bài này, người đọc có thể:
@@ -3839,13 +3847,13 @@ Sau khi đọc xong bài này, người đọc có thể:
 2. Áp dụng các khuyến cáo hiện hành trong chọn lựa, sử dụng thuốc, theo dõi điều trị bệnh nhân suy tim mạn tính.
 3. Xây dựng được kế hoạch chăm sóc dược cá thể hóa đối với bệnh nhân suy tim mạn tính.
 
-# 1. MỞ ĐẦU
+## 1. MỞ ĐẦU
 Suy tim là hội chứng lâm sàng phức tạp, ngày càng trở thành vấn đề lớn đối với ngành y tế nói riêng và xã hội nói chung. Số lượng người được chẩn đoán suy tim ngày càng tăng, làm tăng gánh nặng điều trị và giảm đáng kể chất lượng cuộc sống của bệnh nhân. Suy tim là một trong những nguyên nhân gây tử vong hàng đầu, chiếm khoảng 7% các ca tử vong vì bệnh lý tim mạch.
 
 Gần đây, trên cơ sở những hiểu biết sâu sắc hơn về cơ chế bệnh sinh, tính hiệu quả và an toàn của thuốc, việc điều trị suy tim đã có những kết quả khả quan. Có sự khác biệt giữa điều trị các thể suy tim khác nhau nhưng nhìn chung, nguyên tắc cơ bản là điều trị nguyên nhân gây ra suy tim, kiểm soát các yếu tố thúc đẩy suy tim tiến triển, kiểm soát triệu chứng bệnh và giảm thiểu các cơ chế bù trừ có hại trên bệnh nhân. Điều trị phối hợp thuốc sớm ngay từ đầu, tác dụng trên nhiều cơ chế bệnh sinh khác nhau là xu hướng điều trị mới thay thế cho cách sử dụng lần lượt từng nhóm thuốc điều trị suy tim. Phối hợp tốt với các bác sĩ, điều dưỡng trong việc sử dụng thuốc điều trị suy tim an toàn, hiệu quả là nhiệm vụ của dược sĩ lâm sàng nhằm giúp cải thiện triệu chứng, nâng cao chất lượng cuộc sống, giảm nguy cơ nhập viện và tử vong cho bệnh nhân.
 
-# 2. SINH LÝ BỆNH
-## 2.1. Định nghĩa
+## 2. SINH LÝ BỆNH
+### 2.1. Định nghĩa
 Theo Hướng dẫn chẩn đoán và điều trị suy tim cấp và mạn của Bộ Y tế năm 2022: suy tim là một hội chứng lâm sàng do biến đổi cấu trúc và/hoặc chức năng của tim do nhiều nguyên nhân và bệnh học khác nhau. Hậu quả là tăng áp lực trong buồng tim và/hoặc giảm cung lượng tim khi gắng sức hay khi nghỉ.
 
 Theo Hướng dẫn chẩn đoán và điều trị suy tim cấp và mạn của Hội Tim mạch học châu Âu (European Society of Cardiology - ESC) năm 2021: suy tim không phải là một chẩn đoán bệnh lý đơn lẻ, mà là một hội chứng lâm sàng bao gồm các triệu chứng cơ bản như khó thở, phù mắt cá chân và mệt mỏi, có thể đi kèm với các dấu hiệu như tăng áp lực tĩnh mạch, ran nổ phổi và phù ngoại biên. Suy tim là do sự bất thường về cấu trúc và/hoặc chức năng của tim dẫn đến tăng áp lực trong tim và/hoặc cung lượng tim không đủ khi nghỉ ngơi và/hoặc khi tập thể dục.
@@ -3855,13 +3863,13 @@ Suy tim khi tâm thất không đủ hoặc mất khả năng co bóp để tố
 Suy tim khi tâm thất không đủ chức năng giãn để nhận máu ở kỳ tâm trương được gọi là suy tim tâm trương hoặc suy tim có phân suất tống máu bảo tồn (Heart failure with preserved ejection fraction - HFpEF).
 Điều trị suy tim ở các thể khác nhau sẽ bao gồm những biện pháp sử dụng thuốc khác nhau. Trong đó, số nhóm thuốc điều trị có hiệu quả được chứng minh trên nhóm bệnh nhân HFrEF nhiều hơn so với nhóm bệnh nhân suy tim khác.
 
-## 2.2. Nguyên nhân
+### 2.2. Nguyên nhân
 Có nhiều nguyên nhân có thể dẫn tới suy tim, trong đó nguyên nhân chính là bệnh mạch vành (hội chứng mạch vành cấp hoặc mạn tính) và tăng huyết áp. Khi bị bệnh mạch vành, lượng oxy và dinh dưỡng tới nuôi các tế bào cơ tim bị giảm, do đó làm giảm khả năng co bóp tống máu ở kỳ tâm thu hoặc khả năng giãn ra để nhận máu trong kỳ tâm trương. Bệnh nhân tăng huyết áp có áp lực máu trong động mạch cao, sức cản của mạch máu ngoại biên lớn, do đó để có thể tống máu ra động mạch, cơ tim phải thường xuyên co bóp một lực mạnh hơn nhằm thắng được sức cản ngoại biên. Hoạt động quá sức lâu dần làm tim bị suy yếu.
 Ngoài ra, suy tim còn có thể là hậu quả của bệnh van tim gây tắc nghẽn, bệnh van tim gây hở, dòng chảy thông trong hoặc ngoài tim, rối loạn chuyển hóa (như bệnh cường giáp, bệnh rối loạn dinh dưỡng beriberi), béo phì, stress, sử dụng các chất gây độc tế bào cơ tim thường xuyên (như rượu, thuốc hóa trị liệu nhóm anthracyclin, cyclophosphamid liều cao, 5-fluorouracil, trastuzumab...), viêm cơ tim, nhiễm virus hoặc các tác nhân nhiễm trùng khác, loạn nhịp tim nhanh hoặc chậm, bệnh tim do phổi
 
 (như bệnh tâm phế mạn, bệnh lý mạch máu phổi), mang thai, thiếu máu mạn hoặc không rõ nguyên nhân.
 
-## 2.3. Các yếu tố làm suy tim tiến triển
+### 2.3. Các yếu tố làm suy tim tiến triển
 
 Một số yếu tố được ghi nhận có thể làm nặng hơn triệu chứng suy tim, gây ra suy tim tiến triển, bao gồm:
 - Không tuân thủ điều trị: không tuân thủ các biện pháp không dùng thuốc (ăn mặn, uống rượu...), không tuân thủ đúng thuốc được chỉ định, tự ý bỏ thuốc, giảm thuốc...
@@ -3869,7 +3877,7 @@ Một số yếu tố được ghi nhận có thể làm nặng hơn triệu ch�
 - Xuất hiện bệnh khác ngoài tim: thiếu máu, viêm phổi...
 - Sử dụng thuốc làm nặng thêm triệu chứng: ví dụ thuốc kháng viêm không steroid (NSAID), corticosteroid giữ muối và nước gây phù tiến triển; thuốc chẹn kênh calci nhóm non-dihydropyridin (non-DHP), như verapamil, diltiazem ức chế co bóp cơ tim có hại cho bệnh nhân HFrEF...
 
-## 2.4. Cung lượng tim và các cơ chế bù trừ trong suy tim
+### 2.4. Cung lượng tim và các cơ chế bù trừ trong suy tim
 
 Khi bị suy tim, cơ thể khởi động các cơ chế bù trừ. Tuy nhiên, đa số các cơ chế bù trừ này chỉ hữu ích trong một thời gian ngắn ban đầu. Về lâu dài, càng bù trừ thì suy tim càng tiến triển nặng hơn. Do đó, có thể nói đa số các cơ chế bù trừ trong suy tim là một vòng xoắn bệnh lý, "vòng luẩn quẩn".
 
@@ -3909,7 +3917,7 @@ tâm thất giãn và sợi cơ tim giãn sẽ làm tăng sức co bóp của c�
 
 Nhằm hạn chế các cơ chế co mạch của các tác nhân gây suy tim tiến triển, một số chất có tác dụng giãn mạch được tiết ra như bradykinin, prostaglandin và đặc biệt là các peptid lợi niệu, tăng thải natri của tâm nhĩ và tâm thất (*Atrial natriuretic peptide* - ANP; *Brain* (*B-type*) *natriuretic peptide* - BNP). BNP có tác dụng giãn mạch và lợi tiểu, giảm giữ muối-nước trong cơ thể. BNP là chất quan trọng có tác dụng cải thiện tình trạng suy tim, có thể coi là một “thuốc” nội sinh để điều trị suy tim. Đây được xem là một cơ chế bù trừ tốt cho bệnh nhân suy tim. BNP là một trong những chất chỉ dấu được xét nghiệm để giúp chẩn đoán suy tim.
 
-## 2.5. Phân loại suy tim
+### 2.5. Phân loại suy tim
 
 Có nhiều cách phân loại suy tim như dựa vào hình thái định khu, tiến triển bệnh, cơ chế bệnh sinh, phân suất tống máu (*Ejection fraction* - EF) hoặc triệu chứng cơ năng.
 
@@ -3972,7 +3980,7 @@ Dựa vào giai đoạn tiến triển của suy tim - Phân độ theo Hội Ti
 
 Chẩn đoán suy tim dựa trên sự kết hợp các triệu chứng cơ năng, thực thể và các xét nghiệm, thăm dò cận lâm sàng. Bệnh nhân được chẩn đoán suy tim khi có triệu chứng cơ năng của suy tim và/hoặc triệu chứng thực thể của suy tim kèm theo bằng chứng khách quan của rối loạn chức năng tim. Phác đồ chẩn đoán suy tim được thể hiện ở Hình 6.3 dưới đây.
 
-## 3.1. Triệu chứng lâm sàn g
+### 3.1. Triệu chứng lâm sàn g
 
 Có nhiều dấu hiệu và triệu chứng gợi ý suy tim trên lâm sàng, như mệt mỏi, khó thở, hạn chế hoạt động thể lực và ứ dịch. Các triệu chứng lâm sàng là hậu quả của quá trình giảm tưới máu đến tất cả các cơ quan và tăng áp lực các tĩnh mạch ngoại vi trong suy tim. Khi bệnh nhân bị suy tim, cung lượng tim giảm làm giảm lượng máu và oxy tới các tổ chức ngoại vi gây ra suy giảm hoạt động của các cơ quan trong cơ thể, như suy giảm chức năng thận, tiểu ít (do giảm tưới máu thận), giảm khả năng hoạt động thể lực, mệt mỏi, yếu cơ (do giảm tưới máu cơ), da xanh xao (giảm tưới máu da), giảm tập trung, suy nghĩ lẫn lộn (giảm tưới máu não)...
 
@@ -4017,7 +4025,7 @@ Trong suy tim trái, áp lực trong tâm thất trái tăng làm tăng áp lự
 - Thiểu niệu
 - Mạch nhanh, nhỏ
 
-## 3.2. Thăm dò cận lâm sàng
+### 3.2. Thăm dò cận lâm sàng
 
 *Định lượng peptid lợi niệu trong máu (BNP, NT-proBNP)*
 
@@ -4058,7 +4066,7 @@ Phương pháp này có thể hỗ trợ chẩn đoán suy tim khi có các dấ
 - Xét nghiệm khác: ion đồ, tổng phân tích nước tiểu
 Ngoài ra một số biện pháp như nghiệm pháp gắng sức, cộng hưởng từ tim, chụp cắt lớp đa dãy động mạch vành, chụp xạ hình SPECT, chụp động mạch vành qua da... cũng có thể hỗ trợ chẩn đoán suy tim.
 
-## 3.3. Chẩn đoán suy tim mạn tính
+### 3.3. Chẩn đoán suy tim mạn tính
 
 Dựa vào việc khai thác bệnh sử, triệu chứng lâm sàng và các thăm dò cận lâm sàng như siêu âm tim, điện tâm đồ, X quang tim phổi, xét nghiệm BNP hoặc NT-proBNP có thể xác định chẩn đoán suy tim trong hầu hết các trường hợp (Hình 6.3).
 
@@ -4080,9 +4088,9 @@ Dựa vào việc khai thác bệnh sử, triệu chứng lâm sàng và các th
 
 **Hình 6.3.** Quy trình chẩn đoán suy tim mạn tính (Theo ESC 2021, Bộ Y tế 2022)
 
-# 4. ĐIỀU TRỊ
+## 4. ĐIỀU TRỊ
 
-## 4.1. Mục tiêu điều trị
+### 4.1. Mục tiêu điều trị
 
 Mục tiêu chính của điều trị suy tim mạn tính bao gồm:
 - Giảm tỷ lệ tử vong
@@ -4091,7 +4099,7 @@ Mục tiêu chính của điều trị suy tim mạn tính bao gồm:
 
 Trong tất cả các biện pháp điều trị suy tim, điều trị nội khoa, tối ưu hóa việc sử dụng thuốc được xem là nền tảng kết hợp với việc điều chỉnh lối sống phù hợp.
 
-## 4.2. Điều trị không dùng thuốc
+### 4.2. Điều trị không dùng thuốc
 
 Điều trị không dùng thuốc bao gồm các biện pháp tránh làm nặng thêm tổn thương lên tim. Ngoài ra, cần phòng ngừa, tầm soát và điều trị các bệnh lý kèm theo có thể làm nặng tình trạng suy tim. Nhìn chung bao gồm chế độ ăn uống giảm muối, tránh các chất gây độc cho cơ tim; chế độ nghỉ ngơi hợp lý, không gắng sức quá mức; hoạt động, tập luyện thể lực phù hợp với mức độ suy tim. Dưới đây liệt kê một số biện pháp không dùng thuốc cụ thể, phù hợp với bệnh nhân suy tim:
 
@@ -4143,7 +4151,7 @@ Khi bệnh nhân đã sử dụng 4 nhóm thuốc nền tảng và/hoặc lợi 
 
 **Hình 6.4.** Phác đồ điều trị suy tim phân suất tống máu giảm (Theo ESC 2021, Bộ Y tế 2022)
 
-### 4.3.1.1. Thuốc lựa chọn hàng đầu trong điều trị suy tim phân suất tống máu giảm
+##### 4.3.1.1. Thuốc lựa chọn hàng đầu trong điều trị suy tim phân suất tống máu giảm
 
 **Thuốc ức chế men chuyển (ACEI)**
 Thuốc ức chế men chuyển là một trong những thuốc được lựa chọn đầu tay ở bệnh nhân HFrEF. Về mặt cơ chế tác dụng, ACEI có tác dụng ngăn chuyển angiotensin I thành angiotensin II, từ đó làm giãn mạch (cả tiểu động mạch và tĩnh mạch), giảm giữ muối và nước. Do đó, làm giảm tiền tải, giảm hậu tải, giảm tái tạo thất, giảm phì đại tim, giảm xơ hóa tim và tăng cung lượng tim (Hình 6.5).
@@ -4259,7 +4267,7 @@ Cơ chế tác dụng của thuốc là ức chế tái hấp thu glucose và na
 
 Do dân số trong các nghiên cứu thử nghiệm không thuộc nhóm bệnh nhân suy thận nặng, thuốc SGLT2 bị chống chỉ định ở đối tượng bệnh nhân này. Tình trạng giảm nhẹ mức lọc cầu thận ngay sau khi khởi trị có thể gặp trong 2-4 tuần đầu tiên dùng thuốc và thường phục hồi tốt nên thường không cần ngừng thuốc.
 
-# Thuốc lợi tiểu
+## Thuốc lợi tiểu
 
 Ở bất kỳ thời điểm nào bệnh nhân có phù, cần sử dụng thuốc lợi tiểu để giảm phù. Thuốc lợi tiểu có tác dụng làm tăng đào thải natri và nước giúp giảm thể tích tuần hoàn, hạ huyết áp, nhờ đó làm giảm hậu tải. Ngoài ra, giảm thể tích tuần hoàn cũng dẫn đến giảm áp lực làm đầy tâm thất ở kỳ tâm trương, do đó làm giảm tiền tải. Giảm tiền tải và hậu tải sẽ giúp giảm áp lực phải hoạt động của tim. Ngoài ra, thuốc lợi tiểu giúp làm giảm phù ngoại biên, phù phổi, giảm triệu chứng suy tim, tăng khả năng hoạt động thể lực ở bệnh nhân. Tuy có những tác dụng tích cực, thuốc lợi tiểu không có hiệu quả lâu dài trong việc làm giảm tử suất ở bệnh nhân suy tim.
 
@@ -4283,7 +4291,7 @@ Nếu bệnh nhân không kiểm soát được tình trạng phù bằng thuố
 Thuốc lợi tiểu thiazid ức chế kênh đồng vận chuyển $\text{Na}^+/\text{Cl}^-$ ở ống lượn xa, làm giảm tái hấp thu $\text{Na}^+$ và tăng thải nước ra khỏi cơ thể. Thuốc có tác dụng lợi tiểu yếu, hiệu quả kém khi bệnh nhân bị suy thận nặng với $\text{CrCl} < 30\text{ mL/phút}$ do giảm khả năng phân bố đến vị trí tác dụng ở ống lượn xa. Trong điều trị phù ở bệnh nhân suy tim, có thể sử dụng thuốc lợi tiểu thiazid phối hợp với thuốc lợi tiểu quai khi đã dùng tới liều cao của lợi tiểu quai (tương đương furosemid $240\text{ mg/ngày}$) mà bệnh nhân vẫn chưa cải thiện tốt triệu chứng. Việc kết hợp thuốc này giúp tăng cường tác dụng lợi tiểu.
 Tác dụng không mong muốn của thuốc lợi tiểu thiazid bao gồm: rối loạn chuyển hóa (tăng acid uric và khả năng nhiễm kiềm), hạ kali huyết, hạ natri huyết, tăng calci huyết, tăng đường huyết, thay đổi cân bằng lipid (tăng cholesterol và triglycerid). Thuốc bị chống chỉ định ở bệnh nhân hạ kali huyết nặng, loạn nhịp thất hoặc dùng chung với thuốc có khả năng gây loạn nhịp tim. Một số thuốc nhóm lợi tiểu thiazid, như hydroclorothiazid, bị chống chỉ định ở bệnh nhân suy thận nặng ($\text{CrCl} < 30\text{ mL/phút}$). Liều dùng của các thuốc lợi tiểu được trình bày trong Bảng 6.6.
 
-### 4.3.1.2. Thuốc lựa chọn hàng hai trong điều trị suy tim phân suất tống máu giảm
+##### 4.3.1.2. Thuốc lựa chọn hàng hai trong điều trị suy tim phân suất tống máu giảm
 
 ## Ivabradin
 Ivabradin là thuốc có tác dụng ức chế chọn lọc kênh $I_f$ tại nút xoang, từ đó giảm tần số nhịp xoang, giảm nhịp tim. Thuốc được chỉ định cho bệnh nhân suy tim có triệu chứng
@@ -4379,7 +4387,7 @@ Một số bệnh nhân suy tim có thể cải thiện được triệu chứng
 
 **Hình 6.8.** Điều trị suy tim bằng thiết bị cơ học
 
-## 4.3.2. Sử dụng thuốc trong điều trị suy tim phân suất tống máu giảm nhẹ (HFmrEF)
+#### 4.3.2. Sử dụng thuốc trong điều trị suy tim phân suất tống máu giảm nhẹ (HFmrEF)
 
 Bệnh nhân HFmrEF cũng cần được điều trị dùng thuốc kết hợp với thay đổi lối sống, điều chỉnh chế độ ăn uống, tập thể dục, hạn chế các yếu tố nguy cơ làm nặng hơn tình trạng bệnh. Cần điều trị tối ưu các bệnh lý mắc kèm theo khuyến cáo dành cho từng bệnh, đặc biệt là bệnh tim mạch (như tăng huyết áp, bệnh mạch vành, rung nhĩ), đái tháo đường...
 
@@ -4391,7 +4399,7 @@ Hiện nay, có rất ít các thử nghiệm lâm sàng được thiết kế �
 - Thuốc chẹn beta: có thể cân nhắc chỉ định ở những bệnh nhân có tình trạng cần dùng chẹn beta như nhịp tim nhanh, tiền sử bệnh mạch vành...
 - Thuốc đối kháng aldosteron: có thể được cân nhắc chỉ định ở bệnh nhân HFmrEF.
 
-## 4.3.3. Sử dụng thuốc trong điều trị suy tim phân suất tống máu bảo tồn (HFpEF)
+#### 4.3.3. Sử dụng thuốc trong điều trị suy tim phân suất tống máu bảo tồn (HFpEF)
 
 Các biện pháp không dùng thuốc như đã trình bày cho HFrEF và HFmrEF cũng cần áp dụng ở bệnh nhân HFpEF. Ngoài ra, cần tầm soát và điều trị nguyên nhân và các bệnh đồng mắc giúp làm chậm tiến triển của suy tim. Việc điều trị HFpEF chủ yếu hướng tới kiểm soát triệu chứng (đặc biệt là phù) và các bệnh lý nền.
 
@@ -4467,11 +4475,11 @@ Bảng 6.7. Một số thuốc cần thận trọng ở bệnh nhân suy tim
 | | Lợi tiểu quai,<br>lợi tiểu<br>thiazid | Tăng nguy cơ ngộ độc digoxin | Thuốc lợi tiểu gây hạ kali máu, làm tăng độc tính của digoxin. | Theo dõi kali máu và các triệu chứng ngộ độc digoxin. Giám sát nồng độ digoxin trong máu khi có triệu chứng nghi ngờ. |
 | | NSAID | Tăng độc tính của digoxin | NSAID làm giảm thanh thải digoxin, tăng nồng độ digoxin trong máu. | Nếu phải dùng chung, theo dõi triệu chứng ngộ độc digoxin. Giám sát nồng độ digoxin trong máu khi có triệu chứng nghi ngờ. |
 
-# 5. CHĂM SÓC DƯỢC
+## 5. CHĂM SÓC DƯỢC
 
 Các bước chăm sóc dược có thể được tiến hành trên bệnh nhân suy tim mạn tính bao gồm:
 
-## 5.1. Thu thập thông tin
+### 5.1. Thu thập thông tin
 
 Dược sĩ lâm sàng cần khai thác các thông tin như:
 - Hiểu biết của bệnh nhân về bệnh suy tim mạn tính: hỏi bệnh nhân về triệu chứng suy tim, cách nhận biết các triệu chứng, thời gian được chẩn đoán suy tim, các can thiệp tim mạch đã thực hiện, tần suất bệnh nhân tái khám, cân nặng của bệnh nhân...
@@ -4479,7 +4487,7 @@ Dược sĩ lâm sàng cần khai thác các thông tin như:
 - Hiểu biết của bệnh nhân về yếu tố nguy cơ của suy tim mạn: hỏi bệnh nhân về việc hút thuốc lá, tần suất kiểm tra nhịp tim, huyết áp, tần suất và khả năng hoạt động thể thao.
 - Hiểu biết của bệnh nhân về khả năng dự phòng các tình huống khẩn cấp liên quan: hỏi về khả năng bị khó thở khi ngủ, khả năng bị hạ huyết áp quá mức, nhịp tim nhanh hoặc chậm quá mức và biện pháp bệnh nhân tự xử trí tại nhà.
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 - Dược sĩ lâm sàng xem xét lại các triệu chứng lâm sàng, phần thăm khám của bác sĩ và kết quả cận lâm sàng (BNP, NT-proBNP, siêu âm tim...) của bệnh nhân một cách kỹ lưỡng, phát hiện các vấn đề bất thường.
 - Đánh giá sử dụng thuốc.
@@ -4493,24 +4501,24 @@ Dược sĩ lâm sàng cần khai thác các thông tin như:
 
 + Các thuốc làm trầm trọng tình trạng suy tim: bệnh nhân HFrEF được chỉ định diltiazem, làm nặng tình trạng mệt mỏi, nhịp tim chậm và triệu chứng suy tim ở bệnh nhân HFrEF.
 
-## 5.3. Lập kế hoạch
+### 5.3. Lập kế hoạch
 
 - Dược sĩ lâm sàng xác định mục tiêu điều trị: cải thiện triệu chứng lâm sàng, cải thiện chất lượng cuộc sống, ngăn ngừa nhập viện và kéo dài đời sống, kiểm soát các yếu tố nguy cơ và bệnh lý đồng mắc.
 - Lập kế hoạch điều trị: lập kế hoạch về thuốc điều trị, chế độ không dùng thuốc.
 
-## 5.4. Thực hiện kế hoạch
+### 5.4. Thực hiện kế hoạch
 
 - Lập kế hoạch theo dõi điều trị: theo dõi tác dụng không mong muốn của từng thuốc bệnh nhân sử dụng, theo dõi hiệu quả điều trị suy tim như giảm triệu chứng bệnh.
 - Giáo dục tư vấn cho bệnh nhân: giáo dục hiểu biết về bệnh, về chế độ không dùng thuốc, thuốc điều trị, tác dụng không mong muốn có thể xảy ra.
 - Trả lời các thắc mắc của bệnh nhân về điều trị suy tim.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 - Đánh giá lại tình trạng của bệnh nhân trong từng lần tái khám.
 - Tại mỗi lần khám, ghi nhận lại thuốc điều trị, mức độ tuân thủ dùng thuốc và chế độ không dùng thuốc của bệnh nhân.
 - Ghi nhận các tác dụng không mong muốn bệnh nhân gặp phải, có thể bàn bạc với bác sĩ về cách xử trí các tác dụng không mong muốn.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 Suy tim là hội chứng lâm sàng phức tạp. Vì vậy, để điều trị suy tim mạn tính, cần phải phối hợp các biện pháp không dùng thuốc và dùng thuốc với mục tiêu làm giảm triệu chứng, giảm nhập viện và giảm tử vong ở bệnh nhân. Đối với bệnh nhân HFrEF, sử dụng đầu tay là bốn nhóm thuốc nền tảng bao gồm thuốc ức chế hệ renin-angiotensin-aldosteron (ACEI, ARNI hoặc ARB), chẹn beta, đối kháng aldosteron và ức chế SGLT2. Hiện nay, chưa có nhiều nghiên cứu lâm sàng đánh giá hiệu quả của thuốc trên nhóm bệnh nhân HFmrEF hoặc HFpEF, nguyên tắc điều trị chủ yếu cho những bệnh nhân này là điều trị triệu chứng và kiểm soát các bệnh lý nền. Trong tất cả các trường hợp, bệnh nhân suy tim có phù cần được điều trị bằng thuốc lợi tiểu (chủ yếu là lợi tiểu quai). Dược sĩ lâm sàng đóng vai trò phối hợp với bác sĩ trong việc đánh giá sử dụng thuốc, lên kế hoạch theo dõi điều trị cũng như giáo dục, tư vấn cho bệnh nhân. Điều này góp phần nâng cao chất lượng điều trị cho bệnh nhân suy tim mạn tính.
 
@@ -4608,7 +4616,7 @@ Câu 1: B; Câu 2: A; Câu 3: C; Câu 4: A; Câu 5: A, Câu 6: C; Câu 7: D; Câ
 5. Hội và Trường môn Tim mạch học Hoa Kỳ (ACC/AHA). Khuyến cáo cập nhật chẩn đoán và điều trị suy tim, 2022. Circulation. 2022;145:e895-e1032. DOI: 10.1161/CIR.0000000000001063
 6. Website www.uptodate.com. Overview of the management of heart failure with reduced ejection fraction in adult; Initial pharmacologic therapy of heart failure with reduced ejection fraction in adults; Secondary pharmacologic therapy in heart failure with reduced ejection fraction (HFrEF) in adults; Clinical manifestations and diagnosis of heart failure with preserved ejection fraction; Treatment and prognosis of heart failure with preserved ejection fraction (Truy cập ngày 15/10/2022).
 
-# Bài 7. HỘI CHỨNG MẠCH VÀNH CẤP
+## Bài 7. HỘI CHỨNG MẠCH VÀNH CẤP
 
 **MỤC TIÊU**
 
@@ -4633,7 +4641,7 @@ Hội chứng mạch vành cấp hay hội chứng động mạch vành cấp l�
   + Nhồi máu cơ tim không ST chênh lên (*Non-ST segment myocardial infarction - NSTEMI*)
   + Đau thắt ngực không ổn định (*Unstable angina - UA*)
 
-## 2.2. Cơ chế bệnh sinh
+### 2.2. Cơ chế bệnh sinh
 
 Cơ chế bệnh sinh thường gặp nhất dẫn tới HCMVC là do sự nứt vỡ các mảng xơ vữa giàu lipid gây ra tắc động mạch vành. Mảng xơ vữa dễ bị vỡ thường có phần vỏ xơ mỏng, lõi lipid lớn chứa nhiều tế bào viêm như đại thực bào, lympho bào. Yếu tố thúc đẩy sự nứt vỡ mảng xơ vữa có thể bao gồm sự tăng hoạt động của hệ thần kinh giao cảm dẫn tới tăng huyết áp, tăng nhịp tim, tăng co bóp cơ tim, tăng lưu lượng máu qua mạch vành đột ngột. Khi mảng xơ vữa bị vỡ, lớp dưới nội mạc được lộ ra và tiếp xúc với tiểu cầu, dẫn đến hoạt hóa các thụ thể glycoprotein GP IIb/IIIa trên bề mặt tiểu cầu, gây kích hoạt chuỗi phản ứng kết tập tiểu cầu và hình thành cục máu đông. Hậu quả là làm giảm đáng kể và đột ngột dòng máu chảy trong lòng động mạch vành gây ra các triệu chứng lâm sàng của HCMVC. Ở bệnh nhân UA, mạch vành vẫn tương đối đủ máu tưới nên các tế bào cơ tim chưa bị chết. Ở bệnh nhân NSTEMI, xảy ra sự nứt vỡ nhỏ, cục máu đông chưa đủ lớn để dẫn đến tắc hoàn toàn động mạch, do đó chỉ một số tế bào cơ tim bị chết. Ở bệnh nhân STEMI, xảy ra sự nứt vỡ lớn và hình thành cục máu đông ồ ạt lấp toàn bộ lòng động mạch vành, dẫn đến chết tế bào cơ tim trên vùng rộng. Hầu hết các vùng nhồi máu được phân bố ở một số vị trí đặc biệt của tim như nhồi máu cơ tim thành trước (*anterior*), thành bên (*lateral*) hoặc thành dưới (*inferior*).
 
@@ -4647,7 +4655,7 @@ Ngoài cơ chế chính kể trên, có thể kể đến một số cơ chế b
 
 **Hình 7.1. Sơ đồ diễn tiến của mảng xơ vữa động mạch**
 
-## 2.3. Yếu tố nguy cơ
+### 2.3. Yếu tố nguy cơ
 
 Nghiên cứu INTERHEART năm 2004 đã xác định được các yếu tố nguy cơ của xơ vữa mạch máu, dẫn tới các hậu quả biến cố tim mạch, trong đó có nhồi máu cơ tim cấp tính bao gồm:
 
@@ -4661,19 +4669,19 @@ Nghiên cứu INTERHEART năm 2004 đã xác định được các yếu tố ng
 - Uống rượu
 - Yếu tố tâm lý
 
-# 3. CHẨN ĐOÁN VÀ PHÂN TẦNG NGUY CƠ
+## 3. CHẨN ĐOÁN VÀ PHÂN TẦNG NGUY CƠ
 
-## 3.1. Chẩn đoán
+### 3.1. Chẩn đoán
 
 Chẩn đoán HCMVC cần dựa vào triệu chứng lâm sàng của bệnh nhân, xét nghiệm các chỉ dấu sinh học đặc hiệu cho tổn thương tế bào cơ tim và điện tâm đồ.
 
-### 3.1.1. Triệu chứng lâm sàng
+#### 3.1.1. Triệu chứng lâm sàng
 
 Triệu chứng lâm sàng điển hình của HCMVC là cơn đau thắt ngực kiểu mạch vành, được mô tả như cảm giác thắt, bóp nghẹt sau xương ức hoặc ngực trái, thường lan ra tay trái, vai trái, lưng hoặc cằm, có thể kèm theo vã mồ hôi, khó thở, buồn nôn, nôn, choáng và ngất. Cơn đau thường xuất hiện sau hoạt động gắng sức, nhưng cũng có thể xuất hiện khi nghỉ ngơi, với tần suất ngày càng gia tăng. Các yếu tố khác có thể gây khởi phát cơn đau bao gồm: trạng thái cảm xúc căng thẳng, thời tiết lạnh, tập thể dục quá sức, ăn quá no... Cơn đau thường kéo dài trên 20 phút.
 
 Bệnh nhân STEMI thường có triệu chứng đau ngực liên tục không đỡ. Trong khi đó, bệnh nhân NSTE-ACS có biểu hiện đau ngực lúc nghỉ, đau ngực mới xuất hiện hoặc đau ngực mạn tính có sự gia tăng về tần suất và độ nặng. Triệu chứng suy thất trái, suy thất phải nặng, hạ huyết áp nặng, tăng huyết áp nặng hoặc nhịp tim nhanh cũng có thể xuất hiện ở bệnh nhân HCMVC. Biểu hiện lâm sàng của HCMVC thường khác nhau theo tuổi, giới tính và bệnh kèm. Bệnh nhân cao tuổi có thể có những triệu chứng lâm sàng không điển hình làm khó khăn trong việc chẩn đoán ban đầu. Bệnh nhân nam thường có triệu chứng đau ngực điển hình trong khi bệnh nhân nữ thường có kèm buồn nôn và vã mồ hôi. Thăm khám lâm sàng rất quan trọng để giúp ích cho chẩn đoán và điều trị ban đầu.
 
-## 3.1.2. Cận lâm sàng
+#### 3.1.2. Cận lâm sàng
 
 ### Xét nghiệm các chỉ dấu sinh học của tổn thương cơ tim
 
@@ -4769,7 +4777,7 @@ CRP: CardioPulmonary Resuscitation - hồi sức tim phổi; UA: đau thắt ng�
 Hình 7.5. Tổng hợp các bước tiếp cận chẩn đoán với bệnh nhân nghi ngờ HCMVC
 (Theo ESC 2020)
 
-## 3.2. Phân tầng nguy cơ
+### 3.2. Phân tầng nguy cơ
 
 Phân tầng nguy cơ trong HCMVC là vô cùng quan trọng để quyết định theo hướng điều trị nội khoa bảo tồn hay điều trị xâm lấn bằng cách can thiệp mạch vành qua da (*Percutaneous coronary intervention* - PCI) hoặc phẫu thuật bắc cầu động mạch vành (*Coronary artery bypass graft* - CABG). Với tất cả các bệnh nhân có biểu hiện HCMVC, cần đánh giá, xem xét bệnh nhân về nguy cơ tử vong và đợt cấp tát phát.
 
@@ -5020,8 +5028,8 @@ Vì cơ chế bệnh sinh của NSTE-ACS là hình thành cục máu đông nên
 > Đối với bệnh nhân được chẩn đoán là NSTE-ACS, cần dùng sớm phối hợp hai loại thuốc ức chế kết tập tiểu cầu là aspirin và một trong các thuốc ức chế thụ thể P2Y12. Đây được gọi là chiến lược sử dụng ức chế kết tập tiểu cầu kép hoặc DAPT:
 > - Aspirin với liều nạp 160-325 mg (hoặc 150-300 mg) đường uống dạng hấp thu nhanh (không bao tan trong ruột), hoặc 75-250 mg đường tĩnh mạch; sau đó duy trì 75-100 mg x 1 lần/ngày (thông thường là 81 mg x 1 lần/ngày).
 > - Kết hợp với 1 thuốc ức chế thụ thể P2Y12:
->   + **Prasugrel**, chỉ định ở bệnh nhân chưa sử dụng các thuốc ức chế P2Y12 và đang chuẩn bị làm PCI. Liều nạp 60 mg, sau đó dùng liều duy trì 10 mg x 1 lần/ngày (5 mg x 1 lần/ngày ở bệnh nhân $\geq$ 75 tuổi hoặc cân nặng < 60 kg). Theo khuyến cáo ESC năm 2020, prasugrel là thuốc được ưu tiên hơn ticagrelor cho bệnh nhân NSTE-ACS sẽ được can thiệp PCI.
->   + **Ticagrelor**, chỉ định không phụ thuộc vào thuốc nào thuộc nhóm này đã được dùng trước đó, không phụ thuộc vào chiến lược điều trị tiếp theo là xâm lấn hay bảo tồn. Liều nạp 180 mg, sau đó dùng liều duy trì 90 mg cách nhau mỗi 12 giờ. Trong vòng ít nhất 12 tháng sau NSTE-ACS, kết hợp ticagrelor + aspirin được chứng minh là có tác dụng tốt hơn aspirin + clopidogrel trong phòng ngừa thứ phát biến cố tim mạch.
+> + **Prasugrel**, chỉ định ở bệnh nhân chưa sử dụng các thuốc ức chế P2Y12 và đang chuẩn bị làm PCI. Liều nạp 60 mg, sau đó dùng liều duy trì 10 mg x 1 lần/ngày (5 mg x 1 lần/ngày ở bệnh nhân $\geq$ 75 tuổi hoặc cân nặng < 60 kg). Theo khuyến cáo ESC năm 2020, prasugrel là thuốc được ưu tiên hơn ticagrelor cho bệnh nhân NSTE-ACS sẽ được can thiệp PCI.
+> + **Ticagrelor**, chỉ định không phụ thuộc vào thuốc nào thuộc nhóm này đã được dùng trước đó, không phụ thuộc vào chiến lược điều trị tiếp theo là xâm lấn hay bảo tồn. Liều nạp 180 mg, sau đó dùng liều duy trì 90 mg cách nhau mỗi 12 giờ. Trong vòng ít nhất 12 tháng sau NSTE-ACS, kết hợp ticagrelor + aspirin được chứng minh là có tác dụng tốt hơn aspirin + clopidogrel trong phòng ngừa thứ phát biến cố tim mạch.
 
 + Clopidogrel với liều nạp 300-600 mg, sau đó dùng liều duy trì 75 mg x 1 lần/ngày.
 Ở bệnh nhân NSTE-ACS có quyết định làm PCI, sau khi được chẩn đoán bệnh nhân cần được sử dụng DAPT càng sớm càng tốt và tiếp tục dùng kéo dài sau khi bệnh nhân xuất viện. Thời gian sử dụng DAPT kéo dài bao lâu sau xuất viện phụ thuộc vào mức nguy cơ xuất huyết và huyết khối của bệnh nhân. Một số thận trọng cần lưu ý khi sử dụng DAPT như sau:
@@ -5048,7 +5056,7 @@ bolus đường tĩnh mạch là 0,5 mg/kg cân nặng, sau đó dùng liều du
 
 Lưu ý, nhóm thuốc tiêu sợi huyết (tiêu huyết khối) bị chống chỉ định tuyệt đối ở bệnh nhân NSTE-ACS.
 
-## 4.2.2. Lựa chọn điều trị xâm lấn hoặc điều trị nội khoa bảo tồn
+#### 4.2.2. Lựa chọn điều trị xâm lấn hoặc điều trị nội khoa bảo tồn
 
 Quyết định điều trị xâm lấn hay điều trị nội khoa bảo tồn được đưa ra dựa trên phân tầng nguy cơ bệnh nhân thành các nhóm (Hình 7.7):
 
@@ -5114,7 +5122,7 @@ Với những bệnh nhân có quyết định làm CABG, bệnh nhân sẽ có 
 
 224
 
-### 4.2.3. Điều trị lâu dài sau khi bệnh nhân xuất viện, chăm sóc bệnh nhân giai đoạn muộn
+#### 4.2.3. Điều trị lâu dài sau khi bệnh nhân xuất viện, chăm sóc bệnh nhân giai đoạn muộn
 
 Sau mỗi đợt HCMVC, tất cả các bệnh nhân đều có thể tái phát nhồi máu. Do đó, cần có biện pháp dự phòng thứ phát các biến cố khi bệnh nhân xuất viện. Bệnh nhân cần phải điều chỉnh chế độ sinh hoạt và sử dụng thuốc phù hợp. Điều chỉnh lối sống bao gồm: bỏ hút thuốc lá, hạn chế rượu bia, kiểm soát cân nặng (tập thể dục hoặc chế độ ăn với mục tiêu giảm 10% trọng lượng cơ thể nếu BMI > 25 kg/m²), kiểm soát tốt các bệnh lý nền như đái tháo đường, tăng huyết áp, rối loạn lipid máu... Bệnh nhân phải tiếp tục sử dụng thuốc để kiểm soát thiếu máu cơ tim. Các thuốc cần được sử dụng lâu dài bao gồm: thuốc ức chế kết tập tiểu cầu (aspirin, thuốc ức chế P2Y12), thuốc chẹn beta, statin, ACEI/ARB, đối kháng aldosteron và nitroglycerin đặt dưới lưỡi khi cần.
 
@@ -5124,7 +5132,7 @@ Việc quyết định loại thuốc và thời gian sử dụng các thuốc �
 
 Theo ESC 2020, nguy cơ xuất huyết được xác định dựa trên điểm ARC-HBR (*Academic research consortium for high bleeding risk*). Ngoài ra, thang điểm PRECISE-DAPT cũng có thể được sử dụng để định hướng về thời gian sử dụng DAPT mặc dù thang điểm này có giá trị dự đoán khiêm tốn với các xuất huyết lớn và dự đoán kết quả điều trị chưa thực sự rõ ràng.
 
-**Bảng 7.8.** Thang điểm ARC-HBR trong thời gian làm PCI (Theo ESC 2020)  
+**Bảng 7.8.** Thang điểm ARC-HBR trong thời gian làm PCI (Theo ESC 2020)
 (Nguy cơ xuất huyết cao nếu có ít nhất 1 tiêu chuẩn chính hoặc 2 tiêu chuẩn phụ)
 
 | Tiêu chuẩn chính | Tiêu chuẩn phụ |
@@ -5239,7 +5247,7 @@ Khởi đầu liệu pháp chống huyết khối, bệnh nhân cần được �
 
 Bệnh nhân sau HCMVC cần được lên chương trình chăm sóc dược, giáo dục sức khỏe, nhận thức các triệu chứng bệnh, các yếu tố nguy cơ và tầm quan trọng của tuân thủ điều trị bằng thuốc. Các bước chăm sóc dược có thể tiến hành trên bệnh nhân xuất viện sau HCMVC bao gồm:
 
-## 5.1. Thu thập thông tin
+### 5.1. Thu thập thông tin
 
 Dược sĩ lâm sàng cần khai thác các thông tin như:
 - Hiểu biết của bệnh nhân về bệnh HCMVC: hỏi bệnh nhân về triệu chứng, cách nhận biết các triệu chứng đau ngực kiểu mạch vành, số lần và thời gian bị nhồi máu cơ tim, các can thiệp tim mạch đã thực hiện (số lần PCI, CABG), tần suất bệnh nhân tái khám, cân nặng của bệnh nhân...
@@ -5247,7 +5255,7 @@ Dược sĩ lâm sàng cần khai thác các thông tin như:
 - Hiểu biết của bệnh nhân về yếu tố nguy cơ nhồi máu cơ tim tái phát: hỏi bệnh nhân về việc hút thuốc lá, tần suất kiểm tra nhịp tim, huyết áp, tần suất và khả năng hoạt động thể thao.
 - Hiểu biết của bệnh nhân về khả năng dự phòng các tình huống khẩn cấp liên quan: hỏi về khả năng của bệnh nhân và người nhà bệnh nhân tự xử trí tại nhà khi lên cơn đau thắt ngực cấp.
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 Dược sĩ lâm sàng xem xét lại các triệu chứng lâm sàng, phần thăm khám của bác sĩ và kết quả cận lâm sàng của bệnh nhân một cách kỹ lưỡng.
 Dược sĩ lâm sàng rà soát lại các thuốc bệnh nhân đang sử dụng và phát hiện các vấn đề liên quan tới thuốc, một số ví dụ về vấn đề liên quan đến thuốc có thể kể đến như:
@@ -5258,19 +5266,19 @@ Dược sĩ lâm sàng rà soát lại các thuốc bệnh nhân đang sử dụ
 - Liều dùng không hợp lý: ví dụ sử dụng thuốc chẹn beta quá liều hoặc dưới liều quy định.
 - Phản ứng có hại của thuốc: ví dụ bệnh nhân bị đau cơ sau khi dùng thuốc statin.
 
-## 5.3. Lập kế hoạch
+### 5.3. Lập kế hoạch
 
 Dược sĩ lâm sàng xác định mục tiêu điều trị: ngăn ngừa biến cố tái phát, giảm triệu chứng đau thắt ngực.
 
 Lập kế hoạch điều trị: lập kế hoạch về thuốc điều trị, chế độ không dùng thuốc.
 
-## 5.4. Thực hiện kế hoạch
+### 5.4. Thực hiện kế hoạch
 
 Lập kế hoạch theo dõi điều trị: theo dõi tác dụng không mong muốn của từng thuốc bệnh nhân sử dụng, theo dõi hiệu quả điều trị như giảm triệu chứng bệnh.
 
 Giáo dục tư vấn cho bệnh nhân: giáo dục hiểu biết về bệnh, về chế độ không dùng thuốc, thuốc điều trị, tác dụng không mong muốn có thể xảy ra và tầm quan trọng của việc tuân thủ điều trị.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Đánh giá lại tình trạng của bệnh nhân trong từng lần tái khám
 
@@ -5278,7 +5286,7 @@ Tại mỗi lần khám, ghi nhận lại thuốc điều trị, mức độ tu�
 
 Ghi nhận các tác dụng không mong muốn bệnh nhân gặp phải, có thể thảo luận với bác sĩ về cách xử trí các tác dụng không mong muốn.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 HCMVC với các thể STEMI và NSTE-ACS là tình trạng cấp tính do sự tắc nghẽn động mạch vành làm giảm đột ngột dòng máu tới tim. Chẩn đoán bệnh được dựa trên triệu chứng đau thắt ngực kiểu mạch vành, các dấu hiệu bất thường trên điện tâm đồ và sự thay đổi động học của troponin. Bệnh nhân NSTE-ACS được phân tầng nguy cơ để quyết định điều trị nội khoa bảo tồn, PCI hay CABG. Sử dụng một số thuốc sớm ngay từ những giờ đầu tiên sau biểu hiện NSTE-ACS là vô cùng quan trọng. Các thuốc cần được sử dụng sớm bao gồm nitroglycerin, thuốc chẹn beta, statin, ACEI hoặc ARB, đối kháng aldosteron, thuốc chống kết tập tiểu cầu kép và thuốc chống đông. Dược sĩ lâm sàng có thể lên kế hoạch chăm sóc dược giúp tăng tuân thủ điều trị, cải thiện triệu chứng lâm sàng, giảm khả năng tái phát biến cố nhồi máu và tăng chất lượng cuộc sống cho bệnh nhân sau NSTE-ACS.
 
@@ -5361,7 +5369,7 @@ HCMVC với các thể STEMI và NSTE-ACS là tình trạng cấp tính do sự 
 4. Bộ Y tế. Quyết định 2187/QĐ-BYT: “Hướng dẫn chẩn đoán và xử trí hội chứng mạch vành cấp”, 2019.
 5. Website: www.uptodate.com. Overview of the acute management of non-ST-elevation acute coronary syndromes (truy cập ngày 25/10/2022).
 
-# Chương 3
+## Chương 3
 HUYẾT HỌC
 
 [Hình: Các thành phần tế bào máu chảy ra từ lòng mạch]
@@ -5395,7 +5403,7 @@ Thiếu máu là tình trạng giảm lượng huyết sắc tố (*Hemoglobin -
 
 Trong thực hành lâm sàng, thiếu máu thường được xác định dựa trên Hb và/hoặc Hct. Cần lưu ý là các giá trị ngưỡng này sẽ thay đổi tùy theo chủng tộc, tuổi, giới, độ cao của khu vực sinh sống (so với mực nước biển), tình trạng hút thuốc lá, mức độ vận động và tình trạng mang thai. Bảng 8.1 trình bày các ngưỡng Hb để xác định thiếu máu theo tuổi, giới và tình trạng sinh lý.
 
-**Bảng 8.1.** Ngưỡng Hb để xác định thiếu máu theo tuổi, giới và tình trạng sinh lý  
+**Bảng 8.1.** Ngưỡng Hb để xác định thiếu máu theo tuổi, giới và tình trạng sinh lý
 *(Theo Worldwide prevalence of anemia 1993-2005, World Health Organization, 2008)*
 
 | Đối tượng | Ngưỡng Hb (g/dL) |
@@ -5409,7 +5417,7 @@ Trong thực hành lâm sàng, thiếu máu thường được xác định dự
 
 Ở bệnh nhân bị thiếu máu (mạn), Hb và Hct thường giảm song song với nhau. Số lượng hồng cầu cũng thường giảm song song với Hb và Hct, trừ một số trường hợp hồng cầu quá nhỏ (như Thalassemia) có thể thấy số lượng hồng cầu vẫn nằm trong khoảng tham chiếu.
 
-## 2.2. Nguyên nhân
+### 2.2. Nguyên nhân
 
 Thiếu máu không phải là một bệnh lý, mà là dấu hiệu hay biến chứng của bệnh khác (ví dụ như thiếu máu do xuất huyết tiêu hóa ở bệnh nhân loét dạ dày). Vì vậy, việc xác định nguyên nhân thiếu máu là bước quan trọng để thiết lập chế độ điều trị phù hợp cho bệnh nhân. Xét một cách tổng quát, các nguyên nhân của thiếu máu có thể được chia thành ba nhóm:
 
@@ -5417,7 +5425,7 @@ Thiếu máu không phải là một bệnh lý, mà là dấu hiệu hay biến
 - Tăng hủy hồng cầu: tán huyết do thiếu men G6PD trên màng hồng cầu, tán huyết do thuốc, tán huyết do miễn dịch...
 - Giảm sản xuất hồng cầu: thường do dinh dưỡng kém, gây thiếu các nguyên liệu để tạo máu như thiếu vitamin B12, acid folic hay sắt. Giảm sản xuất hồng cầu cũng có thể do giảm tạo nguyên hồng cầu (*erythroblast deficiency*) gặp trong trường hợp: suy tủy xương (thiếu máu bất sản, xạ trị hay hóa trị) hay các bệnh thâm nhiễm tủy xương như bệnh bạch cầu (*leukemia*), u lympho (*lymphoma*), đa u tủy (*multiple myeloma*), xơ hóa tủy xương (*myelofibrosis*) và ung thư di căn. Một nguyên nhân khác làm giảm tạo hồng cầu là do thiếu các yếu tố tăng trưởng, như thiếu erythropoietin ở bệnh nhân suy thận mạn.
 
-## 2.3. Sinh lý bệnh
+### 2.3. Sinh lý bệnh
 
 ### Quá trình hình thành và phát triển hồng cầu
 
@@ -5449,7 +5457,7 @@ Sắt là một phần thiết yếu của Hb. Transferrin, protein vận chuy�
 
 Các tế bào máu già bị tiêu hủy bằng quá trình thực bào chủ yếu ở lách và một phần nhỏ ở tủy. Theo đó, Hb bị thoái giáng tạo thành globin và hem. Các acid amin của globin sẽ được tái sử dụng; dưới tác động của heme oxygenase, vòng porphyrin của hem sẽ chuyển thành biliverdin và giải phóng sắt. Sắt được tái sử dụng, còn biliverdin tiếp tục được chuyển thành bilirubin. Bilirubin được giải phóng vào huyết tương và gắn kết với albumin, sau đó được vận chuyển đến gan để liên hợp với acid glucuronic và bài tiết qua mật. Nếu khả năng liên hợp của gan giảm (bệnh gan) hoặc tan máu quá mức, bilirubin gián tiếp (không liên hợp) sẽ tăng. Nếu việc bài tiết bilirubin liên hợp bị tắc nghẽn (tắc mật) thì bilirubin trực tiếp (liên hợp) sẽ tăng cao. Hb của hồng cầu bị tiêu hủy do tan máu nội mạch sẽ gắn với haptoglobin (một protein sản xuất bởi gan) và được đưa trở lại tủy để xử lý như chu trình bình thường.
 
-## 2.4. Phân loại thiếu máu
+### 2.4. Phân loại thiếu máu
 
 Thiếu máu có thể phân loại theo nhiều cách khác nhau như dựa vào mức độ nặng của tình trạng thiếu máu, diễn tiến của quá trình thiếu máu, nguyên nhân gây thiếu máu và đặc điểm về hình thái (kích thước, màu sắc) của hồng cầu. Mỗi cách phân loại có ý nghĩa ứng dụng khác nhau trong việc tiếp cận, chẩn đoán, tìm nguyên nhân và điều trị thiếu máu.
 
@@ -5495,9 +5503,9 @@ Thiếu máu hồng cầu bình thường: trong loại thiếu máu này thể 
 
 - Thiếu máu hồng cầu to: được xác định khi $\text{MCV} > 100\text{ fL}$. Loại thiếu máu này gặp trong các trường hợp thiếu máu do thiếu acid folic hoặc vitamin B12 (cắt bỏ dạ dày, xơ gan, cung cấp thiếu vitamin B12 hay acid folic) hay tăng tạo hồng cầu lưới quá mức (kích thước hồng cầu lưới to hơn hồng cầu trưởng thành), chẳng hạn như tăng tạo hồng cầu lưới đáp ứng với thiếu máu tán huyết.
 
-# 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN
+## 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN
 
-## 3.1. Triệu chứng lâm sàng
+### 3.1. Triệu chứng lâm sàng
 
 Các triệu chứng gợi ý thiếu máu trên lâm sàng là các dấu hiệu của việc thiếu oxy ở các mô/hệ cơ quan và đáp ứng của cơ thể với việc thiếu oxy. Có thể thấy các triệu chứng toàn thân như mệt mỏi, chóng mặt và hạn chế hoạt động thể lực. Các triệu chứng có thể xuất hiện tùy theo mức độ và diễn tiến của thiếu máu cũng như tuổi và tình trạng hô hấp/tim mạch của bệnh nhân. Thiếu máu nhẹ thường không có triệu chứng, được phát hiện tình cờ khi đi thăm khám một bệnh khác hay kiểm tra sức khỏe. Tuy nhiên, mức độ nặng của triệu chứng không phải lúc nào cũng tương quan với mức độ thiếu máu. Người bệnh trẻ tuổi, không có bệnh nền có thể thích nghi với mức Hb thấp. Trái lại, bệnh nhân cao tuổi lại khó dung nạp với mức Hb thấp. Điều này cũng tương tự ở bệnh nhân có bệnh kèm trên hệ tim mạch hay hô hấp. Các dấu hiệu của thiếu máu bao gồm:
 - Da xanh, niêm mạc nhợt nhạt
@@ -5511,7 +5519,7 @@ Ngoài ra, tùy theo từng nguyên nhân gây thiếu máu, bệnh nhân có th
 
 Ở bệnh nhân thiếu máu do thiếu vitamin B12, thường có các triệu chứng thần kinh (các triệu chứng này có thể xuất hiện trước khi có các thay đổi trên huyết học). Các triệu chứng sớm trên thần kinh bao gồm tê và dị cảm. Mất điều hòa vận động, liệt cứng, mất cảm giác rung, giảm cảm nhận của cơ thể và mất thăng bằng là các dấu hiệu xuất hiện muộn hơn do việc hủy myelin của dây thần kinh cột sống và vỏ não. Thay đổi thị lực có thể là kết quả của sự tổn thương dây thần kinh thị giác. Các triệu chứng tâm thần bao gồm bồn chồn, bứt rứt, thay đổi tính cách, suy giảm trí nhớ, trầm cảm và ít gặp hơn là rối loạn tâm thần. Ở bệnh nhân thiếu máu do thiếu acid folic cũng có thiếu máu hồng cầu to, nhưng khác với thiếu máu do thiếu B12 là không có triệu chứng trên thần kinh. Cần lưu ý là acid folic có thể cải thiện tình trạng thiếu máu do thiếu B12, nhưng không cải thiện được triệu chứng trên thần kinh, có thể làm cho các triệu chứng này nặng hơn và không thể hồi phục được. Do đó, cần xác định đúng nguyên nhân trước khi điều trị thiếu máu.
 
-## 3.2. Cận lâm sàng
+### 3.2. Cận lâm sàng
 
 Thông thường, xét nghiệm thường quy dùng để đánh giá tình trạng thiếu máu là công thức máu (Complete Blood Count - CBC). Dựa trên kết quả CBC, có thể phân loại thiếu máu thành ba loại theo hình thái (kích thước, màu sắc), từ đó định hướng các xét nghiệm chuyên biệt hơn, thường là các xét nghiệm tìm nguyên nhân gây thiếu máu, như phết máu ngoại biên, chỉ số hồng cầu lưới và máu ẩn trong phân.
 
@@ -5603,7 +5611,7 @@ Trong quá trình tiêu hủy hồng cầu (sinh lý hay bệnh lý, như tan hu
 
 Xét nghiệm Coombs được sử dụng để tìm các kháng thể gây phá hủy hồng cầu (tan huyết tự miễn) dựa trên cơ chế kháng nguyên - kháng thể. Xét nghiệm Coombs trực tiếp giúp xác định kháng thể gắn trên bề mặt hồng cầu; Coombs gián tiếp giúp xác định kháng thể trong huyết tương.
 
-## 3.3. Chẩn đoán
+### 3.3. Chẩn đoán
 
 Chẩn đoán thiếu máu cần dựa vào việc khai thác bệnh sử, thăm khám lâm sàng và các cận lâm sàng. Cần khai thác thông tin về tiền sử mất máu, chế độ dinh dưỡng và bệnh kèm của bệnh nhân để xác định nguyên nhân thiếu máu là do mất máu, giảm tổng hợp hay tăng phá hủy hồng cầu. Hình 8.3 trình bày các bước cần thực hiện để xác định nguyên nhân thiếu máu dựa trên các kết quả cận lâm sàng. Lưu đồ này có thể sử dụng như là một công cụ gợi ý xác định các tình trạng/nguyên nhân thiếu máu thường gặp. Cần thận trọng khi áp dụng lưu đồ trong trường hợp có nhiều nguyên nhân cùng gây thiếu máu.
 
@@ -5622,13 +5630,13 @@ Phết máu ngoại vi | | Thiếu máu hồng cầu bình thường | Hct ↓, 
 **Hình 8.3. Các bước xác định nguyên nhân gây thiếu máu**
 *(Theo: Applied therapeutics: the clinical use of drugs, 11th edition)*
 
-# 4. ĐIỀU TRỊ
+## 4. ĐIỀU TRỊ
 
-## 4.1. Mục tiêu điều trị
+### 4.1. Mục tiêu điều trị
 
 Như đề cập ở phần trên, bài này tập trung vào các trường hợp thiếu máu do thiếu nguyên liệu: sắt, vitamin B12 và acid folic. Mục tiêu điều trị cho tất cả các loại thiếu máu trong bài này bao gồm: đưa các thông số huyết học trở lại bình thường, cải thiện chất lượng cuộc sống, phòng ngừa/cải thiện các biến chứng và phòng ngừa tái phát. Việc điều trị cụ thể từng loại thiếu máu do thiếu nguyên liệu, bao gồm các biện pháp không dùng thuốc và dùng thuốc, được trình bày lần lượt dưới đây.
 
-## 4.2. Điều trị thiếu máu thiếu sắt
+### 4.2. Điều trị thiếu máu thiếu sắt
 
 ### Mục tiêu điều trị
 
@@ -5677,7 +5685,7 @@ Một số tài liệu giả định Hb mong muốn là 14 g/dL (140 g/L). Nếu
 
 Chưa có bằng chứng là tổng liều sắt (gồm liều điều trị thiếu máu và liều phục hồi dự trữ sắt) lớn hơn 1.000 mg đem lại lợi ích trên lâm sàng. Do đó, liều khuyến nghị thông thường là khoảng 1.000 mg đã đủ để điều trị thiếu máu và bù sắt dự trữ mà không gây quá tải sắt. Liều này có thể truyền một lần hay nhiều lần tùy theo chế phẩm.
 
-## 4.3. Điều trị thiếu máu do thiếu vitamin B12
+### 4.3. Điều trị thiếu máu do thiếu vitamin B12
 
 ### Mục tiêu điều trị
 
@@ -5701,7 +5709,7 @@ Liệu trình dùng B12 đường tiêm (IM) thông thường là 1.000 mcg cyan
 
 Hiếm khi gặp các phản ứng có hại của B12, chủ yếu là tăng acid uric và giảm kali máu do tăng sử dụng kali trong quá trình tạo tế bào máu mới.
 
-## 4.4. Điều trị thiếu máu do thiếu acid folic
+### 4.4. Điều trị thiếu máu do thiếu acid folic
 
 Thiếu máu do thiếu acid folic cũng tương đối phổ biến và thường liên quan đến tình trạng mang thai hay nghiện rượu. Việc điều trị trong trường hợp này thường là cung cấp acid folic. Cần lưu ý là việc dùng acid folic trong điều trị thiếu máu hồng cầu to (có thể do thiếu B12) có thể giúp cải thiện tình trạng huyết học trong thời gian đầu điều trị, do đó làm trì hoãn việc sử dụng B12 ở những bệnh nhân này. Điều này sẽ làm nặng thêm các triệu chứng thần kinh và có thể không phục hồi được. Do đó, trước khi điều trị với acid folic cần loại trừ nguyên nhân do thiếu B12.
 
@@ -5751,24 +5759,24 @@ Dược sĩ lâm sàng rà soát lại các thuốc bệnh nhân đang sử dụ
 - Có tương tác thuốc: thuốc điều trị bệnh khác/bệnh nền làm giảm hấp thu thuốc...
 - Liều dùng chưa phù hợp: không tăng đủ liều điều trị khi bệnh nhân đã dung nạp.
 
-## 5.3. Lập kế hoạch
+### 5.3. Lập kế hoạch
 
 Dược sĩ lâm sàng xác định mục tiêu điều trị, lập kế hoạch điều trị/theo dõi điều trị và tư vấn cho bệnh nhân hiểu và có thể thực hiện kế hoạch này một cách tối ưu:
 - Mục tiêu điều trị: cải thiện triệu chứng lâm sàng, đưa Hb về mức bình thường, phục hồi dự trữ các nguyên liệu tạo máu, cải thiện chất lượng cuộc sống, ngăn ngừa biến chứng và tái phát.
 - Kế hoạch điều trị: bao gồm điều trị không dùng thuốc và dùng thuốc.
 
-## 5.4. Thực hiện
+### 5.4. Thực hiện
 
 - Kế hoạch theo dõi điều trị: theo dõi hiệu quả (cải thiện lâm sàng và cận lâm sàng) và an toàn (các phản ứng có hại).
 - Tư vấn cho bệnh nhân: tư vấn về bệnh, chế độ điều trị không dùng thuốc, sử dụng hợp lý các thuốc điều trị, các phản ứng có hại có thể xảy ra cùng cách nhận biết, phòng ngừa và xử trí các phản ứng có hại.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 - Đánh giá lại tình trạng của bệnh nhân (đáp ứng điều trị) trong các lần tái khám.
 - Ghi nhận lại thuốc điều trị, mức độ tuân thủ dùng thuốc cũng như chế độ không dùng thuốc của bệnh nhân.
 - Ghi nhận/khai thác các phản ứng không mong muốn từ bệnh nhân, trao đổi với bác sĩ điều trị và gợi ý cách xử trí các phản ứng này.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 Thiếu máu là một tình trạng thường gặp trên lâm sàng, có thể là dấu hiệu của sự tổn thương cơ quan hay là hệ quả của một bệnh khác. Thiếu máu nhẹ thường không có triệu chứng và được phát hiện tình cờ. Thiếu máu nặng làm giới hạn các hoạt động hàng ngày, làm giảm chất lượng sống, tăng nguy cơ mắc bệnh và tử vong. Thông thường, việc xác định thiếu máu dựa trên giá trị Hb và Hct. Tiếp cận điều trị thiếu máu bao gồm xác định mức độ và nguyên nhân thiếu máu, kế đến là đưa ra chế độ điều trị và theo dõi phù hợp. Có nhiều nguyên nhân khác nhau gây thiếu máu: giảm tổng hợp hồng cầu, mất máu cấp và tăng phá hủy hồng cầu. Bài này đề cập đến các trường hợp thiếu máu do thiếu nguyên liệu dẫn đến giảm tổng hợp hồng cầu: thiếu máu do thiếu sắt, thiếu vitamin B12 hay thiếu acid folic. Chế độ điều trị cho các trường hợp này chủ yếu là bù đắp các nguyên liệu bị thiếu để tăng tạo tế bào hồng cầu mới và phục hồi dự trữ nguyên liệu. Dược sĩ lâm sàng có thể phối hợp với bác sĩ trong việc lập kế hoạch điều trị, theo dõi điều trị cũng như tư vấn cho bệnh nhân nhằm góp phần nâng cao chất lượng điều trị.
 
@@ -5862,7 +5870,7 @@ Câu 1: C; Câu 2: C; Câu 3: A; Câu 4: D; Câu 5: C; Câu 6: C; Câu 7: A; Câ
 12. www.uptodate.com. Treatment of iron deficiency anemia in adults (Truy cập ngày 15/10/2022).
 13. www.uptodate.com. Treatment of vitamin B12 and folate deficiencies (Truy cập ngày 15/12/2022).
 
-# Bài 9. HUYẾT KHỐI TĨNH MẠCH
+## Bài 9. HUYẾT KHỐI TĨNH MẠCH
 
 ## MỤC TIÊU
 
@@ -5942,7 +5950,7 @@ Quá trình đông máu tiếp diễn nhờ cơ chế điều hòa ngược dư�
 
 Hình 9.3. Các yếu tố kích hoạt và yếu tố ức chế trong quá trình đông máu (theo DiPiro JT et al. Pharmacotherapy: a Pathophysiologic Approach. McGraw-Hill Education, 2023)
 
-## 2.2. Sinh lý bệnh huyết khối tĩnh mạch
+### 2.2. Sinh lý bệnh huyết khối tĩnh mạch
 
 Trong điều kiện bình thường, lớp tế bào nội mạc mạch máu ngăn cách các tác nhân kích hoạt đông máu ở mô (như collagen, yếu tố mô) với tiểu cầu và các yếu tố đông máu trong hệ tuần hoàn. Đồng thời, các tế bào này cũng tạo ra những chất ức chế kết tập tiểu cầu, ngăn chặn chuỗi phản ứng đông máu và thúc đẩy quá trình ly giải sợi fibrin. Chỉ khi lớp tế bào này bị tổn thương và làm lộ ra các tác nhân kích hoạt đông máu bên dưới, quá trình đông máu mới được kích hoạt (Hình 9.3).
 
@@ -5952,7 +5960,7 @@ Rối loạn tăng đông máu có thể do di truyền hoặc tự phát. Dạn
 
 Các trường hợp rối loạn tăng đông máu tự phát (không phải do di truyền), bệnh ung thư, sử dụng estrogen hoặc sự hiện diện của kháng thể kháng phospholipid có thể dẫn đến tình trạng này. Các nghiên cứu cho thấy ung thư có liên quan đến việc tăng hình thành huyết khối khi tế bào khối u bài tiết nhiều chất tiền đông máu, kích hoạt phản ứng đông máu. Bên cạnh đó, bệnh nhân ung thư thường có nồng độ protein C, protein S và antithrombin thấp. Các tế bào khối u có thể lợi dụng cơ chế đông máu để tăng sinh thêm mạch máu, di căn và làm giảm cơ chế miễn dịch của cơ thể. HKTM là một trong những nguyên nhân dẫn đến tử vong ở bệnh nhân ung thư. Một rối loạn khác có thể dẫn đến rối loạn tăng đông máu là sự hiện diện của kháng thể kháng phospholipid (như kháng thể chống đông lupus, kháng thể kháng cardiolipin, kháng thể kháng $\beta_2$-glycoprotein I). Kháng thể này tác động lên những protein gắn với phospholipid và cơ chế gây rối loạn tăng đông máu có thể do kích hoạt bổ thể, ức chế protein C và quá trình ly giải fibrin, kích hoạt tiểu cầu và làm tăng biểu hiện yếu tố mô. Các kháng thể này ít gặp trên người khỏe mạnh nhưng phổ biến hơn ở bệnh nhân bị bệnh tự miễn như lupus ban đỏ hệ thống, viêm ruột tự miễn.
 
-## 2.3. Yếu tố nguy cơ
+### 2.3. Yếu tố nguy cơ
 
 Có rất nhiều các yếu tố nguy cơ làm tăng HKTM (Bảng 9.1). Đa số các yếu tố này được phân vào ba nhóm chính (còn được gọi là tam giác Virchow) bao gồm: ứ trệ tuần hoàn (*blood stasis*), tổn thương mạch máu (*vascular injury*) và rối loạn tăng đông (*hypercoagulability*). Ngoài ra, tuổi cao và tiền sử bị HKTM trước đó cũng làm tăng nguy cơ bị HKTM. Bệnh nhân bị HKTM thường được xác định có nhiều hơn một yếu tố nguy cơ đi kèm.
 
@@ -5975,7 +5983,7 @@ Như đã giải thích ở phần 2.2, một vài bệnh lý di truyền hay m�
 
 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN
 
-## 3.1. Triệu chứng
+### 3.1. Triệu chứng
 
 Tuy huyết khối có thể hình thành trong bất kỳ nơi nào của tuần hoàn tĩnh mạch, hầu hết huyết khối ở các bệnh nhân nhập viện xảy ra trong tĩnh mạch vùng cẳng chân (thường ở một bên chân). Sau khi hình thành, hầu hết HKTM thường không có triệu chứng và từ từ được ly giải một cách tự nhiên. Các trường hợp có triệu chứng là do cản trở lưu thông tĩnh mạch nhiều, gây thuyên tắc hay gắn vào nội mô của mạch máu.
 Các triệu chứng của HKTMS hoặc TTP không đặc hiệu và rất khó phân biệt với các rối loạn khác (ví dụ: phù nề, ban đỏ). Các dấu hiệu cụ thể hơn của HKTMS là đau khi sờ, sưng chân (chu vi giữa bắp chân, đùi lệch nhau > 3 cm), cảm giác nặng nề, nóng da ở vùng có huyết khối và giãn tĩnh mạch nông. Dấu hiệu Homan (*Homan's sign*) là cảm giác khó chịu của bắp chân tăng khi gấp mặt mu vào cẳng chân (không nhạy, không đặc hiệu).
@@ -6002,9 +6010,9 @@ Các triệu chứng của HKTMS hoặc TTP không đặc hiệu và rất khó 
 
 *HKTMSCD: Huyết khối tĩnh mạch sâu chi dưới*
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
-### 3.2.1. Huyết khối tĩnh mạch sâu
+#### 3.2.1. Huyết khối tĩnh mạch sâu
 
 Đối với bệnh nhân nghi ngờ HKTMS, có thể tiến hành các bước sau:
 - Sàng lọc bằng thang điểm Wells: nếu điểm theo thang Wells của bệnh nhân $\ge 2$ thì có nguy cơ cao HKTMS, cần tiến hành các bước tiếp theo, nếu điểm $< 2$ thì xác suất HKTMS tương đối thấp ($< 15\%$) (Bảng 9.2).
@@ -6072,9 +6080,9 @@ Mục tiêu điều trị HKTM bao gồm:
 - Ngăn ngừa các biến chứng lâu dài như hội chứng sau thuyên tắc.
 - Giảm nguy cơ xuất huyết liên quan đến các việc sử dụng thuốc chống đông.
 
-## 4.2. Thuốc sử dụng trong phòng ngừa và điều trị huyết khối tĩnh mạch
+### 4.2. Thuốc sử dụng trong phòng ngừa và điều trị huyết khối tĩnh mạch
 
-### 4.2.1. Thuốc ức chế yếu tố Xa và ức chế trực tiếp thrombin
+#### 4.2.1. Thuốc ức chế yếu tố Xa và ức chế trực tiếp thrombin
 
 Thuốc chống đông trực tiếp đường uống (DOAC – *direct oral anticoagulant*) là được lựa chọn đầu tiên để chống đông lâu dài ở hầu hết bệnh nhân không mang thai, huyết động ổn định, không suy thận nặng hoặc ung thư. DOAC bao gồm các thuốc ức chế yếu tố Xa (apixaban, edoxaban, rivaroxaban) và thuốc ức chế trực tiếp thrombin (dabigatran).
 
@@ -6088,7 +6096,7 @@ Cần lưu ý những DOAC không phù hợp để điều trị TTP không ổn
 
 Các thuốc nhóm DOAC khá đắt tiền và hiện nay không có thuốc giải độc (ngoại trừ dabigatran) nhằm đảo ngược tác dụng chống đông máu ở những bệnh nhân bị chảy máu đe dọa tính mạng hoặc cần phẫu thuật khẩn cấp. Idarucizumab là một kháng thể đơn dòng được tạo ra từ dabigatran là thuốc giải độc hiệu quả cho dabigatran.
 
-### 4.2.2. Thuốc đối kháng vitamin K
+#### 4.2.2. Thuốc đối kháng vitamin K
 
 Thuốc đối kháng vitamin K (warfarin, acenocoumarol) là thuốc lựa chọn để chống đông ưu tiên cho những bệnh nhân không dùng được thuốc ức chế yếu tố Xa, thuốc ức chế trực tiếp thrombin và những bệnh nhân suy thận nặng.
 
@@ -6096,7 +6104,7 @@ Thuốc đối kháng vitamin K (warfarin, acenocoumarol) là thuốc lựa ch�
 
 **Acenocoumarol**: sử dụng trong điều trị HKTMS, TTP và dự phòng tái phát khi thay thế tiếp cho heparin; dự phòng HKTM, TTP trong phẫu thuật khớp háng. Bệnh nhân dùng các thuốc kháng vitamin K cần được thông báo về các tương tác thuốc có thể xảy ra, bao gồm các tương tác với thực phẩm (cần duy trì ổn định lượng vitamin K cung cấp, thay đổi lượng vitamin K cung cấp ảnh hưởng đến quá trình đông máu). Cần chú ý đặc biệt với các thực phẩm chứa nhiều vitamin K.
 
-## 4.2.3. Heparin
+#### 4.2.3. Heparin
 
 **Heparin trọng lượng phân tử thấp (Low molecular weight heparin - LMWH)**
 LMWH tiêm dưới da là một lựa chọn ưu tiên cho HKTMS trong thời kỳ mang thai và cho những bệnh nhân ung thư. LMWH chống chỉ định ở những bệnh nhân suy thận nặng ($CrCl < 30\text{ mL/phút}$).
@@ -6137,7 +6145,7 @@ SC: tiêm dưới da
 
 Theo nguyên tắc chung, thuốc uống thường thuận tiện hơn thuốc tiêm. Đối với hầu hết bệnh nhân không mang thai, không bị suy thận nặng hoặc ung thư đang hoạt động, hiện nay thường được chỉ định DOAC: rivaroxaban, apixaban, edoxaban hoặc dabigatran.
 
-## 4.2.4. Thuốc đảo ngược tác dụng chống đông
+#### 4.2.4. Thuốc đảo ngược tác dụng chống đông
 
 Sử dụng các thuốc chống đông làm tăng nguy cơ chảy máu; vì vậy, cần đánh giá nguy cơ chảy máu và theo dõi trong suốt quá trình dùng thuốc. Nếu tình trạng chảy máu xảy ra, cần ngưng ngay thuốc chống đông, xác định thời gian và liều dùng cuối cùng. Thuốc đảo ngược chống đông thường xem xét cho phần lớn bệnh nhân chảy máu nặng.
 
@@ -6145,7 +6153,7 @@ Sử dụng các thuốc chống đông làm tăng nguy cơ chảy máu; vì v�
 2. Chảy máu do heparin: Protamin sulfat đối kháng với tác dụng của UFH và LMWH.
 3. Chảy máu do DOAC: Idarucizumab là thuốc đối kháng thuốc ức chế trực tiếp thrombin (IIa); andexanet alpha hoặc PCC dùng đối kháng thuốc ức chế yếu tố Xa.
 
-## 4.3. Phòng ngừa
+### 4.3. Phòng ngừa
 
 Theo khuyến cáo của Hội Tim mạch học Việt Nam (2022), chiến lược chung trong dự phòng HKTM bao gồm 4 bước sau:
 1. Đánh giá nguy cơ HKTM của tất cả các bệnh nhân nhập viện dựa vào các yếu tố nguy cơ nền và tình trạng của bệnh nhân.
@@ -6153,13 +6161,13 @@ Theo khuyến cáo của Hội Tim mạch học Việt Nam (2022), chiến lư�
 3. Tổng hợp nguy cơ, cân nhắc lợi ích của việc dự phòng và nguy cơ chảy máu khi phải dùng thuốc chống đông, đặc biệt chú ý đến chức năng thận và bệnh nhân cao tuổi.
 4. Lựa chọn biện pháp dự phòng và thời gian dự phòng phù hợp.
 
-### 4.3.1. Phòng ngừa không dùng thuốc
+#### 4.3.1. Phòng ngừa không dùng thuốc
 
 **Biện pháp cơ học**
 *Máy bơm hơi áp lực ngắt quãng (Intermittent pneumatic compression - IPC)*, tất/băng chun áp lực y khoa (áp lực 16-20 mmHg)
 Theo khuyến cáo của Hội Tim mạch học Việt Nam (2022), biện pháp này được chỉ định cho bệnh nhân cần dự phòng thuyên tắc HKTM nhưng nguy cơ chảy máu cao (xem phần 4.3.2), hoặc chống chỉ định dùng chống đông. Cần phối hợp hoặc chuyển sang các biện pháp sử dụng thuốc ngay khi nguy cơ chảy máu giảm.
 
-### 4.3.2. Phòng ngừa dùng thuốc
+#### 4.3.2. Phòng ngừa dùng thuốc
 
 **Bệnh nhân nội khoa**
 Tất cả bệnh nhân nội khoa (không phẫu thuật) điều trị nội trú cần được đánh giá nguy cơ HKTM cũng như nguy cơ chảy máu nếu sử dụng thuốc phòng ngừa HKTM. Có thể căn cứ vào điểm đánh giá nguy cơ theo thang Padua (*Padua Prediction Score, PPS*) để quyết định sử dụng thuốc trong dự phòng (Bảng 9.5). Tất cả bệnh nhân được chuyển vào khoa hồi sức tích cực (ICU) được xem là có nguy cơ cao bị HKTM và cần dùng thuốc hoặc biện pháp cơ học để phòng ngừa. Việc đánh giá nguy cơ HKTM cần thực hiện trong vòng 24 giờ từ khi nhập viện và sau mỗi 48-72 giờ nằm viện hoặc khi bệnh nhân có thay đổi tình trạng lâm sàng. Với bệnh nhân nhập ICU hoặc bị đột quỵ cấp, cần đánh giá nguy cơ ngay khi vào trong khoa điều trị, sau đó đánh giá tiếp mỗi ngày, thậm chí thường xuyên hơn mỗi khi thay đổi tình trạng lâm sàng.
@@ -6236,9 +6244,9 @@ Tất cả bệnh nhân ngoại khoa (không phải phẫu thuật chấn thươ
 
 Đối với bệnh nhân ngoại khoa có phẫu thuật chấn thương chỉnh hình, nguy cơ HKTM là cao nhất trong tất cả các chuyên khoa phẫu thuật. Dù vậy, các bệnh nhân này cũng nên được đánh giá nguy cơ HKTM sau phẫu thuật và nguy cơ chảy máu trước khi tiến hành phẫu thuật nhằm lựa chọn phương pháp dự phòng theo từng cá thể. Về nguyên tắc chung, Hội Tim mạch học Việt Nam (2022) khuyến cáo dự phòng HKTM cho bệnh nhân thay khớp háng hoặc khớp gối hoặc phẫu thuật gãy xương chậu/hông/đùi bằng cách kết hợp phương pháp cơ học với LMWH (như enoxaparin) hoặc DOAC (như rivaroxaban, apixaban, dabigatran). Aspirin 75-100 mg/ngày có thể được phối hợp trong một số trường hợp đặc biệt.
 
-## 4.4. Điều trị huyết khối tĩnh mạch
+### 4.4. Điều trị huyết khối tĩnh mạch
 
-### 4.4.1. Điều trị không dùng thuốc
+#### 4.4.1. Điều trị không dùng thuốc
 
 Vận động sớm: bệnh nhân được khuyến khích ngồi dậy và vận động sớm ngay từ ngày đầu tiên sau khi có HKTMS sau khi được quấn băng chun hoặc đeo tất áp lực y khoa.
 
@@ -6246,7 +6254,7 @@ Vận động sớm: bệnh nhân được khuyến khích ngồi dậy và vậ
 
 Lưới lọc tĩnh mạch chủ dưới có thể giúp ngăn cản bớt huyết khối chi dưới cho những bệnh nhân HKTMS ở chi dưới gây TTP. Lưới lọc tĩnh mạch chủ dưới được sử dụng cho các bệnh nhân chống chỉ định với thuốc chống đông (mới phẫu thuật gần đây, đang xuất huyết...) hoặc ở những bệnh nhân bị HKTMS tái phát mặc dù có thuốc chống đông. Nên chọn dạng lưới có thể tháo rời, lấy ra được vì bản thân việc sử dụng lưới lọc cũng có thể gây ra khá nhiều biến chứng (ví dụ: tắc nghẽn bởi cục máu đông).
 
-### 4.4.2. Điều trị dùng thuốc
+#### 4.4.2. Điều trị dùng thuốc
 
 *Điều trị trong pha cấp*
 
@@ -6297,7 +6305,7 @@ Tất cả bệnh nhân thuyên tắc HKTM được khuyến cáo duy trì đi�
 *Điều trị trong pha kéo dài*
 Chi định điều trị chống đông duy trì kéo dài cho các bệnh nhân bị HKTMS (Bảng 9.10). Thời gian điều trị duy trì kéo dài cần được cá thể hóa dựa vào đánh giá định kỳ và cân nhắc giữa nguy cơ tái phát và nguy cơ chảy máu. Thời gian điều trị có thể kéo dài tùy theo đặc điểm bệnh nhân như thuyên tắc HKTM có yếu tố thúc đẩy (như ung thư) nên điều trị khoảng 6 tháng hay thuyên tắc HKTM tái phát, không rõ yếu tố thúc đẩy nên điều trị kéo dài (không hạn định).
 
-**Bảng 9.10.** Khuyến cáo về thời gian sử dụng thuốc chống đông  
+**Bảng 9.10.** Khuyến cáo về thời gian sử dụng thuốc chống đông
 (Hội Tim mạch học Việt Nam 2022)
 
 | Khuyến cáo | Nhóm | Mức chứng cứ |
@@ -6316,7 +6324,7 @@ Chi định điều trị chống đông duy trì kéo dài cho các bệnh nhâ
 | Khuyến cáo điều trị chống đông tối thiểu 3 tháng ở bệnh nhân ung thư bị huyết khối trong ống thông (*catheter*) ngầm và tiếp tục kéo dài nếu vẫn duy trì ống thông | I | C |
 | Khuyến cáo sử dụng LMWH để điều trị thuyên tắc HKTM ở phụ nữ có thai ít nhất trong 3 tháng đầu thai kỳ và trong 6 tuần đầu sau khi sinh con | I | B |
 
-*Nhóm I: khuyến cáo; Nhóm IIa: nên cân nhắc/xem xét; Nhóm IIb: có thể cân nhắc/xem xét*  
+*Nhóm I: khuyến cáo; Nhóm IIa: nên cân nhắc/xem xét; Nhóm IIb: có thể cân nhắc/xem xét*
 *Mức chứng cứ giảm dần theo thứ tự sau: A > B > C*
 
 Hình 9.7 và Hình 9.8 trình bày lưu đồ ra quyết định trong điều trị HKTMS chi dưới ở đoạn gần và đoạn xa.
@@ -6480,7 +6488,7 @@ Giáo dục bệnh nhân về mục đích trị liệu và tầm quan trọng c
 Lưu ý hướng dẫn cho bệnh nhân về tương tác thuốc-thuốc, thuốc-thực phẩm đối với từng bệnh nhân dựa trên các đặc điểm đã khảo sát và đánh giá trên. Hướng dẫn bệnh nhân về chế độ ăn cung cấp lượng vitamin K ổn định nếu sử dụng các thuốc kháng vitamin K.
 Dặn dò bệnh nhân và hỗ trợ về lịch trình theo dõi (ví dụ: xét nghiệm INR, nguy cơ chảy máu, thời gian đánh giá trị liệu).
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Dặn dò bệnh nhân cũng như người chăm sóc về việc khám định kỳ để đánh giá nguy cơ và hiệu quả sử dụng thuốc.
 Định kỳ đánh giá lại sự tuân thủ điều trị của bệnh nhân, các thuốc sử dụng đồng thời để sàng lọc các tương tác thuốc; thói quen ăn uống để sàng lọc các tương tác với thức ăn và thuốc.
@@ -6499,7 +6507,7 @@ Huyết khối tĩnh mạch là một bệnh lý ảnh hưởng tính mạng v�
 > 5. Thời gian điều trị đối với bệnh nhân HKTMS cấp tính phải được xác định theo cá nhân tùy theo sự hiện diện hoặc không có các yếu tố nguy cơ thúc đẩy.
 > 6. Cần theo dõi và tư vấn cho bệnh nhân các tác dụng không mong muốn của các thuốc chống đông.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Bệnh nhân N., nữ, 36 tuổi, nhập viện vì sưng đau chân phải. N. được chẩn đoán huyết khối tĩnh mạch sâu. Khi khai thác thông tin bệnh nhân, N. cho biết thường hay uống rượu mỗi tuần với bạn, hút thuốc lá 1 gói/ngày. N. có khai dùng thuốc ngừa thai Marvelon® thường xuyên và từng sử dụng ma túy (heroin) vài lần với bạn. Dựa vào thông tin đã biết, yếu tố nào được xem là yếu tố nguy cơ chính của HKTM ở bệnh nhân này?
 - A. Giới tính nữ
@@ -6556,16 +6564,16 @@ Huyết khối tĩnh mạch là một bệnh lý ảnh hưởng tính mạng v�
 - D. Ngừng điều trị bằng heparin và chờ kết quả xét nghiệm để đưa ra quyết định điều trị
 
 10. Câu nào sau đây có thể là câu thích hợp nhất để điền vào câu: “Warfarin có thể được bắt đầu một cách an toàn ở một bệnh nhân được xác nhận giảm tiểu cầu do heparin (HIT)...”?
-- A. ...sau khi bệnh nhân đã được ổn định trên một thuốc chống đông máu thích hợp
-- B. ...ngay lập tức, với điều kiện chẩn đoán được xác nhận bằng xét nghiệm nhạy cảm trong phòng thí nghiệm
-- C. ...khi số lượng tiểu cầu trở lại gần bình thường hoặc bình thường
-- D. ...là không đúng, vì không được sử dụng warfarin cho bệnh nhân bị HIT hoặc có tiền sử HIT
+- A....sau khi bệnh nhân đã được ổn định trên một thuốc chống đông máu thích hợp
+- B....ngay lập tức, với điều kiện chẩn đoán được xác nhận bằng xét nghiệm nhạy cảm trong phòng thí nghiệm
+- C....khi số lượng tiểu cầu trở lại gần bình thường hoặc bình thường
+- D....là không đúng, vì không được sử dụng warfarin cho bệnh nhân bị HIT hoặc có tiền sử HIT
 
 ## ĐÁP ÁN
 
 *Câu 1: C; Câu 2: C; Câu 3: B; Câu 4: A; Câu 5: B, Câu 6: B; Câu 7: D; Câu 8: D; Câu 9: C, Câu 10: A.*
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 
 1. Bộ Y tế. Quyết định số 250/QĐ-BYT ngày 28/01/2022 về việc ban hành Hướng dẫn chẩn đoán và điều trị COVID-19. 2022.
 2. Bui MH, Le QC, Duong DH, et al. Economic burden of venous thromboembolism in surgical patients: A propensity score analysis from the national claims database in Vietnam. *PLOS ONE*. 2020;15(4): e0231411.
@@ -6580,7 +6588,7 @@ Huyết khối tĩnh mạch là một bệnh lý ảnh hưởng tính mạng v�
 11. Lip GYH, Hul RD. Overview of the treatment of lower extremity deep vein thrombosis (DVT). **https://www.uptodate.com** (Truy cập ngày 05/01/2023)
 12. Ortel TL, Neumann I, Ageno W et al,, American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism, *Blood Adv*. 2020; 4 (19): 4693–4738.
 
-# Chương 4. HÔ HẤP
+## Chương 4. HÔ HẤP
 
 [Hình: Giải phẫu hệ hô hấp: khí quản, phế quản chính và hai lá phổi]
 
@@ -6633,7 +6641,7 @@ HPQ có nhiều kiểu hình (*asthma phenotype*), một số kiểu hình thư�
 
 **Hình 10.1.** Viêm đường dẫn khí gây tăng đáp ứng đường dẫn khí và triệu chứng ở bệnh nhân hen (*Theo Barnes PJ. Asthma. In: Kasper DL, Hauser SL, Jameson JL, et al., eds. Harrison's Principles of Internal Medicine. 20 edition; New York: McGraw-Hill Education, 2018*)
 
-## 2.2. Sinh lý bệnh hen phế quản
+### 2.2. Sinh lý bệnh hen phế quản
 
 Cơ chế bệnh sinh của hen rất phức tạp, với 2 đặc điểm chính là tình trạng viêm và tăng tính đáp ứng đường dẫn khí (Hình 10.1 và Hình 10.2).
 
@@ -6662,7 +6670,7 @@ dưỡng bào, đại thực bào di chuyển đến đường thở, dẫn đ�
 - Màng đáy
 - Tái cấu trúc đường dẫn khí
 
-## 2.3. Nguyên nhân và yếu tố nguy cơ của hen phế quản
+### 2.3. Nguyên nhân và yếu tố nguy cơ của hen phế quản
 
 Nguyên nhân gây HPQ vẫn chưa được hiểu rõ và đầy đủ. Các nghiên cứu dịch tễ cho thấy có sự tương tác giữa các yếu tố môi trường và yếu tố gen - di truyền trong sự hình thành HPQ, trong đó yếu tố di truyền đóng góp đến 60-80%.
 
@@ -6695,7 +6703,7 @@ Hen phế quản là bệnh có nhiều biến thể (không đồng nhất), th
 Thời điểm xuất hiện các triệu chứng trên thường là ban đêm, theo mùa hoặc sau một số kích thích (cảm cúm, gắng sức, thay đổi thời tiết, khói bụi). Bệnh nhân thường có tiền sử viêm mũi dị ứng, viêm kết mạc dị ứng, dị ứng thuốc hoặc thức ăn. Tiền sử gia đình có thể có người mắc hen và/hoặc các bệnh dị ứng. Cần lưu ý một số bệnh lý khác cũng có triệu chứng giống HPQ như bệnh phổi tắc nghẽn mạn tính (*Chronic obstructive pulmonary disease*, COPD), giãn phế quản, viêm phế quản co thắt.
 Cần phân biệt triệu chứng HPQ với đợt cấp HPQ. Đợt cấp HPQ là sự xuất hiện nặng lên của các triệu chứng khó thở, ho, khò khè, nặng ngực và giảm chức năng phổi so với trạng thái thường ngày của bệnh nhân. Đợt cấp có thể xảy ra ở bệnh nhân đã được chẩn đoán hen hoặc đôi khi như là biểu hiện đầu tiên của hen.
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Chẩn đoán HPQ nên được xác định ngay từ lần khám đầu tiên vì các triệu chứng của HPQ có thể tự cải thiện hoặc giảm đi nhờ điều trị. Khi bệnh nhân đã được điều trị kiểm soát thì khó để xác định chẩn đoán HPQ. Lúc này, quy trình chẩn đoán phụ thuộc vào triệu chứng và chức năng phổi của bệnh nhân. Trong một số trường hợp, có thể cần phải tăng hoặc giảm liều của thuốc kiểm soát hen hoặc hạ bậc điều trị để chẩn đoán xác định. Nếu không thể chẩn đoán xác định, cần chuyển gửi bệnh nhân đến chuyên khoa.
 Các bước chẩn đoán HPQ theo Tổ chức Sáng kiến Toàn cầu về Hen phế quản năm 2022 (*The Global Initiative for Asthma* - GINA) cho bệnh nhân đang không điều trị kiểm soát được trình bày trong Hình 10.4.
@@ -6785,7 +6793,7 @@ Bảng 10.3. Các biện pháp không dùng thuốc trong điều trị HPQ theo
 | Thời tiết | Tránh các hoạt động ngoài trời trong điều kiện thời tiết không thuận lợi (lạnh, khô) hoặc ô nhiễm không khí<br>Tránh môi trường ô nhiễm trong các đợt bị nhiễm virus<br>Che mũi và miệng bằng khăn quàng vào những ngày trời lạnh hoặc có gió |
 | Dị nguyên bên ngoài | Tránh các dị nguyên bên ngoài (phấn hoa, bụi, không khí ô nhiễm) bằng cách đóng cửa, sử dụng máy lọc không khí |
 
-## 4.3. Điều trị dùng thuốc
+### 4.3. Điều trị dùng thuốc
 
 Các thuốc điều trị HPQ được chia làm 3 loại chính (Bảng 10.4), bao gồm:
 
@@ -6899,7 +6907,7 @@ Omalizumab là một lựa chọn thêm vào cho bệnh nhân từ 6 tuổi tr�
 Các thuốc kháng interleukin 5, kháng thụ thể interleukin 4 và interleukin 5
 Các kháng thể đơn dòng như mepolizumab, reslizumab, benralizumab, dupilumab có thể được thêm vào trong liệu pháp điều trị kiểm soát cho bệnh nhân HPQ nặng, có tăng bạch cầu ưa acid, không kiểm soát được với corticosteroid (ICS liều trung bình/cao và/hoặc OCS) và LABA hoặc thuốc kiểm soát khác. Các kháng thể đơn dòng (bao gồm cả omalizumab) khá đắt tiền, do đó chỉ nên được cân nhắc sau khi đã đánh giá kỹ các nguyên nhân gây mất kiểm soát HPQ như kỹ thuật hít thuốc chưa đúng hay bệnh nhân kém tuân thủ dùng thuốc. ADR của những thuốc này chủ yếu là các phản ứng tại vị trí tiêm.
 
-## 4.4. Phác đồ điều trị
+### 4.4. Phác đồ điều trị
 
 Phạm vi của bài này tập trung vào điều trị kiểm soát triệu chứng HPQ và giảm thiểu nguy cơ. Điều trị đợt cấp HPQ được trình bày cụ thể trong Hướng dẫn điều trị HPQ của Bộ Y tế 2020 và GINA 2022 (Phần đọc thêm).
 
@@ -6933,14 +6941,14 @@ Chú thích: HDM SLIT (house dust mite sublingual immunotherapy): liệu pháp m
 
 Trong Hình 10.6 và 10.7, thuốc kiểm soát hen ưu tiên là thuốc được khuyến cáo cho phần lớn bệnh nhân hen vì đã được chứng minh hiệu quả trong kiểm soát triệu chứng và giảm nguy cơ đợt cấp qua các thử nghiệm lâm sàng. Tuy nhiên, việc lựa chọn thuốc kiểm soát hen nào cho từng bệnh nhân còn phải xem xét các yếu tố khác như: thuốc có sẵn, giá thành, khả năng sử dụng bình hít tương ứng, khả năng tuân thủ điều trị với thuốc đó, khả năng đáp ứng với thuốc và ý kiến của bệnh nhân.
 
-## 4.4.1. Lựa chọn liệu pháp điều trị khởi đầu
+#### 4.4.1. Lựa chọn liệu pháp điều trị khởi đầu
 
 Sau khi chẩn đoán HPQ, tất cả bệnh nhân cần được chỉ định liệu pháp điều trị kiểm soát có ICS càng sớm càng tốt để đạt hiệu quả điều trị tốt nhất (giảm nguy cơ đợt cấp và đạt được kiểm soát hen tốt). GINA không còn khuyến cáo dùng SABA một mình (*SABA alone, SABA - only treatment*) trong điều trị hen nhẹ ở người lớn và trẻ em. Mặc dù
 
 Các thuốc kháng interleukin 5, kháng thụ thể interleukin 4 và interleukin 5
 Các kháng thể đơn dòng như mepolizumab, reslizumab, benralizumab, dupilumab có thể được thêm vào trong liệu pháp điều trị kiểm soát cho bệnh nhân HPQ nặng, có tăng bạch cầu ưa acid, không kiểm soát được với corticosteroid (ICS liều trung bình/cao và/hoặc OCS) và LABA hoặc thuốc kiểm soát khác. Các kháng thể đơn dòng (bao gồm cả omalizumab) khá đắt tiền, do đó chỉ nên được cân nhắc sau khi đã đánh giá kỹ các nguyên nhân gây mất kiểm soát HPQ như kỹ thuật hít thuốc chưa đúng hay bệnh nhân kém tuân thủ dùng thuốc. ADR của những thuốc này chủ yếu là các phản ứng tại vị trí tiêm.
 
-## 4.4. Phác đồ điều trị
+### 4.4. Phác đồ điều trị
 
 Phạm vi của bài này tập trung vào điều trị kiểm soát triệu chứng HPQ và giảm thiểu nguy cơ. Điều trị đợt cấp HPQ được trình bày cụ thể trong Hướng dẫn điều trị HPQ của Bộ Y tế 2020 và GINA 2022 (Phần đọc thêm).
 
@@ -6980,7 +6988,7 @@ Chú thích: HDM SLIT (house dust mite sublingual immunotherapy): liệu pháp m
 
 Trong Hình 10.6 và 10.7, thuốc kiểm soát hen ưu tiên là thuốc được khuyến cáo cho phần lớn bệnh nhân hen vì đã được chứng minh hiệu quả trong kiểm soát triệu chứng và giảm nguy cơ đợt cấp qua các thử nghiệm lâm sàng. Tuy nhiên, việc lựa chọn thuốc kiểm soát hen nào cho từng bệnh nhân còn phải xem xét các yếu tố khác như: thuốc có sẵn, giá thành, khả năng sử dụng bình hít tương ứng, khả năng tuân thủ điều trị với thuốc đó, khả năng đáp ứng với thuốc và ý kiến của bệnh nhân.
 
-## 4.4.1. Lựa chọn liệu pháp điều trị khởi đầu
+#### 4.4.1. Lựa chọn liệu pháp điều trị khởi đầu
 
 Sau khi chẩn đoán HPQ, tất cả bệnh nhân cần được chỉ định liệu pháp điều trị kiểm soát có ICS càng sớm càng tốt để đạt hiệu quả điều trị tốt nhất (giảm nguy cơ đợt cấp và đạt được kiểm soát hen tốt). GINA không còn khuyến cáo dùng SABA một mình (*SABA alone, SABA - only treatment*) trong điều trị hen nhẹ ở người lớn và trẻ em. Mặc dù
 
@@ -7007,7 +7015,7 @@ Cân nhắc các yếu tố ảnh hưởng đến sự lựa chọn một liệu
 - Lên kế hoạch tái khám.
 Sau khi đã bắt đầu điều trị kiểm soát, cần đánh giá đáp ứng của bệnh nhân sau 2-3 tháng hoặc sớm hơn và điều chỉnh nếu cần (tăng bậc, hạ bậc). Phần lớn bệnh nhân sẽ có cải thiện triệu chứng trong vòng vài ngày sau khi bắt đầu điều trị kiểm soát, nhưng đáp ứng tối đa có khi cần đến 3-4 tháng.
 
-## 4.4.2. Đánh giá bệnh nhân và đánh giá điều trị
+#### 4.4.2. Đánh giá bệnh nhân và đánh giá điều trị
 
 ### Thời điểm đánh giá
 Ở thời điểm khám lần đầu, bác sĩ cần đánh giá kỹ lưỡng bệnh nhân và tình trạng bệnh trước khi đưa ra lựa chọn điều trị khởi đầu. Sau khi bắt đầu điều trị, tần suất tái khám phụ thuộc vào mức độ kiểm soát hen, đáp ứng với điều trị, mức độ tuân thủ điều trị và khả năng tự quản lý bệnh của bệnh nhân. Tối ưu nhất là tái khám tại thời điểm 1-3 tháng sau khi bắt đầu điều trị và mỗi 3-12 tháng sau đó. Nếu có đợt cấp thì nên tái khám trong vòng 1 tuần sau khi xuất viện. Tất cả nhân viên y tế đều nên tham gia vào quá trình đánh giá HPQ cho bệnh nhân ở mỗi lần tái khám, kể cả tái khám không phải do hen.
@@ -7072,7 +7080,7 @@ Mức độ nặng của hen được đánh giá hồi cứu từ mức điều
 - Hen nặng là tình trạng hen cần điều trị ở bậc 4 hoặc 5 để duy trì sự kiểm soát hoặc là tình trạng hen không kiểm soát được dù đã điều trị ở bậc 4 hoặc bậc 5
 GINA khuyến cáo tránh dùng “hen nhẹ” khi giao tiếp với bệnh nhân vì có thể khiến bệnh nhân hiểu sai và chủ quan trong điều trị. Một điều quan trọng là cần phân biệt giữa hen nặng và hen không kiểm soát. So với hen nặng thì hen không kiểm soát là nguyên nhân thường gặp hơn trong việc gây ra các triệu chứng hen dai dẳng và các đợt cấp. Hen không kiểm soát có thể gặp ở bất kỳ bậc điều trị nào và dễ được cải thiện hơn so với hen nặng.
 
-## 4.4.3. Điều chỉnh điều trị
+#### 4.4.3. Điều chỉnh điều trị
 Hen là một bệnh thay đổi theo thời gian nên việc điều chỉnh điều trị là cần thiết.
 ### Tăng bậc điều trị
 Tăng bậc dài hạn *(trong ít nhất 2-3 tháng)*: hầu hết bệnh nhân đạt đáp ứng mong muốn với ICS liều thấp nhưng có một số vẫn không kiểm soát được hen (vẫn có triệu chứng và/hoặc đợt cấp) dù đã tuân thủ tốt và hít thuốc đúng kỹ thuật với thuốc kiểm soát hen trong 2-3 tháng. Những bệnh nhân này có thể cần phải tăng cường độ liệu pháp kiểm soát (tăng bậc điều trị). Cần đánh giác các yếu tố sau trước khi tăng bậc dài hạn:
@@ -7129,7 +7137,7 @@ Một số lưu ý trước khi hạ bậc:
 | | | Chuyển sang ICS liều thấp dùng khi sử dụng SABA |
 | | ICS liều thấp hoặc montelukast | Chuyển sang ICS liều thấp-formoterol dùng khi cần |
 
-### 4.4.4. Quản lý các yếu tố nguy cơ khác
+#### 4.4.4. Quản lý các yếu tố nguy cơ khác
 
 **Giảm nguy cơ đợt cấp**
 Bên cạnh tối ưu hóa liệu pháp điều trị bằng thuốc, nhân viên y tế cần nhận diện các yếu tố nguy cơ của đợt cấp mà có thể thay đổi được ở bệnh nhân để có biện pháp điều chỉnh phù hợp (Bảng 10.9).
@@ -7153,7 +7161,7 @@ Bên cạnh tối ưu hóa liệu pháp điều trị bằng thuốc, nhân viê
 - Dặn dò bệnh nhân súc họng kỹ và nhổ bỏ sau khi hít ICS.
 - Dùng liều thấp nhất có hiệu quả (kiểm soát triệu chứng + giảm thiểu nguy cơ đợt cấp): xem xét hạ bậc sau khi đạt mức kiểm soát hen tốt trong ít nhất 3 tháng liên tục.
 
-## 4.5. Các liệu pháp điều trị khác
+### 4.5. Các liệu pháp điều trị khác
 
 **Liệu pháp miễn dịch đặc hiệu với dị nguyên (*allergen-specific immunotherapy*)**
 Liệu pháp miễn dịch có thể là một lựa chọn điều trị khi dị ứng đóng vai trò nổi trội trong hen, bao gồm hen kết hợp với viêm mũi - kết mạc dị ứng (*allergic rhinoconjunctivitis*). Hiện có 2 phương pháp được sử dụng là liệu pháp miễn dịch đặc hiệu dưới da (*subcutaneous immunotherapy*, SCIT) và liệu pháp miễn dịch đặc hiệu dưới lưỡi (*sublingual immunotherapy*, SLIT). Theo hướng dẫn của GINA 2022, cân nhắc phối hợp thêm SLIT ở người bệnh hen người lớn có mắc kèm viêm mũi dị ứng và mẫn cảm với mạt bụi nhà với triệu chứng hen dai dẳng dù đã được điều trị kiểm soát với ICS liều thấp-trung bình và $FEV1 > 70\%$ so với dự đoán.
@@ -7164,7 +7172,7 @@ GINA 2022 khuyến cáo các bệnh nhân hen mức độ trung bình - nặng n
 **Vitamin D**
 Bổ sung Vitamin D ở bệnh nhân hen có nồng độ $25(OH)D$ nền $< 25\text{ nmol/L}$ có thể giúp giảm tỷ lệ đợt hen cấp cần điều trị với OCS.
 
-## 4.6. Chỉ định chuyển tuyến trên để khám chuyên khoa
+### 4.6. Chỉ định chuyển tuyến trên để khám chuyên khoa
 
 Theo GINA và Bộ Y tế 2020, phần lớn bệnh nhân hen có thể được quản lý và điều trị tại y tế cơ sở tại tỉnh. Tuy nhiên, một số trường hợp sau có thể xem xét chuyển tuyến trên để được chẩn đoán và/hoặc điều trị:
 - Khó chẩn đoán xác định hen
@@ -7213,7 +7221,7 @@ Tư vấn cho bệnh nhân về tầm quan trọng của thuốc điều trị v
 
 Lưu ý bệnh nhân về cách súc miệng khi sử dụng bình xịt ICS, xử trí khi bệnh nhân có nhiễm nấm *Candida*.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Nhắc nhở bệnh nhân khám định kỳ và đánh giá:
 - Sự tuân thủ dùng thuốc
@@ -7222,7 +7230,7 @@ Nhắc nhở bệnh nhân khám định kỳ và đánh giá:
 
 Hỗ trợ bác sĩ đánh giá mức kiểm soát triệu chứng hen.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 Hen phế quản là một bệnh lý phức tạp đặc trưng bởi tình trạng viêm mạn tính đường dẫn khí, phản ứng quá mức của phế quản với một loạt tác nhân kích ứng gây co thắt phế quản và sản xuất chất nhầy quá mức. Mục tiêu của điều trị hen là đạt mức kiểm soát hen tốt, giúp bình thường hóa các hoạt động thường ngày của bệnh nhân và ngăn ngừa những kết cục bất lợi liên quan đến hen. Để đạt được mục tiêu này, cần phối hợp biện pháp dùng thuốc và biện pháp không dùng thuốc. Bên cạnh đó, mối quan hệ chặt chẽ giữa bệnh nhân và nhân viên y tế, sự tuân thủ dùng thuốc và kỹ thuật hít thuốc đúng cũng đóng vai trò hết sức quan trọng. Dược sĩ có nhiều vai trò trong quản lý và điều trị hen phế quản như tư vấn về việc phòng cơn hen qua việc hạn chế tiếp xúc với các tác nhân gây kích ứng, gây khởi phát cơn hen; tư vấn cải thiện tuân thủ dùng thuốc và sử dụng bình hít đúng cách cũng như tư vấn cách hạn chế tác dụng không mong muốn của thuốc điều trị.
 
@@ -7234,7 +7242,7 @@ Hen phế quản là một bệnh lý phức tạp đặc trưng bởi tình tr�
 > 5. Cần theo dõi và đánh giá bệnh nhân thường xuyên, tư vấn cách sử dụng thuốc, đặc biệt là các dụng cụ hít.
 > 6. Cần có sự phối hợp chủ động và tích cực giữa bệnh nhân và nhân viên y tế trong điều trị hen phế quản.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Thuốc nào sau đây là thuốc kháng cholinergic?
 - A. Formoterol
@@ -7319,15 +7327,15 @@ gây bệnh. Tiếp xúc với phân tử và khí độc từ môi trường d�
 - Các bất thường kiểu gen gây mất cân bằng các protease và antiprotease cũng là những yếu tố quan trọng trong sinh bệnh học của COPD, nhất là ở những bệnh nhân thiếu alpha-1 antitrypsin.
 - Hen cũng là một yếu tố nguy cơ của COPD.
 
-## 2.2. Sinh lý bệnh COPD
+### 2.2. Sinh lý bệnh COPD
 
 Tiếp xúc với các khí độc hại (khói thuốc lá, ô nhiễm không khí) là nguy cơ gây viêm mạn tính và làm tăng stress oxy hóa trên đường hô hấp. Ngoài ra, sự mất cân bằng giữa protease và antiprotease trong phổi cũng yếu tố là quan trọng trong cơ chế bệnh sinh của COPD.
 Viêm đường hô hấp thường gặp ở tất cả những người hút thuốc, tuy vậy, không phải tất cả những người hút thuốc đều bị COPD. Tình trạng viêm trong COPD khác với hen, do đó việc sử dụng và đáp ứng với thuốc chống viêm là khác nhau. Viêm trong COPD đặc trưng qua trung gian bạch cầu ái toan và tế bào mast. Một số bệnh nhân COPD cũng tăng bạch cầu ái toan, thường gặp với nhóm có kiểu hình chồng lấp hen, nên đáp ứng tốt hơn với thuốc giãn phế quản và corticosteroid. Trong COPD, các tế bào viêm chủ yếu là bạch cầu đa nhân trung tính, đại thực bào và tế bào lympho T CD8+. Các tế bào viêm kích hoạt giải phóng các chất trung gian (ví dụ: interleukin-1, interleukin-8, TNF-$\alpha$) và tiết ra các protease (ví dụ: elastase, proteinase-3, matrix metallicoproteinase-9) làm mất cân bằng protease-antiprotease, phá hủy cấu trúc nhu mô phổi.
 Stress oxy hóa xảy ra do tiếp xúc với khói làm gia tăng bạch cầu trung tính và đại thực bào. Stress oxy hóa thúc đẩy viêm và góp phần vào sự mất cân bằng protease-antiprotease bằng cách giảm hoạt động antiprotease. Ngoài ra, chất oxy hóa còn có thể gây co cơ trơn đường hô hấp.
 
-# 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN
+## 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN
 
-## 3.1. Triệu chứng
+### 3.1. Triệu chứng
 
 Ba triệu chứng chính của COPD:
 - Khó thở (*dyspnea*): khó thở ngày càng nặng, nặng hơn khi hoạt động, dai dẳng.
@@ -7345,9 +7353,9 @@ Một số vấn đề khác đi kèm:
 - Trầm cảm, lo âu.
 - Các bệnh mắc kèm: ung thư phổi, giãn phế quản, bệnh tim mạch, loãng xương, hội chứng chuyển hóa, yếu cơ và rối loạn chức năng nhận thức.
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
-### 3.2.1. Tiếp cận chẩn đoán
+#### 3.2.1. Tiếp cận chẩn đoán
 
 *Hỏi yếu tố nguy cơ:*
 Tiền sử gia đình; Tiền sử hút thuốc; Yếu tố môi trường; Tiền sử hen phế quản.
@@ -7359,7 +7367,7 @@ Tiền sử gia đình; Tiền sử hút thuốc; Yếu tố môi trường; Ti�
 
 Tất cả bệnh nhân có bệnh sử ho kéo dài, khó thở, khạc đờm kéo dài, giảm khả năng hoạt động vì khó thở, sau khi loại trừ lao phổi và có yếu tố nguy cơ nên làm hô hấp ký. Hướng dẫn của Chiến lược toàn cầu về Bệnh phổi tắc nghẽn mạn tính (*The Global Initiative for Chronic Obstructive Lung Disease* - GOLD) sử dụng phương pháp phân loại kết hợp mức độ nặng tắc nghẽn đường hô hấp trong COPD với các triệu chứng và tiền sử đợt cấp để phân nhóm bệnh nhân. Các triệu chứng được đánh giá bằng thang điểm có hiệu chỉnh của Hội đồng Nghiên cứu Y khoa Anh Quốc (mMRC) hoặc xét nghiệm đánh giá COPD (CAT). Mục tiêu của việc phân nhóm nhằm đánh giá mức độ nặng của bệnh từ đó có thể cá thể hóa việc điều trị bệnh nhân.
 
-### 3.2.2. Phân loại mức độ nặng tắc nghẽn đường dẫn khí
+#### 3.2.2. Phân loại mức độ nặng tắc nghẽn đường dẫn khí
 
 Trong xét nghiệm chức năng phổi, tỷ lệ $\text{FEV}_1/\text{FVC}$ sau dùng thuốc giãn phế quản < 0,70 thường được xem là ngưỡng bắt buộc trong chẩn đoán COPD. GOLD phân loại giới hạn luồng khí thành các giai đoạn từ GOLD 1 đến GOLD 4 như sau:
 
@@ -7379,7 +7387,7 @@ Phân biệt giai đoạn bệnh chỉ dựa vào FEV1 không phản ánh hết 
 - Mức độ nặng của triệu chứng: mMRC, CAT.
 - Nguy cơ đợt cấp: số cơn cấp trong 1 năm gần đây.
 
-## 3.2.3. Đánh giá triệu chứng và ảnh hưởng của bệnh
+#### 3.2.3. Đánh giá triệu chứng và ảnh hưởng của bệnh
 
 Đánh giá mức độ khó thở theo Bộ câu hỏi sửa đổi của Hội đồng nghiên cứu y khoa Anh *(Modified Medical Research Council, mMRC)*: gồm 5 câu hỏi với điểm cao nhất là 4, điểm càng cao thì mức độ khó thở càng nhiều; $\text{mMRC} < 2$ được định nghĩa là ít triệu chứng, $\text{mMRC} \ge 2$ được định nghĩa là nhiều triệu chứng.
 
@@ -7413,7 +7421,7 @@ Thang điểm CAT gồm 8 câu hỏi, bác sĩ hướng dẫn bệnh nhân tự 
 | Tôi cảm thấy rất khỏe | ⓪ ① ② ③ ④ ⑤ | Tôi cảm thấy không còn chút sức lực nào |
 | | **Tổng điểm** | |
 
-## 3.2.4. Đánh giá bệnh phổi tắc nghẽn mạn tính theo nhóm ABE
+#### 3.2.4. Đánh giá bệnh phổi tắc nghẽn mạn tính theo nhóm ABE
 
 **Phân nhóm ABE chủ yếu dựa vào:**
 - Mức độ triệu chứng, ảnh hưởng của bệnh (mMRC, CAT).
@@ -7489,9 +7497,9 @@ Liệu pháp oxy
 - $\text{PaO}_2 \le 55\text{ mmHg hay SaO}_2 \le 88\%$ khi thở không khí phòng, lúc nghỉ, có hoặc không tăng khí $\text{CO}_2$ máu, kiểm tra 2 lần trong giai đoạn 3 tuần.
 - $\text{PaO}_2$ từ $55\text{ mmHg}$ đến $60\text{ mmHg}$ hoặc $\text{SaO}_2\text{ } 88\%$, có bằng chứng của tăng áp phổi, phù ngoại biên gợi ý suy tim hoặc tăng hồng cầu ($\text{hematocrit} > 55\%$).
 
-## 4.3. Điều trị dùng thuốc
+### 4.3. Điều trị dùng thuốc
 
-### 4.3.1. Các nhóm thuốc sử dụng trong điều trị COPD
+#### 4.3.1. Các nhóm thuốc sử dụng trong điều trị COPD
 
 #### Các thuốc chủ vận beta 2
 Các chất chủ vận beta 2 kích thích sản xuất AMP vòng (cAMP) bằng cách hoạt hóa enzym adenyl cyclase. cAMP tăng trong tế bào làm tăng hoạt tính của protein kinase A phụ thuộc cAMP nên ức chế sự phosphoryl hóa myosin và làm giảm nồng độ calci nội bào, dẫn đến giãn cơ trơn. Tăng nồng độ cAMP nội bào cũng ức chế giải phóng các chất trung gian từ dưỡng bào ở đường thở và kích thích chức năng nhung mao phế quản.
@@ -7575,9 +7583,9 @@ Các tác dụng phụ thường xảy ra sớm khi sử dụng gồm tiêu ch�
 
 MDI: bình hít phân liều (metered-dose inhaler); DPI: bình hít bột khô (dry powder inhaler); SMI: bình hít sương mù (soft mist inhaler), respimat: dụng cụ phun khí dung respimat
 
-## 4.3.2. Phác đồ điều trị
+#### 4.3.2. Phác đồ điều trị
 
-### 4.3.2.1. Điều trị khởi đầu - Lựa chọn thuốc theo phân loại ABE
+##### 4.3.2.1. Điều trị khởi đầu - Lựa chọn thuốc theo phân loại ABE
 
 *Bệnh nhân nhóm A*
 Thuốc giãn phế quản (tác dụng ngắn hoặc tác dụng dài) được sử dụng khi cần thiết, giúp cải thiện triệu chứng khó thở. Nếu thuốc có sẵn và giá cả phù hợp, thuốc giãn phế quản tác dụng kéo dài là lựa chọn ưu tiên (ngoại trừ ở những bệnh nhân thỉnh thoảng mới bị khó thở).
@@ -7591,7 +7599,7 @@ Nên bắt đầu điều trị bằng phối hợp LABA + LAMA. Nếu trên b�
 - Cân nhắc LABA + LAMA + ICS trong nhóm E nếu eos $\ge 300$ tế bào/µL (khuyến cáo).
 - Nếu bệnh nhân COPD có kèm hen thì nên được điều trị như bệnh nhân hen. Trong những trường hợp này, bắt buộc sử dụng ICS.
 
-### 4.3.2.2. Điều trị tiếp theo
+##### 4.3.2.2. Điều trị tiếp theo
 
 Cân nhắc điều trị tiếp theo điều trị khởi đầu khi bệnh nhân không đáp ứng tốt với điều trị khởi đầu biểu hiện bằng việc vẫn còn khó thở dai dẳng hoặc vẫn còn nhiều đợt cấp.
 
@@ -7612,7 +7620,7 @@ Cân nhắc điều trị tiếp theo điều trị khởi đầu khi bệnh nh�
 
 **Hình 11.2. Trị liệu khởi đầu COPD (Theo GOLD 2023)**
 
-### 4.3.2.3. Khó thở
+##### 4.3.2.3. Khó thở
 
 Đối với những bệnh nhân bị khó thở dai dẳng hoặc khó thở khi gắng sức khi dùng đơn trị liệu thuốc giãn phế quản, nên phối hợp hai loại thuốc giãn phế quản có tác dụng kéo dài. Nếu việc bổ sung thuốc giãn phế quản tác dụng kéo dài thứ hai không cải thiện các triệu chứng, nên cân nhắc chuyển đổi dụng cụ hít hoặc thay thuốc.
 Ở mọi giai đoạn, khó thở do các nguyên nhân khác (không phải COPD) cần được thăm khám và điều trị thích hợp. Kỹ thuật sử dụng bình hít và tuân thủ điều trị được xem là nguyên nhân khi không đáp ứng điều trị.
@@ -7632,7 +7640,7 @@ Cân nhắc điều trị tiếp theo điều trị khởi đầu khi bệnh nh�
 
 **Hình 11.3. Quy trình theo dõi và điều chỉnh trong điều trị COPD (Theo GOLD 2023)**
 
-### 4.3.2.4. Đợt cấp
+##### 4.3.2.4. Đợt cấp
 
 Đối với những bệnh nhân bị đợt cấp dai dẳng khi dùng đơn trị liệu thuốc giãn phế quản, khuyến cáo sử dụng phối hợp LABA+LAMA.
 
@@ -7722,15 +7730,15 @@ Một số khuyến cáo chính trong quản lý đợt cấp:
 - Methylxanthnin không được khuyến cáo sử dụng do có nhiều tác dụng phụ.
 - Thở máy không xâm lấn là lựa chọn đầu tay cho các bệnh nhân COPD có suy giảm chức năng hô hấp cấp và không có chống chỉ định tuyệt đối vì giúp cải thiện khả năng thông khí, giảm các can thiệp hô hấp cũng như phải đặt nội khí quản, giảm thời gian nằm viện và cải thiện khả năng sống.
 
-# 5. CHĂM SÓC DƯỢC
-## 5.1. Thu thập thông tin
+## 5. CHĂM SÓC DƯỢC
+### 5.1. Thu thập thông tin
 Lối sống: tiền sử hút thuốc, mức độ trầm trọng (số lần nhập viện trong 12 tháng trước), sở thích và các yếu tố kinh tế xã hội ảnh hưởng đến việc tiếp cận với thuốc, chăm sóc sức khỏe.
 Tần suất và mức độ nghiêm trọng của các triệu chứng (sử dụng CAT để khảo sát).
 Ảnh hưởng của bệnh đến cuộc sống của bệnh nhân (hạn chế hoạt động và tâm lý lo lắng).
 
 Điều trị: rà soát lịch sử sử dụng thuốc bao gồm thuốc kê đơn, không kê đơn.
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 Xác định triệu chứng bằng CAT.
 
@@ -7742,11 +7750,11 @@ Xác định tác dụng không mong muốn hoặc tương tác thuốc nghiêm 
 
 Xác định mức độ sẵn sàng bỏ thuốc của người đang hút thuốc.
 
-## 5.3. Lên kế hoạch
+### 5.3. Lên kế hoạch
 
 Lập kế hoạch trị liệu bao gồm thay đổi lối sống (ví dụ: cai thuốc lá) và điều trị bằng thuốc tối ưu.
 
-## 5.4. Thực hiện
+### 5.4. Thực hiện
 
 Cung cấp các kiến thức về bệnh COPD, dấu hiệu và triệu chứng của đợt cấp, cách xử trí.
 
@@ -7756,13 +7764,13 @@ Khuyến khích bệnh nhân ngừng hút thuốc bao gồm các chiến lược
 
 Hướng dẫn bệnh nhân tăng hoạt động thể chất, đảm bảo giấc ngủ đầy đủ, duy trì chế độ ăn uống lành mạnh.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Theo dõi bệnh nhân có đợt cấp trong vòng 1 tháng, đối với bệnh nhân ổn định, theo dõi 3 đến 6 tháng một lần để đánh giá hiệu quả và an toàn của trị liệu.
 
 Theo dõi tình trạng hút thuốc và chế độ dùng thuốc (tuân thủ, kỹ thuật hít, tác dụng không mong muốn, tương tác thuốc, các vấn đề ảnh hưởng đến việc tiếp cận thuốc).
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 COPD là một trong những nguyên nhân hàng đầu gây bệnh tật và tử vong trên toàn thế giới dẫn đến gánh nặng kinh tế xã hội ngày càng gia tăng. Cho đến nay, chưa có bất cứ phương pháp nào có thể chữa khỏi hoàn toàn COPD. Tuy nhiên, với việc thực hiện nghiêm ngặt các hướng dẫn như bỏ hút thuốc, tránh tiếp xúc khói thuốc; tuân thủ dùng thuốc, dùng thuốc giãn phế quản phù hợp, đầy đủ; tiêm vaccin phòng cúm và phòng phế cầu; có kiến thức đầy đủ về COPD (hiểu về bệnh và các dấu hiệu về đợt cấp cần nhập viện). Tất cả các biện pháp trên giúp bệnh nhân có thể kiểm soát và làm giảm số đợt cấp cần nhập viện do COPD.
 
@@ -7845,7 +7853,7 @@ D. Albuterol
 4. Schwinghammer T.L, DiPiro J. T. Pharmacotherapy Handbook, Eleventh Edition. McGraw-Hill Education, 2021.
 5. DiPiro J.T., Yee GC, Posey LM, et al. Pharmacotherapy: a Pathophysiologic Approach. 12th Edition. McGraw- Hill Education, 2023
 
-# Chương 5.
+## Chương 5.
 THẦN KINH - TÂM THẦN
 
 [Hình: Não nhìn từ mặt dưới hiển thị các dây thần kinh sọ và cấu trúc thân não]
@@ -7874,7 +7882,7 @@ Nguyên nhân chính xác của bệnh Alzheimer hiện chưa biết rõ; tuy nh
 
 Bệnh Alzheimer là một bệnh đặc trưng của tuổi già. Căn cứ vào tuổi khởi phát, người ta chia làm 2 loại: Alzheimer khởi phát sớm (khởi phát các triệu chứng trước 65 tuổi) và Alzheimer khởi phát muộn.
 
-### 2.1.1.1. Bệnh Alzheimer khởi phát sớm
+##### 2.1.1.1. Bệnh Alzheimer khởi phát sớm
 
 Bệnh chiếm khoảng 1% tổng số bệnh nhân Alzheimer. Những bệnh nhân Alzheimer khởi phát sớm thường có các triệu chứng không điển hình, bao gồm thay đổi khả năng ngôn ngữ, thị giác hoặc tâm trạng. Trên 50% các trường hợp Alzheimer khởi phát sớm liên quan đến các yếu tố gia đình: do đột biến tại các gen presinilin-1 (PSEN1) trên nhiễm sắc thể 14, presinilin 2 (PSEN2) trên nhiễm sắc thể 1, protein tiền chất amyloid (*amyloid precursor protein* - APP) trên nhiễm sắc thể 21.
 
@@ -7895,27 +7903,27 @@ APP là một protein, dưới tác động phân cắt của 2 enzym $\beta$-se
 
 **Hình 12.1.** Vai trò của $\beta$-secretase và $\gamma$-secretase trong quá trình tạo ra A$\beta$, tác động của đột biến PSEN1 hoặc PSEN2 làm tăng A$\beta$.
 
-### 2.1.1.2. Bệnh Alzheimer khởi phát muộn
+##### 2.1.1.2. Bệnh Alzheimer khởi phát muộn
 
 Trường hợp này chủ yếu liên quan đến kiểu gen apolipoprotein E (APOE) trên nhiễm sắc thể số 19. Có ba alen của APOE là $\varepsilon2$, $\varepsilon3$ và $\varepsilon4$. Nguy cơ mắc Alzheimer cao gấp 3-4 lần ở những người mang một alen APOE $\varepsilon4$, cao gấp 9-15 lần ở những người có hai alen APOE $\varepsilon4$ so với những người không có alen APOE $\varepsilon4$. Vì $A\beta$ liên tục được tạo ra trong não do kết quả của quá trình phân cắt APP, việc đào thải $A\beta$ rất quan trọng để ngăn chặn sự tích tụ và sự lắng đọng $A\beta$ sau đó. Sự đào thải $A\beta$ hòa tan khỏi dịch kẽ não (*the brain interstitial fluid*) phụ thuộc kiểu APOE với APOE $\varepsilon4$ kém hiệu quả hơn APOE $\varepsilon2$ hoặc APOE $\varepsilon3$. Như vậy, cơ chế APOE $\varepsilon4$ gia tăng nguy cơ Alzheimer là do làm tăng tích tụ $A\beta$, giảm đào thải $A\beta$.
 
-### 2.1.2. Những người mắc hội chứng Down
+#### 2.1.2. Những người mắc hội chứng Down
 
 Người mắc hội chứng Down có 3 nhiễm sắc thể 21, dẫn đến tăng hình thành APP và sẽ phát triển bệnh Alzheimer với các triệu chứng xuất hiện sớm hơn từ 10-20 năm so với người bình thường.
 
-### 2.1.3. Các yếu tố khác
+#### 2.1.3. Các yếu tố khác
 
 Một số yếu tố khác có liên quan đến việc tăng nguy cơ Alzheimer bao gồm chấn thương đầu và các yếu tố nguy cơ của bệnh mạch máu (tăng cholesterol máu, tăng huyết áp, xơ vữa động mạch, bệnh tim mạch vành, hút thuốc, hội chứng chuyển hóa và đái tháo đường).
 
-## 2.2. Sinh lý bệnh Alzheimer
+### 2.2. Sinh lý bệnh Alzheimer
 
 Các dấu hiệu điển hình khi khảo sát đặc điểm sinh lý bệnh cho thấy bệnh Alzheimer có liên quan đến sự xuất hiện của mảng ngoại bào amyloid, đám rối tơ thần kinh, bất thường hoạt động các dẫn truyền thần kinh. Cụ thể như sau:
 
-### 2.2.1. Mảng ngoại bào amyloid (Amyloid plaques)
+#### 2.2.1. Mảng ngoại bào amyloid (Amyloid plaques)
 
 Ở người bình thường, các $A\beta$ hòa tan của quá trình phân cắt APP được đào thải ra ngoài nhờ các APOE (xem mục 2.1.1.2). Tuy vậy, mảng ngoại bào amyloid là các mảnh nằm ngoài tế bào, do sự lắng đọng bất thường của các đoạn $A\beta$ không hòa tan. Hai phân đoạn không hòa tan $A\beta$ là $A\beta42$ và $A\beta40$, trong đó $A\beta42$ có độc tính và số lượng nhiều hơn $A\beta40$. Các $A\beta$ không hòa tan này kết hợp lại thành các oligomer (là dimer hoặc trimer) tạo thành các mảng ngoại bào amyloid gây độc thần kinh, thoái hóa tế bào thần kinh tại các khu vực chịu trách nhiệm dẫn truyền acetylcholine, dẫn đến giảm hoạt động cholinergic. Khi bệnh tiến triển, thoái hóa thần kinh lan rộng gây mất cân bằng trong tất cả các hệ thống dẫn truyền thần kinh.
 
-### 2.2.2. Đám rối tơ thần kinh (Neurofibrillary tangles)
+#### 2.2.2. Đám rối tơ thần kinh (Neurofibrillary tangles)
 
 [Hình: Mảng ngoại bào amyloid và đám rối tơ thần kinh trong bệnh Alzheimer]
 - Đám rối
@@ -7926,11 +7934,11 @@ Các dấu hiệu điển hình khi khảo sát đặc điểm sinh lý bệnh c
 
 Đám rối tơ thần kinh nằm trong tế bào thần kinh (Hình 12.2), chủ yếu nằm ở các vùng não liên quan đến học tập, trí nhớ và các hành vi cảm xúc như hồi hải mã (hippocampus) và vỏ não (cerebral cortex). Đám rối do rối loạn phức hợp vi ống và protein *tau* (protein *tau* bị phosphoryl hóa quá mức). Protein *tau* có vai trò quan trọng với bộ khung tế bào thần kinh trong việc ổn định các vi ống nhằm duy trì cấu trúc của neuron, vận chuyển của sợi trục và sự dẻo dai của synap. Bất thường tại protein *tau* (do bị phosphoryl hóa) dẫn đến protein này không thể liên kết với vi ống, làm cho vi ống không còn ổn định, ảnh hưởng nhiều đến chức năng nội bào. Các protein *tau* bị phosphoryl hóa kết tụ lại hình thành đám rối tơ thần kinh.
 
-### 2.2.3. Acetylcholin
+#### 2.2.3. Acetylcholin
 
 Hậu quả của sự hình thành các mảng ngoại bào amyloid và đám rối tơ thần kinh ở người bệnh Alzheimer là làm giảm hoạt động các dẫn truyền thần kinh, đặc biệt là hệ cholinergic, gây suy giảm khả năng học tập và trí nhớ. Do đó, thuốc ức chế cholinesterase (enzym cholinesterase làm giảm acetylcholin tại khe synap) được sử dụng trong điều trị, có vai trò làm tăng acetylcholin với mục tiêu ổn định dẫn truyền thần kinh.
 
-### 2.2.4. Glutamat
+#### 2.2.4. Glutamat
 
 Glutamat là chất dẫn truyền thần kinh kích thích chính trong hệ thống thần kinh trung ương liên quan đến trí nhớ, học tập. Thụ thể glutamat gồm nhiều loại, trong đó có N-methyl-D-aspartat (NMDA). Khi được kích hoạt, thụ thể NMDA đóng vai trò là kênh cho dòng $Ca^{2+}$ vào neuron. Tuy nhiên, khi các thụ thể NMDA được kích hoạt quá mức, dòng calci vào quá lớn có thể dẫn đến chết tế bào thần kinh (gọi là quá trình kích thích gây độc tính trên neuron) gây ra một số bệnh lý do tổn hại neuron như bệnh lý Alzheimer, Huntington. Sử dụng thuốc ức chế NMDA có thể làm giảm tổn thương tế bào thần kinh cho người bệnh Alzheimer.
 
@@ -8019,11 +8027,11 @@ Người chăm sóc nên được giáo dục về diễn biến bệnh Alzheime
 - Tránh kích thích quá mức.
 - Khi có sự suy giảm đột ngột về chức năng và các triệu chứng mới, cần đưa bệnh nhân thăm khám với bác sĩ chuyên khoa.
 
-## 4.3. Điều trị dùng thuốc
+### 4.3. Điều trị dùng thuốc
 
-### 4.3.1. Các nhóm thuốc sử dụng trong điều trị Alzheimer
+#### 4.3.1. Các nhóm thuốc sử dụng trong điều trị Alzheimer
 
-#### 4.3.1.1. Các thuốc trong điều trị các rối loạn nhận thức
+##### 4.3.1.1. Các thuốc trong điều trị các rối loạn nhận thức
 
 *Các thuốc ức chế cholinesterase*
 Các thuốc ức chế cholinesterase (donepezil, rivastigmin và galantamin) ức chế quá trình thủy phân acetylcholin thông qua ức chế cholinesterase. Cơ chế tác dụng của từng thuốc trong nhóm có thể có các điểm khác nhau, tuy nhiên, sự khác biệt về cơ chế và tác dụng trên lâm sàng là không rõ. Donepezil ức chế chuyên biệt, thuận nghịch trên acetylcholinesterase. Rivastigmin ức chế cả butyrylcholinesterase và acetylcholinesterase. Galantamin là một chất ức chế acetylcholinesterase chọn lọc, cạnh tranh, thuận nghịch và cũng tăng cường hoạt động của acetylcholin trên các thụ thể nicotinic.
@@ -8124,7 +8132,7 @@ Bảng 12.6. Các thuốc chống loạn thần thường được sử dụng c
 | Haloperidol | Khởi đầu 0,25 đến 0,5 mg, ngày 1 lần hoặc 2 lần, tăng liều từ từ tùy theo đáp ứng, tối đa 2 mg/ngày |
 | Ziprasidon | Tham khảo bác sĩ chuyên khoa cho từng bệnh nhân cụ thể |
 
-## 4.3.2. Phác đồ điều trị
+#### 4.3.2. Phác đồ điều trị
 Nên điều trị sớm ngay sau khi chẩn đoán Alzheimer. Đánh giá bằng MMSE là phù hợp trong lâm sàng để đo lường những thay đổi trong chức năng nhận thức. Điều trị thành công sẽ cho thấy sự sụt giảm điểm MMSE dưới 2 điểm mỗi năm. Bệnh nhân nên được chuyển sang một chất ức chế cholinesterase khác nếu thuốc ban đầu kém hiệu quả hay gặp các vấn đề về an toàn/dung nạp. Ngừng sử dụng thuốc ức chế cholinesterase ở những bệnh nhân không dung nạp, không tuân thủ điều trị, không cải thiện sau 6 tháng sau khi dùng liều tối ưu.
 Trong quá trình sử dụng các thuốc điều trị, người bệnh nên được đánh giá về nhận thức, hành vi - tâm thần, chức năng hoạt động hàng ngày trong thời gian 3-6 tháng sau khi điều trị và nhắc lại ít nhất một lần mỗi năm hoặc tùy theo đáp ứng lâm sàng của người bệnh.
 
@@ -8196,18 +8204,18 @@ Xây dựng kế hoạch theo dõi đáp ứng điều trị trên nhận thức
 
 Chọn thuốc thích hợp cho các triệu chứng trên hành vi nếu điều chỉnh lối sống không đạt được mục tiêu.
 
-## 5.4. Thực hiện kế hoạch
+### 5.4. Thực hiện kế hoạch
 
 Cung cấp cho bệnh nhân và người chăm sóc thông tin về việc thay đổi lối sống và hỗ trợ khi cần.
 Tư vấn bệnh nhân và người chăm sóc về hiệu quả, tác dụng không mong muốn của các thuốc điều trị.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Theo dõi định kỳ các tác dụng không mong muốn, dị ứng, các tương tác của thuốc và an toàn của trị liệu, tuân thủ dùng thuốc và hiệu quả điều trị. Xem xét kết quả thăm khám, xét nghiệm và các chẩn đoán khác.
 Nếu các triệu chứng tiến triển, hãy cân nhắc dừng/chuyển chất ức chế cholinesterase. Đổi thuốc nếu không có hiệu quả hay kém dung nạp.
 Cung cấp hỗ trợ về thông tin, giúp đỡ cho bệnh nhân và người chăm sóc khi cần.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 Bệnh Alzheimer có các đặc điểm gồm suy giảm dần dần khả năng nhận thức, rối loạn hành vi và thay đổi tính cách trong giai đoạn sau của bệnh. Nhằm làm chậm tiến triển bệnh và giúp người bệnh có điều trị và chăm sóc phù hợp, các nhân viên y tế cần có những lựa chọn về thuốc phù hợp, tư vấn và theo dõi tác dụng không mong muốn cũng như cung cấp hướng dẫn chăm sóc y tế cho đối tượng bệnh nhân đặc biệt này.
 
@@ -8219,7 +8227,7 @@ Bệnh Alzheimer có các đặc điểm gồm suy giảm dần dần khả năn
 > 5. Các thuốc chính trong điều trị Alzheimer là các thuốc ức chế cholinesterase và memantin. Việc điều trị chỉ làm chậm tiến triển của bệnh.
 > 6. Một số thuốc vừa được phê duyệt là các kháng thể đơn dòng với mục tiêu nhắm vào các amyloid beta, các tác dụng phụ thường gặp của các thuốc này là các bất thường trên hình ảnh liên quan amyloid (ARIA).
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Alzheimer là bệnh phổ biến nhất trong bệnh lý nào sau đây?
 - A. Suy dinh dưỡng
@@ -8295,7 +8303,7 @@ Bệnh Alzheimer có các đặc điểm gồm suy giảm dần dần khả năn
 6. Schwinghammer T.L, DiPiro J. T. *Pharmacotherapy Handbook, Eleventh Edition*. McGraw-Hill Education, 2021.
 7. DiPiro J.T. et al. *Pharmacotherapy: a Pathophysiologic Approach.*, 12th Edition. McGraw Hill/Medical, 2023.
 
-# Bài 13. PARKINSON
+## Bài 13. PARKINSON
 
 **MỤC TIÊU**
 
@@ -8317,9 +8325,9 @@ Tổ chức synap của hạch nền có liên quan đến hoạt động của 
 
 Ngoài ra, trên hình ảnh vi thế thấy các thể vùi bắt màu ưa acid là thể Lewy (*Lewy bodies*) với thành phần chính là alpha-synuclein khi lắng đọng trong tế bào liềm đen.
 
-# 3. TRIỆU CHỨNG VÀ CHÁN ĐOÁN PARKINSON
+## 3. TRIỆU CHỨNG VÀ CHÁN ĐOÁN PARKINSON
 
-## 3.1. Triệu chứng của bệnh Parkinson
+### 3.1. Triệu chứng của bệnh Parkinson
 
 **Các triệu chứng liên quan đến vận động**
 - **Run khi nghỉ** (*Tremor at rest*): xuất hiện khi các cơ ở trạng thái nghỉ, biến mất khi vận động hay khi ngủ. Run thường xuất hiện ở các ngón tay, gây ra động tác như “vê thuốc lào hoặc đếm tiền”. Run còn có thể gặp ở chi dưới, miệng hoặc vùng đầu.
@@ -8333,7 +8341,7 @@ Ngoài ra, trên hình ảnh vi thế thấy các thể vùi bắt màu ưa acid
 - **Rối loạn tâm lý** (*Psychological symptoms*): trầm cảm, rối loạn nhân cách, loạn thần hoặc lo âu.
 - **Các triệu chứng khác** (*Other miscellaneous symptoms*): nôn, mệt mỏi, đau, rối loạn giác quan như mất khứu giác.
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 **Bước 1: chẩn đoán hội chứng Parkinson**
 Vận động chậm kèm theo ít nhất có một trong các dấu hiệu sau: run khi nghỉ, đơ cứng.
@@ -8371,7 +8379,7 @@ Có ít nhất 3 tiêu chuẩn sau đây:
 - Đáp ứng với điều trị levodopa trong ít nhất 5 năm
 - Các cử động múa giật rõ khi dùng levodopa
 
-## 3.3. Phân giai đoạn bệnh Parkinson theo thang Hoehn và Yahr
+### 3.3. Phân giai đoạn bệnh Parkinson theo thang Hoehn và Yahr
 
 **Giai đoạn 0:** không có triệu chứng
 
@@ -8530,7 +8538,7 @@ Catechol O-methyltransferase (COMT) là enzym phân bố ở nhiều vị trí t
 Thuốc ức chế COMT ngăn chặn sự chuyển hóa levodopa thành 3-OMD, làm tăng thời gian bản thải của levodopa trong huyết tương, tăng tỉ lệ levodopa vào hệ thần kinh trung ương, do đó tăng tác dụng của levodopa lên khoảng 30%. Tolcapon và entacapon là hai chất ức chế COMT phổ biến được chấp thuận để điều trị hỗ trợ bệnh Parkinson. Opicapon là thuốc thế hệ 3 được cấp phép ở châu Âu vào năm 2016 và ở Mỹ vào tháng 4/2020.
 Tolcapon và entacapon có sự khác nhau về đặc tính dược động học và tác dụng không mong muốn. Tolcapon có thời gian tác động tương đối dài và tác động ức chế COMT ở cả trung ương và ngoại vi. Entacapon có thời gian tác dụng ngắn (2 giờ) và chủ yếu ức chế COMT ngoại vi. Tác dụng không mong muốn thường gặp của hai thuốc bao gồm rối loạn tiêu hóa, buồn nôn, hạ huyết áp thế đứng, đổi màu nước tiểu, nhầm lẫn và ảo giác. Tuy nhiên, tolcapon có liên quan đến độc tính trên gan nghiêm trọng nên chỉ dùng ở những bệnh nhân không đáp ứng với entacapon và cần theo dõi chặt chẽ chức năng gan. Entacapon dung nạp tốt, hiếm khi gây tăng men gan, là lựa chọn ưu tiên hơn tolcapon để quản lý các dao động vận động ở cuối liều với levodopa. Tiêu chảy là lý do phổ biến nhất của việc ngưng điều trị entacapon. Nguy cơ đột quỵ, nhồi máu cơ tim hoặc tử vong đối với dạng kết hợp levodopa/carbidopa/entacapon cao hơn so với giả dược trong nghiên cứu STRIDE-PD. Tuy nhiên, năm 2015 FDA Hoa Kỳ đã cập nhật lại thông tin sau 2 nghiên cứu về an toàn thuốc và kết luận entacapon ở dạng đơn chất và dạng kết hợp không làm tăng nguy cơ tim mạch trong điều trị Parkinson. Opicapon có tác dụng dài hơn so với tolcapon và entacapon nên có thể sử dụng 1 lần/ngày vào buổi tối trước khi đi ngủ. Khi sử dụng kết hợp levodopa với các chất ức chế COMT, cần giảm liều levodopa 10-30% với entacapon và khoảng 30% với tolcapon.
 
-## 4.3.2. Phác đồ điều trị
+#### 4.3.2. Phác đồ điều trị
 
 ### Thời điểm khởi trị
 Các hướng dẫn điều trị hiện tại chưa có sự thống nhất trong quyết định thời điểm khởi đầu điều trị. Nên bắt đầu điều trị khi các triệu chứng gây rối loạn chức năng rõ rệt, ảnh hưởng đến sinh hoạt hàng ngày. Tuy nhiên, có thể cân nhắc lợi ích/nguy cơ của thuốc để bắt đầu sớm hơn cho một bệnh nhân cụ thể (Hình 13.2).
@@ -8564,7 +8572,7 @@ Với bệnh nhân đã sử dụng levodopa nhưng chưa kiểm soát được 
 
 * Quyết định hướng điều trị tùy thuộc vào từng hoàn cảnh bệnh nhân cụ thể, bao gồm tuổi, nguy cơ xảy ra tác dụng bất lợi, mức độ suy giảm chức năng và sẵn sàng điều trị hay chưa.
 
-## 4.4. Điều trị triệu chứng ngoài vận động
+### 4.4. Điều trị triệu chứng ngoài vận động
 
 Bên cạnh những triệu chứng về vận động, bệnh nhân Parkinson có thể gặp phải nhiều vấn đề liên quan đến các triệu chứng ngoài vận động. Các triệu chứng có thể phân loại thành nhóm liên quan đến giấc ngủ, đến hệ thần kinh tự chủ, đến nhận thức/tâm thần và các triệu chứng khác như mất cảm giác. Các triệu chứng như trầm cảm, hạ huyết áp tư thế, táo bón, rối loạn giấc ngủ cử động mắt nhanh có thể xảy ra trong giai đoạn sớm, trước khi bệnh nhân được chẩn đoán Parkinson. Vì vậy, cần nhận ra các triệu chứng
 ngoài vận động để có kế hoạch điều trị phù hợp.
@@ -8643,7 +8651,7 @@ Sa sút trí tuệ là nguy cơ tăng theo tuổi, thời gian mắc bệnh và 
 - Hướng dẫn bệnh nhân theo dõi để đánh giá các triệu chứng và tiến triển bệnh.
 - Theo dõi bệnh nhân mỗi 6 đến 12 tháng và đánh giá sự kiểm soát các triệu chứng, tương tác thuốc hoặc phản ứng bất lợi.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 Bệnh Parkinson là một rối loạn thần kinh ảnh hưởng đến khả năng vận động của cơ thể. Các triệu chứng bệnh Parkinson tiến triển theo thời gian. Mặc dù bệnh Parkinson không thể chữa khỏi, việc điều trị dùng thuốc có thể giúp cải thiện đáng kể các triệu chứng. Điều trị bệnh nhân Parkinson đòi hỏi theo dõi sát sao của thầy thuốc và hợp tác chặt chẽ của người bệnh. Việc chọn thuốc không chỉ phụ thuộc vào sự đáp ứng và dung nạp của từng bệnh nhân mà còn phụ thuộc vào từng giai đoạn bệnh.
 
@@ -8731,7 +8739,7 @@ Câu 1: C; Câu 2: A; Câu 3: C; Câu 4: C; Câu 5: B; Câu 6: A; Câu 7: D; Câ
 6. Schwinghammer T.L, DiPiro J. T. *Pharmacotherapy Handbook, Eleventh Edition*. McGraw-Hill Education, 2021.
 7. https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-review-found-no-increased-cardiovascular-risks-parkinsons-disease
 
-# Bài 14. TRẦM CẢM
+## Bài 14. TRẦM CẢM
 
 **MỤC TIÊU**
 
@@ -8768,7 +8776,7 @@ Theo DSM-5, rối loạn trầm cảm bao gồm nhiều loại khác nhau như:
 
 Đặc điểm chung của tất cả những rối loạn trên chính là cảm xúc buồn bã, trống rỗng hoặc khó chịu, đi kèm với các thay đổi về mặt thực thể và nhận thức.
 
-## 2.2. Sinh lý bệnh trầm cảm
+### 2.2. Sinh lý bệnh trầm cảm
 
 Đến thời điểm hiện tại, sinh lý bệnh trầm cảm vẫn chưa được hiểu rõ và đầy đủ. Trầm cảm được cho là kết quả của sự tương tác đa chiều, phức tạp giữa nhiều yếu tố, bao gồm: rối loạn các chất dẫn truyền thần kinh trung ương và các thay đổi về nội tiết.
 
@@ -8810,7 +8818,7 @@ Yếu tố dinh dưỡng thần kinh có nguồn gốc từ não (BDNF) là ch�
 
 Ngoài ra, trong trầm cảm, suy giáp (giảm thyroxin), suy sinh dục (thiếu estrogen ở nữ và thiếu androgen ở nam) dẫn đến trạng thái trầm cảm. Khi điều trị thay thế các hormon trên, bệnh nhân cải thiện được tính khí và triệu chứng trầm cảm.
 
-## 2.3. Nguyên nhân gây trầm cảm
+### 2.3. Nguyên nhân gây trầm cảm
 
 Nguyên nhân cụ thể của trầm cảm vẫn chưa được biết rõ, được cho là mang tính đa yếu tố và phức tạp, bao gồm các yếu tố liên quan đến gen - di truyền, yếu tố liên quan đến môi trường sống và một số yếu tố khác.
 
@@ -8842,7 +8850,7 @@ Tác động từ những biến cố trong cuộc sống: những biến cố n
 
 Trầm cảm là một rối loạn về cảm xúc, có đặc điểm chung là bệnh nhân thấy buồn chán, mất hứng thú, cảm thấy tội lỗi hoặc giảm giá trị bản thân, khó ngủ hoặc giảm ngon niệm, khả năng làm việc kém và khó tập trung. Trầm cảm có thể trở thành mạn tính hoặc tái phát và làm giảm khả năng thích ứng với cuộc sống. Trong trường hợp nặng nhất, trầm cảm có thể dẫn tới ý nghĩ và hành vi tự sát.
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Chẩn đoán trầm cảm theo DSM-5 được tóm tắt như sau (Tham khảo Uptodate 2023):
 A. Ít nhất 5 trong các triệu chứng sau, xuất hiện cùng lúc, kéo dài trong thời gian 2 tuần làm thay đổi hoạt động so với trước đó và ít nhất phải có 1 trong 2 triệu chứng chính là (1) khí sắc trầm cảm hoặc (2) mất quan tâm hoặc thích thú.
@@ -8866,7 +8874,7 @@ D. Sự xuất hiện của các giai đoạn trầm cảm không đáp ứng ti
 E. Chưa bao giờ xuất hiện một giai đoạn hưng cám hoặc hưng cảm nhẹ trước đó.
 Lưu ý: loại trừ này không được áp dụng nếu tất cả các cơn hưng cám hoặc hưng cảm nhẹ này do lạm dụng một chất kích thích hoặc là do tác động sinh lý của một bệnh khác gây nên.
 
-## 3.3. Các thang điểm sàng lọc và hỗ trợ chẩn đoán trầm cảm
+### 3.3. Các thang điểm sàng lọc và hỗ trợ chẩn đoán trầm cảm
 
 Có nhiều thang điểm sáng lọc trầm cảm đang được sử dụng như Patient Health Questionnaire-9 (PHQ-9), Patient Health Questionnaire-2 (PHQ-2), Beck Depression Inventory for Primary Care (BDI-PC) và 5-Item World Health Organization Well-Being Index (WHO-5). Bệnh nhân có thể tự trả lời các câu hỏi trong những thang điểm này khi gặp bác sĩ hoặc nhân viên y tế sàng lọc.
 
@@ -8930,7 +8938,7 @@ Liệu pháp kích thích thần kinh phế vị (Vagus nerve stimulation - VNS)
 
 Hình 14.1. Thiết bị kích thích thần kinh phế vị trong điều trị trầm cảm
 
-## 4.1.2. Liệu pháp dùng thuốc
+#### 4.1.2. Liệu pháp dùng thuốc
 
 Hiện tại, có nhiều nhóm thuốc được sử dụng trong điều trị trầm cảm, bao gồm:
 *Các nhóm thuốc thế hệ 1 (first-generation antidepressants)*
@@ -8978,13 +8986,13 @@ Nhóm thuốc ức chế tái thu hồi norepinephrine và serotonin (SNRI)
 
 ADR của các thuốc trị trầm cảm được trình bày trong Bảng 14.2.
 
-## 4.2. Các giai đoạn điều trị trầm cảm
+### 4.2. Các giai đoạn điều trị trầm cảm
 
 Cần phát hiện sớm và chính xác trạng thái trầm cảm, mức độ trầm cảm của người bệnh (nhẹ, trung bình, nặng) để kịp thời điều trị. Điều quan trọng nhất là tránh bệnh nhân tự tử do trầm cảm. Có nhiều liệu pháp điều trị trầm cảm như: liệu pháp dùng thuốc (*pharmacotherapy, antidepressant medication*), liệu pháp tâm lý (*psychotherapy*) và các liệu pháp khác.
 
 Điều trị trầm cảm thường được chia làm ba giai đoạn: điều trị khởi đầu (*initial treatment*) cho giai đoạn cấp tính (*acute phase*), điều trị nối tiếp (*continuation treatment*) và điều trị duy trì (*maintenance treatment*).
 
-## 4.2.1. Điều trị khởi đầu
+#### 4.2.1. Điều trị khởi đầu
 
 **Mục tiêu điều trị**
 - Giảm và hết các triệu chứng, giúp bệnh nhân phục hồi lại các chức năng (*remission*)
@@ -9171,7 +9179,7 @@ Một số thuốc TCA chuyển hóa qua hệ thống cytochrom P450 nên khi ph
 - Phối hợp SSRI và NSAID có liên quan đến tăng nguy cơ xuất huyết (ví dụ: xuất huyết tiêu hóa, xuất huyết nội sọ). Cơ chế có thể là do tác động của serotonin lên tiểu cầu.
 - Cơn tăng huyết áp có thể xảy ra khi dùng chung thuốc ức chế MAO với các thuốc cũng làm tăng phóng thích catecholamin.
 
-## 4.2.2. Điều trị nối tiếp *(Continuation treatment)*
+#### 4.2.2. Điều trị nối tiếp *(Continuation treatment)*
 
 *Mục tiêu điều trị:* sau khi đạt hiệu quả như mong muốn ở giai đoạn đầu, bệnh nhân nên được điều trị nối tiếp để giảm nguy cơ tái phát *(relapse)* cũng như làm hết các triệu chứng trầm cảm tồn đọng sau giai đoạn khởi đầu nếu có *(residual depressive symptoms)*. Tái phát được định nghĩa là triệu chứng trầm cảm xuất hiện lại trong vòng 6 tháng sau khi hết các triệu chứng. Nguy cơ tái phát tăng lên nếu:
 
@@ -9181,7 +9189,7 @@ Một số thuốc TCA chuyển hóa qua hệ thống cytochrom P450 nên khi ph
 Lựa chọn liệu pháp điều trị
 Bệnh nhân nên được điều trị nối tiếp với liệu pháp đã cho đáp ứng tốt trong giai đoạn điều trị khởi đầu. Với điều trị bằng thuốc, nên giữ nguyên liều dùng so với giai đoạn đầu. Với liệu pháp tâm lý, CBT có nhiều bằng chứng nhất về hiệu quả phòng ngừa tái phát trầm cảm. Nếu giai đoạn đầu bệnh nhân được điều trị hiệu quả với ETC thì ở giai đoạn nối tiếp, có thể điều trị với liệu pháp dùng thuốc, với bằng chứng mạnh nhất là phối hợp lithi và nortriptylin hoặc tiếp tục ETC.
 
-## 4.2.3. Điều trị duy trì (Maintenance treatment)
+#### 4.2.3. Điều trị duy trì (Maintenance treatment)
 
 **Mục tiêu điều trị**: giảm nguy cơ trầm cảm tái diễn (recurrence). Không phải tất cả bệnh nhân đều cần điều trị duy trì.
 
@@ -9226,7 +9234,7 @@ $\diamond$ Nguy cơ tái phát cao hơn ở những bệnh nhân:
 - Các yếu tố xã hội gây căng thẳng, ảnh hưởng tâm lý.
 $\S$ Tham khảo mục 4.2.5.
 
-## 4.2.4. Điều trị trầm cảm kháng trị (Treatment resistant depression)
+#### 4.2.4. Điều trị trầm cảm kháng trị (Treatment resistant depression)
 
 Thuật ngữ “trầm cảm kháng trị” thường đề cập đến trầm cảm không đáp ứng sau 2 đợt đơn trị liệu với thuốc chống trầm cảm; tuy nhiên, định nghĩa này chưa được chuẩn hóa. Do không có một giá trị nào xác định rõ ràng giữa một bệnh nhân thất bại sau 1 hay 2 đợt điều trị, do đó, một số tác giả xem việc điều trị trầm cảm kháng trị cũng là điều trị nối tiếp. Tương tự như đã nêu ở phần 4.2.1, có thể sử dụng các biện pháp sau:
 
@@ -9243,28 +9251,28 @@ Thuật ngữ “trầm cảm kháng trị” thường đề cập đến trầ
 
 *Đổi thuốc khác (Switching antidepressant)*: có thể là biện pháp đầu tiên nếu cân nhắc về chi phí, cũng như mong muốn làm giảm khả năng tương tác thuốc hoặc bệnh nhân không thể dung nạp với thuốc điều trị đầu tiên.
 
-## 4.2.5. Kết thúc điều trị
+#### 4.2.5. Kết thúc điều trị
 
 Khi muốn ngưng thuốc trị trầm cảm, cần giảm liều từ từ trong khoảng một vài tuần để giảm nguy cơ chứng ngưng thuốc (*discontinuation/withdrawal syndrome*). Tạm thời đổi qua thuốc có thời gian bán thải dài cũng có thể giúp giảm nguy cơ này. Đối với SSRI, các triệu chứng ngưng thuốc thường bao gồm: hoa mắt, mệt mỏi, đau đầu, buồn nôn, kích động, lo âu, ớn lạnh, toát mồ hôi, mất ngủ, run, bứt rứt khó chịu, sổ mũi. Các triệu chứng này thường khởi phát trong vòng 1-4 ngày sau khi ngưng thuốc đột ngột hoặc giảm liều quá nhanh. Tuy đa phần các triệu chứng đều ở mức độ nhẹ và tự thuyên giảm sau 1-2 tuần, cũng có các trường hợp triệu chứng dai dẳng, kéo dài vài tháng, ảnh hưởng đến chất lượng sống và thậm chí khiến bệnh nhân phải nhập viện. Hội chứng ngưng thuốc có thể dễ bị nhầm lẫn với tái phát trầm cảm vì có nhiều triệu chứng giống nhau, như mệt mỏi, mất ngủ, khó chịu. Nếu dùng lại thuốc chống trầm cảm mà các triệu chứng này biến mất sau vài ngày hoặc nếu triệu chứng tự thuyên giảm sau 1-2 tuần thì có thể xác định đây là hội chứng ngưng thuốc.
 Trong nhóm SSRI, thuốc có nguy cơ gây hội chứng ngưng thuốc cao nhất là paroxetin, trung bình là citalopram, escitalopram, sertralin và ít nhất là fluoxetin (do thời gian bán thải dài nhất).
 Hiện tại vẫn chưa có hướng dẫn cụ thể về quy trình giảm liều từ từ của các thuốc trầm cảm. Sau khi ngưng thuốc, cần tiếp tục theo dõi các triệu chứng trầm cảm ở bệnh nhân trong vòng vài tháng. Nếu các triệu chứng trở lại, bệnh nhân cần được điều trị ngay. Cần dặn dò bệnh nhân không được ngưng thuốc đột ngột và luôn mang theo thuốc nếu đi du lịch hoặc đi đâu xa nhà.
 
-## 4.3. Điều trị hỗ trợ và thay thế trong bệnh trầm cảm *(Complementary and Alternative Medicine, CAM)*
+### 4.3. Điều trị hỗ trợ và thay thế trong bệnh trầm cảm *(Complementary and Alternative Medicine, CAM)*
 
 - **Acid béo omega-3**: acid eicosapentaenoic (EPA) và acid docosahexaenoic (DHA) có thể được sử dụng để thêm vào điều trị trầm cảm. EPA hoặc phối hợp EPA và DHA có hiệu quả tốt hơn DHA.
 - **Dược liệu St. John's Wort (*Hypericum perforatum*)**: hiện vẫn chưa có đồng thuận về sử dụng St. John's Wort trong điều trị trầm cảm vì hiệu quả điều trị chưa rõ ràng và không đồng nhất trong các nghiên cứu. Hơn nữa, nguy cơ gây tương tác thuốc của St. John's Wort cũng cao do cảm ứng men gan và thiếu sự chuẩn hóa trong bào chế dược liệu. Do đó, vai trò của St. John's Wort hiện vẫn rất hạn chế trong điều trị trầm cảm.
 S-adenosyl-L-methionin (SAMe) và folat (acid folic, acid folinic, 5-methyltetrahydrofolat): bằng chứng hiệu quả chưa rõ ràng, cần thêm các nghiên cứu.
 
-# 5. CHĂM SÓC DƯỢC
+## 5. CHĂM SÓC DƯỢC
 
-## 5.1. Thu thập thông tin
+### 5.1. Thu thập thông tin
 
 - Khai thác thông tin về bệnh nhân (giới tính, tuổi, tình trạng có thai...).
 - Khai thác tiền sử dùng thuốc: gồm thuốc điều trị trầm cảm, thuốc điều trị các bệnh tâm thần kinh, các thuốc kê đơn và không kê đơn khác.
 - Khai thác tiền sử dị ứng thuốc.
 - Khai thác tiền sử gia đình về các bệnh tâm thần kinh, đặc biệt là rối loạn khí sắc, bao gồm trầm cảm.
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 - Xác định các thuốc nào liên quan đến các triệu chứng trầm cảm của bệnh nhân nếu có.
 
@@ -9272,17 +9280,17 @@ S-adenosyl-L-methionin (SAMe) và folat (acid folic, acid folinic, 5-methyltetra
 - Xác định thuốc điều trị trầm cảm và tiền sử đáp ứng với thuốc của bệnh nhân và người thân, tiền sử dung nạp với thuốc chống trầm cảm nếu có.
 - Đánh giá khả năng/mong muốn áp dụng các biện pháp điều trị bao gồm: sử dụng các thuốc chống trầm cảm, liệu pháp nhận thức hành vi (CBT).
 
-## 5.3. Lên kế hoạch
+### 5.3. Lên kế hoạch
 
 - Xác định giai đoạn điều trị, mục tiêu điều trị tương ứng.
 - Đưa ra các phác đồ dùng thuốc thích hợp sau khi cân nhắc kỹ về hiệu quả và an toàn, bao gồm các chống chỉ định. Có thể là khởi đầu thuốc, điều chỉnh liều, thêm thuốc hoặc bớt thuốc tùy từng trường hợp.
 - Thảo luận với bác sĩ và/hoặc bệnh nhân về các phương án.
 
-## 5.4. Thực hiện
+### 5.4. Thực hiện
 
 Nếu liệu pháp dùng thuốc được chỉ định, thảo luận về các mục tiêu và kỳ vọng điều trị.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Dược sĩ cần hỗ trợ bác sĩ và nhân viên y tế khác trong đánh giá các khía cạnh sau của điều trị:
 
@@ -9290,7 +9298,7 @@ Dược sĩ cần hỗ trợ bác sĩ và nhân viên y tế khác trong đánh 
 - Hiệu quả các biện pháp không dùng thuốc: dược sĩ có thể đánh giá mức đáp ứng của bệnh nhân bằng cách thực hiện các bảng câu hỏi đánh giá mức độ trầm cảm (ví dụ: PHQ-9).
 - Các tác dụng không mong muốn của thuốc: cần tư vấn cho bệnh nhân và người nhà hoặc người chăm sóc về các ADR của thuốc chống trầm cảm, đặc biệt cần trao đổi kỹ với người nhà về việc tăng nguy cơ suy nghĩ và hành vi tự tử ở những tuần đầu dùng thuốc.
 
-# 6. KẾT LUẬN
+## 6. KẾT LUẬN
 
 Điều trị trầm cảm đòi hỏi nhiều chi phí, thời gian, kết hợp sử dụng các liệu pháp khác nhau như liệu pháp tâm lý, liệu pháp điều trị bằng thuốc, liệu pháp sốc điện. Trong đó liệu pháp điều trị bằng thuốc vẫn được coi là liệu pháp điều trị chính, bao gồm đơn trị và phối hợp. Trên thực tế lâm sàng, các thuốc chống trầm cảm với nhiều cơ chế khác nhau cho hiệu quả cao nhưng bên cạnh đó cũng có nhiều tác dụng không mong muốn xảy ra ra. Cần cân nhắc kỹ việc lựa chọn thuốc, chế độ liều và thời gian dùng thuốc để giúp đạt hiệu quả điều trị và giảm nguy cơ các ADR. Tương tác thuốc có thể xảy ra khi phối hợp các thuốc khác nhau trong điều trị và gây ảnh hưởng đến hiệu quả và an toàn của điều trị.
 
@@ -9376,7 +9384,7 @@ D. Bổ sung lithi để tăng hiệu quả điều trị
 7. Bộ Y tế. Quyết định Về việc ban hành tài liệu chuyên môn “Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp”. Số: 2058/QĐ-BYT. Hà Nội, ngày 14 tháng 5 năm 2020.
 8. [https://www.who.int/news-room/fact-sheets/detail/depression](https://www.who.int/news-room/fact-sheets/detail/depression) (Truy cập 23-01-2023)
 
-# Bài 15. MẤT NGỦ
+## Bài 15. MẤT NGỦ
 
 **MỤC TIÊU**
 
@@ -9406,9 +9414,9 @@ Mất ngủ thường đi kèm nhất với các rối loạn tâm thần, đặ
 | Mạn tính | > 3 lần/tuần và > 3 tháng | Không giải thích được hoàn toàn bằng các yếu tố hoàn cảnh/môi trường ngủ không thích hợp |
 | Khác | | Khi không đáp ứng các phân loại trên |
 
-## 2.2. Sinh lý bệnh
+### 2.2. Sinh lý bệnh
 
-### 2.2.1. Chu kỳ giấc ngủ
+#### 2.2.1. Chu kỳ giấc ngủ
 
 Giấc ngủ được chia thành hai giai đoạn: ngủ không có chuyển động mắt nhanh (Non Rapid Eye Movement - NREM) và ngủ chuyển động mắt nhanh (Rapid Eye Movement - REM). Trong đó, chu kỳ NREM chia thành 4 giai đoạn. Giấc ngủ bắt đầu với chu kỳ NREM, theo sau bởi chu kỳ REM. Mỗi đêm, con người thường trải qua bốn đến sáu chu kỳ đầy đủ của giấc ngủ (NREM và theo sau bởi REM), với mỗi chu kỳ kéo dài từ 70 đến 120 phút.
 
@@ -9444,7 +9452,7 @@ Các yếu tố nguy cơ nền thường liên quan đến di truyền gen và n
 
 *(Theo https://sleepyheadcentral.com/sleep-fundamentals-t-is-for-three-p-model-for-insomnia)*
 
-## 2.3. Nguyên nhân
+### 2.3. Nguyên nhân
 
 **Mất ngủ ngắn hạn**
 Mất ngủ ngắn hạn còn được gọi là mất ngủ thoáng qua (*transient insomnia*), mất ngủ cấp (*acute insomnia*) hay mất ngủ điều chỉnh (*adjustment insomnia*). Nguyên nhân gây mất ngủ ngắn hạn gồm hai nhóm:
@@ -9535,7 +9543,7 @@ Các thuốc được chấp thuận điều trị mất ngủ tại Việt Nam,
 - Đối kháng thụ thể orexin: suvorexant.
 - Các thuốc khác: một số thuốc chống trầm cảm có tác dụng gây ngủ, kháng histamin $\text{H}_1$, chống loạn thần, melatonin.
 
-## 4.3.1. Các nhóm thuốc sử dụng trong điều trị mất ngủ
+#### 4.3.1. Các nhóm thuốc sử dụng trong điều trị mất ngủ
 
 ### Benzodiazepin
 BZD gắn vào một số thụ thể của $\text{GABA-A}$ và sinh ra các tác dụng lên thần kinh trung ương. BZD giúp làm giảm thời gian khởi đầu giấc ngủ, kéo dài giai đoạn 2 của giấc ngủ và kéo dài tổng thời gian ngủ. Bên cạnh đó, BZD còn có tác dụng giải lo âu và chống co giật. Điểm khác nhau chính giữa các BZD là thời gian tác dụng. Triazolam có tác dụng ngắn; estazolam, lorazepam và temazepam có tác dụng trung bình; diazepam, flurazepam và quazepam có tác dụng dài.
@@ -9570,7 +9578,7 @@ Các thuốc kháng histamin $\text{H}_1$ thế hệ 1 (diphenhydramin, hydroxyz
 
 Các loại thuốc này đã được dùng để điều trị mất ngủ. Tuy nhiên, chưa có đủ bằng chứng về hiệu quả cũng như các thuốc này có thể gây ra nhiều tác dụng không mong muốn. Do đó, các hướng dẫn điều trị đều không khuyến cáo sử dụng trong điều trị mất ngủ.
 
-## 4.3.2. Phác đồ điều trị
+#### 4.3.2. Phác đồ điều trị
 
 Hướng dẫn thực hành lâm sàng điều trị mất ngủ của Hiệp Hội Bác Sĩ Hoa Kỳ (*ACP - American College of Physicians*), Hiệp hội giấc ngủ Australia (*ASA – Australian Sleep Association*) và Hội nghiên cứu giấc ngủ châu Âu (*Europe Sleep Research Society*) đã đồng thuận khuyến cáo liệu pháp CBT-I là điều trị đầu tay cho bệnh nhân mất ngủ mạn tính (mức khuyến cáo mạnh) (Hình 15.2). Điều trị dùng thuốc nên được chỉ định khi CBT-I không hiệu quả hoặc không thực hiện được và chỉ nên chỉ định cho bệnh nhân để làm giảm chứng mất ngủ ngắn hạn nhưng không để điều trị lâu dài. Một số nguyên tắc trong điều trị mất ngủ bằng thuốc là dùng liều thấp nhất có hiệu quả, sử dụng thuốc ngắn hạn và ngừng thuốc dần dần. Nếu bệnh nhân dùng thuốc hằng ngày, cần giảm còn uống cách ngày. Điều trị lâu dài với các loại thuốc ngủ không được khuyến cáo vì thiếu bằng chứng hiệu quả lâu dài và nguy cơ xảy ra các ADR. Sau khi bắt đầu dùng thuốc, nếu triệu chứng mất ngủ không có dấu hiệu giảm trong vòng 7-10 ngày cần đánh giá lại phương pháp điều trị.
 
@@ -9736,7 +9744,7 @@ Tư vấn bệnh nhân các thực hành vệ sinh giấc ngủ nếu bệnh nh�
 
 Khi cần phải tư vấn để bệnh nhân tái khám, tăng liều, thay thuốc.
 
-# 6. KẾ LUẬN
+## 6. KẾ LUẬN
 
 Mất ngủ là một bệnh lý rất thường gặp trong thực tế. Mất ngủ có thể do nhiều nguyên nhân khác nhau như rối loạn nhịp sinh học, áp lực, các yếu tố tâm lý, sức khỏe... Do đó, điều trị mất ngủ phải sử dụng nhiều biện pháp bao gồm các biện pháp làm thuận lợi cho giấc ngủ, các biện pháp nhận thức - hành vi và sử dụng các thuốc có tác dụng gây ngủ. Khi điều trị bằng thuốc, cần dùng liều thấp nhất có hiệu quả, thời gian điều trị hầu hết là ngắn hạn vì chưa có bằng chứng hiệu quả lâu dài cũng như do lo ngại nguy cơ ADR.
 
@@ -9823,7 +9831,7 @@ Mất ngủ là một bệnh lý rất thường gặp trong thực tế. Mất 
 7. DiPiro J.T. et al. Pharmacotherapy: a Pathophysiologic Approach., Eleventh Edition. McGraw Hill/Medical, 2020.
 8. Winkelman J.W. Overview of the treatment of insomnia in adults. Uptodate (accessed 10-1-2023).
 
-# Bài 16. ĐÔNG KINH
+## Bài 16. ĐÔNG KINH
 
 **MỤC TIÊU**
 
@@ -9908,7 +9916,7 @@ So với phân loại động kinh năm 1981 vẫn còn được áp dụng tron
 | Cơn co cứng - co giật toàn thể hóa thứ phát *(secondarily generalized tonic - clonic)*. | Cơn cục bộ chuyển thành co cứng - co giật 2 bên *(focal to bilateral tonic - clonic)* |
 | Cơn nhỏ *(petit mal)* | Cơn vắng ý thức *(absence)* |
 
-## 2.3. Nguyên nhân gây động kinh
+### 2.3. Nguyên nhân gây động kinh
 
 Nguyên nhân gây bệnh động kinh được cho là mang tính đa yếu tố và phức tạp. Phân loại nguyên nhân và thuật ngữ liên quan đã có sự thay đổi theo thời gian. Trước đây, đa số động kinh xảy ra với nguyên nhân chưa được biết rõ. Tuy nhiên, cùng với sự phát triển về chẩn đoán hình ảnh, công nghệ gen và sinh học phân tử, các nguyên nhân có liên quan đến gen đã được nêu ra.
 
@@ -9984,7 +9992,7 @@ Những đối tượng sau đây được xem là có nguy cơ cao tiến tri�
 | | Cephalosporin: cefazolin, cefepim |
 | Khác | Theophyllin, isoniazid, thuốc trừ sâu, cloroquin, quinin |
 
-## 2.4. Sinh lý bệnh động kinh
+### 2.4. Sinh lý bệnh động kinh
 
 Não điều phối các chức năng của cơ thể bằng cách kiểm soát hoạt động của các tế bào thần kinh chuyên biệt, dẫn truyền xung điện khắp hệ thống thần kinh trung ương và ngoại vi. Để thực hiện được chức năng kiểm soát các hoạt động nhận thức, các cảm nhận về giác quan và co cơ, các tế bào thần kinh cần phải hoạt động hài hòa. Hoạt động điện của não được đo bằng điện não đồ (*electroencephalogram* - EEG) và kết quả EEG được sử dụng để hỗ trợ chẩn đoán động kinh.
 
@@ -10020,7 +10028,7 @@ Triệu chứng thay đổi tùy thuộc vào loại cơn động kinh.
 + Cơn co giật (*clonic*): cử động giặt lặp lại, nhịp nhàng, thường ảnh hưởng ở cổ, mặt và cánh tay.
 + Cơn giật cơ (*myoclonic*): co giật cơ bắp đột ngột, không tự chủ và nhanh chóng ở một phần cơ thể hoặc toàn thân.
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Chẩn đoán động kinh phức tạp và không có tiêu chuẩn vàng để tiếp cận.
 
@@ -10039,7 +10047,7 @@ Chụp cộng hưởng từ (MRI) có thể là công cụ chẩn đoán để g
 Chẩn đoán phân biệt
 Cần chú ý đến tình trạng sức khỏe chung, thuốc đang sử dụng, tiền sử gia đình... khi bệnh nhân có chẩn đoán động kinh. Cần loại trừ các trường hợp ngưng/cai thuốc, ngất, nghiện rượu, đau nửa đầu, co giật do nguyên nhân tâm lý, cơn thiếu máu cục bộ cơ tim thoáng qua, phụ nữ có thai và các rối loạn thần kinh như đa xơ hóa vì các yếu tố trên thuộc về các chẩn đoán khác động kinh. Biểu hiện của tình trạng ngất (*syncope*) và ngộ độc rượu có thể khá giống với rối loạn định hướng trong giai đoạn hồi phục sau cơn co cứng - co giật. Tương tự, tình trạng ngất và các nguyên nhân tâm lý hoặc chức năng có thể gây ra các biểu hiện gây nhầm lẫn với mất ý thức thoáng qua trong cơn động kinh. Cần phải loại trừ các tình trạng co giật không do động kinh vì việc chẩn đoán sai có thể gây bất lợi cho bệnh nhân. Chẩn đoán sai có thể khiến bệnh nhân sử dụng thuốc chống động kinh không cần thiết và chịu các tác dụng không mong muốn (*adverse drug reaction* - ADR) của thuốc, làm chậm trễ hoặc bỏ qua việc điều trị bệnh chính của bệnh nhân, cũng như có thể dẫn đến các vấn đề về xã hội như sự kì thị, khó khăn trong công việc.
 
-## 3.3. Sơ cứu cho người bị động kinh
+### 3.3. Sơ cứu cho người bị động kinh
 
 Thông thường cơn động kinh chỉ kéo dài vài phút và sau đó bệnh nhân có thể hồi phục trạng thái ban đầu. Vì vậy trong đa số trường hợp chỉ cần quan sát bệnh nhân và hỗ trợ sau cơn động kinh khi cần thiết. Cần đưa bệnh nhân đi cấp cứu khi:
 - Cơn động kinh kéo dài hơn 5 phút hoặc cơn thứ hai xuất hiện ngay sau đó mà không có khoảng nghỉ hoặc lặp lại $\ge 3$ lần/giờ.
@@ -10075,9 +10083,9 @@ Phẫu thuật có hiệu quả với động kinh cục bộ khu trú tại cá
 
 Chế độ ăn keton là chế độ ăn giàu chất béo, ít protein và loại bỏ hầu như hoàn toàn carbohydrat. Cơ chế chưa rõ nhưng một số nghiên cứu cho thấy hiệu quả của chế độ ăn keton ở những trường hợp động kinh kháng thuốc. Xét nghiệm keton nước tiểu cần được thực hiện hằng ngày khi áp dụng chế độ ăn keton trong điều trị động kinh. Chế độ ăn keton thường được áp dụng đối với trẻ em không kiểm soát được động kinh bằng thuốc hoặc không dung nạp được các ADR của thuốc. Tuy nhiên, chế độ ăn keton khó tuân thủ, tiềm ẩn nguy cơ không cung cấp đầy đủ dinh dưỡng cho trẻ trong giai đoạn phát triển, nguy cơ rối loạn lipid máu do thành phần nhiều chất béo. Một số chế độ ăn khác, như chế độ ăn Atkins (thường được biết đến với tên *low carb*) dễ tuân thủ hơn và cũng có hiệu quả kiểm soát động kinh tương tự như chế độ ăn keton.
 
-## 4.3. Điều trị dùng thuốc
+### 4.3. Điều trị dùng thuốc
 
-### 4.3.1. Các nhóm thuốc sử dụng trong điều trị động kinh
+#### 4.3.1. Các nhóm thuốc sử dụng trong điều trị động kinh
 
 Kali bromid là thuốc đầu tiên được dùng trong điều trị động kinh. Tuy nhiên, hiện nay kali bromid chỉ còn được sử dụng cho động vật, rất ít sử dụng trên người. Kali bromid và các thuốc chống động kinh cổ điển khác (như phenobarbital và phenytoin) được xem là thuốc chống động kinh thế hệ 1. Thuốc chống động kinh thế hệ 1 gây ra nhiều ADR, tuy nhiên thuốc có hiệu quả tốt, giá thành rẻ nên hiện vẫn được sử dụng trong nhiều trường hợp, đặc biệt là trong các chương trình quốc gia về động kinh tại Việt Nam. Các thuốc chống động kinh được phát triển từ những năm 1960 được xem là thuốc chống động kinh thế hệ 2 và các thuốc được tìm ra sau năm 1990 được xem là thuốc chống động kinh thế hệ 3 (Hình 16.3).
 
@@ -10110,7 +10118,7 @@ Ngoài ra, các thuốc chống động kinh còn được phân loại theo cơ
 *GAT-1:* Kênh vận chuyển GABA type 1 (GABA transporter type 1)
 *AMPA:* Thụ thể acid $\alpha$-amino-3-hydroxy-5-methyl-4-isoxazolepropionic
 
-## 4.3.1.1. Nhóm thuốc chẹn kênh natri
+##### 4.3.1.1. Nhóm thuốc chẹn kênh natri
 
 Các thuốc chẹn kênh natri thường gặp gồm carbamazepin, oxcarbazepin, phenytoin và lamotrigin. Đây cũng là các thuốc chống động kinh thường gặp nhất và có cơ chế tác động được hiểu rõ nhất. Nhóm thuốc chẹn kênh natri khi vào trong tế bào sẽ gắn lên kênh natri tiền synap, làm ổn định quá trình tái khử cực, ngăn không cho kênh natri chuyển sang trạng thái hoạt động, từ đó ngăn dẫn truyền điện thế hoạt động.
 
@@ -10184,11 +10192,11 @@ Perampanel là một trong những thuốc chống động kinh mới và có c�
 
 Levetiracetam là một trong những thuốc chống động kinh thế hệ mới được đưa ra thị trường từ năm 2000. Levetiracetam liên kết tại một vị trí đặc hiệu của mô não là protein SV2A giúp ngăn sự phóng thích các chất dẫn truyền thần kinh từ túi nội bào. Levetiracetam ức chế chọn lọc các xung động quá mức nhưng không ngăn chặn các kích thích dẫn truyền thần kinh bình thường. Levetiracetam đơn trị hoặc phối hợp cho thấy hiệu quả trong động kinh cục bộ. Thuốc có ưu điểm về mặt dược động là hấp thu nhanh, ít gắn kết với protein huyết tương, không gây cảm ứng enzym và chuyển hóa một phần ở ngoài gan nên ít gây tương tác thuốc cũng như có thể cân nhắc lựa chọn levetiracetam ở bệnh nhân suy gan. Một ưu điểm khác là thuốc có dạng bào chế đường tiêm tĩnh mạch. Các tác dụng không mong muốn thường gặp bao gồm mệt mỏi, ngầy ngật, buồn ngủ hoặc ảnh hưởng hành vi của trẻ em như gây hấn hoặc lo lắng.
 
-## 4.3.2. Sự cần thiết khởi trị bằng thuốc chống động kinh
+#### 4.3.2. Sự cần thiết khởi trị bằng thuốc chống động kinh
 
 Cần đánh giá sự cần thiết khởi trị động kinh bằng thuốc dựa trên nguy cơ xuất hiện cơn động kinh lần tiếp theo. Một số hướng dẫn khuyến cáo chỉ nên bắt đầu dùng thuốc khi xảy ra cơn động kinh thứ hai, trừ khi bệnh nhân có nguy cơ cao tái phát cơn động kinh như bệnh nhân có tổn thương thực thể, bất thường trên EEG hoặc các bệnh lý thần kinh khác. Ngoài ra, có thể điều trị ngay nếu như việc xảy ra cơn động kinh có thể ảnh hưởng nghiêm trọng đến hoạt động hoặc chất lượng cuộc sống, công việc của bệnh nhân. Cần thảo luận với bệnh nhân về các nguy cơ khi sử dụng thuốc để điều trị và nguy cơ tái phát cơn động kinh nếu trì hoãn điều trị.
 
-## 4.3.3. Lựa chọn thuốc trong điều trị động kinh
+#### 4.3.3. Lựa chọn thuốc trong điều trị động kinh
 
 *Nguyên tắc điều trị*
 
@@ -10229,7 +10237,7 @@ Nhiều hướng dẫn điều trị lần lượt ra đời, điển hình như
 
 (\*): Chỉ đánh giá hiệu quả và dung nạp thuốc chống động kinh thế hệ 2 và 3 cho bệnh nhân mới bị động kinh
 
-- : Không có hoặc không đủ nghiên cứu so sánh các thuốc mới với các thuốc "tiêu chuẩn vàng"
+-: Không có hoặc không đủ nghiên cứu so sánh các thuốc mới với các thuốc "tiêu chuẩn vàng"
 Mức độ A: thuốc được xác nhận là có hiệu quả (trong $\ge 1$ nghiên cứu loại I hoặc $\ge 2$ nghiên cứu loại II đáng tin cậy); Mức độ B: thuốc có khả năng có hiệu quả (trong $\ge 1$ nghiên cứu loại II đáng tin cậy hoặc $\ge 3$ nghiên cứu loại III); Mức độ C: thuốc có thể có hiệu quả (trong $\ge 2$ nghiên cứu loại III đáng tin cậy).
 
 Các hướng dẫn điều trị của ILAE và AAN-AES gợi ý lựa chọn thuốc theo mức độ tin cậy của bằng chứng (chia thành các mức độ tin cậy A, B, C, D dựa trên số lượng và chất lượng các nghiên cứu liên quan đến hiệu quả của thuốc) và hướng dẫn của NICE đưa ra lựa chọn đầu tay hay lựa chọn hàng thứ hai/ba. Điểm chung của các hướng dẫn này là đưa ra khuyến cáo dựa trên các nghiên cứu so sánh đối đầu về hiệu quả của các thuốc. Tuy nhiên, bệnh nhân động kinh trong thực tế có thể mang nhiều đặc điểm khác biệt với các đối tượng trong các thử nghiệm lâm sàng như nhiều bệnh kèm, cao tuổi, phụ nữ có thai..., nên trong thực tế, cần phải đánh giá toàn diện lợi ích và nguy cơ đối với từng cá thể dựa trên các đặc điểm liên quan đến bệnh nhân để lựa chọn các thuốc phù hợp nhất.
@@ -10323,17 +10331,17 @@ Tác dụng không mong muốn là yếu tố quan trọng trong lựa chọn th
 
 Ngoài ra, giá thành của thuốc đôi khi cũng ảnh hưởng đến lựa chọn điều trị. Các thuốc chống động kinh thế hệ cũ có giá thành rẻ tuy nhiên thường có nhiều tác dụng không mong muốn hơn so với các thuốc thế hệ mới.
 
-### 4.3.4. Chế độ liều trong điều trị động kinh
+#### 4.3.4. Chế độ liều trong điều trị động kinh
 
 Liều thuốc chống động kinh được lựa chọn dựa trên các hướng dẫn điều trị chung và dựa trên đáp ứng hoặc khả năng dung nạp thuốc của bệnh nhân. Thông thường các thuốc sẽ được bắt đầu bằng liều thấp và tăng liều từ từ đến khi kiểm soát được hoàn toàn cơn động kinh hoặc khi không dung nạp được các tác dụng không mong muốn. Sử dụng liều cao thuốc chống động kinh không được ưu tiên trừ khi có bằng chứng lâm sàng cho thấy bệnh nhân đáp ứng tốt với việc tăng liều. Đối với người cao tuổi, thuốc chống động kinh được khởi đầu với liều thấp hơn và thời gian chỉnh liều kéo dài hơn. Liều duy trì được quyết định bởi khả năng kiểm soát cơn động kinh và việc đo nồng độ thuốc trong máu ít có giá trị trong việc quyết định liều duy trì.
 
 Số lần dùng thuốc trong ngày cũng là yếu tố cần cân nhắc do ảnh hưởng đến dược động học của thuốc và liên quan đến khả năng tuân thủ của bệnh nhân. Đa số các thuốc chống động kinh được sử dụng ngày hai lần. Tuy nhiên, hiện nay nhiều thuốc có dạng bào chế phóng thích có kiểm soát cho phép bệnh nhân sử dụng ngày một lần (carbamazepin, acid valproic, natri valproat, lamotrigin, gabapentin, oxcarbazepin và levetiracetam). Với đặc điểm có thời gian bán thải ngắn và khoảng trị liệu hẹp, carbamazepin dạng phóng thích kéo dài cho hiệu quả kiểm soát cơn động kinh và dung nạp tốt hơn do đạt được nồng độ trong máu ổn định hơn. Thử nghiệm nhãn mở so sánh dạng phóng thích tức thời và phóng thích kéo dài của natri valproat cho thấy dạng phóng thích kéo dài giúp tăng mức độ tuân trị và khả năng dung nạp nhưng không có khác biệt đáng kể về hiệu quả và tần suất các tác dụng không mong muốn. Đối với các thuốc chống động kinh khác, dữ liệu so sánh hiệu quả và tính an toàn giữa hai dạng bào chế tức thời và kéo dài cũng còn hạn chế.
 
-### 4.3.5. Ngưng thuốc chống động kinh
+#### 4.3.5. Ngưng thuốc chống động kinh
 
 Việc ngưng thuốc thường là sau 2-5 năm kể từ cơn cuối hoặc dựa trên đánh giá lâm sàng và cận lâm sàng của bệnh nhân. Hơn 60% bệnh nhân không tái phát cơn động kinh sau khi ngưng thuốc. Không ngưng thuốc đột ngột mà cần giảm dần liều trong khoảng thời gian 1-3 tháng trước khi ngưng thuốc. Cần tư vấn cho bệnh nhân tránh vận hành máy móc, tàu xe trong vòng 3 tháng đầu sau khi ngưng thuốc.
 
-### 4.3.6. Các vấn đề thường gặp khi sử dụng thuốc chống động kinh
+#### 4.3.6. Các vấn đề thường gặp khi sử dụng thuốc chống động kinh
 
 **Không dung nạp với các tác dụng không mong muốn của thuốc**
 
@@ -10375,7 +10383,7 @@ Khai thác tiền sử dị ứng thuốc.
 Khai thác thông tin về bệnh kèm và các vấn đề về tâm thần kinh như trầm cảm, lo âu.
 Khai thác các thông tin khác như nghề nghiệp, lái xe, mức sống, tình trạng nghiện chất...
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 Thảo luận với bác sĩ về loại cơn động kinh, nguy cơ tái phát cơn động kinh và mức độ ảnh hưởng đến cuộc sống của bệnh nhân. Từ đó, đánh giá sự cần thiết khởi trị động kinh bằng thuốc.
 
@@ -10383,7 +10391,7 @@ Thảo luận với bác sĩ về loại cơn động kinh, nguy cơ tái phát 
 
 Đánh giá khả năng tuân thủ điều trị và sự cần thiết điều chỉnh lối sống: khả năng lái xe, làm việc, cai nghiện chất nếu có.
 
-## 5.3. Lên kế hoạch
+### 5.3. Lên kế hoạch
 
 Xác định mục tiêu điều trị.
 
@@ -10391,13 +10399,13 @@ Dựa trên các đặc điểm của bệnh nhân để lựa chọn thuốc, �
 
 Thảo luận với bác sĩ và/hoặc bệnh nhân về các phương án. Tư vấn cho phụ nữ trong độ tuổi sinh sản về các nguy cơ dị tật bẩm sinh nếu mang thai trong thời gian dùng thuốc.
 
-## 5.4. Thực hiện
+### 5.4. Thực hiện
 
 Tư vấn cho bệnh nhân về thuốc được chỉ định, thảo luận về các mục tiêu và kỳ vọng điều trị.
 
 Xác lập liều khởi đầu và liều duy trì cũng như dạng thuốc dùng phù hợp.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Dược sĩ cần hỗ trợ bác sĩ và nhân viên y tế khác trong đánh giá hiệu quả, an toàn và sự tuân thủ điều trị.
 
@@ -10542,7 +10550,7 @@ Theo Liên đoàn ĐTĐ Thế giới (*International Diabetes Federation - IDF*)
 
 Ở Việt Nam, theo thống kê năm 2015 của IDF, số bệnh nhân ĐTĐ ghi nhận được là 3,5 triệu người và ước tính sẽ tăng lên 6,1 triệu người vào năm 2040. Theo kết quả điều tra STEPwise về các yếu tố nguy cơ của bệnh không lây nhiễm do Bộ Y tế thực hiện năm 2015 ở nhóm tuổi từ 18-69, tỷ lệ ĐTĐ toàn quốc là 4,1%, tiền ĐTĐ là 3,6%.
 
-## 2.3. Phân loại
+### 2.3. Phân loại
 
 Bệnh ĐTĐ có thể phân loại như sau:
 
@@ -10571,11 +10579,11 @@ Thể bệnh chuyên biệt của ĐTĐ do các nguyên nhân khác như ĐTĐ s
 | Cùng hiện diện với bệnh tự miễn khác | Có | Hiếm |
 | Các bệnh lý đi kèm lúc mới chẩn đoán: tăng huyết áp, rối loạn chuyển hóa lipid, béo phì | Không có<br>Nếu có, phải tìm các bệnh lý đồng mắc khác. | Thường gặp nhất là hội chứng chuyển hóa. |
 
-## 2.4. Sinh lý bệnh
+### 2.4. Sinh lý bệnh
 
 Nguyên nhân của bệnh ĐTĐ là do sự rối loạn tiết insulin, glucagon và các hormon khác dẫn đến rối loạn trong chuyển hóa carbohydrat và chất béo.
 
-### 2.4.1. Đái tháo đường typ 1
+#### 2.4.1. Đái tháo đường typ 1
 
 Trong ĐTĐ typ 1, tế bào beta tụy bị phá hủy dẫn đến sự thiếu hụt insulin tuyệt đối. Đa số các trường hợp phá hủy tế bào beta tụy xuất phát từ quá trình tự miễn, tuy nhiên vẫn có một số trường hợp vô căn hoặc chưa xác định được căn nguyên. Thông thường, các chỉ dấu tự miễn (*autoimmune marker*) sẽ dương tính trong một giai đoạn tiền lâm sàng tương đối dài trước khi tế bào beta tụy bị phá hủy do tự miễn dẫn đến sự tăng glucose huyết (sự tăng glucose huyết xảy ra khi 80-90% tế bào beta tụy bị phá hủy). Sau chẩn đoán ban đầu, đôi khi sẽ có một giai đoạn lui bệnh được gọi là giai đoạn “tuần trăng mật” (*honeymoon phase*) trước khi tế bào beta tụy bị phá hủy đòi hỏi liệu pháp điều trị lâu dài với insulin (Hình 17.1).
 
@@ -10603,7 +10611,7 @@ Bảng 17.2. Các giai đoạn tiến triển của ĐTĐ typ 1
 
 *IGT: Rối loạn dung nạp glucose (Impaired glucose tolerance); IFG: Rối loạn glucose huyết đói (Impaired fasting glucose); FPG: glucose huyết đói (Fasting plasma glucose)*
 
-## 2.4.2. Đái tháo đường typ 2
+#### 2.4.2. Đái tháo đường typ 2
 
 ĐTĐ typ 2 được gây ra bởi nhiều cơ chế bao gồm:
 
@@ -10680,11 +10688,11 @@ Nếu không có triệu chứng điển hình của tăng glucose huyết (bao 
 
 Trong điều kiện thực tế tại Việt Nam, nên dùng phương pháp đơn giản và hiệu quả để chẩn đoán đái tháo đường là định lượng glucose huyết tương lúc đói 2 lần $\ge 126\text{ mg/dL}$ (hay $7\text{ mmol/L}$). Nếu $\text{HbA1c}$ được đo tại phòng xét nghiệm được chuẩn hóa quốc tế, có thể đo $\text{HbA1c}$ 2 lần để chẩn đoán ĐTĐ.
 
-## 3.2.2. Chẩn đoán tiền đái tháo đường (prediabetes)
+#### 3.2.2. Chẩn đoán tiền đái tháo đường (prediabetes)
 
 Chẩn đoán tiền đái tháo đường khi có một trong các rối loạn sau đây:
-- Rối loạn glucose huyết đói (IFG): glucose huyết tương lúc đói từ $100$ ($5,6\text{ mmol/L}$) đến $125\text{ mg/dL}$ ($6,9\text{ mmol/L}$), hoặc
-- Rối loạn dung nạp glucose (IGT): glucose huyết tương ở thời điểm 2 giờ sau khi làm nghiệm pháp dung nạp glucose bằng đường uống $75\text{ g}$ từ $140$ ($7,8\text{ mmol/L}$) đến $199\text{ mg/dL}$ ($11\text{ mmol/L}$), hoặc
+- Rối loạn glucose huyết đói (IFG): glucose huyết tương lúc đói từ 100 ($5,6\text{ mmol/L}$) đến $125\text{ mg/dL}$ ($6,9\text{ mmol/L}$), hoặc
+- Rối loạn dung nạp glucose (IGT): glucose huyết tương ở thời điểm 2 giờ sau khi làm nghiệm pháp dung nạp glucose bằng đường uống $75\text{ g}$ từ 140 ($7,8\text{ mmol/L}$) đến $199\text{ mg/dL}$ ($11\text{ mmol/L}$), hoặc
 - $\text{HbA1c}$ từ $5,7\%$ ($39\text{ mmol/mol}$) đến $6,4\%$ ($47\text{ mmol/mol}$).
 
 Những tình trạng rối loạn glucose huyết này chưa đủ tiêu chuẩn để chẩn đoán đái tháo đường nhưng vẫn có nguy cơ xuất hiện các biến chứng mạch máu lớn của đái tháo đường.
@@ -10694,13 +10702,13 @@ Những tình trạng rối loạn glucose huyết này chưa đủ tiêu chuẩ
 - Trẻ em và thanh thiếu niên, bệnh nhân ở mọi lứa tuổi nghi ngờ bị bệnh ĐTĐ typ 1.
 - Bệnh nhân có các triệu chứng của bệnh ĐTĐ dưới 2 tháng
 
-# 4. BIẾN CHỨNG CỦA ĐÁI THÁO ĐƯỜNG
+## 4. BIẾN CHỨNG CỦA ĐÁI THÁO ĐƯỜNG
 
 Biến chứng của bệnh đái tháo đường xảy ra sớm hay muộn phụ thuộc vào typ bệnh và quá trình điều trị, kiểm soát bệnh.
 
-## 4.1. Biến chứng cấp tính
+### 4.1. Biến chứng cấp tính
 
-### 4.1.1. Hạ glucose huyết
+#### 4.1.1. Hạ glucose huyết
 
 Là biến chứng thường gặp khi người bệnh ăn kiêng quá mức hoặc do dùng thuốc hạ đường huyết quá liều. Đối với bệnh nhân cao tuổi, biến chứng này khó phát hiện vì các triệu chứng mờ nhạt và không điển hình.
 
@@ -10716,13 +10724,13 @@ Triệu chứng: lời nói, cử chỉ chậm chạp, cảm giác mệt mỏi, 
 
 Đa số bệnh nhân có hiện tượng hạ glucose huyết tiềm tàng không có triệu chứng, đặc biệt ở những bệnh nhân cao tuổi. Bệnh nhân cần được điều trị hoặc bổ sung glucose khi glucose huyết < 70 mg/dL (3,9 mmol/L) (hạ glucose huyết độ 3) và nên được điều trị với glucagon khi glucose huyết < 54 mg/dL (3,0mmol/L) (hạ glucose huyết độ 2).
 
-### 4.1.2. Hội chứng tăng áp lực thẩm thấu do ĐTĐ *(Diabetic hyperosmolar syndrome)*
+#### 4.1.2. Hội chứng tăng áp lực thẩm thấu do ĐTĐ *(Diabetic hyperosmolar syndrome)*
 
 Được định nghĩa khi đường huyết > 600 mg/dL (33,3 mmol/L). Tình trạng này chủ yếu gặp ở bệnh nhân ĐTĐ typ 2 do không kiểm soát đường huyết tốt. Tình trạng này cũng có thể xảy ra khi sử dụng corticoid liều cao, uống nhiều rượu và có nhiễm khuẩn kèm theo.
 
 Triệu chứng: khát nước, tiểu nhiều, yếu cơ, chuột rút, lú lẫn, co giật, có thể gặp hôn mê do tăng áp lực thẩm thấu và tử vong.
 
-### 4.1.3. Nhiễm toan ceton do ĐTĐ *(Diabetic ketoacidosis)*
+#### 4.1.3. Nhiễm toan ceton do ĐTĐ *(Diabetic ketoacidosis)*
 
 Nhiễm toan ceton có thể là biểu hiện ban đầu của ĐTĐ typ 1 hoặc là kết quả của việc tăng nhu cầu insulin ở bệnh nhân ĐTĐ typ 1 trong thời gian nhiễm khuẩn, chấn thương, nhồi máu cơ tim hay phẫu thuật.
 
@@ -10741,15 +10749,15 @@ Triệu chứng: chán ăn, khát nước, uống nhiều, tiểu nhiều hơn n
 
 Nếu không xử trí kịp thời bệnh nhân có thể bị hôn mê do nhiễm toan ceton và dẫn đến tử vong.
 
-## 4.2. Biến chứng mạn tính
+### 4.2. Biến chứng mạn tính
 
-### 4.2.1. Biến chứng trên mạch máu lớn
+#### 4.2.1. Biến chứng trên mạch máu lớn
 
 - Bệnh mạch vành *(Coronary artery disease)*: 75% bệnh nhân ĐTĐ mắc bệnh lý mạch vành, tuy nhiên biểu hiện không điển hình như người mắc bệnh mạch vành thông thường. Nguy cơ tử vong do bệnh mạch vành ở bệnh nhân ĐTĐ cao gấp 4 lần so với người bị bệnh mạch vành không kèm theo ĐTĐ. Bệnh có liên quan đến rối loạn chuyển hóa lipid và các mảng xơ vữa động mạch.
 - Bệnh lý mạch máu não *(Cerebrovascular disease)*: ĐTĐ là 1 yếu tố nguy cơ cao độc lập của đột quỵ và bệnh lý mạch máu não. ĐTĐ gây ảnh hưởng bất lợi đến hệ thống tuần hoàn não. Bệnh nhân ĐTĐ có tỷ lệ calci hóa động mạch cảnh tăng cao. Việc kiểm soát đường huyết kém cũng có liên quan trực tiếp đến nguy cơ đột quỵ. Nguy cơ mất trí nhớ liên quan đến đột quỵ cũng như tỷ lệ tử vong liên quan đến đột quỵ đều gia tăng trên bệnh nhân ĐTĐ.
 - Bệnh lý mạch máu ngoại biên *(Peripheral vascular disease)*: các kết quả từ các nghiên cứu trên lâm sàng cho thấy ĐTĐ làm gia tăng nguy cơ bệnh lý mạch máu ngoại biên. Bệnh nhân ĐTĐ có nguy cơ bệnh lý mạch máu ngoại biên tăng gấp 2-4 lần, thường biểu hiện có tiếng thổi động mạch đùi và mất mạch ở chân và có tỷ lệ huyết áp mắt cá - cánh tay bất thường (11,9-16%). Bệnh nhân ĐTĐ bị tắc nghẽn bên dưới động mạch khoeo và vôi hóa thành mạch phổ biến hơn so với bệnh nhân không ĐTĐ. Đau cách hồi là biểu hiện của bệnh lý mạch máu ngoại biên trên bệnh nhân ĐTĐ.
 
-### 4.2.2. Biến chứng trên mạch máu nhỏ
+#### 4.2.2. Biến chứng trên mạch máu nhỏ
 
 Nồng độ glucose trong máu tăng cao dẫn đến tăng áp lực thủy tĩnh và sự dao động lượng glucose trong máu là yếu tố chính gây ra tổn thương các mạch máu nhỏ. Tình trạng tổn thương càng nặng nếu bệnh nhân có kèm theo tăng huyết áp.
 
@@ -10827,7 +10835,7 @@ Hướng dẫn của ADA (2023):
 
 BTMXV: bệnh tim mạch xơ vữa
 
-\* Mục tiêu điều trị ở người bệnh ĐTĐ có thể khác nhau, cần thiết phải cá thể hóa, phụ thuộc tình trạng sức khỏe, tuổi, biến chứng của bệnh, thời gian mắc bệnh ...
+\* Mục tiêu điều trị ở người bệnh ĐTĐ có thể khác nhau, cần thiết phải cá thể hóa, phụ thuộc tình trạng sức khỏe, tuổi, biến chứng của bệnh, thời gian mắc bệnh...
 \*\* Bệnh nhân ĐTĐ typ 2 có nguy cơ cao về BTMXV. Bệnh nhân ĐTĐ typ 2 chưa sử dụng statin hay các thuốc hạ lipid huyết khác nên làm các xét nghiệm tổng quát về lipid huyết tại thời điểm bắt đầu được chẩn đoán ĐTĐ và đánh giá lại sau mỗi 5 năm nếu bệnh nhân dưới 40 tuổi hoặc đánh giá thường xuyên hơn khi được chỉ định. Statin là thuốc được lựa chọn để hạ LDL cholesterol và bảo vệ tim mạch trên bệnh nhân ĐTĐ typ 2. Khuyến cáo sử dụng statin trên bệnh nhân ĐTĐ typ 2 được trình bày ở mục 5.3.
 
 - Mục tiêu điều trị có thể nghiêm ngặt hơn (HbA1c < 6,5% (48 mmol/mol)) nếu bệnh nhân có thể đạt được mục tiêu này, không có nguy cơ đáng kể của hạ đường huyết và những phản ứng có hại của thuốc, ví dụ: người bị bệnh ĐTĐ trong thời gian ngắn, bệnh ĐTĐ typ 2 được điều trị bằng thay đổi lối sống hoặc chỉ dùng metformin, bệnh nhân trẻ tuổi hoặc không có bệnh tim mạch quan trọng.
@@ -10840,9 +10848,9 @@ Xét nghiệm HbA1c cần được thực hiện ít nhất 2 lần trong 1 năm
 
 Cần thực hiện xét nghiệm HbA1c tại thời điểm bệnh nhân đến khám, chữa bệnh để tạo cơ hội cho việc thay đổi điều trị kịp thời hơn.
 
-## 5.2. Điều trị ĐTĐ
+### 5.2. Điều trị ĐTĐ
 
-### 5.2.1. Điều trị không dùng thuốc
+#### 5.2.1. Điều trị không dùng thuốc
 
 Bệnh nhân ĐTĐ, đặc biệt là ĐTĐ typ 2 cần thay đổi lối sống thông qua việc luyện tập thể lực và điều chỉnh chế độ dinh dưỡng.
 
@@ -10869,9 +10877,9 @@ Bệnh nhân ĐTĐ, đặc biệt là ĐTĐ typ 2 cần thay đổi lối sống
   + Ngưng hút thuốc lá.
   + Các chất tạo vị ngọt như đường bắp, aspartam, saccharin: cần hạn chế đến mức tối thiểu nếu sử dụng.
 
-## 5.2.2. Điều trị dùng thuốc
+#### 5.2.2. Điều trị dùng thuốc
 
-### 5.2.1.1. Nguyên tắc chung
+##### 5.2.1.1. Nguyên tắc chung
 
 - Insulin được sử dụng ở bệnh nhân ĐTĐ typ 1 và cả ĐTĐ typ 2 khi có triệu chứng thiếu insulin hoặc không kiểm soát được glucose huyết dù đã ăn uống, luyện tập và phối hợp nhiều loại thuốc viên theo đúng chỉ dẫn.
 - Các thuốc hạ đường huyết khác insulin được chỉ định trên bệnh nhân ĐTĐ typ 2. Việc lựa chọn điều trị đơn trị hoặc phối hợp thuốc sẽ được cá thể hóa tùy theo mức đường huyết, các bệnh lý mắc kèm, tình trạng và điều kiện kinh tế của bệnh nhân.
@@ -11252,9 +11260,9 @@ Bên cạnh việc phân nhóm bệnh nhân theo tiền sử hoặc nguy cơ cao
 
 **Hình 17.8. Hướng dẫn của về cách tiếp cận tổng quát trong điều trị ĐTĐ tuyp 2 (Quyết định số 5481/QĐ-BYT ngày 30/12/2020)**
 
-## 5.3. Một số thuốc khác thường được chỉ định trong điều trị ĐTĐ typ 2
+### 5.3. Một số thuốc khác thường được chỉ định trong điều trị ĐTĐ typ 2
 
-### 5.3.1. Statin
+#### 5.3.1. Statin
 
 Các thuốc nhóm statin được khuyến cáo sử dụng trên bệnh nhân ĐTĐ với mục đích phòng ngừa tiên phát hoặc thứ phát nguy cơ BTMXV. Việc lựa chọn chế độ điều trị với statin (cường độ trung bình hoặc cường độ cao) cần căn cứ vào độ tuổi, nguy cơ hoặc tình trạng BTMXV hiện có, kết quả đánh giá lợi ích/nguy cơ và các chống chỉ định của thuốc (tham khảo bài 5 - Rối loạn chuyển hóa lipid máu).
 
@@ -11266,7 +11274,7 @@ Các thuốc nhóm statin được khuyến cáo sử dụng trên bệnh nhân 
 
 *XL: phóng thích kéo dài*
 
-### 5.3.2. Thuốc chống kết tập tiểu cầu
+#### 5.3.2. Thuốc chống kết tập tiểu cầu
 
 Theo hướng dẫn của ADA, 2023:
 *Mục đích phòng ngừa tiên phát BTMXV*
@@ -11297,7 +11305,7 @@ Dược sĩ lâm sàng cần khai thác các thông tin như:
 - Tên thuốc (hoạt chất và biệt dược), liều lượng, tần suất dùng và thời gian dùng thuốc, ADR (bao gồm phản ứng dị ứng liên quan tới các thuốc hiện dùng), các thuốc đã ngừng/thay đổi gần đây và lý do của sự thay đổi đó, biện pháp hỗ trợ tuân thủ điều trị (nếu có) (ví dụ: dụng cụ chia thuốc), cách bảo quản thuốc (ví dụ: insulin).
 - Mức độ tuân thủ (tần suất, lý do quên thuốc) và những yếu tố ngăn cản tuân thủ điều trị.
 
-## 6.2. Đánh giá thông tin
+### 6.2. Đánh giá thông tin
 
 **Đánh giá lâm sàng và kết quả thăm dò cận lâm sàng**
 
@@ -11313,7 +11321,7 @@ Dược sĩ lâm sàng rà soát lại các thuốc bệnh nhân đang sử dụ
 - Liều dùng không hợp lý: thiếu liều hay quá liều
 - Tương tác thuốc làm tăng hay giảm đường huyết.
 
-## 6.3. Lập kế hoạch
+### 6.3. Lập kế hoạch
 
 Dược sĩ lâm sàng xác định mục tiêu điều trị, lập kế hoạch điều trị và theo dõi điều trị, lập kế hoạch tư vấn cho bệnh nhân, bao gồm:
 
@@ -11322,19 +11330,19 @@ Dược sĩ lâm sàng xác định mục tiêu điều trị, lập kế hoạc
 - Lập kế hoạch theo dõi điều trị: theo dõi tác dụng không mong muốn của từng thuốc bệnh nhân sử dụng, theo dõi hiệu quả điều trị ĐTĐ như giảm triệu chứng bệnh
 - Giáo dục tư vấn cho bệnh nhân: giáo dục hiểu biết về bệnh, về chế độ không dùng thuốc, thuốc điều trị, tác dụng không mong muốn có thể xảy ra.
 
-## 6.4. Thực hiện
+### 6.4. Thực hiện
 
 - Theo dõi chặt chẽ việc sử dụng thuốc, ghi nhận hiệu quả điều trị.
 - Tư vấn bệnh nhân về tác dụng không mong muốn có thể gặp của thuốc.
 - Tư vấn về cách sử dụng thuốc, tầm quan trọng của việc tuân thủ điều trị và các chế độ dinh dưỡng, vận động của bệnh nhân.
 
-## 6.5. Theo dõi và đánh giá
+### 6.5. Theo dõi và đánh giá
 
 - Theo dõi và đánh giá việc thực hiện kế hoạch chăm sóc dược theo các tiêu chí cụ thể (nội dung thực hiện, tần suất thực hiện, hiệu quả thực hiện).
 
 - Điều chỉnh kế hoạch chăm sóc dược theo kết quả đánh giá, diễn tiến bệnh và tình trạng bệnh nhân.
 
-# 7. KẾT LUẬN
+## 7. KẾT LUẬN
 
 ĐTĐ là một bệnh rối loạn chuyển hóa rất phổ biến, là gánh nặng cả về y tế và kinh tế. Trong điều trị ĐTĐ, bên cạnh việc dùng thuốc, cần đặc biệt lưu ý đến chế độ dinh dưỡng, vận động thể lực và sự cần thiết phải tuân thủ ở bệnh nhân. Các thuốc điều trị ĐTĐ tác động dựa trên nhiều cơ chế khác nhau, việc lựa chọn và phối hợp thuốc điều trị ĐTĐ cần cá thể hóa trên từng bệnh nhân. Bên cạnh kiểm soát đường huyết, cần lưu ý kiểm soát cân nặng và các bệnh lý mắc kèm để hạn chế và làm chậm diễn tiến của các biến chứng. Dược sĩ lâm sàng đóng vai trò quan trọng trong việc cung cấp thông tin thuốc, đánh giá sử dụng thuốc, lên kế hoạch theo dõi điều trị cũng như giáo dục tư vấn cho bệnh nhân. Điều này góp phần nâng cao chất lượng điều trị cho bệnh nhân ĐTĐ.
 
@@ -11345,7 +11353,7 @@ Dược sĩ lâm sàng xác định mục tiêu điều trị, lập kế hoạc
 > 4. Insulin là lựa chọn bắt buộc đối với tất cả cả bệnh nhân ĐTĐ typ 1. Trong ĐTĐ typ 2, có thể sử dụng nhiều nhóm thuốc (kích thích tế bào beta tụy tiết insulin, tăng nhạy cảm insulin, giảm hấp thu glucose trên đường tiêu hóa, có tác động incretin, giảm tái hấp thu glucose ở thận, resin gắn acid mật). Việc lựa chọn thuốc và phối hợp thuốc cần được cá thể hóa.
 > 5. Dược sĩ lâm sàng tham gia vào nhóm chăm sóc liên ngành, cần lên kế hoạch chăm sóc dược kỹ lưỡng giúp tăng hiệu quả và an toàn trong điều trị cho bệnh nhân ĐTĐ.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Rối loạn glucose huyết đói được định nghĩa như thế nào?
    - A. Glucose huyết đói $\ge 100\text{ mg/dL}$ và $< 126\text{ mg/dL}$
@@ -11422,7 +11430,7 @@ D. Insulin
 5. Bộ Y tế. Quyết định số 5481/QĐ-BYT ngày 30/12/2020 về việc ban hành tài liệu chuyên môn “Hướng dẫn chẩn đoán và điều trị đái tháo đường tip 2”, 2020.
 6. Hội Nội tiết – Đái tháo đường Việt Nam. Khuyến cáo về chẩn đoán và điều trị bệnh đái tháo đường. Nhà xuất bản Y học, 2018.
 
-# Bài 18. RỐI LOẠN TUYẾN GIÁP VÀ TUYẾN CẬN GIÁP
+## Bài 18. RỐI LOẠN TUYẾN GIÁP VÀ TUYẾN CẬN GIÁP
 
 ## MỤC TIÊU
 
@@ -11445,7 +11453,7 @@ Bệnh lý tuyến giáp khá phổ biến. Khoảng một phần ba dân số t
 
 Nội dung bao gồm: sinh lý tuyến giáp, sinh lý bệnh của nhiễm độc giáp và suy giáp.
 
-### 2.1.1. Sinh lý tuyến giáp
+#### 2.1.1. Sinh lý tuyến giáp
 
 Tuyến giáp có hình dạng như con bướm, nằm ở phía trước cổ, ngay dưới sụn giáp, trước khí quản và thực quản (Hình 18.1). Tuyến giáp sản xuất ra hai hormon chính là thyroxin ($\text{T}_4$) và triiodothyronin ($\text{T}_3$). Quá trình tổng hợp các hormon này diễn ra trong cấu trúc phức tạp của một loại glycoprotein trong tế bào tuyến giáp, tên là thyroglobulin. Ngoài ra, tế bào nang cận giáp C của tuyến giáp chịu trách nhiệm sản xuất calcitonin (xem 3.1.1. Sinh lý tuyến cận giáp).
 
@@ -11487,7 +11495,7 @@ Hình 18.2. Trục vùng dưới đồi – tuyến yên – tuyến giáp
 
 Với cơ chế thứ hai, quá trình chuyển hóa $\text{T}_4$ thành $\text{T}_3$ phụ thuộc yếu tố ngoại sinh, bao gồm chế độ dinh dưỡng, nhiệt độ môi trường, một số thuốc và bệnh lý.
 
-### 2.1.2. Sinh lý bệnh nhiễm độc giáp
+#### 2.1.2. Sinh lý bệnh nhiễm độc giáp
 
 Nhiễm độc giáp (*thyrotoxicosis*) xảy ra khi nồng độ $\text{T}_4$ và/hoặc $\text{T}_3$ quá cao, gây tác động đến tế bào đích. Cường giáp (*hyperthyrodism*), một trong những nguyên nhân dẫn đến nhiễm độc giáp, là tình trạng sản xuất quá mức các hormon $\text{T}_4$, $\text{T}_3$ ở tuyến giáp. Thuật ngữ “cường giáp” để chỉ tình trạng tăng tổng hợp và phóng thích hormon giáp, trong khi “nhiễm độc giáp” chỉ những hậu quả trên lâm sàng và cận lâm sàng do dư thừa hormon giáp. Cường giáp dưới lâm sàng (*subclinical hyperthyroidism*) chỉ tình trạng cường giáp mức độ nhẹ với nồng độ TSH thấp nhưng nồng độ $\text{fT}_4$ trong khoảng bình thường, có ít hoặc không có triệu chứng. Bình giáp (*euthyroid*) để chỉ hoạt động của tuyến giáp trở về bình thường (thường sau khi điều trị).
 
@@ -11529,7 +11537,7 @@ Nhiễm độc giáp nhân tạo cần được cân nhắc nếu bệnh nhân b
 
 Các căn nguyên khác gây nhiễm độc giáp bao gồm bướu giáp độc tự hoạt (*toxic adenoma*), bướu giáp độc đa nhân (*multinodular goiters*), adenoma tuyến yên tăng tiết TSH (*TSH-secreting pituitary adenoma*), tuyến yên đề kháng với hormon giáp (*pituitary resistance to thyroid hormone*), bệnh lý nguyên bào nuôi (*trophoblastic disease*), viêm tuyến giáp bán cấp (*subacute thyroiditis*), viêm tuyến giáp không đau (*painless thyroiditis*), bướu giáp buồng trứng (*struma ovarii*), ung thư tuyến giáp (*thyroid cancer*).
 
-### 2.1.3. Sinh lý bệnh suy giáp
+#### 2.1.3. Sinh lý bệnh suy giáp
 
 Phần lớn bệnh nhân bị suy giáp (nhược giáp) nguyên phát là vì suy giảm hoạt động của tuyến giáp do viêm tuyến giáp tự miễn mạn tính (như bệnh Hashimoto). Đối tượng có nguy cơ cao bị suy giáp bao gồm phụ nữ sau sinh, người có tiền sử gia đình bị rối loạn tuyến giáp tự miễn, người từng được phẫu thuật xạ trị ở tuyến giáp hoặc đầu và cổ, mắc bệnh lý liên quan đến tuyến nội tiết do tự miễn (ví dụ đái tháo đường typ 1, suy tuyến thượng thận, suy buồng trứng), mắc các rối loạn tự miễn không liên quan đến nội tiết (bệnh celiac, bệnh bạch biến, thiếu máu ác tính, hội chứng Sjögren, bệnh đa xơ cứng), mắc tăng huyết áp động mạch phổi nguyên phát, có hội chứng Down hay Turner.
 
@@ -11560,8 +11568,8 @@ Thiếu hụt iod, suy giảm hoạt động enzym ở tuyến giáp, giảm s�
 TSH là hormon tuyến yên có vai trò điều hòa tuyến giáp bài tiết hormon giáp. Suy giảm hoạt động tuyến yên dẫn đến phì đại tuyến yên và giảm tiết hormon giáp. Suy tuyến yên có thể do khối u hoạt động hoặc bất hoạt ở tuyến yên gây phá hủy tế bào hướng giáp, do phẫu thuật hoặc xạ trị tuyến yên, do hoại tử tuyến yên hậu sản (hội chứng Sheehan), do chấn thương và các quá trình thâm nhiễm trên tuyến yên (ví dụ khối u di căn, lao phổi, mô bào ác tính, các cơ chế tự miễn). Trong tất cả bệnh này, thiếu hụt TSH thường đi kèm với thiếu hụt những hormon khác của tuyến yên.
 Suy giảm tiết TRH ở vùng dưới đồi cũng dẫn đến tình trạng suy tuyến giáp trung tâm hiếm gặp. Ở trẻ em và người lớn, bệnh lý này có thể xảy ra do xạ trị sọ não, chấn thương, bệnh lý thâm nhiễm hoặc ung thư.
 
-## 2.2. Triệu chứng và chẩn đoán
-### 2.2.1. Triệu chứng nhiễm độc giáp và suy giáp
+### 2.2. Triệu chứng và chẩn đoán
+#### 2.2.1. Triệu chứng nhiễm độc giáp và suy giáp
 *Nhiễm độc giáp*
 Các triệu chứng lâm sàng đặc trưng của nhiễm độc giáp bao gồm bồn chồn, lo lắng, trống ngực, thay đổi cảm xúc, dễ cảm thấy mệt mỏi, rối loạn kinh nguyệt, luôn cảm thấy nóng bức. Dấu hiệu quan trọng là sụt cân kèm với tăng cảm giác thèm ăn. Bệnh nhân cao tuổi nhiều khả năng bị rung nhĩ kèm nhiễm độc giáp hơn so với bệnh nhân trẻ. Nhu động ruột có thể tăng nhưng ít khi dẫn đến tiêu chảy rõ ràng. Bệnh nhân bị nhiễm độc giáp mức độ nặng có thể bị bão giáp với biểu hiện nhịp tim nhanh, suy tim, rối loạn tâm thần, sốt cao và hôn mê. Bên cạnh đó, bệnh cũng biểu hiện các dấu hiệu có thể quan sát được như lồi cầu mắt và phù niêm trước xương chày (chỉ xảy ra với bệnh Graves), da nóng ẩm, mọc lông bất thường, đoạn cuối móng tay tách ra khỏi giường móng (ly móng - onycholysis).
 
@@ -11576,7 +11584,7 @@ Thiếu hụt hormon giáp trong suy giáp sẽ làm giảm hoạt động thể
 | **Triệu chứng và biểu hiện** | Tăng hoạt động, tăng phản xạ, bồn chồn, mệt mỏi<br>Đổ mồ hôi nhiều, da ẩm ướt<br>Run, yếu cơ<br>Tim nhanh, trống ngực<br>Chịu nóng kém<br>Giảm cân<br>Thay đổi vị giác (ăn nhiều), tiêu chảy<br>Bệnh về mắt và da (trong bệnh Graves), dễ bị kích động<br>Bướu cổ, rối loạn kinh nguyệt | Chậm chạp, giảm phản xạ, thờ ơ, lãnh cảm, mệt mỏi<br>Ít đổ mồ hôi, da khô<br>Nói chậm, khàn tiếng, mặt phù niêm<br>Tim chậm<br>Chịu lạnh kém<br>Tăng cân<br>Giảm vị giác, táo bón<br>Chậm phát triển tinh thần, trầm cảm, buồn ngủ<br>Bướu cổ, rối loạn kinh nguyệt |
 | **Xét nghiệm** | Nồng độ TSH thấp (< 0,5 mIU/L): dấu hiệu của độc giáp<br>fT4 tăng trong cường giáp rõ, có thể bình thường trong cường giáp nhẹ<br>Giá trị RAIU: tăng khi tăng sản xuất hormon ở tuyến giáp<br>Xét nghiệm phân biệt:<br>- Bệnh Graves: TSAb dương tính<br>- Bưu giáp độc: test T3 ức chế TSH (test Werner) không đáp ứng, siêu âm<br>- Bướu độc đa nhân: tương tự bướu giáp độc, có thể chụp phóng xạ tuyến giáp<br>- Bệnh tuyến yên: nồng độ TSH thường cao, bất thường trên ảnh chụp<br>- Ung thư tuyến giáp: giải phẫu bệnh<br>- Viêm tuyến giáp bán cấp: tăng bạch cầu và chỉ số viêm, có thể tăng TGAb và TPOAb | Nồng độ TSH:<br>- Cao, từ 4,5 - 10 mIU/L: có thể suy giáp nhẹ hoặc suy giáp dưới lâm sàng<br>- Cao, lớn hơn 10 mIU/L: suy giáp thấy rõ<br>Nồng độ fT4:<br>- Bình thường, 0,7 - 1,9 ng/dL: suy giáp nhẹ hoặc suy giáp dưới lâm sàng<br>- Thấp, nhỏ hơn 0,7 ng/dL: suy giáp thấy rõ.<br>Nồng độ TPOAb, TGAb:<br>- Tăng trong viêm tuyến giáp tự miễn (như bệnh Hashimoto) |
 
-### 2.2.2. Chẩn đoán nhiễm độc giáp và suy giáp
+#### 2.2.2. Chẩn đoán nhiễm độc giáp và suy giáp
 
 *Nhiễm độc giáp*
 
@@ -11588,9 +11596,9 @@ Nồng độ TSH tăng cao là dấu hiệu đầu tiên nhận biết suy giáp
 
 Bảng 18.4 so sánh xét nghiệm hỗ trợ chẩn đoán trong nhiễm độc giáp và suy giáp.
 
-## 2.3. Điều trị
+### 2.3. Điều trị
 
-### 2.3.1. Điều trị nhiễm độc giáp
+#### 2.3.1. Điều trị nhiễm độc giáp
 
 Có ba phương pháp chính thường dùng để điều trị nhiễm độc giáp, bao gồm (1) phẫu thuật, (2) dùng thuốc kháng giáp và (3) dùng iod phóng xạ.
 
@@ -11652,7 +11660,7 @@ Nhóm thuốc thionamid kháng giáp
 
 *Chỉ định và cách dùng:* các thuốc nhóm thionamid kháng giáp được chỉ định trong điều trị cường giáp (kể cả bệnh Graves). Liều và cách dùng nhóm thuốc thionamid được trình bày trong Bảng 18.6. Thông thường trong vòng 4-8 tuần từ khi bắt đầu dùng thuốc, các triệu chứng sẽ thuyên giảm và nồng độ hormon giáp trong máu sẽ về mức bình thường. Khi đó, liều sử dụng có thể giảm xuống. Lưu ý là việc điều chỉnh liều cần thực hiện sau mỗi tháng vì đó là khoảng thời gian nồng độ $T_4$ nội sinh đạt mức nồng độ ổn định mới. Nếu mục tiêu điều trị là hồi phục bệnh lâu dài, thuốc kháng giáp cần được duy trì liên tục từ 12-18 tháng. Nếu nồng độ TSAb vẫn cao, có thể tiếp tục điều trị kháng giáp thêm 12-18 tháng (đặc biệt ở bệnh nhân trẻ tuổi với tình trạng bệnh ổn định bằng thuốc kháng giáp liều thấp) hoặc cân nhắc phương pháp khác. Đặc điểm của các đối tượng có kết quả khả quan bao gồm bệnh nhân lớn hơn 40 tuổi, tỷ lệ $T_4:T_3$ thấp hơn 20, bướu giáp nhỏ (nặng dưới 50 g), thời gian bệnh ngắn (dưới 6 tháng), không có tiền sử tái phát với thuốc kháng giáp, điều trị trong vòng một đến hai năm hoặc lâu hơn và nồng độ TSAb bình thường hoặc thấp khi điều trị. Thời gian hồi phục cường giáp do bệnh Graves thường sau 4 đến 11 năm điều trị. Ngoài ra, tỷ lệ bệnh nhân hồi phục khi điều trị với methimazol trong 60 đến 120 tháng cao hơn so với trong 12 đến 24 tháng. Điều quan trọng là bệnh nhân cần được theo dõi mỗi 6 đến 12 tháng sau khi hồi phục bệnh. Nếu bệnh tái diễn, sử dụng iod phóng xạ được ưu tiên so với sử dụng lại thuốc kháng giáp.
 
-Cường giáp dưới lâm sàng có liên quan với việc tăng nguy cơ rung nhĩ và tăng tử vong do mọi nguyên nhân. Một số nghiên cứu cũng cho thấy phụ nữ sau mãn kinh bị cường giáp dưới lâm sàng sẽ tăng nguy cơ gãy cổ xương đùi. Điều trị cường giáp dưới lâm sàng cho người cao tuổi (lớn hơn 65 tuổi) có TSH dưới $0,1\text{ mIU/L}$ là cần thiết. Đối với bệnh nhân trẻ hơn có giá trị TSH từ $0,1$ đến $0,4\text{ mIU/L}$, tùy thuộc nguy cơ tim mạch và sức khỏe xương của bệnh nhân mà lựa chọn điều trị khi có triệu chứng cường giáp nhẹ, hoặc chỉ theo dõi chức năng tuyến giáp.
+Cường giáp dưới lâm sàng có liên quan với việc tăng nguy cơ rung nhĩ và tăng tử vong do mọi nguyên nhân. Một số nghiên cứu cũng cho thấy phụ nữ sau mãn kinh bị cường giáp dưới lâm sàng sẽ tăng nguy cơ gãy cổ xương đùi. Điều trị cường giáp dưới lâm sàng cho người cao tuổi (lớn hơn 65 tuổi) có TSH dưới $0,1\text{ mIU/L}$ là cần thiết. Đối với bệnh nhân trẻ hơn có giá trị TSH từ 0,1 đến $0,4\text{ mIU/L}$, tùy thuộc nguy cơ tim mạch và sức khỏe xương của bệnh nhân mà lựa chọn điều trị khi có triệu chứng cường giáp nhẹ, hoặc chỉ theo dõi chức năng tuyến giáp.
 
 ADR: phản ứng có hại mức độ nhẹ của methimazol và PTU có tỷ lệ khoảng 5% đến 25%, phản ứng có hại nghiêm trọng chiếm khoảng 1,5% đến 4,6% (Bảng 18.6). Nếu phản ứng có hại mức độ nhẹ xảy ra với một thuốc thionamid, có thể đổi thuốc thionamid khác nhưng tỷ lệ nhạy cảm chéo là 50%. Mất bạch cầu hạt là một trong những tác dụng không mong muốn nghiêm trọng khi điều trị với thionamid, có biểu hiện sốt, mệt mỏi, viêm nướu, nhiễm trùng hầu họng và bạch cầu hạt ít hơn $250/\text{mm}^3$. Tỷ lệ xảy ra cao hơn trên bệnh nhân lớn hơn 40 tuổi dùng methimazol liều lớn hơn 40 mg/ngày hoặc liều PTU tương đương, bệnh nhân có các alen HLAB\*27:05, HLA-B\*38:02 và HLA-DRB1\*08:03. Mất bạch cầu hạt thường xảy ra trong vòng 3 tháng đầu trị liệu. Trước khi dùng methimazol và PTU, bệnh nhân cần được kiểm tra công thức máu toàn phần. Do bệnh khởi phát đột ngột nên không khuyến cáo theo dõi WBC thường xuyên. Một khi ngừng sử dụng thuốc kháng giáp, bệnh nhân có thể cải thiện lâm sàng trong vòng vài ngày đến vài tuần.
 
@@ -11807,7 +11815,7 @@ Hormon tuyến cận giáp (*Parathyroid hormone* - PTH) là một trong các ho
 
 Hình 18.3. Quá trình điều hòa calci trong cơ thể và vai trò của PTH trong quá trình này.
 
-### 3.1.2. Sinh lý bệnh tuyến cận giáp
+#### 3.1.2. Sinh lý bệnh tuyến cận giáp
 
 **Cường tuyến cận giáp**
 Là bệnh lý do hormon tuyến cận giáp trong máu tăng quá mức, có hai loại:
@@ -11836,10 +11844,10 @@ Thể hiện qua sự giảm tương đối hoặc tuyệt đối tổng hợp v
 
 ## 3. Triệu chứng
 
-### 3.2.1. Cường tuyến cận giáp
+#### 3.2.1. Cường tuyến cận giáp
 Biểu hiện của cường tuyến cận giáp có liên quan đến mức độ tăng calci máu, có thể biểu hiện dưới dạng tăng calci máu không triệu chứng (nồng độ calci huyết thanh thường dưới 11 mg/dL (2,75 mmol/L), giá trị trên 13 mg/dL (3,25 mmol/L) thường gặp trong cường tuyến cận giáp nguyên phát, dễ bị sỏi thận và tăng hủy xương (gây loãng xương). Tăng calci máu nặng gây ra tiểu nhiều và mất nước. Trên tim mạch có thể làm chậm nhịp tim, block tim và ngừng tim.
 
-### 3.2.2. Suy tuyến cận giáp
+#### 3.2.2. Suy tuyến cận giáp
 
 *Các biểu hiện cấp tính*
 Các biểu hiện cấp tính của suy tuyến cận giáp là do hạ calci trong máu cấp tính. Dấu hiệu của hạ calci máu cấp tính có thể là nhẹ (dị cảm, chuột rút) hoặc nghiêm trọng (co thắt phế quản, co thắt thanh quản và co giật).
@@ -11849,9 +11857,9 @@ Ngoài ra, còn có các triệu chứng ít đặc hiệu hơn, chẳng hạn n
 *Biểu hiện mạn tính*
 Suy tuyến cận giáp mạn tính có thể dẫn đến đục thủy tinh thể, hư răng.
 
-## 3.3. Điều trị
+### 3.3. Điều trị
 
-### 3.3.1. Điều trị cường tuyến cận giáp nguyên phát
+#### 3.3.1. Điều trị cường tuyến cận giáp nguyên phát
 
 Do tần suất thiếu vitamin D cao ở bệnh nhân cường tuyến cận giáp nguyên phát, cần bổ sung vitamin D (600-1.000 IU/ngày) trên đối tượng có nồng độ 25-hydroxyvitamin D [25(OH)D] $\le$ 20 mg/mL, đồng thời theo dõi nồng độ calci trong máu và nước tiểu nhằm kịp thời phát hiện tình trạng tăng calci máu/nước tiểu.
 
@@ -11881,7 +11889,7 @@ PHPT: *primary hyperparathyroidism - cường tuyến cận giáp nguyên phát*
 
 ◊ Trên lâm sàng, trước tiên sẽ lấy nước tiểu 24 giờ để tính tổng lượng bài tiết calci. Nếu có tăng calci niệu rõ rệt (> 400 mg/ngày [> 10 mmol/ngày]), cần tìm thêm bằng chứng về nguy cơ sỏi khi làm xét nghiệm sinh hóa nước tiểu. Khi có bất thường cho thấy tăng nguy cơ sỏi và tăng calci niệu sẽ đủ tiêu chuẩn cần phải phẫu thuật.
 
-## 3.3.2. Điều trị suy tuyến cận giáp
+#### 3.3.2. Điều trị suy tuyến cận giáp
 
 Mục tiêu là làm giảm các triệu chứng, tăng và duy trì nồng độ calci huyết thanh ở mức bình thường 8,0 đến 8,5 mg/dL (2,0 đến 2,1 mmol/L) và ngăn ngừa sỏi thận.
 
@@ -11972,7 +11980,7 @@ Kiểm tra liều của levothyroxin theo “microgam” để tránh nhầm l�
 **Đối với rối loạn tuyến cận giáp (cường/suy tuyến cận giáp)**
 Với bệnh nhân cường tuyến cận giáp, lên kế hoạch thực hiện phẫu thuật hoặc dùng thuốc cinacalcet trong trường hợp tăng calci huyết nặng không thể phẫu thuật. Với bệnh nhân suy tuyến cận giáp, tùy vào tình trạng cấp tính hay mạn tính mà lựa chọn điều trị phù hợp.
 
-## 4.4. Thực hiện
+### 4.4. Thực hiện
 Giáo dục bệnh nhân về những thay đổi trong điều trị cũng như cách kiểm soát và báo cáo những phản ứng có hại.
 
 Xem lại đường sử dụng thuốc phù hợp với bệnh nhân, bao gồm những vấn đề liên quan đến tương tác thuốc-thuốc và tương tác thuốc-thực phẩm.
@@ -11981,7 +11989,7 @@ Thảo luận với bệnh nhân về tầm quan trọng của việc tuân th�
 
 Khi nồng độ TSH của bệnh nhân không đạt mục tiêu trong bệnh lý rối loạn tuyến giáp, xác định sự cần thiết của việc điều trị bằng thuốc hoặc thay đổi thuốc.
 
-## 4.5. Theo dõi và đánh giá
+### 4.5. Theo dõi và đánh giá
 **Đối với nhiễm độc giáp do bệnh Graves**
 Theo dõi tác dụng phụ của các thuốc kháng giáp.
 
@@ -12039,7 +12047,7 @@ Trong trường hợp cường tuyến cận giáp nguyên phát có triệu ch�
 
 12. Suy tuyến cận giáp có thể do di truyền, tự miễn hoặc thứ phát sau phẫu thuật cắt bỏ tuyến cận giáp với biểu hiện giảm nồng độ calci trong máu, gây dị cảm, chuột rút, co thắt. Điều trị suy tuyến cận giáp cần bổ sung calci (và vitamin D).
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Điều nào sau đây SAI khi nói về tình trạng nhiễm độc giáp nói chung?
 - A. Nồng độ $\text{T}_4$ tự do trong máu tăng cao
@@ -12135,7 +12143,7 @@ D. Calcitriol
 
 15. Goltzman D. Hypoparathyroidism. https://www.uptodate.com. Truy cập ngày 23-12-2022.
 
-# Bài 19. SỬ DỤNG THUỐC TRONG NGỪA THAI
+## Bài 19. SỬ DỤNG THUỐC TRONG NGỪA THAI
 
 ## MỤC TIÊU
 
@@ -12194,7 +12202,7 @@ Mục đích chủ yếu của các PPTT là để ngừa thai. Tuy nhiên, các
 
 Tỷ lệ mang thai ngoài ý muốn đối với các PPTT khác nhau rất khó xác định, vì vậy cũng khó đánh giá hiệu quả thật sự trong phòng tránh thai. Một tiêu chuẩn thường được áp dụng là chỉ số Pearl hay P (*Pearl index*). P là số trường hợp thất bại trong ngừa thai (có thai ngoài ý muốn) trong tổng số 100 phụ nữ đã sử dụng một PPTT nào đó trong 1 năm (Hình 19.2).
 
-[Hình: 
+[Hình:
 Que cấy | 1
 Viên uống tránh thai [không rõ] 8
 Bao cao su 12
@@ -12209,9 +12217,9 @@ Không dùng PPTT [không rõ] 85
 
 Các PPTT rất đa dạng (Hình 19.3) và có thể được phân loại theo nhiều cách khác nhau như dùng thuốc loại chứa hormon và không chứa hormon, loại tác dụng ngắn hạn hay kéo dài, tránh thai tạm thời hay vĩnh viễn, đường uống hay đường ngoài tiêu hóa, loại PPTT hiện đại hay tự nhiên... Nội dung dưới đây trình bày về hiệu quả, an toàn cũng như một số lưu ý của từng PPTT.
 
-### 3.2.1. Phương pháp tránh thai đường uống
+#### 3.2.1. Phương pháp tránh thai đường uống
 
-#### 3.2.1.1. Viên uống tránh thai phối hợp
+##### 3.2.1.1. Viên uống tránh thai phối hợp
 
 Viên uống tránh thai phối hợp (VPH) chứa estrogen tổng hợp, thường gặp nhất là ethinyl estradiol (EE) cùng một progestin (chất tổng hợp có hoạt tính của progesteron). Các progestin trong VPH rất đa dạng như norethindron, norgestrel, levonorgestrel hoặc các progestin "thế hệ ba" (desogestrel, norgestimat) và progestin mới drospirenon có hoạt tính kháng androgen.
 
@@ -12380,7 +12388,7 @@ Người dùng được xem là không tuân thủ dùng thuốc nếu quên ho�
 
 Lựa chọn loại VPH: ở người không có bệnh lý, VPH chứa EE $\le 35\text{ }\mu\text{g}$ và norethindron $\le 0,5\text{ mg}$ được khuyến cáo. Một số đối tượng như thanh thiếu niên, người nhẹ cân ($<50\text{ kg}$), người hơn 35 tuổi có thể dùng loại chứa 20-25 $\mu\text{g}$ EE để ít gặp tác dụng không mong muốn hơn. Tuy nhiên, nguy cơ có thai tăng lên nếu sử dụng hàm lượng thấp và không tuân thủ dùng thuốc.
 
-### 3.2.1.2. Viên chỉ chứa progestin
+##### 3.2.1.2. Viên chỉ chứa progestin
 
 Ở những người không dùng được VPH chứa estrogen, có thể lựa chọn thay thế bằng các viên uống chỉ chứa progestin. So với VPH, các thuốc này có hiệu quả thấp hơn, có ít lợi ích ngoài mục đích tránh thai hơn, nhưng có một số ưu điểm khác. Đầu tiên là nguy cơ gây thuyên tắc huyết khối tĩnh mạch thấp hơn, do đó có thể sử dụng cho những người có nguy cơ cao hoặc có tiền sử bị thuyên tắc. Thuốc chỉ chứa progestin cũng an toàn ở người cho con bú nên có thể là lựa chọn phù hợp cho những phụ nữ muốn tránh thai trong giai đoạn con đang bú mẹ, tuy nhiên chỉ nên bắt đầu dùng thuốc ít nhất 6 tuần sau sinh.
 
@@ -12388,11 +12396,11 @@ Cần dùng thuốc cùng một thời điểm mỗi ngày và không có ngày 
 
 Viên chỉ chứa progestin không được dùng trong trường hợp bị ung thư vú trong vòng 5 năm trước (phân loại 4). Không nên dùng thuốc khi đang điều trị với rifampin hoặc các thuốc chống động kinh gây cảm ứng enzym CYP3A4 mạnh; u gan; xơ gan nặng (mất bù); lupus ban đỏ hệ thống dương tính với kháng thể kháng phospholipid; tiền sử bệnh tim thiếu máu cục bộ, đột quỵ; tiền sử phẫu thuật để điều trị béo phì (phân loại 3).
 
-## 3.2.2. Phương pháp tránh thai chứa hormon ngoài đường uống
+#### 3.2.2. Phương pháp tránh thai chứa hormon ngoài đường uống
 
 Các viên tránh thai đường uống có hiệu quả tốt trong việc phòng tránh thai, tuy nhiên việc phải dùng thuốc mỗi ngày là rào cản khiến nhiều người không thể tuân thủ dùng thuốc tốt. Các PPTT ngoài đường uống như dạng miếng dán, vòng tránh thai âm đạo và dạng tiêm có thể dùng cách tuần hoặc cách tháng, giúp việc dùng thuốc dễ dàng và thuận tiện hơn.
 
-### 3.2.2.1. Miếng dán tránh thai
+##### 3.2.2.1. Miếng dán tránh thai
 
 Miếng dán tránh thai chứa hormon phối hợp, phóng thích 20 µg EE và 150 µg norelgestromin một cách đều đặn qua da mỗi 24 giờ trong thời gian sử dụng miếng dán (thường là 7 ngày). Miếng dán được thay mỗi tuần trong 3 tuần liên tiếp và nghỉ tuần thứ tư, trong tuần này, hành kinh sẽ xảy ra. Vị trí phù hợp để dán là ở vùng bụng, vai, bắp tay hoặc mông, tránh những vùng da nhạy cảm, có vết thương hở, đang bị mẩn đỏ, bị kích ứng hay bị viêm. Nên thay đổi vị trí dán mỗi tuần. Tránh thay đổi vị trí miếng dán sau khi dán lên da, không cắt sửa hoặc để miếng dán tiếp xúc bề mặt khác trước khi dán vì có thể làm thay đổi lượng hormon phân bố vào trong cơ thể.
 
@@ -12416,11 +12424,11 @@ Thuốc tiêm tránh thai chỉ chứa progestin (depo-medroxyprogesteron acetat
 
 Thời gian bắt đầu dùng thuốc trong khoảng 5 ngày đầu của chu kỳ kinh nguyệt. Người đang cho con bú nên đợi ít nhất 6 tuần sau sinh. Không cho con bú, có thể bắt đầu ngay trong vòng 5 ngày sau sinh. Người bị bệnh hồng cầu hình liềm có thể hưởng lợi từ việc sử dụng DMPA, làm giảm tỷ lệ các cơn đau có liên quan đến bệnh. Nguy cơ tương tác làm giảm hiệu quả tránh thai ở người đang điều trị với thuốc chống động kinh cũng thấp. Thời gian giữa 2 lần tiêm không nên quá 13 tuần đối với dạng tiêm bắp và 14 tuần với dạng tiêm dưới da. Trong trường hợp này, cần phải kiểm tra để loại trừ có thai trước khi tiêm mũi kế tiếp.
 
-## 3.2.3. Phương pháp tránh thai tác dụng kéo dài, thuận nghịch
+#### 3.2.3. Phương pháp tránh thai tác dụng kéo dài, thuận nghịch
 
 Dụng cụ tránh thai trong tử cung (*intrauterine device* - IUD) và que cấy (*implant*) là các PPTT tác dụng dài, thuận nghịch. Các phương pháp này cho hiệu quả cao vì không phụ thuộc vào khả năng tuân thủ của người dùng, không cần phải nhớ uống thuốc đều đặn mỗi ngày hoặc định kỳ trong thời gian ngắn và còn có ưu điểm có khả năng có thai trở lại nhanh sau khi không dùng nữa.
 
-### 3.2.3.1. Dụng cụ tránh thai trong tử cung (Dụng cụ đặt tử cung, vòng đặt tử cung)
+##### 3.2.3.1. Dụng cụ tránh thai trong tử cung (Dụng cụ đặt tử cung, vòng đặt tử cung)
 
 Gồm 2 loại, loại chứa đồng (Cu-IUD) được làm từ thân plastic với các vòng đồng hoặc dây đồng và dụng cụ tử cung chứa levonorgestrel (LNG-IUD) có 1 thân chữ T bằng polyethylen chứa 52 mg levonorgestrel, giải phóng 20 mcg hoạt chất trong những ngày đầu tiên (biệt dược Mirena). Thời gian tác dụng kéo dài tối đa 10 năm đối với loại Cu-IUD và 5 năm đối với LNG-IUD. Các IUD không được dùng trong các trường hợp như nhiễm khuẩn hậu sản, ngay sau sẩy thai nhiễm khuẩn, ra máu âm đạo chưa được chẩn đoán nguyên nhân, ung thư cổ tử cung, ung thư nội mạc tử cung, đang bị ung thư vú (chỉ giới hạn với LNG-IUD) hoặc các dị dạng làm biến dạng buồng tử cung, đang bệnh viêm vùng chậu, viêm mủ cổ tử cung (phân loại 4). Cơ chế tác dụng của Cu-IUD được cho là gây viêm thứ phát tại niêm mạc tử cung, phá hủy tinh trùng và ngăn cản sự làm tổ của noãn đã thụ tinh. Các LNG-IUD còn làm đặc dịch nhày cổ tử cung, cản trở sự di chuyển của tinh trùng và ngăn cản sự rụng trứng.
 
@@ -12430,15 +12438,15 @@ Một số xét nghiệm hoặc thăm khám cần được thực hiện trướ
 
 Sau khi đặt, người phụ nữ cần chú ý các dấu hiệu bất thường sau đây: không sờ thấy dây của dụng cụ, chậm kinh nghi có thai, rong huyết hoặc ra máu bất thường, đau bụng dưới hoặc đau khi giao hợp, ra khí hư nhiều kèm theo sốt. Nhân viên y tế cũng cần kiểm tra vị trí của IUD và triệu chứng nhiễm trùng đường sinh dục-tiết niệu ở các lần thăm khám.
 
-## 3.2.3.2. Que cấy tránh thai
+##### 3.2.3.2. Que cấy tránh thai
 
 Đây là PPTT tạm thời, tác dụng kéo dài gồm các que chỉ chứa progestin, cấy vào vùng dưới da cánh tay. Norplant® gồm 6 nang mềm, vỏ bằng chất dẻo sinh học, chứa 36 mg levonorgestrel trong mỗi nang; Implanon® (ngưng sản xuất từ 2014) và dạng mới là Nexplanon® chỉ có 1 nang chứa 68 mg etonogestrel. Thời gian tác dụng kéo dài từ 3-5 năm. Sau khi cấy, cần thời gian khoảng 7 ngày để thuốc cho tác dụng. Chỉ khoảng 1 trên 100 phụ nữ có thai ngoài ý muốn trong năm đầu dùng que cấy. Khác với IUD, không cần các xét nghiệm và thăm khám trước khi cấy que tránh thai ở người khỏe mạnh. Người có các vấn đề bệnh lý nên làm thêm một số thăm khám khác vì que cấy bị giới hạn chỉ định ở người đang bị đang bị ung thư vú (phân loại 4); không nên dùng nếu xơ gan nặng (mất bù), u gan hoặc ung thư gan, chảy máu âm đạo không rõ nguyên nhân, lupus ban đỏ hệ thống dương tính với kháng thể kháng phospholipid và không nên tiếp tục dùng nếu có tiền sử thiếu máu cục bộ cơ tim, đột quỵ (phân loại 3).
 
 Tác dụng bất lợi chính liên quan đến que cấy là chảy máu bất thường trong chu kỳ kinh nguyệt hoặc vô kinh. Người dùng nên được tư vấn các bất thường này để tránh lo lắng quá mức.
 
-## 3.2.4. Các phương pháp tránh thai không dùng thuốc
+#### 3.2.4. Các phương pháp tránh thai không dùng thuốc
 
-### 3.2.4.1. Các phương pháp rào cản cơ học
+##### 3.2.4.1. Các phương pháp rào cản cơ học
 
 Hiệu quả của các phương pháp rào cản phụ thuộc vào việc người dùng phải sử dụng PPTT một cách chính xác và nhất quán. Các phương pháp này gồm bao cao su (dành cho nam và nữ), màng chắn âm đạo, mũ cổ tử cung và miếng xốp (Hình 19.4). Nhược điểm lớn nhất của các phương pháp này là tỷ lệ thất bại cao hơn đa số các PPTT chứa hormon, do đó việc tư vấn các lựa chọn tránh thai khẩn cấp rất quan trọng.
 
@@ -12488,11 +12496,11 @@ Phương pháp lịch có thể kết hợp các phương pháp khác để dự
 
 Đây là một PPTT tạm thời dựa vào việc cho bú mẹ hoàn toàn trong vòng 6 tháng đầu sau sinh và mẹ chưa có kinh trở lại. PPTT này được khuyến cáo bởi WHO vì vừa giúp tăng cường việc nuôi con bằng sữa mẹ vừa tránh thai hiệu quả. Tuy nhiên, phương pháp này không thể áp dụng nếu người mẹ đang dùng các thuốc chống chỉ định trong giai đoạn cho con bú như thuốc chống đông, corticosteroid liều cao, cyclosporin, thuốc chống trầm cảm... hoặc tình trạng của trẻ ảnh hưởng đến việc cho bú như trẻ có dị tật vùng miệng, trẻ sinh non cần chăm sóc đặc biệt... Không nên áp dụng cho mẹ bị nhiễm HIV hoặc bị AIDS đang điều trị với thuốc kháng virus. Việc cho bú mẹ cần được thực hiện hoàn toàn (chỉ bổ sung tối đa 15% từ sữa ngoài), bất kỳ lúc nào trẻ đói kể cả ngày đêm, không cách quá 4 giờ vào ban ngày và quá 6 giờ vào ban đêm giữa 2 lần bú. Trường hợp mẹ có kinh trở lại, trẻ hơn 6 tháng tuổi hoặc đã được cho ăn/uống bổ sung, người mẹ nên chuyển sang một PPTT hiệu quả khác.
 
-### 3.2.4.3. Phương pháp tránh thai không thuận nghịch
+##### 3.2.4.3. Phương pháp tránh thai không thuận nghịch
 
 Đình sản/triệt sản ở nam hoặc nữ là PPTT vĩnh viễn, trong đó phẫu thuật đơn giản được thực hiện để thắt hoặc làm tắc ống dẫn trứng ở nữ và thắt ống dẫn tinh ngăn cản tinh trùng hòa lẫn với tinh dịch ở nam. Đình sản/triệt sản không ảnh hưởng đến việc cho con bú, không ảnh hưởng đến ham muốn tình dục hoặc trở ngại trong quá trình giao hợp, không gây tác dụng bất lợi liên quan đến nội tiết. Việc áp dụng PPTT này cần thận trọng trong một số trường hợp như bệnh lý sản khoa, bệnh lý tim mạch, một số bệnh lý mạn đòi hỏi phải có sự chuẩn bị và phương tiện hồi sức cần thiết.
 
-### 3.2.5. Phương pháp tránh thai khẩn cấp
+#### 3.2.5. Phương pháp tránh thai khẩn cấp
 
 PPTT khẩn cấp được chỉ định ở người phụ nữ sau quan hệ tình dục không được bảo vệ hoặc sử dụng PPTT khác bị thất bại như rách bao cao su, quên uống thuốc ngừa thai hàng ngày, vòng tránh thai bị tụt hay lấy ra... Không có trường hợp giới hạn sử dụng theo phân loại 3 và 4 đối với các PPTT khẩn cấp theo WHO năm 2015 và CDC năm 2016, ngoại trừ 1 trường hợp là cấy ghép mô đặc có biến chứng được xếp vào phân loại 3 đối với Cu-IUD theo CDC. PPTT khẩn cấp cần được sử dụng càng sớm càng tốt. Nên cân nhắc sử dụng PPTT khác nếu có quan hệ tình dục thường xuyên và cần lưu ý đây không phải là phương pháp chấm dứt thai kỳ.
 
@@ -12593,7 +12601,7 @@ Tư vấn về các tác dụng không mong muốn, các nguy cơ khi dùng thu�
 Cân nhắc ánh hưởng của PPTT trên nguy cơ nhiễm bệnh lây qua đường tình dục.
 Cân nhắc chi phí điều trị.
 
-## 4.4. Theo dõi và đánh giá
+### 4.4. Theo dõi và đánh giá
 
 Đánh giá sự tuân thủ và khả năng dung nạp đối với PPTT được chỉ định.
 Theo dõi các chỉ số về huyết áp, cân nặng, những bất thường nếu có đối với chu kỳ kinh nguyệt.
@@ -12601,7 +12609,7 @@ Hướng dẫn người dùng chú ý một số dấu hiệu cảnh báo liên 
 Tư vấn cách dùng thuốc trong trường hợp quên liều.
 Đánh giá an toàn.
 
-# 5. KẾT LUẬN
+## 5. KẾT LUẬN
 
 Sử dụng các PPTT hiệu quả để giảm khả năng có thai ngoài dự định và giãn khoảng cách giữa 2 lần sinh, có tác động sâu sắc đến việc bảo vệ sức khỏe cũng như giảm tỷ lệ mắc bệnh và tỷ lệ tử vong ở bà mẹ và trẻ em. Tuy nhiên, việc áp dụng các PPTT phải là một quyết định tự nguyện của cá nhân và sự lựa chọn dựa trên nguồn thông tin được cung cấp đầy đủ cho người dùng bởi nhân viên y tế. Vì vậy, nhân viên y tế có vai trò quan trọng và tích cực trong việc hỗ trợ và tư vấn các PPTT phù hợp nhất cho người dùng.
 
@@ -12677,7 +12685,7 @@ Sử dụng các PPTT hiệu quả để giảm khả năng có thai ngoài dự
 
 *Câu 1: A; Câu 2: B; Câu 3: D; Câu 4: C; Câu 5: C, Câu 6: B; Câu 7: A; Câu 8: C; Câu 9: A; Câu 10: A.*
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 
 1. Chisholm-Burns MA, Schwinghammer TL, Malone PM et al. *Pharmacotherapy Principles and Practice*, $6^{\text{th}}$ edition. McGraw-Hill Education: New York, 2022.
 2. Curtis KM, Jatlaoui TC et al. U.S. Selected Practice Recommendations for Contraceptive Use. Recommendations and Reports, 2016:65(4);1–66
@@ -12688,7 +12696,7 @@ Sử dụng các PPTT hiệu quả để giảm khả năng có thai ngoài dự
 7. WHO. *Medical eligibility criteria for contraceptive use* 5th ed, 2015.
 8. CDC. US. *Medical eligibility criteria for contraceptive use*, 2016. Morbidity and Mortality Weekly Report, 2016, 65 (3).
 
-# Chương 7.
+## Chương 7.
 XƯƠNG KHỚP
 
 # Bài 20. THOÁI HÓA KHỚP
@@ -12749,7 +12757,7 @@ Collagen loại II có cấu trúc xoắn ba (ba chuỗi polypeptid xoắn chặ
 
 Quá trình chu chuyển sụn có vai trò sửa chữa hoặc tái tạo sụn nhằm thích ứng với hoạt động thể chất cũng như áp lực lên khớp. Khi sụn bị tổn thương, các tế bào sụn loại bỏ những chỗ bị phá hủy và tăng tổng hợp các thành phần của chất nền, giúp sửa chữa và phục hồi tình trạng sụn. Ngoài ra, khớp còn có các yếu tố bảo vệ khác như các cơ liên khớp, thụ thể cảm giác điều hòa chức năng của cơ và gân, dây chằng hỗ trợ và xương dưới sụn cũng có chức năng hấp thu chấn động. Một điểm quan trọng nữa là ở người trưởng thành, sụn không có mạch máu, các tế bào sụn chủ yếu lấy chất dinh dưỡng từ dịch khớp. Khi các khớp vận động, chất dinh dưỡng sẽ được cung cấp cho sụn, trong khi tình trạng ít hoạt động sẽ làm giảm quá trình này. Đó là một trong những lý do vì sao hoạt động thể chất có lợi cho sức khỏe của khớp.
 
-## 2.2. Sinh lý bệnh thoái hóa khớp
+### 2.2. Sinh lý bệnh thoái hóa khớp
 
 Đặc điểm của thoái hóa khớp là xuất hiện hư hại ở khớp động và cấu trúc khớp. Thoái hóa khớp thường gặp ở 3 loại khớp động: khớp gối, khớp hông (khớp háng) và khớp tay. Có nhiều yếu tố liên quan đến tình trạng này, điển hình như phá hủy sụn khớp tiến triển, tạo lập xương bất thường, dày xương dưới sụn và bao khớp, tái cấu trúc xương, hình thành chồi xương hay gai xương *(osteophytes)*, viêm màng hoạt dịch và những biến đổi khác (Hình 20.3).
 
@@ -12771,7 +12779,7 @@ Xương dưới sụn cũng xảy ra những biến đổi, bao gồm tăng chu 
 
 Thoái hóa khớp được phân làm hai loại: nguyên phát (vô căn) và thứ phát. Thoái hóa khớp nguyên phát xảy ra khi không biết rõ nguyên nhân, có thể xảy ra ở một khớp hoặc nhiều khớp, hoặc bào mòn khớp (thường xảy ra ở khớp tay, chân, tổn thương xương do bào mòn, trong một số trường hợp có tăng sinh xương). Thoái hóa khớp thứ phát thường xảy ra do bẩm sinh hoặc do rối loạn liên quan đến quá trình phát triển, viêm, chuyển hóa của cơ thể hoặc do bệnh nội tiết.
 
-## 2.3. Yếu tố nguy cơ
+### 2.3. Yếu tố nguy cơ
 
 Yếu tố nguy cơ thoái hóa khớp được phân làm hai loại: yếu tố cơ thể (như tuổi, cân nặng) và yếu tố cơ sinh học (như chấn thương).
 
@@ -12795,15 +12803,15 @@ Cơ chế bệnh sinh của thoái hóa khớp cũng liên quan đến sự mấ
 
 Quá trình hình thành và hủy xương dưới sụn diễn ra tách biệt nhau dẫn đến các thay đổi vi cấu trúc trong xương, tùy vào các kích thích tự phát (trong thoái hóa khớp giai đoạn sớm) hoặc ức chế tự phát (trong thoái hóa khớp giai đoạn muộn) của quá trình hủy xương. Tế bào hủy xương tạo ra Netrin-1 cũng như ion $H^+$, dẫn đến quá trình kích thích thần kinh cảm giác và gây đau. Các kết quả trên cho thấy các tác nhân bảo vệ xương có thể có tiềm năng trong kiểu hình này như acid zoledronic, vitamin D, teriparatid, denosumab.
 
-# 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN THOÁI HÓA KHỚP
+## 3. TRIỆU CHỨNG VÀ CHẨN ĐOÁN THOÁI HÓA KHỚP
 
-## 3.1. Triệu chứng
+### 3.1. Triệu chứng
 
 Bệnh thoái hóa khớp thường xảy ra ở người trên 50 tuổi. Triệu chứng dao động từ không rõ đến đau, cứng khớp (đặc biệt trong thời gian ngắn khi không hoạt động) và cử động hạn chế. Tình trạng viêm thường nhẹ, khu trú hoặc không có (khác với bệnh gout). Khi bệnh tiến triển, cơn đau có thể liên tục, kể cả khi không vận động. Triệu chứng cứng khớp thường giảm khi vận động và xuất hiện trở lại khi nghỉ. Tình trạng cứng khớp có thể liên quan đến thời tiết, thường kéo dài ít hơn 30 phút sau khi không cử động trong thời gian dài, gây giới hạn cử động khớp. Các khớp chịu lực có thể không hoạt động ổn định.
 
 Thoái hóa khớp thường ảnh hưởng một hoặc nhiều khớp và thường bất đối xứng (khác với trường hợp viêm khớp dạng thấp). Các khớp thường liên quan đến bệnh thoái hóa khớp gồm: khớp liên đốt xa của ngón tay (khớp gần đầu ngón tay, khi sưng lên tạo nốt Heberden), khớp liên đốt gần của ngón tay (khi sưng lên tạo nốt Bouchard), khớp gốc ngón tay cái, khớp gối, khớp hông, khớp đốt sống cổ-lưng, khớp gốc ngón chân cái. Thăn khám khớp có thể thấy tình trạng sưng khớp, phần lồi do gai xương, tiếng “lục cục, lạo xạo” khi cử động, teo cơ, giới hạn cử động và tràn dịch.
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Chẩn đoán thoái hóa khớp dựa vào triệu chứng, thăm khám các khớp và có thể cần hỗ trợ của chẩn đoán hình ảnh. Những thay đổi trên phim chụp thường không được phát hiện ở giai đoạn sớm, cho đến khi bệnh tiến triển làm hẹp khe khớp (Hình 20.4), xơ cứng xương dưới sụn và có thể xuất hiện gai xương.
 
@@ -12835,9 +12843,9 @@ Mục tiêu điều trị bao gồm:
 
 Có ba hướng điều trị chính: điều trị không dùng thuốc, điều trị dùng thuốc và phẫu thuật. Điều trị không dùng thuốc là cốt lõi trong điều trị thoái hóa khớp. Điều trị dùng thuốc chủ yếu điều trị triệu chứng, trong khi phẫu thuật chỉ được cân nhắc cho bệnh nhân bị thoái hóa khớp mức độ nặng, đau kéo dài và ảnh hưởng nặng nề đến chất lượng cuộc sống.
 
-## 4.2. Điều trị thoái hóa khớp
+### 4.2. Điều trị thoái hóa khớp
 
-### 4.2.1. Điều trị không dùng thuốc
+#### 4.2.1. Điều trị không dùng thuốc
 
 Các biện pháp không dùng thuốc là nền móng trong điều trị thoái hóa khớp, bao gồm: vận động thể chất, giảm cân, can thiệp nhận thức hành vi và giáo dục bệnh nhân.
 
@@ -12849,7 +12857,7 @@ Bệnh nhân thừa cân hoặc béo phì cần giảm cân vì cân nặng có 
 
 Bên cạnh đó, bệnh nhân có thể dùng dụng cụ hỗ trợ đi lại (gậy, nạng hay nẹp/đai) để giảm áp lực lên khớp thoái hóa. Chẳng hạn như đai hỗ trợ gối (hãm gối) được khuyến cáo sử dụng cho bệnh nhân thoái hóa khớp gối nặng. Chườm nóng (bao gồm tắm nước nóng) hoặc chườm lạnh có thể giúp giảm đau, cải thiện cử động và giảm co cứng cơ. Châm cứu có thể hỗ trợ điều trị thoái hóa khớp động. Các phương pháp khác như sáp nóng (dùng cho thoái hóa khớp tay), băng dán vận động (kinesiotaping) hay đốt sóng cao tần (radiofrequency ablation) có thể sử dụng (khuyến cáo yếu). Massage trị liệu, kích thích điện qua da và liệu pháp suối khoáng chưa có bằng chứng lợi ích rõ ràng trong điều trị thoái hóa khớp.
 
-## 4.2.2. Điều trị dùng thuốc
+#### 4.2.2. Điều trị dùng thuốc
 
 Thuốc kháng viêm không steroid (NSAID) là lựa chọn đầu tay để kiểm soát đau trong thoái hóa khớp. Ngoài ra, corticoid tiêm trong khớp cũng được sử dụng. Paracetamol, tramadol, duloxetin và capsaicin (dạng bôi) cũng có thể kết hợp trong điều trị thoái hóa khớp. Bảng 20.1 trình bày các thuốc dùng trong thoái hóa khớp theo khuyến cáo của ACR năm 2019. Thông tin một số thuốc/chế phẩm sử dụng trong điều trị thoái hóa khớp được trình bày trong Bảng 20.2.
 
@@ -12986,15 +12994,15 @@ Cao chiết từ quả bơ và đậu nành không xà phòng hóa (*Avocado and
 
 Colchicin, thuốc thường dùng trong bệnh gout, cũng được thử nghiệm và có thấy hiệu quả trong thoái hóa khớp, nhưng chất lượng chứng cứ thấp cũng như thuốc có nhiều tác dụng phụ và tương tác thuốc. Bisphosphonat, thuốc dùng trong điều trị loãng xương, cũng được thử nghiệm nhưng dường như không cải thiện đau trong thoái hóa khớp. Các nghiên cứu dùng methotrexat, hydroxychloroquin cũng không có thấy hiệu quả trong thoái hóa khớp. Kết quả thử nghiệm vitamin D còn nhiều mâu thuẫn và nghiên cứu dùng dầu cá trong thoái hóa khớp cũng không có thấy hiệu quả. Vì vậy, tất cả các thuốc trên đều khuyến cáo không nên dùng/không hữu ích trong điều trị thoái hóa khớp gối, hông và tay. Một số phương pháp trị liệu khác như dùng huyết tương giàu tiểu cầu tự thân (*platelet-rich plasma*), cấy ghép tế bào gốc, tiêm chất kích ứng vào khớp (*prolotherapy*) và dùng các tác nhân sinh học cũng không được khuyến cáo trong điều trị thoái hóa khớp do thông tin vẫn chưa rõ ràng.
 
-### 4.2.3. Phẫu thuật
+#### 4.2.3. Phẫu thuật
 
 Phẫu thuật thường cân nhắc khi bệnh nhân thất bại với điều trị bằng thuốc và bệnh tiến triển làm hạn chế nhiều đến hoạt động thường ngày. Trong phẫu thuật thay thế khớp, bề mặt khớp hư hỏng được thay bằng vật liệu cấy ghép bằng nhựa hoặc kim loại. Phẫu thuật thay thế khớp thường áp dụng cho khớp gối, khớp hông, đôi khi cả khớp vai, khớp ngón tay và mắt cá. Thay khớp gối toàn bộ kết hợp thuốc và vật lý trị liệu cải thiện triệu chứng thoái hóa khớp nhiều hơn so với chỉ điều trị bằng thuốc hoặc tập vật lý trị liệu riêng lẻ. Đa số bệnh nhân đều giảm đau đáng kể và phục hồi chức năng sau phẫu thuật.
 
 Bệnh nhân thoái hóa khớp có thể được phẫu thuật làm sạch khớp bằng nội soi. Ở phương pháp này, khớp bị ảnh hưởng được rạch một đường nhỏ để đưa camera nội soi vào, sau đó các sụn bị rách hoặc mảnh sụn được lấy ra khỏi khớp. Hiệu quả lâu dài của thủ thuật này hiện vẫn chưa rõ và có thể không tốt hơn so với điều trị bằng thuốc và vật lý trị liệu.
 
-## 4.3. Hướng dẫn điều trị thoái hóa khớp
+### 4.3. Hướng dẫn điều trị thoái hóa khớp
 
-### 4.3.1. Các hướng dẫn điều trị
+#### 4.3.1. Các hướng dẫn điều trị
 
 Hiện tại có nhiều hướng dẫn điều trị không dùng thuốc và dùng thuốc trong thoái hóa khớp, bao gồm ACR 2019, Hiệp hội Khớp châu Âu 2018 (*European League Against Rheumatism - EULAR*), Hiệp hội Nghiên cứu Quốc tế về Thoái hóa khớp 2019 (*Osteoarthritis Research Society International - OARSI*), Hiệp hội châu Âu về các khía cạnh lâm sàng và kinh tế của Bệnh cơ xương khớp 2019 (*European Society for Clinical and Economic Aspects of Osteoporosis, Osteoarthritis and Musculoskeletal Diseases - ESCEO*) và cả Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp của Bộ Y tế Việt Nam 2014. Nhìn chung, các hướng dẫn điều trị đều nhất quán phương pháp điều trị không dùng thuốc, bao gồm giáo dục bệnh nhân, giảm cân nếu béo phì, vận động thể chất (gồm các bài tập thể dục phù hợp/vật lý trị liệu) và sử dụng các dụng cụ hỗ trợ như gậy hoặc đai gối. Tuy nhiên, các hướng dẫn này có khuyến cáo dùng thuốc điều trị thoái hóa khớp khác nhau. Bảng 20.3 so sánh nội dung cốt lõi giữa các khuyến cáo.
 
@@ -13011,7 +13019,7 @@ Ngoài ra, các chuyên gia tại Trung Quốc có xem xét hướng dẫn của
 ACR, Hội khớp Hoa Kỳ; BYT, Bộ Y tế Việt Nam; ESCEO, Hiệp hội Châu Âu về các chia cạnh lâm sàng và kinh tế của Bệnh cơ xương khớp; EULAR, Hiệp hội Khớp Châu Âu; OARSI, Hiệp hội Nghiên cứu Quốc tế về Thoái hóa khớp.
 ASU, cao chiết không xà phòng hóa từ quả bơ và đậu nành; IA, tiêm khớp; NSAID, thuốc kháng viêm không steroid.
 
-## 4.3.2. Tóm tắt hướng dẫn điều trị
+#### 4.3.2. Tóm tắt hướng dẫn điều trị
 
 Bảng 20.4 trình bày tóm tắt các lựa chọn điều trị trong thoái hóa khớp, chủ yếu dựa vào hướng dẫn điều trị thoái hóa khớp gối, hông và bàn tay của ACR 2019.
 
@@ -13069,16 +13077,16 @@ Việc lựa chọn thuốc trong điều trị thoái hóa khớp có thể tha
 
 NSAID, thuốc kháng viêm không steroid; TDKMM, tác dụng không mong muốn
 
-# 5. CHĂM SÓC DƯỢC
+## 5. CHĂM SÓC DƯỢC
 
-## 5.1. Thu thập thông tin
+### 5.1. Thu thập thông tin
 
 Thu thập tất cả tiền sử dùng thuốc và thực phẩm bổ sung của bệnh nhân.
 Hỏi bệnh nhân về tiền sử dị ứng, bao gồm loại dị ứng và mức độ.
 Tìm hiểu về lối sống, niềm tin và sở thích, mục tiêu sức khỏe và các yếu tố kinh tế-xã hội của bệnh nhân có thể ảnh hưởng hoặc hỗ trợ điều trị.
 Cân nhắc thực hiện các xét nghiệm nhằm tìm hiểu nguyên nhân gây viêm khớp (như ESR, CRP, yếu tố dạng thấp RF [rheumatoid factor], kháng thể kháng nhân ANA [antinuclear antibodies]).
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 Đánh giá các triệu chứng của bệnh nhân có phù hợp với thoái hóa khớp. Tìm hiểu tiền sử bệnh nhằm loại trừ những bệnh lý khác về khớp.
 Đánh giá triệu chứng để xác định mức độ đau và mức độ ảnh hưởng đến chất lượng cuộc sống của bệnh nhân.
@@ -13127,7 +13135,7 @@ Thoái hóa khớp là bệnh lý rất phổ biến, tiến triển chậm, th�
 > 8. Chondroitin, glucosamin, acid hyaluronic tiêm trong khớp, diacerein, cao chiết không xà phòng hóa từ bơ và đậu nành không khuyến cáo sử dụng trong đa số trường hợp do chưa đủ bằng chứng về hiệu quả lâm sàng.
 > 9. Phẫu thuật chỉ cân nhắc khi các biện pháp dùng thuốc không mang lại hiệu quả và bệnh ảnh hưởng nặng nề đến chất lượng cuộc sống người bệnh.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Điều nào sau đây KHÔNG ĐÚNG với đặc điểm của bệnh thoái hóa khớp?
 A. Tần suất mắc bệnh tăng theo độ tuổi
@@ -13196,7 +13204,7 @@ Bệnh nhân P., nam, 56 tuổi, cao 1,65 m, nặng 85 kg, đến khám vì cả
 
 *Câu 1: C; Câu 2: E; Câu 3: A; Câu 4: D; Câu 5: D; Câu 6: E; Câu 7: B; Câu 8: A; Câu 9: D; Câu 10: A.*
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 1. Bộ Y tế. Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp. Hà Nội: Nhà xuất bản Y học; 2016.
 2. Bộ Y tế. Thông tư 30/2018/TT-BYT ban hành danh mục và tỷ lệ, điều kiện thanh toán đối với thuốc hóa dược, sinh phẩm, thuốc phóng xạ và chất đánh dấu thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế; 2018.
 3. Bannuru RR, Osani MC, Vaysbrot EE, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthr Cartil. 2019;27(11):1578–89.
@@ -13223,7 +13231,7 @@ Bệnh nhân P., nam, 56 tuổi, cao 1,65 m, nặng 85 kg, đến khám vì cả
 23. WHO Department of Chronic Diseases and Health Promotion. Chronic rheumatic conditions [Internet]. Available from: http://www.who.int/chp/topics/rheumatic/en/ (Truy cập: 17/05/2020)
 24. Zhang, Z., Huang, C., Cao, Y. et al. 2021 revised algorithm for the management of knee osteoarthritis—the Chinese viewpoint. Aging Clin Exp Res 33, 2141–2147 (2021).
 
-# Bài 21. LOÃNG XƯƠNG
+## Bài 21. LOÃNG XƯƠNG
 
 **MỤC TIÊU**
 
@@ -13254,7 +13262,7 @@ Loãng xương (Osteoporosis) là tình trạng rối loạn chuyển hóa của
 
 . SINH LÝ BỆNH
 
-## 3.1. Sinh lý bệnh loãng xương
+### 3.1. Sinh lý bệnh loãng xương
 
 Xương được cấu thành từ 4 loại tế bào chính:
 - Tế bào tạo xương (osteoblast)
@@ -13276,7 +13284,7 @@ Tốc độ tăng trưởng mật độ xương (MĐX) trong thời kỳ tiền 
 
 [Hình: Hình 21.3. Cấu trúc của xương ở người trẻ, bình thường (hình trái) và người loãng xương (hình phải). Cấu trúc xương thay đổi làm tăng nguy cơ gãy xương.]
 
-## 3.2. Nguyên nhân gây loãng xương
+### 3.2. Nguyên nhân gây loãng xương
 
 Loãng xương là bệnh lý rối loạn cân bằng giữa hai quá trình hủy xương và tạo xương của cơ thể. Trong khi quá trình tạo xương chậm hẳn do tuổi tác hoặc các yếu tố khác thì quá trình hủy xương lại diễn ra nhanh hơn khiến cho chất lượng xương giảm, xương trở nên mỏng, xốp, giòn và dễ gãy.
 Loãng xương được chia làm 2 loại: nguyên phát và thứ phát.
@@ -13324,9 +13332,9 @@ Loãng xương không có triệu chứng rõ ràng trong giai đoạn đầu, k
 - Đau ngực, khó thở, chậm tiêu do ảnh hưởng đến lồng ngực và thân các đốt sống.
 - Gãy xương: các vị trí thường gặp là gãy đầu dưới xương quay, gãy cổ xương đùi, gãy các đốt sống (lưng và thắt lưng); xuất hiện sau chấn thương rất nhẹ, thậm chí không rõ chấn thương.
 
-## 4.2. Chẩn đoán
+### 4.2. Chẩn đoán
 
-### 4.2.1. Mật độ khoáng chất của xương (BMD)
+#### 4.2.1. Mật độ khoáng chất của xương (BMD)
 
 Tiêu chuẩn chẩn đoán loãng xương của Tổ chức Y tế Thế giới (WHO) năm 1994 là đo mật độ xương tại cột sống thắt lưng và cổ xương đùi theo phương pháp hấp thụ năng lượng tia X kép (*Dual energy X-ray Absorptiometry* - DXA), được tính bằng đơn vị gam trên mỗi cm². Do mật độ xương thay đổi theo độ tuổi, giá trị cần được chuẩn hóa bằng cách so sánh BMD của bệnh nhân với BMD trung bình của dân số tham chiếu, khỏe mạnh (từ 20 đến 29 tuổi) và cùng giới tính. T-score là số độ lệch chuẩn (SD) so với giá trị trung bình của dân số tham chiếu (Bảng 21.2).
 
@@ -13341,7 +13349,7 @@ Tiêu chuẩn chẩn đoán loãng xương của Tổ chức Y tế Thế giới
 
 Trong thực hành lâm sàng, BMD tương quan mạnh với nguy cơ gãy xương. Khi BMD giảm 1 SD, nguy cơ gãy xương tăng 2-3 lần. Do đó, hầu hết các mô hình đánh giá nguy cơ gãy xương đều kết hợp kết quả BMD. Điểm hạn chế của BMD là hầu hết các trường hợp gãy xương xảy ra ở những người có BMD mà T-score chưa thấp dưới mức định nghĩa loãng xương (< -2,5 SD), do đó, BMD có độ nhạy thấp khi sử dụng đơn lẻ để sàng lọc nguy cơ loãng xương.
 
-### 4.2.2. Mô hình đánh giá nguy cơ gãy xương (*The Fracture Risk Assessment Tool* - FRAX)
+#### 4.2.2. Mô hình đánh giá nguy cơ gãy xương (*The Fracture Risk Assessment Tool* - FRAX)
 
 Đây là mô hình của WHO, có thể dùng để tham khảo và tính nguy cơ gãy xương tại: https://frax.shef.ac.uk/FRAX/.
 
@@ -13429,13 +13437,13 @@ Calcitonin (chiết xuất từ cá hồi)
 
 Thuốc được chỉ định ngắn ngày (2-4 tuần) trong trường hợp mới gãy xương, đặc biệt khi có kèm triệu chứng đau. Không dùng thuốc dài ngày trong điều trị loãng xương, khi bệnh nhân giảm đau hoặc khi điều trị tiếp bằng nhóm bisphosphonat (uống hoặc truyền tĩnh mạch).
 
-## 5.3.2. Các thuốc bổ sung nếu chế độ ăn không đủ
+#### 5.3.2. Các thuốc bổ sung nếu chế độ ăn không đủ
 
 ### Calci
 
 Phần lớn lượng calci hấp thu vào cơ thể thông qua cơ chế hấp thu chủ động của cơ thể, được kích thích bởi $1,25\text{-(OH)}_2\text{-vitamin D}$ và hormon tuyến cận giáp (PTH). Lượng calci hấp thu giảm theo tuổi. Do đó, lượng calci bổ sung hằng ngày làm giảm mất xương ở phụ nữ lớn tuổi và lợi ích đạt được lớn nhất trên những người có lượng calci đưa vào cơ thể thấp. Khuyến cáo nên bổ sung calci hàng ngày với lượng 1.000 mg cho nam giới trong độ tuổi từ 51 đến 70, 1.200 mg cho phụ nữ trên 51 tuổi và nam giới trên 71. Tuy vậy, việc bổ sung quá mức hơn 1.200 đến 1.500 mg/ngày có thể làm tăng nguy cơ tạo sỏi thận và trên 2.500 mg/ngày có thể dẫn đến tăng calci niệu và tăng calci máu. Ngoài ra, bổ sung calci quá mức có thể làm tăng nguy cơ biến cố tim mạch.
 
-### Vitamin D
+Vitamin D
 
 Vitamin D có vai trò quan trọng trong phòng ngừa loãng xương nhờ quá trình điều hòa vận chuyển calci qua ruột và kích thích tái hấp thu calci ở ống thận. Vitamin D có sẵn dưới dạng ergocalciferol (vitamin D2) và cholecalciferol (vitamin D3). Ergocalciferol là dạng vitamin D từ nguồn thực vật và là dạng vitamin D bổ sung phổ biến nhất; cholecalciferol là nguồn vitamin D tổng hợp khi da tiếp xúc với UV-B hoặc từ nguồn động vật, dầu cá; một số chế phẩm bổ sung cũng chứa vitamin D3. Khả năng hấp thu vitamin D từ thức ăn và tổng hợp vitamin D giảm dần theo tuổi tác. Cơ thể chuyển hóa ergocalciferol và cholecalciferol tương tự nhau. Cholecalciferol hay ergocalciferol được chuyển hóa nhanh chóng thành $25\text{-(OH)}\text{-vitamin D}$ (calcidiol) tại gan nhờ enzym vitamin D 25-hydroxylase, sau đó tiếp tục biến đổi bởi enzym 25-hydroxy vitamin D 1-alpha-hydroxylase ở thận thành 1,25-dihydroxy vitamin D [$1,25\text{-(OH)}_2\text{D}$] (còn được gọi là calcitriol, dạng có hoạt tính của vitamin D). Calcitriol với liều 0,25-0,5 mcg thường chỉ định cho các bệnh nhân lớn tuổi hoặc suy thận vì không chuyển hóa được vitamin D. Quá trình chuyển hóa vitamin D trong cơ thể được trình bày trong Hình 21.5.
 
@@ -13497,7 +13505,7 @@ Bảng 21.5. Các thuốc sử dụng trong điều trị loãng xương
 
 CCĐ: chống chỉ định; SC: tiêm dưới da
 
-## 5.3.3. Phác đồ điều trị
+#### 5.3.3. Phác đồ điều trị
 
 *Lựa chọn thuốc trong điều trị*
 
@@ -13591,15 +13599,15 @@ Kiểm tra BMD ở bệnh nhân có nguy cơ bị khối xương thấp hoặc m
 
 Cần đánh giá nguy cơ ngã của bệnh nhân là gì, những loại thuốc mà bệnh nhân dùng có thể làm tăng nguy cơ ngã.
 
-## 6.3. Lên kế hoạch
+### 6.3. Lên kế hoạch
 
 Xác định các lựa chọn khả thi có sẵn cho bệnh nhân, ví dụ: Bệnh nhân có bảo hiểm y tế hay không? Những thuốc được đề nghị có sẵn trên danh mục thuốc của cơ sở y tế hay không? Bệnh nhân có bất kỳ chống chỉ định nào với các lựa chọn điều trị có sẵn hay không?
 
-## 6.4. Thực hiện kế hoạch
+### 6.4. Thực hiện kế hoạch
 
 Nếu thuốc được chỉ định, thảo luận về các mục tiêu và kỳ vọng điều trị (ví dụ: thay đổi điểm T-score có thể không nhất thiết tương quan với lợi ích trong việc giảm nguy cơ gãy xương).
 
-## 6.5. Theo dõi và đánh giá
+### 6.5. Theo dõi và đánh giá
 
 Hàng năm xem xét sự cần thiết phải tiếp tục dùng thuốc. Cần đánh giá:
 - Sự tuân thủ dùng thuốc
@@ -13610,7 +13618,7 @@ Hàng năm xem xét sự cần thiết phải tiếp tục dùng thuốc. Cần 
 
 Thời gian điều trị phải kéo dài từ 3-5 năm (tùy mức độ loãng xương), sau đó đánh giá lại tình trạng bệnh và quyết định các trị liệu tiếp theo.
 
-# 7. KẾ LUẬN
+## 7. KẾ LUẬN
 
 Loãng xương là một căn bệnh phổ biến trong cộng đồng xảy ra ở người cao tuổi và ở phụ nữ mãn kinh hay do các nguyên nhân thứ phát như di truyền, bệnh và thuốc sử dụng. Loãng xương dẫn đến gãy xương là một biến cố rất quan trọng vì làm giảm tuổi thọ (tăng nguy cơ tử vong). Phòng ngừa loãng xương từ khi sinh ra và tiếp tục suốt đời bằng cách thực hiện lối sống lành mạnh cho xương (cung cấp đủ calci và vitamin D, tập thể dục, không hút thuốc, rượu và phòng ngừa té ngã) để giảm nguy cơ loãng xương và gãy xương.
 
@@ -13703,7 +13711,7 @@ D. Xét nghiệm máu
 8. LeBoff M. S., Greenspan S. L., Insogna K. L., Lewiecki E. M., Saag K. G., Singer A. J., Siris E. S., *The clinician's guide to prevention and treatment of osteoporosis*. Osteoporosis International. 2022; 33: 2049–2102.
 9. Anam A. K., Insogna K., *Update on Osteoporosis Screening and Management*, Med Clin N Am. 2021; 105: 1117–1134.
 
-# Bài 22. BỆNH GOUT VÀ TĂNG ACID URIC MÁU
+## Bài 22. BỆNH GOUT VÀ TĂNG ACID URIC MÁU
 
 ## MỤC TIÊU
 
@@ -13749,7 +13757,7 @@ HGPRTase, hypoxanthin-guanin phosphoribosyltransferase; PRPP, phosphoribosyl pyr
 
 Trong điều kiện sinh lý, acid uric không tích lũy trong cơ thể khi có sự cân bằng giữa quá trình sản xuất và đào thải. Khoảng 2/3 lượng acid uric mà cơ thể tạo ra được đào thải qua nước tiểu và phần còn lại đào thải qua đường tiêu hóa sau khi được vi khuẩn đường ruột thoái giáng. Đa số các bệnh nhân gout (90%) bị giảm tương đối khả năng đào thải acid uric ở thận mà không rõ nguyên nhân. Quá trình đào thải acid uric ở thận có 4 giai đoạn: lọc ở cầu thận, tái hấp thu ở ống thận, bài tiết ở ống thận và tái hấp thu sau khi bài tiết. Hầu hết acid uric trong máu được lọc bởi cầu thận. Nồng độ acid uric (hay urat) trong nước tiểu phụ thuộc vào quá trình vận chuyển tại ống thận bên cạnh quá trình lọc. Có khoảng 90% acid uric được tái hấp thu ở ống lượn gần sau khi lọc qua cầu thận nhờ vào cơ chế vận chuyển thụ động và chủ động. Sự tái hấp thu của acid uric có liên quan đến tái hấp thu natri tại ống lượn gần, vì tình trạng làm tăng tái hấp thu natri (như mất dịch) cũng làm tăng tái hấp thu acid uric. Nơi xảy ra quá trình bài tiết acid uric tại ống thận chưa được xác định, nhưng quá trình tái hấp thu acid uric sau khi bài tiết diễn ra ở ống lượn xa. Vì vậy, một số thuốc (như thuốc lợi tiểu) có thể làm giảm đào thải acid uric bằng cách tác động lên lượng acid uric được lọc (filtered load) hoặc quá trình vận chuyển tại ống thận của acid uric. Tình trạng đề kháng insulin cũng làm tăng tái hấp thu acid uric, qua đó tăng nguy cơ gây bệnh gout.
 
-## 2.2. Sinh lý bệnh gout
+### 2.2. Sinh lý bệnh gout
 
 Bệnh gout xảy ra do những bất thường trong chuyển hóa và đào thải acid uric. Độ tan của acid uric liên quan đến nồng độ acid uric trong máu và nhiệt độ của cơ thể. Ở nồng độ cao và nhiệt độ thấp, tinh thể urat có thể kết tinh. Các tinh thể tích tụ lại có thể lắng đọng tại khe khớp ở xa (như khớp ngón chân) hoặc mô mềm (như gân và dây chằng). Bệnh nhân bị gout kéo dài từ 10 năm hoặc hơn có thể xuất hiện hạt tophi trên da (tinh thể urat lắng đọng ở mô mềm).
 
@@ -13766,13 +13774,13 @@ Quá trình tiếp diễn dẫn đến bệnh gout có thể chia làm ba giai �
 **Hình 22.3.** Quá trình tiến triển của tăng acid uric máu và bệnh gout
 *(theo Richette P, Doherty M, Pascual E, et al. 2018 updated European League Against Rheumatism evidence-based recommendations for the diagnosis of gout. Ann Rheum Dis. 2020;79:31-38.)*
 
-## 2.3. Yếu tố nguy cơ
+### 2.3. Yếu tố nguy cơ
 
 Có nhiều yếu tố nguy cơ liên quan đến bệnh gout. Thức ăn có chứa nhiều purin động vật (hải sản, nội tạng như gan, cật), đường fructose (như siro bắp, mật ong, nước ngọt), thức uống có cồn (đặc biệt là bia) được xem là yếu tố nguy cơ của bệnh gout. Mối liên hệ giữa đường fructose, rượu bia và tăng acid uric máu được trình bày trong Hình 22.4. Quá trình chuyển hóa fructose được cho là làm tiêu hao phosphat, dẫn đến kích hoạt enzym adenosin monophosphat (AMP) deaminase (enzym này bị ức chế bởi nồng độ phosphat cao), qua đó tăng thoái giáng AMP thành inosin monophosphat (acid inosinic hay IMP), một trong những tiền chất của acid uric. Trong khi đó, ethanol trong các thức uống có cồn làm tăng acid uric máu chủ yếu do quá trình chuyển hóa tạo thành acid lactic, có vai trò cạnh tranh và làm giảm đào thải acid uric. Ngoài ra, ethanol cũng thúc đẩy quá trình chuyển hóa adenosin và AMP thành các tiền chất của acid uric, đồng thời purin có trong bia làm tăng tổng hợp acid uric.
 
 **Sơ đồ: Mối liên hệ giữa fructose, rượu bia và tăng acid uric máu**
 - Fructose --> ATP --> Pi $\downarrow$ --> AMP deaminase $\uparrow$
-- Fructose --> ADP --> Fructose-1-phosphat --> ...
+- Fructose --> ADP --> Fructose-1-phosphat -->...
 - AMP deaminase $\uparrow$ --> AMP (+) --> IMP --> Inosin --> Hypoxanthin --> Xanthin --> Sản xuất acid uric $\uparrow$
 - AMP --> Adenosin --> Inosin --> Hypoxanthin --> Xanthin --> Sản xuất acid uric $\uparrow$
 - Rượu bia --> Ethanol --> (+) --> Adenosin
@@ -13810,7 +13818,7 @@ Nhìn chung, bệnh gout thường gây viêm cấp ở một khớp và thườ
 Hình A. Sưng viêm ngón chân cái trong cơn gout cấp
 Hình B. Các hạt tophi xuất hiện ở khớp ngón tay]
 
-## 3.2. Chẩn đoán
+### 3.2. Chẩn đoán
 
 Chẩn đoán thường dựa vào triệu chứng và kết quả xét nghiệm. Bệnh nhân có một khớp bị sưng đỏ (thường là ngón chân cái hoặc mắt cá), đau dữ dội và cơn đau tiến triển nhanh kèm tăng acid uric máu có thể là gợi ý, nhưng chưa hẳn chuyên biệt cho gout. Nếu bệnh nhân chỉ tăng acid uric máu đơn thuần mà không có triệu chứng kèm theo thì không được chẩn đoán là gout.
 
@@ -13849,8 +13857,8 @@ Xét nghiệm nước tiểu 24 giờ (định lượng acid uric niệu 24 gi�
 | **Bệnh thận do gout** | Sỏi thận (sỏi urat)<br>Suy thận cấp và suy thận mạn |
 | **Chẩn đoán phân biệt với cơn gout cấp** | 1) Bệnh giả gout (viêm khớp do lắng đọng pyrophosphat)<br>2) Thấp khớp dai dẳng (*Palindromic rheumatism*)<br>3) Bệnh viêm khớp huyết thanh âm tính<br>4) Chấn thương hoặc tụ máu khớp<br>5) Viêm khớp nhiễm trùng<br>6) Viêm mô tế bào<br>7) Rối loạn lipid máu loại II<br>8) Tăng acid uric máu (như trong vẩy nến, tăng huyết áp) mà không liên quan đến gout (đau khớp không do gout) |
 
-# 4. ĐIỀU TRỊ
-## 4.1. Mục tiêu
+## 4. ĐIỀU TRỊ
+### 4.1. Mục tiêu
 
 Mục tiêu chung trong điều trị gout gồm: giảm nhanh triệu chứng của cơn gout cấp bằng biện pháp không dùng thuốc như chườm lạnh và dùng thuốc kháng viêm, dự phòng tái phát các cơn gout cấp lâu dài bằng cách duy trì nồng độ acid uric máu ở mức cho phép.
 
@@ -13858,13 +13866,13 @@ Mục tiêu chung trong điều trị gout gồm: giảm nhanh triệu chứng c
 
 Để đạt được hai mục tiêu này, điều trị gout có thể chia làm ba loại sau: (1) điều trị đau và sưng viêm do cơn gout cấp; (2) điều trị tăng acid uric máu để ngừa tái phát cơn gout cấp; (3) sử dụng thuốc kháng viêm để dự phòng cơn gout cấp khi bắt đầu điều trị tăng acid uric máu (điều trị dự phòng viêm).
 
-## 4.2. Điều trị gout cấp
+### 4.2. Điều trị gout cấp
 
-### 4.2.1. Điều trị không dùng thuốc
+#### 4.2.1. Điều trị không dùng thuốc
 
 Điều trị không dùng thuốc trong gout cấp đóng vai trò hỗ trợ vì thường ít hiệu quả nếu chỉ dùng một mình. Cố định khớp có thể rút ngắn thời gian xảy ra cơn gout cấp. Chườm lạnh tại khớp đau là phương pháp hữu hiệu để giảm đau và sưng.
 
-### 4.2.2. Điều trị dùng thuốc
+#### 4.2.2. Điều trị dùng thuốc
 
 Thuốc kháng viêm không steroid (NSAID), colchicin hoặc corticoid (dạng uống, tiêm trong khớp hoặc tiêm bắp) là lựa chọn đầu tay trong đơn trị liệu cơn gout cấp. Việc lựa chọn thuốc phụ thuộc vào số lượng khớp bị ảnh hưởng, có hay không có nhiễm trùng đi kèm, mong muốn của bệnh nhân, đáp ứng trước đó và các yếu tố khác như bệnh kèm hoặc chức năng thận. Thông thường, khi cơn gout cấp xuất hiện, nên bắt đầu dùng thuốc càng sớm càng tốt (trong vòng 24 giờ). Nếu được điều trị sớm, thời gian điều trị cơn gout cấp chỉ kéo dài từ 5 đến 7 ngày. Thời gian điều trị có thể lâu hơn đến vài tuần nếu bệnh nhân bắt đầu điều trị sau khi khởi phát cơn gout cấp từ 4 đến 5 ngày. Vì vậy, bệnh nhân cần được hướng dẫn cách dùng thuốc khi có dấu hiệu của cơn gout cấp. Trong một số trường hợp, corticotropin (ACTH) và chất ức chế IL-1 có thể được sử dụng. Thuốc giảm đau nhóm opioid có ít vai trò trong điều trị gout cấp do không có đặc tính kháng viêm.
 
@@ -13919,9 +13927,9 @@ Chất ức chế IL-1 (như anakinra, canakinumab) cũng được thử nghiệ
 
 Tiêm dưới da hormon vỏ thượng thận (ACTH) sẽ kích thích vỏ thượng thận sản xuất cortisol và corticosteron. Thử nghiệm lâm sàng cho thấy phương pháp này có tác dụng tương tự những thuốc điều trị gout cấp khác. Đây không phải là lựa chọn đầu tay và chỉ được dùng khi bệnh nhân không thể sử dụng thuốc uống và không thể tiêm corticoid.
 
-## 4.3. Điều trị tăng acid uric máu
+### 4.3. Điều trị tăng acid uric máu
 
-### 4.3.1. Điều trị không dùng thuốc
+#### 4.3.1. Điều trị không dùng thuốc
 
 Bệnh nhân cần được tư vấn về chế độ ăn (hạn chế thực phẩm có nhiều purin như thịt đỏ và hải sản, hạn chế các thức uống và sản phẩm có hàm lượng fructose cao), tập thể dục thường xuyên, giảm cân nếu thừa cân/béo phì, hạn chế hoặc ngưng sử dụng các thức uống có cồn (đặc biệt là bia), uống đủ nước, sàng lọc và kiểm soát các bệnh kèm (như tăng huyết áp, đái tháo đường).
 
@@ -13929,7 +13937,7 @@ Chế độ ăn dành cho bệnh nhân tăng huyết áp (*Dietary Approaches to
 
 Vitamin C được cho là có vai trò làm giảm nồng độ acid uric máu. Tuy nhiên, ACR không ủng hộ bổ sung vitamin C vì chưa đủ bằng chứng trong hỗ trợ điều trị gout. Ngoài ra, các thuốc làm tăng acid uric máu (đề cập trong phần 2.3) nên được đánh giá lại và chuyển sang thuốc thay thế khác nếu có thể.
 
-### 4.3.2. Điều trị dùng thuốc
+#### 4.3.2. Điều trị dùng thuốc
 
 Bệnh gout là bệnh xảy ra theo đợt và số đợt cơn gout cấp thay đổi khác nhau tùy theo cá thể. Vì vậy, lợi ích của điều trị lâu dài bằng thuốc giảm acid uric máu cần được cân nhắc với chi phí điều trị cũng như độc tính của thuốc. Nếu bệnh nhân chỉ tăng acid uric máu đơn thuần mà không có triệu chứng thì không cần phải điều trị.
 
@@ -13996,7 +14004,7 @@ Losartan là thuốc chẹn thụ thể angiotensin II duy nhất có tác dụn
 
 Atorvastatin và fenofibrat là hai thuốc điều trị rối loạn lipid huyết cũng có tác dụng tăng nhẹ thải trừ acid uric. Các thuốc khác cùng nhóm không có tác dụng này. Dù vậy, ACR 2020 khuyến cáo không nên đổi thuốc hạ cholesterol máu đang dùng hợp lý sang fenofibrat vì nguy cơ gặp tác dụng không mong muốn vượt trội so với lợi ích.
 
-### 4.3.3. Điều trị sỏi thận urat
+#### 4.3.3. Điều trị sỏi thận urat
 
 Các phương pháp điều trị sỏi thận do urat bao gồm bổ sung đủ nước để duy trì thể tích nước tiểu 2-3 lít/ngày, kiềm hóa nước tiểu, tránh dùng thực phẩm giàu purin, hạn chế bổ sung protein (không quá 90 g/ngày) và giảm lượng acid uric trong nước tiểu.
 
@@ -14004,9 +14012,9 @@ Các phương pháp điều trị sỏi thận do urat bao gồm bổ sung đủ
 
 Thuốc nhóm XOI có thể dùng trong trường hợp tái phát sỏi urat vì nhóm thuốc này có tác dụng giảm nồng độ acid uric trong máu, qua đó giảm lượng acid uric trong nước tiểu, ngăn ngừa hình thành sỏi. Thuốc nhóm XOI còn được khuyến cáo điều trị dự phòng ở bệnh nhân được chỉ định thuốc độc tế bào trong ung thư máu (như bệnh bạch cầu, u lympho). Sử dụng thuốc độc tế bào làm tăng nồng độ acid uric trong máu (do tế bào bị phá hủy), qua đó làm tăng nguy cơ hình thành sỏi urat.
 
-## 4.4. Phác đồ dùng thuốc trong điều trị gout
+### 4.4. Phác đồ dùng thuốc trong điều trị gout
 
-### 4.4.1. Điều trị cơn gout cấp
+#### 4.4.1. Điều trị cơn gout cấp
 
 Thuốc kháng viêm không steroid (NSAID), colchicin và corticoid (dạng uống, tiêm trong khớp hoặc tiêm bắp) là lựa chọn đầu tay trong đơn trị liệu cơn gout cấp. Nếu bệnh nhân không thể dùng các thuốc dạng uống (như NSAID, colchicin hoặc corticoid dạng uống), corticoid dạng tiêm (tiêm trong khớp, tiêm tĩnh mạch hoặc tiêm bắp) được khuyến cáo sử dụng. Chất ức chế IL-1 chỉ được cân nhắc nếu các thuốc trên bị chống chỉ định hoặc không đủ kiểm soát cơn gout cấp của bệnh nhân.
 
@@ -14041,7 +14049,7 @@ Hình 22.8 trình bày lưu đồ lựa chọn thuốc trong điều trị cơn 
 
 NSAID, thuốc kháng viêm không steroid; IL-1, interleukin-1
 
-### 4.4.2. Điều trị tăng acid uric máu
+#### 4.4.2. Điều trị tăng acid uric máu
 
 Cần điều trị tăng acid uric máu ở bệnh nhân có từ 2 cơn gout cấp trở lên trong một năm, có hạt tophi dưới da hoặc có dấu hiệu tổn thương khớp do gout trên ảnh chụp. Cân nhắc điều trị cho bệnh nhân có nhiều hơn 1 cơn gout cấp nhưng tần suất dưới 2 cơn gout cấp trong một năm, bệnh nhân bị cơn gout cấp đầu tiên kèm bệnh thận mạn giai đoạn 3 trở đi, có tiền sử sỏi thận hoặc kèm nồng độ acid uric máu trên 9 mg/dL.
 
@@ -14092,16 +14100,16 @@ NSAID, thuốc kháng viêm không steroid
 
 Một số thuốc điều trị bệnh khác có tác dụng tích cực lên acid uric máu có thể thêm vào điều trị nếu phù hợp với bệnh nhân. Losartan có tác dụng tăng đào thải acid uric và tăng pH nước tiểu nên có thể phù hợp với bệnh nhân gout kèm tăng huyết áp. Fenofibrat cũng làm tăng đào thải acid uric và có thể phù hợp với bệnh nhân gout kèm rối loạn lipid máu (với chỉ định thích hợp). ACR không ủng hộ bổ sung hoặc thay thế fenofibrat với thuốc điều trị rối loạn lipid máu khác (như statin) vì tăng nguy cơ tác dụng không mong muốn.
 
-# 5. CHĂM SÓC DƯỢC
+## 5. CHĂM SÓC DƯỢC
 
-## 5.1. Thu thập thông tin
+### 5.1. Thu thập thông tin
 
 Thu thập tiền sử và nguy cơ dị ứng, tiền sử dùng thuốc (kể cả thuốc không kê đơn và thực phẩm chức năng).
 Xem xét các yếu tố liên quan đến lối sống của bệnh nhân (như sử dụng rượu bia) và tiền sử bệnh (như bệnh thận mạn) mà có thể làm nặng tình trạng tăng acid uric máu.
 
 Xem xét chức năng và triệu chứng của bệnh nhân, xác định thời gian khởi phát cơn gout cấp, các khớp bị ảnh hưởng, mức độ đau và dấu hiệu có thể quan sát được (sưng, đỏ). Xác định mong muốn, niềm tin, mục đích và tình trạng kinh tế-xã hội của bệnh nhân có thể ảnh hưởng đến điều trị.
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 Xác định yếu tố nguy cơ và bệnh kèm liên quan đến gout.
 Xác định thuốc/sản phẩm bệnh nhân đang dùng mà có thể làm tăng acid uric máu (như thuốc lợi tiểu).
@@ -14109,7 +14117,7 @@ Xác định bệnh nhân có hay không có các dấu hiệu/triệu chứng c
 Nếu bệnh nhân đang dùng thuốc điều trị, đánh giá hiệu quả điều trị (dựa vào tần suất và mức độ của cơn gout cấp), tính an toàn của điều trị/phản ứng có hại, mức độ tuân thủ của bệnh nhân và tương tác thuốc tiềm tàng.
 Đánh giá nồng độ acid uric máu nhằm xác định tình trạng tăng acid uric.
 
-## 5.3. Lập kế hoạch
+### 5.3. Lập kế hoạch
 
 Lựa chọn điều trị phù hợp để kiểm soát cơn gout cấp, cân nhắc đáp ứng trước đó của bệnh nhân (nếu có) và các bệnh kèm.
 Đánh giá xem bệnh nhân có đủ điều kiện để dùng thuốc giảm acid uric máu hay không.
@@ -14118,14 +14126,14 @@ Xác định sự cần thiết của việc điều trị giảm acid uric máu
 Lựa chọn điều trị dự phòng viêm bằng colchicin liều thấp hoặc NSAID liều thấp khi bắt đầu và điều chỉnh liều thuốc giảm acid uric máu nhằm tránh xuất hiện cơn gout cấp.
 Chỉ dùng thuốc giảm acid uric máu trong cơn gout cấp sau khi đã dùng thuốc kháng viêm thích hợp.
 
-## 5.4. Thực hiện
+### 5.4. Thực hiện
 
 Bắt đầu điều trị cơn gout cấp trong vòng 24 giờ từ lúc khởi phát.
 Giáo dục bệnh nhân về bệnh gout và tăng acid uric máu, thuốc điều trị, tầm quan trọng của việc tuân thủ và những thay đổi lối sống có thể cải thiện triệu chứng (như giảm cân, hạn chế rượu bia).
 Thảo luận và giải đáp những lo lắng của bệnh nhân về bệnh gout và tăng acid uric máu.
 Ngưng dùng những thuốc/sản phẩm không cần thiết mà có thể làm tăng acid uric máu.
 
-## 5.5. Theo dõi và đánh giá
+### 5.5. Theo dõi và đánh giá
 
 Theo dõi mỗi 2 đến 5 tuần để đánh giá hiệu quả và an toàn của điều trị, chỉnh liều thuốc giảm acid uric máu hoặc bổ sung thuốc khác vào phác đồ nhằm đạt nồng độ acid uric máu mục tiêu; theo dõi nồng độ acid uric máu trong suốt quá trình điều chỉnh liều thuốc giảm acid uric máu và định kỳ theo dõi sau đó.
 
@@ -14208,7 +14216,7 @@ D. Rifampicin
 
 *Câu 1: D; Câu 2: C; Câu 3: D; Câu 4: C; Câu 5: C; Câu 6: D; Câu 7: A; Câu 8: B; Câu 9: B; Câu 10: D.*
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 
 1. Bộ Y tế. Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp. Hà Nội: Nhà xuất bản Y học; 2016.
 2. Acheson EE et al. Colchicine: Drug information. *Lexicomp*. Truy cập ngày 27-12-2022.
@@ -14239,8 +14247,8 @@ D. Rifampicin
 26. Soares J, Caiado J, Lopes A, Pereira BM. Allopurinol Desensitization: A Fast or Slow Protocol? J Investig Allergol Clin Immunol. 2015;25(4):295–7.
 27. Zhu Y, Pandya BJ, Choi HK. Prevalence of gout and hyperuricemia in the US general population: the National Health and Nutrition Examination Survey 2007-2008. Arthritis Rheum. 2011;63(10):3136–41.
 
-# Chương 8.
-# NHIỄM TRÙNG
+## Chương 8.
+## NHIỄM TRÙNG
 
 # Bài 23. VIÊM PHỔI
 
@@ -14262,9 +14270,9 @@ Viêm phổi là bệnh lý nhiễm khuẩn thường gặp gây viêm nhu mô p
 Hội chứng đông đặc phổi là một quá trình bệnh lý trong đó phế nang chứa đầy dịch rỉ viêm, vi khuẩn và các tế bào bạch cầu, có thể xuất hiện các đốm mờ đục trên nền phổi trên hình ảnh X quang.
 Tác nhân gây viêm phổi có thể là vi khuẩn, virus, ký sinh trùng hay nấm. Bài này chỉ tập trung vào viêm phổi do tác nhân vi khuẩn.
 
-## 2.2. Phân loại
+### 2.2. Phân loại
 
-### 2.2.1. Phân loại theo giải phẫu và X quang
+#### 2.2.1. Phân loại theo giải phẫu và X quang
 
 Dựa trên giải phẫu và X quang, viêm phổi có thể được phân loại như sau:
 - Viêm phổi thùy (*lobar pneumonia*)
@@ -14273,7 +14281,7 @@ Dựa trên giải phẫu và X quang, viêm phổi có thể được phân lo�
 - Viêm phổi hoại tử (*necrotising pneumonia*)
 - Viêm phổi tạo hang (*caseating pneumonia*)
 
-### 2.2.2. Phân loại trên thực hành lâm sàng
+#### 2.2.2. Phân loại trên thực hành lâm sàng
 
 Trên thực hành lâm sàng, viêm phổi thường được phân loại như sau:
 - Viêm phổi cộng đồng (hay viêm phổi mắc phải ở cộng đồng, *community-acquired pneumonia*, CAP): tình trạng nhiễm khuẩn nhu mô phổi xảy ra ở ngoài bệnh viện.
@@ -14293,7 +14301,7 @@ Viêm phổi cơ hội (*opportunistic pneumonia*): là viêm phổi xảy ra tr
 
 - Viêm phổi liên quan đến chăm sóc y tế (*healthcare-associated pneumonia*, HCAP): là viêm phổi xảy ra trên các bệnh nhân không điều trị nội trú nhưng có liên quan đến chăm sóc y tế bao gồm ít nhất 1 trong các yếu tố sau: (1) ở viện dưỡng lão hoặc cơ sở chăm sóc dài hạn khác; (2) được điều trị bằng thuốc truyền đường tĩnh mạch (bao gồm hóa trị) hoặc chăm sóc vết thương trong vòng 30 ngày trước đó; (3) đã được nhập viện chăm sóc cho một bệnh cấp tính trong vòng 90 ngày trước đó, (4) đã điều trị ngoại trú tại bệnh viện hoặc đến trung tâm lọc máu trong vòng 30 ngày trước đó. Khái niệm HCAP đã được khuyến cáo không nên sử dụng trong hướng dẫn của Hội bệnh nhiễm Hoa Kỳ/Hội lồng ngực Hoa Kỳ (IDSA/ATS) 2019. Do đó, các nội dung liên quan đến viêm phổi liên quan đến chăm sóc y tế không được trình bày trong bài này.
 
-## 2.3. Yếu tố nguy cơ
+### 2.3. Yếu tố nguy cơ
 
 Các yếu tố nguy cơ của CAP, HAP được trình bày trong Bảng 23.1.
 
@@ -14320,7 +14328,7 @@ Ngoài ra, để định hướng tác nhân vi khuẩn gây bệnh, cần đán
 | MRSA | - COPD, ung thư phế quản, bệnh xơ nang, viêm phổi hoại tử, viêm phổi khoang hoặc viêm mủ màng phổi<br>- Bệnh nội khoa mạn tính: đái tháo đường, suy thận<br>- Phát hiện cầu khuẩn gram dương trên kết quả nhuộm gram soi kính hiển vi<br>- Có sử dụng kháng sinh (đặc biệt fluoroquinolon) trong vòng 3 tháng trước<br>- Có tham gia thể thao tiếp xúc (*contact sport*), người tiêm chích ma túy, những người quan hệ tình dục đồng tính nam, tù nhân<br>- Bệnh giống cúm gần đây |
 | Vi khuẩn kỵ khí | - Ung thư phế quản, giãn phế quản, nhồi máu phổi<br>- Viêm phổi hít<br>- Nhiễm khuẩn kỵ khí vùng hầu họng |
 
-## 2.4. Sinh lý bệnh
+### 2.4. Sinh lý bệnh
 
 Vi khuẩn gây bệnh có thể xâm nhập xâm nhập vào phổi qua các con đường sau:
 
@@ -14334,13 +14342,13 @@ Khi các vi khuẩn xâm nhập vào phổi, hiện tượng viêm cấp tính x
 
 Vi khuẩn có thể đi từ phổi vào máu gây ra tình trạng nghiêm trọng như nhiễm khuẩn huyết, thậm chí sốc nhiễm khuẩn. Tình trạng huyết áp thấp, thường gặp trong shock nhiễm khuẩn gây giảm tưới máu và dẫn đến tổn thương ở nhiều cơ quan trong cơ thể bao gồm não, thận và tim. Vi khuẩn cũng có thể xâm nhập khu vực giữa phổi và thành ngực (khoang màng phổi) dẫn đến viêm màng phổi.
 
-# 3. VIÊM PHỔI CỘNG ĐỒNG
+## 3. VIÊM PHỔI CỘNG ĐỒNG
 
 Viêm phổi cộng đồng (CAP) là một bệnh lý phổi phổ biến ở trẻ em dưới 5 tuổi và người lớn trên 65 tuổi. CAP có khả năng gây tử vong với tỷ lệ trung bình 5-10%, tăng cao hơn ở bệnh nhân lớn tuổi hay có nhiều bệnh lý đi kèm.
 
-## 3.1. Tác nhân gây bệnh
+### 3.1. Tác nhân gây bệnh
 
-### 3.1.1. Các tác nhân vi khuẩn gây CAP thường gặp
+#### 3.1.1. Các tác nhân vi khuẩn gây CAP thường gặp
 
 Vi khuẩn điển hình:
 
@@ -14363,7 +14371,7 @@ Vi khuẩn không điển hình:
 - Bệnh nhân nội trú (không điều trị tại khoa ICU): *Streptococcus pneumoniae*, *Mycoplasma pneumoniae*, *Chlamydia pneumoniae*, *Haemophilus influenzae*, *Legionella* spp., virus hô hấp.
 - BN nội trú điều trị tại khoa ICU: *Streptococcus pneumoniae*, *Staphylococcus aureus*, *Legionella* spp., *Haemophilus influenzae*, vi khuẩn gram âm.
 
-## 3.1.2. Các tác nhân vi khuẩn gây CAP khác
+#### 3.1.2. Các tác nhân vi khuẩn gây CAP khác
 
 Một số vi khuẩn khác cũng được ghi nhận trong CAP với tần suất thấp hơn hoặc rất hiếm gặp, bao gồm:
 - *Streptococcus pyogenes*
@@ -14371,14 +14379,14 @@ Một số vi khuẩn khác cũng được ghi nhận trong CAP với tần su�
 - *Neisseria meningitidis*
 - *Burkholderia pseudomallei*
 
-## 3.2. Triệu chứng lâm sàng
+### 3.2. Triệu chứng lâm sàng
 
 Bệnh khởi phát đột ngột, bệnh nhân thường có triệu chứng cấp của bệnh lý đường hô hấp dưới: ho có đàm (gặp trong 90% các trường hợp CAP), đàm có thể có màu rỉ sắt hoặc đàm màu xanh, đàm mủ hay ít nhất một triệu chứng thực thể của đường hô hấp dưới như rale phổi, đau ngực kiểu màng phổi, khó thở. Bệnh nhân CAP còn có ít nhất một triệu chứng toàn thân như vã mồ hôi, lạnh run, đau nhức người hay sốt cao 39-40ºC.
 Lưu ý: một số triệu chứng lâm sàng của viêm phổi có thể bị trùng lắp với triệu chứng của một số bệnh lý hô hấp khác (phù phổi cấp, viêm phổi).
 
-## 3.3. Chẩn đoán
+### 3.3. Chẩn đoán
 
-### 3.3.1. Chẩn đoán xác định
+#### 3.3.1. Chẩn đoán xác định
 
 Bệnh có thể được chẩn đoán dựa trên triệu chứng bệnh, kết quả thăm khám lâm sàng và các xét nghiệm cận lâm sàng. Đặc biệt, xét nghiệm hình ảnh và xét nghiệm vi sinh có ý nghĩa quan trọng trong việc chẩn đoán xác định CAP và xác định tác nhân gây bệnh.
 
@@ -14434,7 +14442,7 @@ UAT: Xét nghiệm tìm kháng nguyên trong nước tiểu
 ᵈDùng môi trường nuôi cấy riêng cho Legionella
 ᵉChọc dò dịch màng phổi để lấy mẫu bệnh phẩm từ dịch màng phổi
 
-## 3.3.2. Chẩn đoán phân biệt
+#### 3.3.2. Chẩn đoán phân biệt
 
 - Xẹp phổi
 - Tràn dịch màng phổi
@@ -14445,11 +14453,11 @@ UAT: Xét nghiệm tìm kháng nguyên trong nước tiểu
 - Viêm phổi với cơ chế tự miễn do dùng thuốc
 - Phù phổi bán cấp không điển hình
 
-## 3.4. Đánh giá độ nặng của viêm phổi cộng đồng
+### 3.4. Đánh giá độ nặng của viêm phổi cộng đồng
 
 Có nhiều thang điểm được áp dụng để đánh giá độ nặng của viêm phổi cộng đồng, từ đó ra quyết định nhập viện hay điều trị ngoại trú, lựa chọn thuốc và tiên lượng bệnh.
 
-### 3.4.1. Thang điểm CURB-65 của Hội lồng ngực Anh (BTS)
+#### 3.4.1. Thang điểm CURB-65 của Hội lồng ngực Anh (BTS)
 
 Thang điểm CURB-65 được xây dựng bởi Hội lồng ngực Anh (BTS) năm 2002 (Bảng 23.4). Thang điểm này được phát triển trên cơ sở thang điểm CURB trước đó.
 
@@ -14480,7 +14488,7 @@ Bảng 23.4. Thang điểm CURB-65
 - 4 điểm: tiên lượng tử vong 41,5%
 - 5 điểm: tiên lượng tử vong 57,0%
 
-### 3.4.2. Chỉ số độ nặng viêm phổi (Pneumonia Severity Index, PSI)
+#### 3.4.2. Chỉ số độ nặng viêm phổi (Pneumonia Severity Index, PSI)
 
 PSI (còn được gọi là thang điểm PORT hay thang điểm Fine) là hệ thống tính điểm được hình thành từ nghiên cứu của Fine và cộng sự phân tích hồi cứu trên 14.199 bệnh nhân CAP năm 1989 và sau đó được kiểm định trở lại trên 38.039 bệnh nhân CAP năm 1991. Bảng điểm PSI được áp dụng để đánh giá độ nặng, ra quyết định điều trị nội trú hay ngoại trú và tiên lượng nguy cơ tử vong của CAP (Bảng 23.5 và Bảng 23.6).
 
@@ -14531,7 +14539,7 @@ Bảng 23.6. Căn cứ điều trị nội trú/ngoại trú và tiên lượng 
 
 *\*Khi bệnh nhân không có các tiêu chí về bệnh đồng mắc và triệu chứng thực thể thì được xếp vào nhóm I*
 
-## 3.4.3. Tiêu chuẩn nhập viện điều trị tại khoa ICU của Hội bệnh nhiễm Hoa Kỳ/Hội Lồng ngực Hoa Kỳ (IDSA/ATS)
+#### 3.4.3. Tiêu chuẩn nhập viện điều trị tại khoa ICU của Hội bệnh nhiễm Hoa Kỳ/Hội Lồng ngực Hoa Kỳ (IDSA/ATS)
 
 Tiêu chuẩn này được xây dựng bởi IDSA/ATS năm 2007 nhằm đánh giá mức độ nặng của CAP để có thể nhập khoa ICU (Bảng 23.7).
 
@@ -14542,15 +14550,15 @@ Bảng 23.7. Tiêu chuẩn nhập viện điều trị tại khoa ICU trên bệ
 | Tiêu chuẩn chính | (1) Suy hô hấp cần phải thông khí cơ học<br>(2) Shock nhiễm khuẩn cần phải dùng thuốc vận mạch | Khi bệnh nhân CAP có $\geq 1$ tiêu chuẩn chính hoặc $\geq 3$ tiêu chuẩn phụ |
 | Tiêu chuẩn phụ | (1) Nhịp thở $\geq 30$ lần/phút<br>(2) Suy hô hấp nặng ($\text{PaO}_2/\text{FiO}_2 \leq 250$)<br>(3) Tổn thương nhiều thùy phổi trên phim X quang<br>(4) Lú lẫn, mất định hướng<br>(5) Urea máu ($\text{BUN} > 20\text{ mg/dL}$)<br>(6) Giảm bạch cầu ($< 4.000/\text{mm}^3$)<br>(7) Giảm tiểu cầu ($< 100.000/\text{mm}^3$)<br>(8) Hạ thân nhiệt ($< 36^\circ\text{C}$)<br>(9) Hạ huyết áp cần phải bù dịch tích cực | |
 
-## 3.5. Điều trị
+### 3.5. Điều trị
 
-### 3.5.1. Mục tiêu điều trị (áp dụng cho cả CAP, HAP)
+#### 3.5.1. Mục tiêu điều trị (áp dụng cho cả CAP, HAP)
 
 - Loại bỏ vi khuẩn gây bệnh bằng cách dùng kháng sinh thích hợp.
 - Điều trị triệu chứng lâm sàng.
 - Làm giảm tỷ lệ tử vong, giảm biến chứng của bệnh và độc tính trên các cơ quan của các thuốc sử dụng.
 
-### 3.5.2. Nguyên tắc điều trị
+#### 3.5.2. Nguyên tắc điều trị
 
 - Cần điều trị kháng sinh sớm trong 4 giờ đầu nhập viện dựa theo kinh nghiệm, khi có kết quả nuôi cấy và kháng sinh đồ cần điều chỉnh theo kháng sinh đồ và đáp ứng lâm sàng của bệnh nhân. Tránh dùng kháng sinh phổ rộng nếu không cần thiết.
 - Sử dụng kháng sinh theo dược động học và dược lực học, hiệu chỉnh liều theo mức lọc cầu thận.
@@ -14600,7 +14608,7 @@ Các tiêu chí đánh giá ổn định lâm sàng bao gồm:
 
 Với liệu pháp kháng sinh thích hợp, bệnh nhân thường cải thiện trong vòng 48-72 giờ. Đáp ứng lâm sàng với liệu pháp kháng sinh hợp lý tương đối nhanh, tuy nhiên thời gian cần để cải thiện tất cả các triệu chứng thường dài hơn và cải thiện trên X quang thường chậm hơn so với đáp ứng lâm sàng. Bất thường trên X quang phổi thường mất đi trong vòng 4 tuần ở những bệnh nhân dưới 50 tuổi và không mắc các bệnh phổi khác, cũng có thể kéo dài từ 12 tuần trở lên ở những bệnh nhân cao tuổi hay bệnh nhân mắc bệnh phổi tiềm ẩn.
 
-## 3.5.3. Lựa chọn kháng sinh trong điều trị CAP
+#### 3.5.3. Lựa chọn kháng sinh trong điều trị CAP
 
 Lựa chọn kháng sinh điều trị CAP theo hướng dẫn của IDSA/ATS (2007, 2019) và Bộ Y tế (2020) được trình bày trong Bảng 23.8. Hướng dẫn lựa chọn kháng sinh trong điều trị nội trú CAP trong trường hợp có yếu tố liên quan đến MRSA hoặc *Pseudomonas* được trình bày trong Bảng 23.9.
 
@@ -14773,7 +14781,7 @@ $^a$ *In vitro*, azithromycin nhạy hơn clarithromycin đối với H. influen
 $^b$ Ticarcillin, piperacillin, ceftazidim, cefepim, aztreonam, imipenem, meropenem.
 $^c$ 750 mg/ngày
 
-## 3.6. Dự phòng viêm phổi cộng đồng
+### 3.6. Dự phòng viêm phổi cộng đồng
 
 - Tư vấn bệnh nhân không hút thuốc lá, trợ giúp cai thuốc.
 - Giữ ấm cổ, ngực trong mùa lạnh.
@@ -14806,11 +14814,11 @@ HAP được gây ra bởi nhiều loại tác nhân khác nhau, bao gồm vi kh
 
 **MSSA**: *Staphylococcus aureus* nhạy methicillin, **MRSA**: *Staphylococcus areus* kháng methicillin, **ESBL**: beta-lactamase phổ rộng
 
-## 4.2. Triệu chứng lâm sàng
+### 4.2. Triệu chứng lâm sàng
 
 Triệu chứng lâm sàng của HAP tương tự triệu chứng của CAP. Tuy nhiên, biểu hiện lâm sàng của HAP có thể bị che lấp bởi triệu chứng của bệnh lý khác (ví dụ: nhiễm độc, dị ứng thuốc, xẹp phổi, nhồi máu phổi, ARDS, suy tim sung huyết, viêm khí phế quản). Ngoài ra, dịch hút vào phổi từ dạ dày cũng gây viêm phổi nên rất khó phân biệt với viêm phổi do vi khuẩn.
 
-## 4.3. Chẩn đoán
+### 4.3. Chẩn đoán
 
 Chẩn đoán HAP tương tự CAP. Các triệu chứng lâm sàng và các xét nghiệm cận lâm sàng sau đây được nhấn mạnh trong chẩn đoán HAP:
 
@@ -14823,7 +14831,7 @@ Chẩn đoán HAP tương tự CAP. Các triệu chứng lâm sàng và các xé
   + Kháng thể IgM dương tính hoặc kháng thể IgG tăng 4 lần.
   + Có bằng chứng mô bệnh của viêm phổi.
 
-## 4.4. Đánh giá yếu tố nguy cơ
+### 4.4. Đánh giá yếu tố nguy cơ
 
 Bệnh nhân HAP và VAP cần được đánh giá yếu tố nguy cơ nhiễm vi khuẩn đa kháng thuốc để có thể lựa chọn phác đồ điều trị phù hợp (Bảng 23.12).
 
@@ -14838,9 +14846,9 @@ Bệnh nhân HAP và VAP cần được đánh giá yếu tố nguy cơ nhiễm 
 | Nguy cơ nhiễm *Pseudomonas*, các trực khuẩn gram âm đa kháng thuốc | - Bệnh cấu trúc phổi (giãn phế quản hoặc xơ nang).<br>- Nhuộm gram bệnh phẩm đường hô hấp có trực khuẩn gram âm chiếm ưu thế với số lượng nhiều.<br>- Phân lập được hoặc trước đây đã phân lập được *Pseudomonas* hoặc các trực khuẩn gram âm đa kháng thuốc. |
 | Nguy cơ nhiễm MRSA | - Điều trị tại đơn vị với > 20% *S. aureus* phân lập được là MRSA.<br>- Điều trị tại đơn vị chưa rõ tỷ lệ nhiễm MRSA.<br>- Phân lập được hoặc trước đây đã phân lập được MRSA. |
 
-## 4.5. Điều trị
+### 4.5. Điều trị
 
-### 4.5.1. Nguyên tắc chung
+#### 4.5.1. Nguyên tắc chung
 
 Các nguyên tắc chung trong điều trị HAP, VAP tương tự CAP. Cần lưu ý các nội dung sau trong điều trị:
 
@@ -14879,7 +14887,7 @@ Chú thích: VK: vi khuẩn, KS: kháng sinh
 
 **Hình 23.1.** Các bước chẩn đoán và điều trị các trường hợp nghi ngờ HAP, VAP
 
-## 1.5.2. Lựa chọn kháng sinh trong điều trị HAP, VAP
+#### 1.5.2. Lựa chọn kháng sinh trong điều trị HAP, VAP
 
 ### Lựa chọn kháng sinh theo kinh nghiệm
 Cần xác định thời điểm khởi phát viêm phổi (sớm hay muộn) và bệnh nhân có nguy cơ nhiễm vi khuẩn đa kháng thuốc hay không để quyết định chế độ kháng sinh điều trị phù hợp (Hình 23.2). Kháng sinh theo kinh nghiệm nên được sử dụng trong vòng 24 giờ đầu sau khi chẩn đoán hay sớm nhất có thể. Việc lựa chọn và tính liều phải dựa trên nguy cơ nhiễm tác nhân đa kháng, đặc điểm sinh lý, bệnh lý của bệnh nhân, mô hình đề kháng của bệnh viện và đặc tính dược động/dược lực học của kháng sinh.
@@ -14945,15 +14953,15 @@ Một số lưu ý trong điều trị HAP và VAP
 - Trên bệnh nhân VAP do nhiễm trực khuẩn gram âm chỉ nhạy với aminoglycosid hoặc polymyxin, nên điều trị phối hợp cả kháng sinh đường tiêm truyền và kháng sinh dạng khí dung hơn chỉ dùng kháng sinh đường tiêm truyền (mức độ khuyến cáo yếu).
 - Trên bệnh nhân HAP/VAP, nên cân nhắc xuống thang kháng sinh (chuyển từ kháng sinh phổ rộng sang phổ hẹp, chuyển từ kháng sinh phối hợp sang kháng sinh đơn trị liệu) hơn là giữ chế độ điều trị cố định trong suốt quá trình điều trị (mức độ khuyến cáo yếu).
 
-# 5. CHĂM SÓC DƯỢC
+## 5. CHĂM SÓC DƯỢC
 
-## 5.1. Thu thập thông tin
+### 5.1. Thu thập thông tin
 
 Dược sĩ cần khai thác và ghi nhận các thông tin:
 - Tiền sử bệnh
 - Tiền sử dùng thuốc, đặc biệt là tiền sử sử dụng kháng sinh trước đây và tiền sử dị ứng thuốc.
 
-## 5.2. Đánh giá thông tin
+### 5.2. Đánh giá thông tin
 
 Dược sĩ lâm sàng xem xét lại các triệu chứng lâm sàng, các kết quả xét nghiệm cận lâm sàng, đặc biệt là xét nghiệm vi sinh, chức năng gan thận để có thể đánh giá và đưa ra lựa chọn thuốc điều trị phù hợp.
 Dược sĩ lâm sàng rà soát lại các thuốc bệnh nhân đang sử dụng, đặc biệt là các kháng sinh và phát hiện các vấn đề liên quan tới thuốc, sự hợp lý trong lựa chọn loại kháng sinh, liều dùng, thời gian dùng thuốc, các tương tác thuốc, phản ứng có hại của thuốc...
@@ -15059,7 +15067,7 @@ D. Oxacillin, hiệu chỉnh liều theo chức năng thận
 6. https://www.uptodate.com/contents/treatment-of-hospital-acquired-and-ventilator-associated-pneumonia-in-adults (Truy cập ngày 26/12/2022).
 7. https://www.uptodate.com/contents/treatment-of-community-acquired-pneumonia-in-adults-who-require-hospitalization (Truy cập ngày 26/12/2022).
 
-# Bài 24. NHIỄM TRÙNG ĐƯỜNG TIỂU
+## Bài 24. NHIỄM TRÙNG ĐƯỜNG TIỂU
 
 **MỤC TIÊU**
 
@@ -15140,7 +15148,7 @@ Hệ miễn dịch tự nhiên của đường tiết niệu rất đa dạng v�
 ## Độc lực của vi khuẩn
 Các vi khuẩn có khả năng gây bệnh khác nhau. Độc lực của vi khuẩn đóng vai trò quan trọng trong cơ chế gây bệnh và mức độ nặng của nhiễm trùng. Tính bám dính của vi khuẩn vào các tế bào biểu mô giúp vi khuẩn tồn tại và gây bệnh. Khả năng này thường thấy ở các vi khuẩn gram (-), đặc biệt là *E. coli*, phụ thuộc vào cấu tạo và đặc tính gắn kết của lông mao (*fimbriae*) với glycolipid trên các tế bào biểu mô đường tiết niệu. Thông thường, vi khuẩn mang fimbriae loại 1 có khả năng gắn kết với gốc mannose của các glycoprotein. Glycosaminoglycan và Tamm-Horsfall có nhiều gốc mannose sẽ thu hút các vi khuẩn có fimbriae này và loại thải ra khỏi đường tiết niệu qua nước tiểu. Vi khuẩn mang fimbriae khác, như *E. coli* mang fimbriae loại P, có ái lực với glycolipid trên tế bào biểu mô đường tiết niệu (kháng mannose) khó bị loại thải theo cơ chế này. Vỏ bọc polysaccharid (*capsule*) giúp vi khuẩn sống sót trước tác động của hệ bổ thể và đại thực bào. Độc lực của vi khuẩn còn thể hiện qua khả năng sản xuất hemolysin và aerobactin. Hemolysin là một protein giúp vi khuẩn có khả năng xâm nhập mô và ly giải các tế bào hồng cầu, bạch cầu hạt và tế bào mono. Aerobactin là yếu tố giúp vi khuẩn (*E. coli*) thu nhận và sử dụng sắt cho các quá trình chuyển hóa và phân chia tế bào.
 
-## 2.4. Yếu tố nguy cơ
+### 2.4. Yếu tố nguy cơ
 
 **Giới tính**
 
@@ -15198,7 +15206,7 @@ Các triệu chứng viêm bàng quang ở nam giới cũng tương tự như �
 ### NTĐT phức tạp
 NTĐT phức tạp nên được cân nhắc ở các bệnh nhân có triệu chứng của viêm bàng quang cùng với các triệu chứng gợi ý nhiễm trùng ngoài bàng quang như: đau vùng hông lưng, đau góc sườn - đốt sống, đau vùng chậu/đáy chậu ở nam giới (cần nghĩ đến khả năng viêm tuyến tiền liệt) hay các dấu hiệu nhiễm trùng toàn thân như: sốt, ớn lạnh/lạnh run, mệt nhiều so với bình thường. Cần lưu ý là ở bệnh nhân lớn tuổi, triệu chứng có thể không rõ nhưng có thể có rối loạn tâm thần (lú lẫn, giảm ý thức) và/hoặc có các triệu chứng trên tiêu hóa như thay đổi thói quen ăn uống, chán ăn, đau bụng. Ở bệnh nhân đặt sonde tiểu thường có sốt và đau vùng hông lưng/góc sườn - đốt sống nhưng không có triệu chứng ở bàng quang.
 
-## 3.2. Cận lâm sàng
+### 3.2. Cận lâm sàng
 Các xét nghiệm thường được chỉ định trong NTĐT là xét nghiệm vi sinh và phân tích nước tiểu.
 *Xét nghiệm vi sinh* bao gồm nhuộm gram, xác định khuẩn niệu, cấy nước tiểu định danh vi khuẩn và làm kháng sinh đồ. Việc lấy mẫu để làm xét nghiệm vi sinh cần thực hiện trước khi bệnh nhân dùng kháng sinh và cần hướng dẫn bệnh nhân lấy mẫu bệnh phẩm đúng cách (vệ sinh cơ quan sinh dục ngoài trước khi lấy mẫu và lấy nước tiểu giữa dòng để tránh ngoại nhiễm).
 
@@ -15227,7 +15235,7 @@ Xác định máu trong nước tiểu cũng là một xét nghiệm hữu ích 
 
 Leukocyte esterase (là một enzym do bạch cầu phóng thích ra, phản ánh sự hiện diện của mủ niệu) và nitrit (phản ánh sự hiện diện của vi khuẩn họ Enterobacteriaceae, các vi khuẩn này chuyển đổi nitrat trong nước tiểu thành nitrit) thường được xác định bằng que nhúng nước tiểu. Một trong 2 xét nghiệm cho kết quả dương tính là yếu tố giúp tiên đoán chính xác NTĐT trong hầu hết các trường hợp. Tuy nhiên, cả hai xét nghiệm đều âm tính thì không loại trừ được chẩn đoán nếu triệu chứng lâm sàng phù hợp với NTĐT, ví dụ bệnh nhân nhiễm *Pseudomonas* hay các vi khuẩn gram (+) sẽ cho kết quả nitrit âm tính giả, vì các vi khuẩn này không chuyển đổi nitrat thành nitrit.
 
-## 3.3. Chẩn đoán
+### 3.3. Chẩn đoán
 
 ### Viêm bàng quang
 
@@ -15292,7 +15300,7 @@ Fluoroquinolon
 
 Fluoroquinolon thường là kháng sinh sử dụng sau cùng trong điều trị viêm bàng quang và thường được để dành cho điều trị NTĐT phức tạp. Các fluoroquinolon có tác dụng diệt khuẩn do ức chế enzym topoisomerase II (DNA-gyrase) và/hoặc topoisomerase IV, là những enzym thiết yếu của vi khuẩn tham gia xúc tác trong quá trình sao chép, phiên mã và chỉnh sửa DNA của vi khuẩn. Thuốc có các phản ứng có hại nghiêm trọng như viêm hoặc đứt gân Achilles, rối loạn nhịp tim, phình tách động mạch chủ.
 
-## 4.4. Điều trị viêm bàng quang
+### 4.4. Điều trị viêm bàng quang
 
 ### Viêm bàng quang đơn giản ở nữ
 
@@ -15344,7 +15352,7 @@ Cần lưu ý là nitrofurantoin, fosfomycin và các $\beta$-lactam không đ�
 
 Bệnh nhân cần được theo dõi, chuyển đổi kháng sinh theo đáp ứng lâm sàng và kết quả kháng sinh đồ.
 
-## 4.5. Điều trị NTĐT phức tạp
+### 4.5. Điều trị NTĐT phức tạp
 
 Bệnh nhân được chẩn đoán là NTĐT phức tạp cần được phân tích nước tiểu, nhuộm gram, cấy nước tiểu (và cấy máu, nếu nghi ngờ nhiễm trùng huyết) và làm kháng sinh đồ trước khi sử dụng kháng sinh. Cần chỉ định kháng sinh kinh nghiệm sớm dựa trên tình trạng bệnh nhân, mức độ nặng của bệnh, nguy cơ nhiễm vi khuẩn gram (-) đa kháng, tình hình đề kháng của Enterobacteriaceae tại địa phương, tiền sử dị ứng và tiền sử dùng thuốc của bệnh nhân.
 
@@ -15496,18 +15504,18 @@ Dựa trên kết quả phân tích nước tiểu và nhuộm gram để lựa 
 Nếu bệnh nhân đã dùng thuốc điều trị, đánh giá việc cải thiện triệu chứng/đáp ứng lâm sàng của bệnh nhân. Dựa trên kết quả kháng sinh đồ và đáp ứng lâm sàng của bệnh nhân để chuyển đổi kháng sinh phù hợp.
 Đánh giá an toàn: nguy cơ gặp các phản ứng có hại và tương tác thuốc.
 
-## 6.3. Lập kế hoạch
+### 6.3. Lập kế hoạch
 
 Lựa chọn kháng sinh, liều và thời gian phù hợp cho mỗi loại NTĐT (viêm bàng quang hay NTĐT phức tạp). Tránh các thuốc bệnh nhân bị dị ứng và các thuốc có thể gây tương tác nghiêm trọng với thuốc bệnh nhân đang sử dụng.
 Biện pháp dự phòng NTĐT (tái diễn): thay đổi thói quen: uống nhiều nước, vệ sinh cơ quan sinh dục, tiết niệu...
 
-## 6.4. Thực hiện kế hoạch
+### 6.4. Thực hiện kế hoạch
 
 Trao đổi với bác sĩ để chọn kháng sinh, liều dùng và thời gian dùng phù hợp với tình trạng của bệnh nhân.
 Tư vấn cho bệnh nhân về cách dùng thuốc, nhấn mạnh sự quan trọng của việc tuân thủ dùng thuốc kháng sinh, dùng đủ liều và đủ thời gian được kê đơn.
 Dặn bệnh nhân các dấu hiệu/triệu chứng cần đến cơ sở y tế. Đồng thời, tư vấn các biện pháp phòng ngừa NTĐT.
 
-## 6.5. Theo dõi
+### 6.5. Theo dõi
 
 Theo dõi và đánh giá việc cải thiện triệu chứng/đáp ứng lâm sàng của bệnh nhân.
 Theo dõi và đánh giá an toàn: các phản ứng có hại, tương tác thuốc.
@@ -15525,7 +15533,7 @@ NTĐT là một trong những bệnh nhiễm phổ biến, thường gặp là v
 5. Bệnh nhân NTĐT phức tạp, có tình trạng nặng hay (nghi ngờ) tắc nghẽn đường tiết niệu cần được điều trị nội trú. Ngoài việc lấy mẫu nước tiểu để làm các xét nghiệm, có thể phải cấy máu khi nghi ngờ nhiễm khuẩn huyết/shock nhiễm khuẩn. Tác nhân gây bệnh thường gặp trong trường hợp này là các vi khuẩn đề kháng. Do đó, cần dùng kháng sinh kinh nghiệm phổ rộng, thường là phối hợp một carbapenem và vancomycin.
 6. Dược sĩ lâm sàng cần phối hợp với bác sĩ trong việc lập kế hoạch và theo dõi điều trị cũng như tư vấn cho bệnh nhân, nhằm góp phần nâng cao chất lượng điều trị và dự phòng NTĐT cho bệnh nhân.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Đối tượng nào sau đây có ít nguy cơ bị nhiễm trùng đường tiểu nhất?
 - A. Nam giới, trẻ tuổi
@@ -15611,7 +15619,7 @@ NTĐT là một trong những bệnh nhiễm phổ biến, thường gặp là v
 15. www.uptodate.com. Acute simple cystitis in adult males (Truy cập ngày 30/12/2022).
 16. www.uptodate.com. Acute complicated urinary tract infection (including pyelonephritis) in adults (Truy cập ngày 30/12/2022).
 
-# Bài 25. LAO
+## Bài 25. LAO
 
 ## MỤC TIÊU
 
@@ -15633,7 +15641,7 @@ Lao là một bệnh truyền nhiễm do vi khuẩn *Mycobacterium tuberculosis*
 
 Lao (*tuberculosis*) là một bệnh truyền nhiễm gây ra do vi khuẩn lao *Mycobacterium tuberculosis*. Vi khuẩn lao có thể gây tổn thương ở các cơ quan khác nhau của cơ thể như phổi, não, xương, thận... Trong đó, lao phổi là thể lao phổ biến nhất, chiếm khoảng 80-85% các trường hợp, là nguồn lây nhiễm lao chính trong cộng đồng (nếu không được điều trị phù hợp).
 
-## 2.2. Phân loại
+### 2.2. Phân loại
 
 Lao có thể được phân loại theo nhiều cách khác nhau, như: theo vị trí giải phẫu, theo kết quả xét nghiệm nhuộm soi trực tiếp, theo kết quả xét nghiệm vi khuẩn, theo tiền sử điều trị lao, theo tình trạng nhiễm HIV và theo tình trạng kháng thuốc.
 
@@ -15686,7 +15694,7 @@ Dựa vào tình trạng kháng thuốc của vi khuẩn lao, có thể phân th
 - **Lao tiền siêu kháng** (*Pre-extensively drug-resistant tuberculosis* - pre-XDR-TB): lao đa kháng có kháng thêm với bất cứ thuốc nào thuộc nhóm **fluoroquinolon hoặc ít nhất một trong ba thuốc tiêm hàng hai** (capreomycin, kanamycin và amikacin).
 - **Lao siêu kháng** (*Extensively drug-resistant tuberculosis* - XDR-TB): lao đa kháng có kháng thêm với bất cứ thuốc nào thuộc nhóm **fluoroquinolon** và **ít nhất một trong ba thuốc tiêm hàng hai** (capreomycin, kanamycin và amikacin) hoặc bedaquilin hay linezolid.
 
-## 2.3. Cơ chế bệnh sinh
+### 2.3. Cơ chế bệnh sinh
 
 **Tác nhân gây bệnh**
 
@@ -15736,7 +15744,7 @@ tính, với các triệu chứng lâm sàng. Trong trường hợp này, vi khu
 **Sơ đồ: Sinh lý bệnh của việc nhiễm lao và tiến triển thành bệnh lao**
 - 1 --> Người bệnh hít phải các giọt bắn nhỏ chứa M. tuberculosis. Các trực khuẩn này có thể vượt qua hàng rào bảo vệ bởi các tế bào goblet (goblet cell) và đến phổi.
   - Trực khuẩn M. tuberculosis
-- 2 --> Đại thực bào nhận diện và bắt giữ các trực khuẩn lao, kích hoạt con đường miễn dịch tự nhiên, thu hút các tế bào miễn dịch khác (đại thực bào, bạch cầu mono, bạch cầu hạt trung tính, tế bào tiêu diệt tự nhiên, tế bào tua, tế bào lympho ...) đến vị trí nhiễm.
+- 2 --> Đại thực bào nhận diện và bắt giữ các trực khuẩn lao, kích hoạt con đường miễn dịch tự nhiên, thu hút các tế bào miễn dịch khác (đại thực bào, bạch cầu mono, bạch cầu hạt trung tính, tế bào tiêu diệt tự nhiên, tế bào tua, tế bào lympho...) đến vị trí nhiễm.
 - 3 --> Các tế bào miễn dịch tạo thành một cấu trúc hình cầu, bao quanh gồm fibrinogen và collagen, được gọi là u hạt (granuloma).
 - 4a --> Vi khuẩn lao có thể tồn tại trong u hạt ở trạng thái tiềm ẩn (latent state) và người nhiễm không biểu hiện triệu chứng.
 - 4b --> Dưới tác động của các yếu tố nguy cơ (HIV, suy dinh dưỡng...) hay di truyền, u hạt có thể bị vỡ ra, các trực khuẩn lao được phóng thích và tạo thêm nhiều thương tổn. Đây là trạng thái hoạt động, người bệnh có các triệu chứng của bệnh lao và có thể lây nhiễm cho người khác.
@@ -15766,7 +15774,7 @@ Tình trạng của các bệnh nhân đồng nhiễm HIV và lao xấu đi nhan
 
 Lao ngoài phổi thường biểu hiện bởi sự suy giảm chức năng của các cơ quan. Bệnh nhân có thể bị sốt nhẹ và các triệu chứng thể tạng (*constitutional symptoms*) khác. Bệnh nhân bị lao tiết niệu - sinh dục có thể có triệu chứng tiểu mủ vô trùng và tiểu máu. Viêm hạch bạch huyết (do lao) thường liên quan đến các hạch ở cổ, hạch thượng đòn, biểu hiện như một khối u có thể rò mủ (hay tự vỡ). Viêm khớp, viêm tủy xương do lao xảy ra phổ biến nhất ở bệnh nhân cao tuổi, thường ảnh hưởng đến phần cột sống dưới, các khớp chịu lực. Sự xuất hiện các hành vi bất thường, đau đầu hoặc co giật là các gợi ý của viêm màng não do lao. Lao cũng có thể xảy ra ở phúc mạc, màng ngoài tim, thanh quản, tuyến thượng thận.
 
-## 3.2. Cận lâm sàng
+### 3.2. Cận lâm sàng
 
 Việc chẩn đoán sớm, điều trị kịp thời bệnh lao là một mục tiêu quan trọng trong điều trị lao. Ở các bệnh nhân có triệu chứng nghi lao, cần được làm thêm các xét nghiệm cận lâm sàng để chẩn đoán xác định bệnh lao.
 
@@ -15812,7 +15820,7 @@ amplification - NAA tests) có ý nghĩa quan trọng do cho kết quả nhanh (
 
 Các thử nghiệm lai mẫu dò được sử dụng trên lâm sàng trong chẩn đoán lao gồm có Xpert MTB/RIF và Xpert MTB/RIF Ultra (phát hiện đột biến của gen *rpoB* đề kháng rifamycin); Xpert MTB/XDR (phát hiện lao đề kháng isoniazid, fluoroquinolon, ethionamid và các thuốc kháng lao hàng hai, đường tiêm) và LPA (*Line probe assays* hay còn gọi là *Hain test*) phát hiện lao đề kháng với thuốc kháng lao hàng một và hàng hai.
 
-## 3.3. Chẩn đoán
+### 3.3. Chẩn đoán
 
 Bệnh nhân được chẩn đoán xác định lao phổi khi có tổn thương trên X quang phổi nghi lao và một trong 2 tiêu chuẩn sau:
 
@@ -15862,7 +15870,7 @@ Các thuốc kháng lao cần được uống cùng một lần vào thời đi�
 - Với bệnh lao còn nhạy cảm với thuốc (không có bằng chứng kháng thuốc): giai đoạn tấn công (kéo dài 2-3 tháng) nhằm tiêu diệt nhanh số lượng lớn vi khuẩn có trong các vùng tổn thương để ngăn chặn các vi khuẩn lao sinh đột biến kháng thuốc. Giai đoạn duy trì (kéo dài 4-10 tháng) nhằm tiêu diệt triệt để các vi khuẩn lao trong vùng tổn thương, tránh tái phát.
 - Với bệnh lao đa kháng: bệnh nhân mắc lao đa kháng được ưu tiên sử dụng thuốc uống. Đa số phác đồ đường uống không có giai đoạn tấn công. Trường hợp bệnh nhân được chỉ định phác đồ có thuốc tiêm (phác đồ dài hạn), thời gian tấn công là 6 tháng.
 
-## 4.3. Nguyên tắc quản lý điều trị
+### 4.3. Nguyên tắc quản lý điều trị
 
 Về mặt quản lý, việc điều trị lao cần tuân theo các nguyên tắc sau:
 - Nhân viên y tế tham gia điều trị lao được tập huấn theo hướng dẫn của Chương trình Chống lao Quốc gia và báo cáo theo đúng quy định.
@@ -15879,11 +15887,11 @@ Về mặt quản lý, việc điều trị lao cần tuân theo các nguyên t�
 
 - Đối với bệnh nhân mắc lao đa kháng, cần thực hiện chăm sóc giảm nhẹ, hỗ trợ tâm lý xã hội trong và sau quá trình điều trị.
 
-## 4.4. Điều trị không dùng thuốc
+### 4.4. Điều trị không dùng thuốc
 
 Biện pháp không dùng thuốc trong điều trị lao bao gồm: hạn chế lây lan, tầm soát những người tiếp xúc với bệnh nhân, tăng cường dinh dưỡng, phục hồi thể trạng cho bệnh nhân. Các cơ sở y tế có điều trị lao cần xây dựng, tuân thủ hướng dẫn phòng chống nhiễm khuẩn, bao gồm trang bị phòng hộ cá nhân cho nhân viên y tế và khu vực cách ly cho bệnh nhân. Bệnh nhân nghi lao cần được cách ly (phòng áp suất âm) cho đến khi được chẩn đoán/điều trị và xác định là không có tình trạng có thể lây cho người khác.
 
-## 4.5. Điều trị dùng thuốc
+### 4.5. Điều trị dùng thuốc
 
 ### Nguyên tắc chung
 
@@ -16102,7 +16110,7 @@ Không theo dõi được (bỏ trị): bệnh nhân lao ngừng điều trị l
 Không đánh giá: bệnh nhân lao không được đánh giá kết quả điều trị, bao gồm các trường hợp chuyển đến đơn vị điều trị khác và không có phản hồi kết quả điều trị, cũng như các trường hợp đơn vị báo cáo không biết kết quả điều trị của bệnh nhân.
 Điều trị thành công: tổng số bệnh nhân khỏi và hoàn thành điều trị.
 
-## 4.6.2. Phác đồ điều trị lao kháng thuốc
+#### 4.6.2. Phác đồ điều trị lao kháng thuốc
 
 Các bệnh nhân đã điều trị lao trước đó có nguy cơ cao mắc lao đề kháng, đặc biệt là lao đa kháng (MDR-TB), bao gồm:
 - Bệnh nhân tái phát
@@ -16253,9 +16261,9 @@ Người nhiễm HIV:
 + Có thể trì hoãn điều trị cho phụ nữ mang thai và mới sinh (2-3 tháng sau sinh) nếu không phải là người tiếp xúc gần với nguồn lây hoặc nhiễm HIV.
 Bệnh nhân cũng cần được theo dõi, đánh giá về tuân thủ dùng thuốc, các phản ứng có hại, cân nặng và chỉnh liều theo cân nặng. Nếu xuất hiện triệu chứng nghi lao trong quá trình điều trị, bệnh nhân cần được tầm soát xem có bị bệnh lao hay không để có phác đồ điều trị tương ứng. Nếu kết quả tầm soát là không bị bệnh lao, cần tiếp tục phác đồ điều trị lao tiềm ẩn cho đủ thời gian.
 
-# 6. CHĂM SÓC DƯỢC
+## 6. CHĂM SÓC DƯỢC
 Việc chăm sóc dược có thể áp dụng cho bệnh nhân lao gồm:
-## 6.1. Thu thập thông tin
+### 6.1. Thu thập thông tin
 Các thông tin cần khai thác như: đặc điểm bệnh nhân (tuổi, giới), tiền sử bệnh, tình trạng sinh lý (trẻ em, phụ nữ có thai...), hiểu biết của bệnh nhân về bệnh và thuốc. Cụ thể:
 - Tiền sử bệnh, các yếu tố nguy cơ nhiễm lao (suy giảm miễn dịch, HIV, nghiện thuốc lá/rượu, điều kiện sống/làm việc, tiền sử tiếp xúc bệnh nhân lao...).
 - Tiền sử dùng thuốc: các thuốc đang dùng (kê đơn, không kê đơn, dược liệu...), tuân thủ dùng thuốc
@@ -16264,14 +16272,14 @@ Các thông tin cần khai thác như: đặc điểm bệnh nhân (tuổi, gi�
 - TST/IGRA, Xpert MTB/RIF, các xét nghiệm thường quy như WBC, PLT, SCr...).
 - Hiểu biết của bệnh nhân về điều trị: thời điểm dùng thuốc (trong ngày, so với bữa ăn), tuân thủ dùng thuốc...
 
-## 6.2. Đánh giá thông tin
+### 6.2. Đánh giá thông tin
 
 Các thông tin cần đánh giá trong điều trị bệnh nhân lao bao gồm:
 - Nguy cơ làm lây lan bệnh của bệnh nhân.
 - Các yếu tố cần cân nhắc khi lựa chọn chế độ điều trị: nguy cơ mắc lao kháng, nguy cơ kém hấp thu/tương tác thuốc, sự cần thiết của theo dõi nồng độ thuốc trong điều trị, tình trạng miễn dịch.
 - Tuân thủ điều trị: khả năng hiểu, làm theo các hướng dẫn dùng thuốc, khả năng tuân thủ điều trị, theo dõi và tái khám cũng như đánh giá sự cần thiết phải DOT.
 
-## 6.3. Lập kế hoạch
+### 6.3. Lập kế hoạch
 
 Dược sĩ lâm sàng xác định mục tiêu điều trị, lập kế hoạch điều trị/theo dõi điều trị, tư vấn cho bệnh nhân hiểu, có thể thực hiện kế hoạch này một cách tối ưu.
 - Mục tiêu điều trị: tiệt trừ trực khuẩn lao, đạt được tình trạng không lây nhiễm sớm, ngăn ngừa nguy cơ tạo ra chủng lao kháng thuốc.
@@ -16279,19 +16287,19 @@ Dược sĩ lâm sàng xác định mục tiêu điều trị, lập kế hoạc
 - Lập kế hoạch theo dõi điều trị: theo dõi hiệu quả (cải thiện lâm sàng, cận lâm sàng) và an toàn (các phản ứng có hại).
 - Lập kế hoạch tư vấn cho bệnh nhân về mục tiêu điều trị, kiểm soát lây nhiễm, các thuốc điều trị, tầm quan trọng của tuân thủ, nguy cơ nếu không tuân thủ.
 
-## 6.4. Thực hiện
+### 6.4. Thực hiện
 
 - Tư vấn bệnh nhân về mục tiêu, chế độ điều trị, nguy cơ lây nhiễm, tuân thủ điều trị.
 - Tư vấn cho bệnh nhân sử dụng các thuốc trong phác đồ, các phản ứng có hại có thể xảy ra cùng cách nhận biết, phòng ngừa, xử trí các phản ứng có hại.
 
-## 6.5. Theo dõi và đánh giá
+### 6.5. Theo dõi và đánh giá
 
 - Đánh giá lại tình trạng của bệnh nhân (đáp ứng điều trị) trong các lần tái khám.
 - Theo dõi, đánh giá các xét nghiệm cận lâm sàng (nhuộm soi đờm, X quang ngực, các xét nghiệm thường quy như công thức máu, chức năng gan, chức năng thận...).
 - Ghi nhận lại việc sử dụng thuốc điều trị, mức độ tuân thủ của bệnh nhân.
 - Ghi nhận/khai thác các phản ứng không mong muốn từ bệnh nhân, trao đổi với bác sĩ điều trị, gợi ý cách xử trí các phản ứng này.
 
-# 7. KẾT LUẬN
+## 7. KẾT LUẬN
 
 Lao là một bệnh truyền nhiễm có tỷ lệ lây nhiễm cao, diễn tiến phức tạp đặc biệt ở người cao tuổi, trẻ em, người suy giảm miễn dịch. Bệnh nhân lao cần được phát hiện sớm, điều trị kịp thời với phác đồ phù hợp, đúng liều, đều đặn, đủ thời gian. Việc điều trị không phù hợp, sự kém tuân thủ của bệnh nhân là những yếu tố góp phần tạo ra các chủng lao đa kháng (MDR-TB), siêu kháng (XDR-TB), làm ảnh hưởng nghiêm trọng đến sức khỏe cộng đồng, gia tăng gánh nặng cho hệ thống y tế. Dược sĩ lâm sàng có thể phối hợp với bác sĩ trong việc lập kế hoạch điều trị, theo dõi điều trị cũng như tư vấn cho bệnh nhân nhằm góp phần nâng cao hiệu quả, an toàn trong điều trị và dự phòng lao cho bệnh nhân.
 
@@ -16304,7 +16312,7 @@ Lao là một bệnh truyền nhiễm có tỷ lệ lây nhiễm cao, diễn ti�
 > 6. Phòng ngừa lao bao gồm các biện pháp giúp giảm nguy cơ nhiễm vi khuẩn lao, giảm nguy cơ chuyển từ nhiễm lao sang bệnh lao. Giảm nguy cơ nhiễm lao có thể được thực hiện thông qua kiểm soát vệ sinh môi trường, phòng hộ cá nhân cho nhân viên y tế, hạn chế tiếp xúc nguồn lây. Giảm nguy cơ chuyển từ nhiễm lao sang bệnh lao có thể thực hiện được bằng cách tiêm vaccin BCG, điều trị lao tiềm ẩn.
 > 7. Dược sĩ lâm sàng có thể phối hợp với các nhân viên y tế khác xây dựng kế hoạch chăm sóc dược toàn diện, giúp tăng hiệu quả, an toàn trong điều trị, ngăn ngừa đề kháng cũng như lây nhiễm lao.
 
-# CÂU HỎI LƯỢNG GIÁ
+## CÂU HỎI LƯỢNG GIÁ
 
 1. Phát biểu nào sau đây là KHÔNG ĐÚNG?
 - A. Người phơi nhiễm với vi khuẩn lao có thể tự loại thải vi khuẩn lao mà không cần dùng thuốc
@@ -16371,7 +16379,7 @@ D. Lao gây tổn thương ở mắt
 
 *Câu 1:* C; *Câu 2:* B; *Câu 3:* C; *Câu 4:* A; *Câu 5:* B; *Câu 6:* A; *Câu 7:* C; *Câu 8:* B; *Câu 9:* C; *Câu 10:* C.
 
-# TÀI LIỆU THAM KHẢO
+## TÀI LIỆU THAM KHẢO
 
 1. Bộ Y tế. Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao, ban hành kèm quyết định 1314/QĐ-BYT, ngày 24/3/2020.
 2. Bộ Y tế. Cập nhật hướng dẫn điều trị bệnh lao kháng thuốc, ban hành kèm quyết định 2760/QĐ-BYT, ngày 03/06/2021.
@@ -16384,7 +16392,7 @@ D. Lao gây tổn thương ở mắt
 9. https://worldhealthorg.shinyapps.io/tb_profiles/?_inputs_&entity_type=%22country %22&lan=%22EN%22&iso2=%22VN%22 (Truy cập ngày 15/01/2023).
 
 Giáo trình giảng dạy đại học
-# DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ
+## DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ
 *(Tái bản lần thứ nhất)*
 
 Chịu trách nhiệm xuất bản
