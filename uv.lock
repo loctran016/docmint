@@ -428,6 +428,7 @@ dependencies = [
     { name = "pypdf" },
     { name = "pyspellchecker" },
     { name = "python-dotenv" },
+    { name = "rich" },
     { name = "yt-dlp" },
 ]
 
@@ -448,6 +449,7 @@ requires-dist = [
     { name = "pypdf" },
     { name = "pyspellchecker" },
     { name = "python-dotenv" },
+    { name = "rich", specifier = ">=15.0.0" },
     { name = "yt-dlp" },
 ]
 

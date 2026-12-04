@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = []
+# dependencies = ["rich>=15.0.0"]
 # ///
 import sys
 from pathlib import Path as _Path

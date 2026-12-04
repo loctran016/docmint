@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = []
+# dependencies = ["rich>=15.0.0"]
 # ///
 """
 Menu tổng hợp cho bộ công cụ NotebookLM. Chạy được trên WSL/Linux, Windows và macOS.
@@ -8,7 +8,7 @@ Menu tổng hợp cho bộ công cụ NotebookLM. Chạy được trên WSL/Linu
     uv run menu.py          (hoặc: bash menu.sh  /  nhấp đúp menu.cmd trên Windows)
 
 Mọi input/output nằm trong thư mục toolkit (hoặc thư mục đầu ra bạn đặt, ví dụ vault Obsidian).
-Mục [5] gọi process_book.py (PDF scan -> Markdown bằng Gemini). Mục [13] là lớp biên tập văn phong (bien_tap.py).
+Mục [5] gọi process_book.py (PDF scan -> Markdown bằng Gemini). Dùng --full để hiện các mục Developing.
 """
 
 import getpass
@@ -136,6 +136,9 @@ def sep():
 
 def draw_menu(title, entries):
     """entries: 'phím|nhãn', 'SEP', 'MID', 'INFO:chữ', 'CTR:chữ'"""
+    if title == "BỘ CÔNG CỤ NOTEBOOKLM":
+        _draw_main_dashboard(entries)
+        return
     print(f"{ORG}┌{'─' * (W + 2)}┐{R}")
     center(title)
     for e in entries:
@@ -151,6 +154,132 @@ def draw_menu(title, entries):
             key, _, label = e.partition("|")
             item(key, label)
     print(f"{ORG}└{'─' * (W + 2)}┘{R}")
+
+
+def _draw_main_dashboard(entries):
+    from rich.columns import Columns
+    from rich.console import Console, Group
+    from rich.panel import Panel
+    from rich.table import Table
+    from rich.text import Text
+
+    console = Console()
+    sections = []
+    current = None
+    status_items = []
+    environment = "Terminal"
+
+    for entry in entries:
+        if entry.startswith("INFO:"):
+            status_items.extend(
+                item.strip() for item in entry[5:].split(" | ") if item.strip()
+            )
+        elif entry.startswith("CTR:"):
+            heading = entry[4:].strip("─ ")
+            if heading in (
+                "CÀI ĐẶT & NHẬP LIỆU",
+                "Gemini Notebook",
+                "Gemini Notebook + LLM",
+                "ĐỒNG BỘ & TIỆN ÍCH",
+            ):
+                current = {"title": heading, "items": []}
+                sections.append(current)
+            elif heading == "Developing":
+                developing = next(
+                    (
+                        section
+                        for section in sections
+                        if section["title"] == "Gemini Notebook + LLM"
+                    ),
+                    None,
+                )
+                if developing is not None:
+                    developing["items"].append((None, heading))
+            else:
+                environment = heading
+        elif "|" in entry and current is not None:
+            key, _, label = entry.partition("|")
+            if key != "0":
+                current["items"].append((key, label))
+
+    title = Text()
+    title.append("DOCMINT", style="bold bright_blue")
+    title.append("  ·  DOCUMENT WORKSPACE", style="dim")
+    ready = Text("● ", style="green")
+    ready.append("Sẵn sàng", style="bold green")
+    ready.append(f"  ·  {environment}", style="dim")
+    status_columns = 3 if console.width >= 120 else 2
+    status_table = Table.grid(expand=True, padding=(0, 1))
+    for _ in range(status_columns):
+        status_table.add_column(ratio=1)
+    for index in range(0, len(status_items), status_columns):
+        cells = []
+        for value in status_items[index : index + status_columns]:
+            label, separator, detail = value.partition(": ")
+            cell = Text()
+            if separator:
+                cell.append(f"{label}: ", style="bold cyan")
+                cell.append(detail, style="green" if detail in ("có", "BẬT") else "")
+            else:
+                cell.append(value, style="dim")
+            cells.append(cell)
+        status_table.add_row(*cells)
+    header = Panel(
+        Group(title, ready, Text("TRẠNG THÁI", style="bold dim"), status_table),
+        title="Tổng quan",
+        border_style="bright_blue",
+        padding=(0, 1),
+    )
+    console.print(header)
+
+    def section_panel(section, width):
+        body = []
+        for key, label in section["items"]:
+            if key is None:
+                body.append(Text(label, style="bold bright_blue"))
+            else:
+                line = Text()
+                line.append(f"{key:>2}", style="bold cyan")
+                line.append(f"  {label}")
+                body.append(line)
+        return Panel(
+            Group(*body) if body else Text(""),
+            title=section["title"],
+            border_style="blue",
+            padding=(0, 1),
+            width=width,
+        )
+
+    section_by_title = {section["title"]: section for section in sections}
+    column_count = 3 if console.width >= 144 else 2
+    panel_width = max(20, (console.width - 2 * column_count) // column_count)
+    left_panels = [
+        section_panel(section_by_title[name], panel_width)
+        for name in ("CÀI ĐẶT & NHẬP LIỆU", "Gemini Notebook")
+        if name in section_by_title
+    ]
+    right_panels = [
+        section_panel(section_by_title[name], panel_width)
+        for name in ("Gemini Notebook + LLM", "ĐỒNG BỘ & TIỆN ÍCH")
+        if name in section_by_title
+    ]
+    columns = [Group(*left_panels)]
+    if column_count == 3:
+        columns.extend(Group(panel) for panel in right_panels)
+    else:
+        columns.append(Group(*right_panels))
+    console.print(
+        Columns(columns, width=panel_width, equal=True, expand=True)
+    )
+
+    console.print(
+        Panel(
+            Text("0  ·  Thoát", style="bold"),
+            border_style="dim",
+            padding=(0, 1),
+        )
+    )
+    console.print(Text("Phím tắt: nhập số mục · q cũng thoát", style="dim"))
 
 
 def onoff(v):
@@ -275,7 +404,7 @@ def need_uv():
 def need_id():
     if not get_id():
         print(
-            f"  {RD}Chưa có ID notebook.{R} Hãy chọn [18] ở menu chính để đặt ID trước."
+            f"  {RD}Chưa có ID notebook.{R} Hãy chọn [17] ở menu chính để đặt ID trước."
         )
         return False
     return True
@@ -391,7 +520,7 @@ def setup_nlm():
     print(f"{B}== Cài & set-up notebooklm-py =={R}")
     exec_uv("src/ingest/setup_notebooklm.py")
     if not get_id():
-        print("\n  Bước tiếp theo: chọn [18] ở menu chính để đặt ID notebook.")
+        print("\n  Bước tiếp theo: chọn [17] ở menu chính để đặt ID notebook.")
     pause()
 
 
@@ -1460,7 +1589,7 @@ def run_exam_solver():
         if legacy_dir.is_dir():
             print(f"\n  {RD}Phát hiện thư mục cũ còn sót:{R} {legacy_dir}")
             print("  Hãy di chuyển đề thi sang workspace/de_thi/ sau refactor.")
-        print("  Sau đó chọn lại mục [15].")
+        print("  Sau đó chọn lại mục [13].")
         pause()
         return 1
     if not pdfs:
@@ -1477,6 +1606,7 @@ def run_exam_solver():
 def main_menu():
     system = "Windows" if IS_WIN else ("WSL" if IS_WSL else platform.system())
     pretty = system
+    full_menu = "--full" in sys.argv[1:]
     try:
         for line in Path("/etc/os-release").read_text(encoding="utf-8").splitlines():
             if line.startswith("PRETTY_NAME="):
@@ -1497,16 +1627,57 @@ def main_menu():
         "10": lambda: feature_menu("mindmap"),
         "11": lambda: feature_menu("infographic"),
         "12": lambda: feature_menu("video"),
-        "13": lambda: exec_uv("src/menus/menu_bien_tap.py"),
-        "14": lambda: exec_uv("src/llm/cau_hoi_llm.py"),
-        "15": run_exam_solver,
-        "16": run_benh_an_sv,
-        "17": obsidian_menu,
-        "18": set_id,
-        "19": status,
-        "20": open_menu,
-        "21": dir_menu,
+        "13": run_exam_solver,
+        "14": lambda: exec_uv("src/ingest/prompt_van_phong.py"),
+        "15": run_benh_an_sv,
+        "16": obsidian_menu,
+        "17": set_id,
+        "18": status,
+        "19": open_menu,
+        "20": dir_menu,
     }
+    menu_items = [
+        "CTR:── CÀI ĐẶT & NHẬP LIỆU ──",
+        "1|Hướng dẫn (README.md)",
+        "2|Cài & set-up notebooklm-py",
+        "3|Cài & set-up OCR",
+        "4|OCR PDFs (cả thư mục)",
+        "5|PDF → Markdown bằng Gemini (process_book.py)",
+        "6|Xử lý Slide, Video Bài giảng Giảng viên",
+        "MID",
+        "CTR:── Gemini Notebook ──",
+        "7|Kiểm tra sách: đọc mục lục Chương/Bài",
+        "8|Giảng bài NotebookLM",
+        "9|Tạo câu hỏi NotebookLM",
+        "10|Tạo Mindmap",
+        "11|Tạo Infographic",
+        "12|Tạo Video",
+        "MID",
+        "CTR:── Gemini Notebook + LLM ──",
+        "13|Giải đề y khoa — 5 bước (NotebookLM + LLM)",
+        "14|Promt chatGPT chỉnh văn phong",
+        "15|Xử lý bệnh án bệnh viện",
+        "MID",
+        "CTR:── ĐỒNG BỘ & TIỆN ÍCH ──",
+        "16|Obsidian: đồng bộ vào vault",
+        "17|Đặt ID notebook",
+        "18|Kiểm tra trạng thái",
+        "19|Mở thư mục",
+        "20|Sửa thư mục Input/Output",
+    ]
+    if full_menu:
+        handlers.update(
+            {
+                "21": lambda: exec_uv("src/menus/menu_bien_tap.py"),
+                "22": lambda: exec_uv("src/llm/cau_hoi_llm.py"),
+            }
+        )
+        menu_items += [
+            "MID",
+            "CTR:── Developing ──",
+            "21|Biên tập văn phong (lớp viết lại bài giảng)",
+            "22|Tạo bộ câu hỏi theo chủ đề",
+        ]
     while True:
         clear()
         has_login = (Path.home() / ".notebooklm").exists()
@@ -1519,39 +1690,12 @@ def main_menu():
                 f"INFO:Notebook: {common.get_notebook_name()}",
                 f"INFO:uv: {yn(UV)} | OCR: {yn(ocr_ready())} | đăng nhập: {yn(has_login)} | Gemini: {yn(has_key())}",
                 "MID",
-                "CTR:── CÀI ĐẶT & NHẬP LIỆU ──",
-                "1|Hướng dẫn (README.md)",
-                "2|Cài & set-up notebooklm-py",
-                "3|Cài & set-up OCR",
-                "4|OCR PDFs (cả thư mục)",
-                "5|PDF → Markdown bằng Gemini (process_book.py)",
-                "6|Xử lý Slide, Video Bài giảng Giảng viên",
-                "MID",
-                "CTR:── Gemini Notebook ──",
-                "7|Kiểm tra sách: đọc mục lục Chương/Bài",
-                "8|Giảng bài NotebookLM",
-                "9|Tạo câu hỏi NotebookLM",
-                "10|Tạo Mindmap",
-                "11|Tạo Infographic",
-                "12|Tạo Video",
-                "13|Biên tập văn phong (lớp viết lại bài giảng)",
-                "MID",
-                "CTR:── Gemini Notebook + LLM ──",
-                "14|Tạo bộ câu hỏi theo chủ đề",
-                "15|Giải đề y khoa — 5 bước (NotebookLM + LLM)",
-                "16|Xử lý bệnh án bệnh viện",
-                "MID",
-                "CTR:── ĐỒNG BỘ & TIỆN ÍCH ──",
-                "17|Obsidian: đồng bộ vào vault",
-                "18|Đặt ID notebook",
-                "19|Kiểm tra trạng thái",
-                "20|Mở thư mục",
-                "21|Sửa thư mục Input/Output",
+                *menu_items,
                 "SEP",
                 "0|Thoát",
             ],
         )
-        ch = ask("  Nhập lựa chọn của bạn [0-21] : ").lower()
+        ch = ask(f"  Nhập lựa chọn của bạn [0-{22 if full_menu else 20}] : ").lower()
         if ch in ("0", "q"):
             print()
             return
