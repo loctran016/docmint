@@ -2,6 +2,7 @@
 .menu_settings.json
 tessdata/
 workspace/
+!workspace/output_md/
 .cache/
 logs/
 .venv/
