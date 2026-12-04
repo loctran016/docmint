@@ -21,7 +21,7 @@ Menu phụ: nguồn giảng viên (transcript, slide), tải nguồn lên notebo
 
     uv run menu_nguon_gv.py
 
-Dùng lại các hàm vẽ khung/chạy lệnh của menu.py (phải nằm cùng thư mục).
+Dùng lại giao diện chung (src/core/ui.py) và các hàm chạy lệnh của menu.py.
 Muốn gắn vào menu chính: xem mục "Gắn vào menu.py" trong README_nguon_gv.md.
 """
 import re
@@ -35,7 +35,7 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 import menu as m
-from src.core import common
+from src.core import common, ui
 from src.core.prompts import render_prompt
 from src.core.quality_check import slugify_vi
 
@@ -45,13 +45,7 @@ def has_key():
     return bool(m.has_key()) if hasattr(m, "has_key") else False
 
 
-def choose(title, options):
-    """options: {'1': ('nhãn', giá_trị)}. Trả về giá trị hoặc None nếu bỏ qua."""
-    print(f"\n  {title}")
-    for k, (label, _) in options.items():
-        print(f"    [{k}] {label}")
-    ch = m.ask("  Chọn: ")
-    return options[ch][1] if ch in options else None
+choose = ui.choose  # hộp chọn nhanh dùng chung
 
 
 def _exec_uv(*args):
@@ -76,16 +70,12 @@ def pick_mode():
     )
 
 
-def yes(prompt, default=False):
-    a = m.ask(f"  {prompt} [{'Y/n' if default else 'y/N'}] ").lower()
-    return default if not a else a.startswith("y")
+yes = ui.yes
 
 
 def need_key():
     if not has_key():
-        print(
-            f"  {m.RD}Chưa có GEMINI_API_KEY.{m.R} Chọn [8] trong menu này để đặt key."
-        )
+        ui.error("Chưa có GEMINI_API_KEY.", "Chọn [9] trong menu này để đặt key.")
         return False
     return True
 
@@ -93,7 +83,7 @@ def need_key():
 # ------------------------------------------------------------------ các việc
 def do_transcript():
     m.clear()
-    print(f"{m.B}== Transcript audio / video =={m.R}")
+    ui.heading("Transcript audio / video")
     print("  Chép bằng Groq Whisper, rồi Gemini làm sạch thuật ngữ y khoa.")
     print("  Cần GROQ_API_KEYS (và ffmpeg).\n")
     source = choose(
@@ -120,9 +110,7 @@ def do_transcript():
         out = m.ask("  Thư mục kết quả [workspace/transcripts]: ") or str(common.TRANSCRIPTS_DIR)
         title = m.ask("  Tiêu đề (Enter = tên file): ")
         if not m.has_groq_key():
-            print(
-                f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15]."
-            )
+            ui.error("Chưa có GROQ_API_KEYS.", "Đặt trong .env hoặc menu chính [5] → [15].")
             return
         args = ["--audio", audio, "--lang", lang, "--out", out]
         if title:
@@ -141,9 +129,7 @@ def do_transcript():
     if yes("Dùng phụ đề YouTube (yt-dlp) thay cho Groq?"):
         extra += ["--backend", "subs"]
     elif not m.has_groq_key():
-        print(
-            f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15]."
-        )
+        ui.error("Chưa có GROQ_API_KEYS.", "Đặt trong .env hoặc menu chính [5] → [15].")
         return
     else:
         slide_paths = common.prompt_dropped_paths(
@@ -171,7 +157,7 @@ def do_transcript():
 
 def do_slides():
     m.clear()
-    print(f"{m.B}== Slide → Markdown (Gemini) =={m.R}")
+    ui.heading("Slide → Markdown (Gemini)")
     if not need_key():
         return
     paths = common.prompt_dropped_paths(
@@ -202,7 +188,7 @@ def do_slides():
 
 def do_upload():
     m.clear()
-    print(f"{m.B}== Tải nguồn .md lên notebook =={m.R}")
+    ui.heading("Tải nguồn .md lên notebook")
     if not m.need_uv() or not m.need_id():
         return
     prefix = choose(
@@ -242,7 +228,7 @@ def do_upload():
 
 def do_batch():
     m.clear()
-    print(f"{m.B}== Giảng bài hàng loạt theo nguồn =={m.R}")
+    ui.heading("Giảng bài hàng loạt theo nguồn")
     if not m.need_uv() or not m.need_id():
         return
     mode = pick_mode()
@@ -263,7 +249,7 @@ def do_batch():
 
 def do_ask():
     m.clear()
-    print(f"{m.B}== Hỏi một bài =={m.R}")
+    ui.heading("Hỏi một bài")
     if not m.need_uv() or not m.need_id():
         return
     lesson = _lesson_label(m.ask("  Tên bài (Enter để hủy): "))
@@ -283,7 +269,7 @@ def do_ask():
 
 def do_check_note():
     m.clear()
-    print(f"{m.B}== Kiểm tra note của tôi so với nguồn =={m.R}")
+    ui.heading("Kiểm tra note của tôi so với nguồn")
     if not m.need_uv() or not m.need_id():
         return
     lesson = _lesson_label(m.ask("  Tên bài (Enter để hủy): "))
@@ -322,7 +308,7 @@ def do_check_note():
 
 def do_artifacts():
     m.clear()
-    print(f"{m.B}== Quiz / flashcards / mindmap / infographic theo nguồn =={m.R}")
+    ui.heading("Quiz / flashcards / mindmap / infographic theo nguồn")
     if not m.need_uv() or not m.need_id():
         return
     kind = choose(
@@ -347,74 +333,80 @@ def do_artifacts():
 
 def do_anki():
     m.clear()
-    print(f"{m.B}== Tạo ANKI MP/GPB/CDHA từ Slide =={m.R}")
-    print("  1. Xuất slide PowerPoint ra PDF, giữ nguyên font tiếng Việt.")
-    print(
-        "  2. Mở Gemini hoặc Claude, tạo Gem/chat mới; dán prompt dưới đây vào Instructions hoặc đầu chat."
+    ui.heading("Tạo ANKI MP/GPB/CDHA từ Slide")
+    ui.steps(
+        [
+            "Xuất slide PowerPoint ra PDF, giữ nguyên font tiếng Việt.",
+            "Mở Gemini hoặc Claude, tạo Gem/chat mới; dán prompt dưới đây vào Instructions hoặc đầu chat.",
+            'Đính kèm PDF cùng prompt và gửi: "Tạo thẻ cho file này". '
+            "Bộ dài thì chia 20-30 trang mỗi lần.",
+            "Copy khối TSV vào file .txt; trong Anki chọn File → Import, "
+            "chọn Tab và bật cho phép HTML.",
+            "Gắn ảnh bằng Image Occlusion trong Anki; duyệt kỹ các thẻ gắn [suy luận].",
+        ]
     )
-    print(
-        '  3. Đính kèm PDF cùng prompt và gửi: "Tạo thẻ cho file này". '
-        "Bộ dài thì chia 20-30 trang mỗi lần."
-    )
-    print(
-        "  4. Copy khối TSV vào file .txt; trong Anki chọn File → Import, "
-        "chọn Tab và bật cho phép HTML."
-    )
-    print(
-        "  5. Gắn ảnh bằng Image Occlusion trong Anki; duyệt kỹ các thẻ gắn [suy luận]."
-    )
-    print("\n  === BẮT ĐẦU PROMPT ===\n")
+    print()
+    ui.divider("BẮT ĐẦU PROMPT")
     print(render_prompt("anki_skill"))
-    print("\n  === KẾT THÚC PROMPT ===")
+    ui.divider("KẾT THÚC PROMPT")
 
 
 # ------------------------------------------------------------------ menu
+def build_sections():
+    """Nhãn và hành vi của từng phím nằm cạnh nhau, không phải đồng bộ hai danh sách."""
+    return [
+        ui.Section(
+            "Nhập nguồn",
+            [
+                ui.Item("1", "Transcript từ video YouTube (Whisper)", action=do_transcript),
+                ui.Item("2", "Slide (.pptx/.pdf) → Markdown (Gemini)", action=do_slides),
+                ui.Item(
+                    "3",
+                    "Tải nguồn .md lên notebook (gắn tag [SGK]/[GV]/[SLIDE])",
+                    action=do_upload,
+                ),
+            ],
+        ),
+        ui.Section(
+            "Tạo từ nguồn",
+            [
+                ui.Item("4", "Tạo ANKI MP/GPB/CDHA từ Slide", action=do_anki),
+                ui.Item("5", "Giảng bài hàng loạt theo nguồn", action=do_batch),
+                ui.Item("6", "Hỏi một bài (sách / giảng viên / cả hai)", action=do_ask),
+                ui.Item("7", "Kiểm tra note của tôi so với nguồn", action=do_check_note),
+                ui.Item("8", "Quiz / flashcards / mindmap / infographic", action=do_artifacts),
+            ],
+        ),
+        ui.Section(
+            "Thiết lập",
+            [
+                ui.Item(
+                    "9",
+                    "Đặt GEMINI_API_KEY",
+                    action=lambda: m.md_set_key(pause_on_success=False),
+                ),
+                ui.Item("10", "Mở thư mục kết quả", action=lambda: m.open_folder(m.out_root())),
+            ],
+        ),
+    ]
+
+
 def main_menu():
+    sections = build_sections()
+    handlers = ui.menu_actions(sections)
+    last_key = max(int(key) for key in handlers)
     while True:
         m.clear()
-        m.draw_menu(
+        ui.render_menu(
             "SLIDE, VIDEO BÀI GIẢNG GIẢNG VIÊN",
-            [
-                f"INFO:Notebook: {m.id_short()} | Gemini key: {m.yn(has_key())}",
-                "MID",
-                "1|Transcript từ video YouTube (Whisper)",
-                "2|Slide (.pptx/.pdf) → Markdown (Gemini)",
-                "3|Tải nguồn .md lên notebook (gắn tag [SGK]/[GV]/[SLIDE])",
-                "SEP",
-                "4|Tạo ANKI MP/GPB/CDHA từ Slide",
-                "5|Giảng bài hàng loạt theo nguồn",
-                "6|Hỏi một bài (sách / giảng viên / cả hai)",
-                "7|Kiểm tra note của tôi so với nguồn",
-                "8|Quiz / flashcards / mindmap / infographic",
-                "SEP",
-                "9|Đặt GEMINI_API_KEY",
-                "10|Mở thư mục kết quả",
-                "SEP",
-                "0|Quay lại",
-            ],
+            sections,
+            status=[("Notebook", m.id_short()), ("Gemini key", m.yn(has_key()))],
         )
-        ch = m.ask("  Nhập lựa chọn của bạn [0-10] : ").lower()
-        handlers = {
-            "1": do_transcript,
-            "2": do_slides,
-            "3": do_upload,
-            "4": do_anki,
-            "5": do_batch,
-            "6": do_ask,
-            "7": do_check_note,
-            "8": do_artifacts,
-            "9": lambda: m.md_set_key(pause_on_success=False),
-            "10": lambda: m.open_folder(m.out_root()),
-        }
+        ch = ui.choice(f"0-{last_key}")
         if ch in ("0", "q"):
             return
         if ch in handlers:
-            try:
-                handlers[ch]()
-            except Exception as exc:
-                print(f"\n  {m.RD}Chức năng gặp lỗi: {type(exc).__name__}: {exc}{m.R}")
-            finally:
-                common.wait_for_menu()
+            ui.run_action(handlers[ch], after=common.wait_for_menu)
 
 
 if __name__ == "__main__":

@@ -23,7 +23,7 @@ from pathlib import Path
 
 os.environ.setdefault("PYTHONUNBUFFERED", "1")
 
-from src.core import common
+from src.core import common, ui
 
 HERE = common.TOOLKIT_DIR
 os.chdir(HERE)
@@ -105,181 +105,18 @@ def toggle(key):
     save_settings()
 
 
-# ------------------------------------------------------------------ màu và khung
-if sys.stdout.isatty():
-    R, B, ORG, CY = "\033[0m", "\033[1m", "\033[38;5;208m", "\033[36m"
-    GR, RD, YL, DM = "\033[32m", "\033[31m", "\033[33m", "\033[2m"
-else:
-    R = B = ORG = CY = GR = RD = YL = DM = ""
+# ------------------------------------------------------------------ giao diện (rich)
+# Thành phần vẽ nằm ở src/core/ui.py để menu_bien_tap.py, menu_nguon_gv.py dùng chung.
+Item, Section = ui.Item, ui.Section
+ask, clear, yes = ui.ask, ui.clear, ui.yes
 
-W = 62  # độ rộng phần chữ bên trong khung
-
-
-def row(plain, shown=None):
-    shown = plain if shown is None else shown
-    pad = max(0, W - len(plain))
-    print(f"{ORG}│{R} {shown}{' ' * pad} {ORG}│{R}")
-
-
-def center(s):
-    left = max(0, (W - len(s)) // 2)
-    row(" " * left + s, " " * left + B + s + R)
-
-
-def item(key, label):
-    row(f"[{key}] {label}", f"{CY}[{key}]{R} {label}")
-
-
-def sep():
-    row(" " * 23 + "─" * 16)
+# Giữ lại tên cũ (rỗng) để mã ngoài còn tham chiếu m.RD, m.R... không bị lỗi; có thể xóa.
+R = B = ORG = CY = GR = RD = YL = DM = ""
 
 
 def draw_menu(title, entries):
-    """entries: 'phím|nhãn', 'SEP', 'MID', 'INFO:chữ', 'CTR:chữ'"""
-    if title == "BỘ CÔNG CỤ NOTEBOOKLM":
-        _draw_main_dashboard(entries)
-        return
-    print(f"{ORG}┌{'─' * (W + 2)}┐{R}")
-    center(title)
-    for e in entries:
-        if e == "SEP":
-            sep()
-        elif e == "MID":
-            print(f"{ORG}├{'─' * (W + 2)}┤{R}")
-        elif e.startswith("INFO:"):
-            row(" " + e[5:])
-        elif e.startswith("CTR:"):
-            center(e[4:])
-        else:
-            key, _, label = e.partition("|")
-            item(key, label)
-    print(f"{ORG}└{'─' * (W + 2)}┘{R}")
-
-
-def _draw_main_dashboard(entries):
-    from rich.columns import Columns
-    from rich.console import Console, Group
-    from rich.panel import Panel
-    from rich.table import Table
-    from rich.text import Text
-
-    console = Console()
-    sections = []
-    current = None
-    status_items = []
-    environment = "Terminal"
-
-    for entry in entries:
-        if entry.startswith("INFO:"):
-            status_items.extend(
-                item.strip() for item in entry[5:].split(" | ") if item.strip()
-            )
-        elif entry.startswith("CTR:"):
-            heading = entry[4:].strip("─ ")
-            if heading in (
-                "CÀI ĐẶT & NHẬP LIỆU",
-                "Gemini Notebook",
-                "Gemini Notebook + LLM",
-                "ĐỒNG BỘ & TIỆN ÍCH",
-            ):
-                current = {"title": heading, "items": []}
-                sections.append(current)
-            elif heading == "Developing":
-                developing = next(
-                    (
-                        section
-                        for section in sections
-                        if section["title"] == "Gemini Notebook + LLM"
-                    ),
-                    None,
-                )
-                if developing is not None:
-                    developing["items"].append((None, heading))
-            else:
-                environment = heading
-        elif "|" in entry and current is not None:
-            key, _, label = entry.partition("|")
-            if key != "0":
-                current["items"].append((key, label))
-
-    title = Text()
-    title.append("DOCMINT", style="bold bright_blue")
-    title.append("  ·  DOCUMENT WORKSPACE", style="dim")
-    ready = Text("● ", style="green")
-    ready.append("Sẵn sàng", style="bold green")
-    ready.append(f"  ·  {environment}", style="dim")
-    status_columns = 3 if console.width >= 120 else 2
-    status_table = Table.grid(expand=True, padding=(0, 1))
-    for _ in range(status_columns):
-        status_table.add_column(ratio=1)
-    for index in range(0, len(status_items), status_columns):
-        cells = []
-        for value in status_items[index : index + status_columns]:
-            label, separator, detail = value.partition(": ")
-            cell = Text()
-            if separator:
-                cell.append(f"{label}: ", style="bold cyan")
-                cell.append(detail, style="green" if detail in ("có", "BẬT") else "")
-            else:
-                cell.append(value, style="dim")
-            cells.append(cell)
-        status_table.add_row(*cells)
-    header = Panel(
-        Group(title, ready, Text("TRẠNG THÁI", style="bold dim"), status_table),
-        title="Tổng quan",
-        border_style="bright_blue",
-        padding=(0, 1),
-    )
-    console.print(header)
-
-    def section_panel(section, width):
-        body = []
-        for key, label in section["items"]:
-            if key is None:
-                body.append(Text(label, style="bold bright_blue"))
-            else:
-                line = Text()
-                line.append(f"{key:>2}", style="bold cyan")
-                line.append(f"  {label}")
-                body.append(line)
-        return Panel(
-            Group(*body) if body else Text(""),
-            title=section["title"],
-            border_style="blue",
-            padding=(0, 1),
-            width=width,
-        )
-
-    section_by_title = {section["title"]: section for section in sections}
-    column_count = 3 if console.width >= 144 else 2
-    panel_width = max(20, (console.width - 2 * column_count) // column_count)
-    left_panels = [
-        section_panel(section_by_title[name], panel_width)
-        for name in ("CÀI ĐẶT & NHẬP LIỆU", "Gemini Notebook")
-        if name in section_by_title
-    ]
-    right_panels = [
-        section_panel(section_by_title[name], panel_width)
-        for name in ("Gemini Notebook + LLM", "ĐỒNG BỘ & TIỆN ÍCH")
-        if name in section_by_title
-    ]
-    columns = [Group(*left_panels)]
-    if column_count == 3:
-        columns.extend(Group(panel) for panel in right_panels)
-    else:
-        columns.append(Group(*right_panels))
-    console.print(
-        Columns(columns, width=panel_width, equal=True, expand=True)
-    )
-
-    console.print(
-        Panel(
-            Text("0  ·  Thoát", style="bold"),
-            border_style="dim",
-            padding=(0, 1),
-        )
-    )
-    console.print(Text("Phím tắt: nhập số mục · q cũng thoát", style="dim"))
+    """Tương thích cũ: entries dạng 'phím|nhãn', SEP, MID, INFO:, CTR:. Mã mới dùng ui.render_menu()."""
+    ui.draw_legacy(title, entries)
 
 
 def onoff(v):
@@ -293,26 +130,6 @@ def yn(v):
 def short(s, n):
     s = str(s)
     return s if len(s) <= n else "…" + s[-(n - 1) :]
-
-
-def clear():
-    os.system("cls" if IS_WIN else "clear")
-
-
-def _clean(s):
-    return s.encode("utf-8", "surrogateescape").decode("utf-8", "ignore")
-
-
-def ask(prompt):
-    try:
-        print(prompt, end="", flush=True)
-        return _clean(input()).strip()
-    except EOFError:
-        print()
-        return ""
-    except KeyboardInterrupt:
-        print()
-        return ""
 
 
 def pause():
@@ -389,13 +206,11 @@ def ocr_ready(refresh=False):
 
 def need_uv():
     if not UV:
-        print(
-            f"  {RD}Chưa cài uv.{R} "
-            + (
-                "Mở PowerShell chạy:  winget install astral-sh.uv  rồi mở lại menu."
-                if IS_WIN
-                else "Chạy:  curl -LsSf https://astral.sh/uv/install.sh | sh  rồi mở lại terminal."
-            )
+        ui.error(
+            "Chưa cài uv.",
+            "Mở PowerShell chạy:  winget install astral-sh.uv  rồi mở lại menu."
+            if IS_WIN
+            else "Chạy:  curl -LsSf https://astral.sh/uv/install.sh | sh  rồi mở lại terminal.",
         )
         return False
     return True
@@ -403,9 +218,7 @@ def need_uv():
 
 def need_id():
     if not get_id():
-        print(
-            f"  {RD}Chưa có ID notebook.{R} Hãy chọn [17] ở menu chính để đặt ID trước."
-        )
+        ui.error("Chưa có ID notebook.", "Hãy chọn [17] ở menu chính để đặt ID trước.")
         return False
     return True
 
@@ -430,14 +243,14 @@ def run(cmd, show=True):
         }
     )
     if show:
-        print(f"\n{DM}Lệnh: {show_cmd(cmd)}{R}\n")
+        ui.command(show_cmd(cmd))
     try:
         return subprocess.run(cmd, env=env, cwd=common.REPO_ROOT).returncode
     except KeyboardInterrupt:
-        print("\n(đã dừng)")
+        ui.warn("(đã dừng)", lead=True)
         return 130
     except FileNotFoundError:
-        print(f"  Không tìm thấy lệnh: {cmd[0]}")
+        ui.error(f"Không tìm thấy lệnh: {cmd[0]}")
         return 127
 
 
@@ -446,7 +259,7 @@ def exec_uv(*args, pause_on_error=True):
         return 1
     rc = run([UV, "run", "--project", str(common.REPO_ROOT), *args])
     if rc != 0:
-        print(f"\n  {RD}Chức năng kết thúc với mã lỗi {rc}.{R}")
+        ui.error(f"Chức năng kết thúc với mã lỗi {rc}.", lead=True)
         if pause_on_error:
             pause()
     return rc
@@ -474,7 +287,7 @@ def open_folder(path):
                 stderr=subprocess.DEVNULL,
             )
     except Exception as e:  # noqa: BLE001
-        print(f"  Không mở được thư mục: {e}")
+        ui.error(f"Không mở được thư mục: {e}")
 
 
 def edit_file(path):
@@ -485,9 +298,10 @@ def edit_file(path):
     try:
         subprocess.run([editor, str(path)])
     except FileNotFoundError:
-        print(
-            f"  Không thấy trình soạn thảo '{editor}'. Đặt biến EDITOR hoặc mở file này bằng "
-            f"chương trình bất kỳ:\n  {path.resolve()}"
+        ui.error(
+            f"Không thấy trình soạn thảo '{editor}'.",
+            "Đặt biến EDITOR hoặc mở file này bằng "
+            f"chương trình bất kỳ:\n  {path.resolve()}",
         )
         pause()
         return
@@ -498,7 +312,7 @@ def edit_file(path):
 def view_text(path):
     path = Path(path)
     if not path.exists():
-        print(f"  Không thấy {path}")
+        ui.error(f"Không thấy {path}")
         pause()
         return
     if shutil.which("less"):
@@ -517,16 +331,16 @@ def show_guide():
 
 def setup_nlm():
     clear()
-    print(f"{B}== Cài & set-up notebooklm-py =={R}")
+    ui.heading("Cài & set-up notebooklm-py", gap=False)
     exec_uv("src/ingest/setup_notebooklm.py")
     if not get_id():
-        print("\n  Bước tiếp theo: chọn [17] ở menu chính để đặt ID notebook.")
+        ui.warn("Bước tiếp theo:", "chọn [17] ở menu chính để đặt ID notebook.", lead=True)
     pause()
 
 
 def setup_ocr():
     clear()
-    print(f"{B}== Cài & set-up OCR =={R}")
+    ui.heading("Cài & set-up OCR", gap=False)
     exec_uv("src/ingest/setup_ocr.py")
     ocr_ready(refresh=True)
     pause()
@@ -534,11 +348,12 @@ def setup_ocr():
 
 def do_ocr():
     clear()
-    print(f"{B}== OCR PDF =={R}\n")
+    ui.heading("OCR PDF")
     if not ocr_ready(refresh=True):
-        print(
-            f"  {RD}OCR chưa sẵn sàng{R} (thiếu Tesseract tiếng Việt hoặc Ghostscript). "
-            "Hãy chọn [3] ở menu chính trước."
+        ui.error(
+            "OCR chưa sẵn sàng",
+            "(thiếu Tesseract tiếng Việt hoặc Ghostscript). "
+            "Hãy chọn [3] ở menu chính trước.",
         )
         pause()
         return
@@ -556,7 +371,7 @@ def do_ocr():
     if d.is_file():
         parent = d.parent
         print(f"  Đã thả file; OCR nhận thư mục nên sẽ dùng thư mục cha: {parent}")
-        if not ask("  Dùng thư mục này? [y/N] ").lower().startswith("y"):
+        if not yes("Dùng thư mục này?"):
             pause()
             return
         d = parent
@@ -568,7 +383,8 @@ def do_ocr():
             open_folder(d)
             ask("  Nhấn Enter khi đã chép xong... ")
     exec_uv("src/ingest/ocr_pdfs.py", str(d))
-    if ask("\n  Mở thư mục output_ocr? [y/N] ").lower().startswith("y"):
+    print()
+    if yes("Mở thư mục output_ocr?"):
         open_folder(common.DEFAULT_OUTPUT_OCR)
     pause()
 
@@ -650,9 +466,7 @@ def run_md(*extra):
     if not need_uv():
         return 1
     if "--merge-only" not in extra and not has_key():
-        print(
-            f"  {RD}Chưa có GEMINI_API_KEY.{R} Hãy chọn [7] trong menu này để đặt key."
-        )
+        ui.error("Chưa có GEMINI_API_KEY.", "Hãy chọn [7] trong menu này để đặt key.")
         return 1
     flags = []
     if S["md_split"]:
@@ -711,8 +525,8 @@ def md_set_key(*, pause_on_success=True):
     except OSError:
         pass
     added = ensure_ignored(".env")
-    print(
-        "  Đã lưu key vào .env"
+    ui.ok(
+        "Đã lưu key vào .env"
         + (
             " và thêm .env vào .gitignore."
             if added
@@ -752,7 +566,7 @@ def md_set_paid_key():
     except OSError:
         pass
     ensure_ignored(".env")
-    print("  Đã lưu GEMINI_PAID_API_KEY vào .env.")
+    ui.ok("Đã lưu GEMINI_PAID_API_KEY vào .env.")
     ask("  Nhấn Enter để tiếp tục... ")
 
 
@@ -784,7 +598,7 @@ def md_set_groq_key():
     except OSError:
         pass
     ensure_ignored(".env")
-    print("  Đã lưu GROQ_API_KEYS vào .env.")
+    ui.ok("Đã lưu GROQ_API_KEYS vào .env.")
     ask("  Nhấn Enter để tiếp tục... ")
 
 
@@ -802,7 +616,7 @@ def md_set_model():
         S["md_model"] = m
         save_settings()
     else:
-        print("  Tên model không hợp lệ (chỉ gồm chữ, số, . _ - và dấu phẩy).")
+        ui.error("Tên model không hợp lệ", "(chỉ gồm chữ, số, . _ - và dấu phẩy).")
         ask("  Nhấn Enter để tiếp tục... ")
 
 
@@ -821,9 +635,9 @@ def md_set_out():
 def md_gitignore():
     added = ensure_ignored(*GITIGNORE_PATTERNS)
     if added:
-        print("  Đã thêm vào .gitignore: " + ", ".join(added))
+        ui.ok("Đã thêm vào .gitignore: " + ", ".join(added))
     else:
-        print("  .gitignore đã có đủ các mẫu cần thiết.")
+        ui.ok(".gitignore đã có đủ các mẫu cần thiết.")
     print(
         "  Lưu ý: .gitignore chỉ có tác dụng với file CHƯA được git theo dõi. Nếu đã `git add` trước đó,"
     )
@@ -834,34 +648,49 @@ def md_gitignore():
 def md_menu():
     while True:
         clear()
-        draw_menu(
+        ui.render_menu(
             "PDF → MARKDOWN (GEMINI)",
             [
-                f"INFO:Model: {short(S['md_model'] or 'mặc định', 30)} | Key: {yn(has_key())}",
-                f"INFO:Đầu ra: {short(S['md_out'] or common.OUTPUT_MD_DIR.name, 40)}",
-                f"INFO:Key trả phí: {yn(has_paid_key())} | cho phép dùng: {onoff(S['md_paid'])} | Groq: {yn(has_groq_key())}",
-                "MID",
-                "1|Chạy thử vài trang (--test, không lưu gì)",
-                "2|Chuyển toàn bộ PDF thành Markdown",
-                "3|Chọn sách / khoảng trang cụ thể",
-                "4|Làm lại từ đầu, bỏ tiến độ cũ (--force)",
-                "5|Chỉ gộp lại từ các trang đã có (không gọi API)",
-                "SEP",
-                f"6|Chia file theo chương (H1): {onoff(S['md_split'])}",
-                "7|Đặt GEMINI_API_KEY",
-                "8|Đặt model",
-                "9|Liệt kê model dùng được với key của tôi",
-                "10|Mở thư mục đầu ra trong Explorer",
-                "11|Đặt thư mục đầu ra Markdown",
-                "12|Thêm .env và thư mục dữ liệu vào .gitignore",
-                f"13|Cho phép key trả phí khi hết quota: {onoff(S['md_paid'])}",
-                "14|Đặt GEMINI_PAID_API_KEY",
-                "15|Đặt GROQ_API_KEYS (dự phòng RECITATION)",
-                "SEP",
-                "0|Quay lại menu chính",
+                Section(
+                    "Chuyển PDF → Markdown",
+                    [
+                        Item("1", "Chạy thử vài trang (--test, không lưu gì)"),
+                        Item("2", "Chuyển toàn bộ PDF thành Markdown"),
+                        Item("3", "Chọn sách / khoảng trang cụ thể"),
+                        Item("4", "Làm lại từ đầu, bỏ tiến độ cũ (--force)"),
+                        Item("5", "Chỉ gộp lại từ các trang đã có (không gọi API)"),
+                    ],
+                ),
+                Section(
+                    "Thiết lập",
+                    [
+                        Item("6", "Chia file theo chương (H1)", state=onoff(S["md_split"])),
+                        Item("7", "Đặt GEMINI_API_KEY"),
+                        Item("8", "Đặt model"),
+                        Item("9", "Liệt kê model dùng được với key của tôi"),
+                        Item("10", "Mở thư mục đầu ra trong Explorer"),
+                        Item("11", "Đặt thư mục đầu ra Markdown"),
+                        Item("12", "Thêm .env và thư mục dữ liệu vào .gitignore"),
+                        Item(
+                            "13",
+                            "Cho phép key trả phí khi hết quota",
+                            state=onoff(S["md_paid"]),
+                        ),
+                        Item("14", "Đặt GEMINI_PAID_API_KEY"),
+                        Item("15", "Đặt GROQ_API_KEYS (dự phòng RECITATION)"),
+                    ],
+                ),
+            ],
+            status=[
+                ("Model", short(S["md_model"] or "mặc định", 30)),
+                ("Key", yn(has_key())),
+                ("Đầu ra", short(S["md_out"] or common.OUTPUT_MD_DIR.name, 40)),
+                ("Key trả phí", yn(has_paid_key())),
+                ("Cho phép dùng", onoff(S["md_paid"])),
+                ("Groq", yn(has_groq_key())),
             ],
         )
-        ch = ask("  Nhập lựa chọn của bạn : ").lower()
+        ch = ui.choice()
         if ch == "1":
             clear()
             p = md_ask_input()
@@ -900,11 +729,7 @@ def md_menu():
             if p == []:
                 pause()
                 continue
-            if (
-                ask("  Xóa tiến độ cũ và làm lại TẤT CẢ trang? [y/N] ")
-                .lower()
-                .startswith("y")
-            ):
+            if yes("Xóa tiến độ cũ và làm lại TẤT CẢ trang?"):
                 run_md(p, "--force")
                 pause()
         elif ch == "5":
@@ -927,9 +752,7 @@ def md_menu():
                 if has_key():
                     exec_uv("src/ingest/process_book.py", "--list-models")
                 else:
-                    print(
-                        f"  {RD}Chưa có GEMINI_API_KEY.{R} Hãy chọn [7] để đặt key trước."
-                    )
+                    ui.error("Chưa có GEMINI_API_KEY.", "Hãy chọn [7] để đặt key trước.")
             pause()
         elif ch == "10":
             open_folder(md_out_dir())
@@ -951,34 +774,39 @@ def md_menu():
 def book_menu():
     while True:
         clear()
-        draw_menu(
+        ui.render_menu(
             "KIỂM TRA SÁCH: ĐỌC MỤC LỤC",
             [
-                f"INFO:Danh sách chung: {common.GIAO_TRINH_FILE.name} ({count_items(common.GIAO_TRINH_FILE.name)} bài) | Notebook: {id_short()}",
-                "MID",
-                "1|Đọc mục lục từ NotebookLM (in ra + lưu file)",
-                f"2|Đọc mục lục và GHI vào {common.GIAO_TRINH_FILE.name} (có sao lưu)",
-                "3|Xem lại mục lục đã lưu lần trước",
-                "4|Kiểm tra lớp chữ của PDF (trang nào chưa có chữ)",
-                f"5|Sửa {common.GIAO_TRINH_FILE.name}",
-                "SEP",
-                "0|Quay lại menu chính",
+                Section(
+                    "Mục lục & PDF",
+                    [
+                        Item("1", "Đọc mục lục từ NotebookLM (in ra + lưu file)"),
+                        Item(
+                            "2",
+                            f"Đọc mục lục và GHI vào {common.GIAO_TRINH_FILE.name} (có sao lưu)",
+                        ),
+                        Item("3", "Xem lại mục lục đã lưu lần trước"),
+                        Item("4", "Kiểm tra lớp chữ của PDF (trang nào chưa có chữ)"),
+                        Item("5", f"Sửa {common.GIAO_TRINH_FILE.name}"),
+                    ],
+                )
+            ],
+            status=[
+                (
+                    "Danh sách chung",
+                    f"{common.GIAO_TRINH_FILE.name} ({count_items(common.GIAO_TRINH_FILE.name)} bài)",
+                ),
+                ("Notebook", id_short()),
             ],
         )
-        ch = ask("  Nhập lựa chọn của bạn : ").lower()
+        ch = ui.choice()
         if ch == "1":
             if need_id():
                 exec_uv("src/notebook/muc_luc.py")
             pause()
         elif ch == "2":
             if need_id():
-                if (
-                    ask(
-                        f"  Ghi đè {common.GIAO_TRINH_FILE.name} bằng mục lục đọc được (bản cũ được sao lưu .bak)? [y/N] "
-                    )
-                    .lower()
-                    .startswith("y")
-                ):
+                if yes(f"Ghi đè {common.GIAO_TRINH_FILE.name} bằng mục lục đọc được (bản cũ được sao lưu .bak)?"):
                     exec_uv("src/notebook/muc_luc.py", "--apply")
             pause()
         elif ch == "3":
@@ -1072,34 +900,47 @@ def feature_menu(kind):
             if kind in MEDIA
             else "Chạy thử 1 bài đầu tiên (--test)"
         )
-        entries = [
-            f"INFO:Danh sách: {lst} ({count_items(lst)} mục) | Notebook: {id_short()}",
-            f"INFO:Đầu ra: {short(out_root() / f['out'], 34)} | Obsidian: {onoff(S['obs'])}",
-            "MID",
-            f"1|{test_label}",
-            "2|Chạy toàn bộ danh sách",
-            "3|Chạy một số bài (ví dụ 1,3-5)",
-            "4|Làm lại toàn bộ, kể cả bài đã xong (--force)",
-            f"5|Sửa danh sách riêng ({f['files'][0]})",
-            f"6|Sửa danh sách chung ({common.GIAO_TRINH_FILE.name})",
-            "SEP",
+        run_items = [
+            Item("1", test_label),
+            Item("2", "Chạy toàn bộ danh sách"),
+            Item("3", "Chạy một số bài (ví dụ 1,3-5)"),
+            Item("4", "Làm lại toàn bộ, kể cả bài đã xong (--force)"),
         ]
+        list_items = [
+            Item("5", f"Sửa danh sách riêng ({f['files'][0]})"),
+            Item("6", f"Sửa danh sách chung ({common.GIAO_TRINH_FILE.name})"),
+        ]
+        option_items = []
         if kind in ("giang", "hoi"):
-            entries.append(f"7|Xóa số trích dẫn [1]: {onoff(S['strip'])}")
-        entries.append(f"8|Thêm frontmatter (không Obsidian): {onoff(S['fm'])}")
+            option_items.append(Item("7", "Xóa số trích dẫn [1]", state=onoff(S["strip"])))
+        option_items.append(
+            Item("8", "Thêm frontmatter (không Obsidian)", state=onoff(S["fm"]))
+        )
         if kind == "hoi":
-            entries += [
-                f"9|Chế độ: {S['quiz_mode']}  (md / quiz / both)",
-                f"10|Định dạng Quiz: {S['quiz_fmt']}",
+            option_items += [
+                Item("9", "Chế độ  (md / quiz / both)", state=S["quiz_mode"]),
+                Item("10", "Định dạng Quiz", state=S["quiz_fmt"]),
             ]
         if kind == "mindmap":
-            entries.append(f"9|Loại mindmap: {S['mm_kind']}")
+            option_items.append(Item("9", "Loại mindmap", state=S["mm_kind"]))
         if kind in MEDIA:
-            entries.append("a|Xem tham số API của thư viện (gỡ lỗi)")
-        entries += ["SEP", "0|Quay lại menu chính"]
-        draw_menu(f["title"], entries)
+            option_items.append(Item("a", "Xem tham số API của thư viện (gỡ lỗi)"))
+        ui.render_menu(
+            f["title"],
+            [
+                Section("Chạy", run_items),
+                Section("Danh sách", list_items),
+                Section("Tùy chọn", option_items),
+            ],
+            status=[
+                ("Danh sách", f"{lst} ({count_items(lst)} mục)"),
+                ("Notebook", id_short()),
+                ("Đầu ra", short(out_root() / f["out"], 34)),
+                ("Obsidian", onoff(S["obs"])),
+            ],
+        )
 
-        ch = ask("  Nhập lựa chọn của bạn : ").lower()
+        ch = ui.choice()
         if ch == "1":
             run_feature(kind, "--test")
             pause()
@@ -1112,11 +953,7 @@ def feature_menu(kind):
                 run_feature(kind, "--only", only)
                 pause()
         elif ch == "4":
-            if (
-                ask("  Làm lại TẤT CẢ và ghi đè file cũ? [y/N] ")
-                .lower()
-                .startswith("y")
-            ):
+            if yes("Làm lại TẤT CẢ và ghi đè file cũ?"):
                 run_feature(kind, "--force")
                 pause()
         elif ch == "5":
@@ -1144,27 +981,31 @@ def feature_menu(kind):
 def obsidian_menu():
     while True:
         clear()
-        draw_menu(
+        ui.render_menu(
             "OBSIDIAN: ĐỒNG BỘ VÀO VAULT",
             [
-                f"INFO:Chế độ Obsidian : {onoff(S['obs'])}",
-                f"INFO:Thư mục đầu ra  : {short(S['out_root'], 38)}",
-                f"INFO:Tên note sách   : {short(S['book'], 38)}",
-                "MID",
-                "1|Bật/tắt chế độ Obsidian",
-                "2|Đặt thư mục đầu ra (thư mục trong vault)",
-                "3|Đặt tên note sách",
-                "4|Cập nhật note mục lục của sách ngay",
-                "5|Mở thư mục đầu ra trong Explorer",
-                "SEP",
-                "INFO:Khi BẬT: thêm frontmatter, đổi trích dẫn [1] thành",
-                "INFO:[[wikilink]] về note sách, liên kết ngược về chương,",
-                "INFO:và tạo note mục lục (Chương > Bài) gom mọi file.",
-                "SEP",
-                "0|Quay lại menu chính",
+                Section(
+                    "Thao tác",
+                    [
+                        Item("1", "Bật/tắt chế độ Obsidian"),
+                        Item("2", "Đặt thư mục đầu ra (thư mục trong vault)"),
+                        Item("3", "Đặt tên note sách"),
+                        Item("4", "Cập nhật note mục lục của sách ngay"),
+                        Item("5", "Mở thư mục đầu ra trong Explorer"),
+                    ],
+                )
+            ],
+            status=[
+                ("Chế độ Obsidian", onoff(S["obs"])),
+                ("Thư mục đầu ra", short(S["out_root"], 38)),
+                ("Tên note sách", short(S["book"], 38)),
+            ],
+            notes=[
+                "Khi BẬT: thêm frontmatter, đổi trích dẫn [1] thành [[wikilink]] về note sách, "
+                "liên kết ngược về chương, và tạo note mục lục (Chương > Bài) gom mọi file."
             ],
         )
-        ch = ask("  Nhập lựa chọn của bạn : ").lower()
+        ch = ui.choice()
         if ch == "1":
             toggle("obs")
         elif ch == "2":
@@ -1200,19 +1041,23 @@ def obsidian_menu():
 def set_id():
     while True:
         clear()
-        draw_menu(
+        ui.render_menu(
             "ĐẶT ID NOTEBOOK",
             [
-                f"INFO:ID hiện tại: {id_short()}",
-                f"INFO:Notebook: {common.get_notebook_name()}",
-                "MID",
-                "1|Liệt kê notebook của tôi (để xem ID)",
-                "2|Nhập ID hoặc URL notebook",
-                "SEP",
-                "0|Quay lại menu chính",
+                Section(
+                    "Thao tác",
+                    [
+                        Item("1", "Liệt kê notebook của tôi (để xem ID)"),
+                        Item("2", "Nhập ID hoặc URL notebook"),
+                    ],
+                )
+            ],
+            status=[
+                ("ID hiện tại", id_short()),
+                ("Notebook", common.get_notebook_name()),
             ],
         )
-        ch = ask("  Nhập lựa chọn của bạn : ").lower()
+        ch = ui.choice()
         if ch == "1":
             if need_uv():
                 run(
@@ -1225,7 +1070,7 @@ def set_id():
                 (common.CONFIG_DIR / common.NOTEBOOK_ID_FILE.name).write_text(
                     raw + "\n", encoding="utf-8"
                 )
-                print(f"  Đã lưu. ID hiện tại: {id_short()}")
+                ui.ok(f"Đã lưu. ID hiện tại: {id_short()}")
         elif ch in ("0", "q"):
             return
 
@@ -1233,61 +1078,73 @@ def set_id():
 # ------------------------------------------------------------------ 19. trạng thái
 def status():
     clear()
-    print(f"{B}== Kiểm tra trạng thái =={R}\n")
-    ok, bad = f"{GR}✔{R}", f"{RD}✘{R}"
+    ui.heading("Kiểm tra trạng thái")
     system = "Windows" if IS_WIN else ("WSL" if IS_WSL else platform.system())
-    print(f" Hệ điều hành: {system}\n")
-
-    print(
-        f" {ok} uv {subprocess.run([UV, '--version'], capture_output=True, text=True).stdout.split()[-1]}"
-        if UV
-        else f" {bad} chưa cài uv  → chọn [2]"
-    )
-    print(
-        f" {ok} có dữ liệu đăng nhập NotebookLM (~/.notebooklm)"
-        if (Path.home() / ".notebooklm").exists()
-        else f" {bad} chưa đăng nhập NotebookLM  → chọn [2]"
-    )
 
     tess, gs = common.find_tesseract(), common.find_ghostscript()
     langs = common.tesseract_langs(tess) if tess else []
-    print(f" {ok if tess else bad} Tesseract: {tess or 'chưa có  → chọn [3]'}")
-    print(f" {ok if gs else bad} Ghostscript: {gs or 'chưa có  → chọn [3]'}")
-    print(
-        f" {ok if 'vie' in langs else bad} Gói tiếng Việt cho Tesseract: {'có' if 'vie' in langs else 'chưa có  → chọn [3]'}"
-    )
-    _ocr_cache["ready"] = bool(tess and gs and "vie" in langs)
-
-    print(
-        f" {ok} ID notebook: {get_id()}"
-        if get_id()
-        else f" {bad} chưa có ID notebook  → chọn [18]"
-    )
-    print(
-        f" {ok} GEMINI_API_KEY đã được đặt"
-        if has_key()
-        else f" {bad} chưa có GEMINI_API_KEY  → chọn [5] rồi đặt key trong menu"
+    has_vie = "vie" in langs
+    _ocr_cache["ready"] = bool(tess and gs and has_vie)
+    has_login = (Path.home() / ".notebooklm").exists()
+    notebook_id = get_id()
+    uv_version = (
+        subprocess.run([UV, "--version"], capture_output=True, text=True).stdout.split()[-1]
+        if UV
+        else ""
     )
 
-    print(f"\n Obsidian: {onoff(S['obs'])} | note sách: {S['book']}")
-    print(f" Thư mục đầu ra: {S['out_root']}\n")
+    env_panel = ui.checklist(
+        "Môi trường",
+        [
+            (bool(UV), f"uv {uv_version}" if UV else "chưa cài uv", "chọn [2]"),
+            (
+                has_login,
+                "có dữ liệu đăng nhập NotebookLM (~/.notebooklm)"
+                if has_login
+                else "chưa đăng nhập NotebookLM",
+                "chọn [2]",
+            ),
+            (bool(tess), f"Tesseract: {tess or 'chưa có'}", "chọn [3]"),
+            (bool(gs), f"Ghostscript: {gs or 'chưa có'}", "chọn [3]"),
+            (
+                has_vie,
+                f"Gói tiếng Việt cho Tesseract: {'có' if has_vie else 'chưa có'}",
+                "chọn [3]",
+            ),
+            (
+                bool(notebook_id),
+                f"ID notebook: {notebook_id}" if notebook_id else "chưa có ID notebook",
+                "chọn [17]",
+            ),
+            (
+                has_key(),
+                "GEMINI_API_KEY đã được đặt" if has_key() else "chưa có GEMINI_API_KEY",
+                "chọn [5] rồi đặt key trong menu",
+            ),
+        ],
+    )
+
     pdfs = lambda d: (
         sum(1 for p in Path(d).glob("*") if p.suffix.lower() == ".pdf")
         if Path(d).is_dir()
         else 0
     )  # noqa: E731
-    print(f" PDF trong input_pdfs/        : {pdfs(common.DEFAULT_INPUT_PDFS)}")
-    print(f" PDF đã OCR trong output_ocr/ : {pdfs(common.DEFAULT_OUTPUT_OCR)}")
     md_dir = md_out_dir()
     n_md = (
         sum(1 for p in md_dir.rglob("*.md") if ".pages" not in p.parts)
         if md_dir.is_dir()
         else 0
     )
-    print(f" File Markdown (Gemini)       : {n_md}  ({md_dir})")
-    print(
-        f" Số bài trong {common.GIAO_TRINH_FILE.name}  : {count_items(common.GIAO_TRINH_FILE.name)}"
-    )
+    data_rows = [
+        ("PDF trong input_pdfs/", pdfs(common.DEFAULT_INPUT_PDFS)),
+        ("PDF đã OCR trong output_ocr/", pdfs(common.DEFAULT_OUTPUT_OCR)),
+        ("File Markdown (Gemini)", n_md),
+        ("Thư mục Markdown", md_dir),
+        (
+            f"Số bài trong {common.GIAO_TRINH_FILE.name}",
+            count_items(common.GIAO_TRINH_FILE.name),
+        ),
+    ]
     for sub in ("giang_bai", "cau_hoi", "mindmap", "infographic", "video"):
         d = out_root() / sub
         n = (
@@ -1295,13 +1152,23 @@ def status():
             if d.is_dir()
             else 0
         )
-        print(f" {('File đã tạo (' + sub + ')'):<29}: {n}")
+        data_rows.append((f"File đã tạo ({sub})", n))
 
-    if (
-        ask("\n  Kiểm tra phiên đăng nhập trực tuyến (cần mạng, mất vài giây)? [y/N] ")
-        .lower()
-        .startswith("y")
-    ):
+    config_panel = ui.kv_panel(
+        "Cấu hình",
+        [
+            ("Hệ điều hành", system),
+            ("Obsidian", onoff(S["obs"])),
+            ("Note sách", S["book"]),
+            ("Thư mục đầu ra", S["out_root"]),
+        ],
+    )
+    ui.console.print(
+        ui.side_by_side(env_panel, ui.stack(config_panel, ui.kv_panel("Dữ liệu", data_rows)))
+    )
+
+    print()
+    if yes("Kiểm tra phiên đăng nhập trực tuyến (cần mạng, mất vài giây)?"):
         if need_uv():
             run(
                 [
@@ -1336,24 +1203,32 @@ def open_menu():
             "10": md_out_dir(),
         }
         clear()
-        draw_menu(
+        ui.render_menu(
             "MỞ THƯ MỤC",
             [
-                "1|Thư mục toolkit",
-                "2|input_pdfs  (PDF gốc)",
-                "3|output_ocr  (PDF đã OCR)",
-                f"4|Thư mục đầu ra gốc ({short(S['out_root'], 24)})",
-                "5|… giang_bai  (bài giảng)",
-                "6|… cau_hoi  (câu hỏi)",
-                "7|… mindmap",
-                "8|… infographic",
-                "9|… video",
-                "10|Markdown từ Gemini (output_md)",
-                "SEP",
-                "0|Quay lại menu chính",
+                Section(
+                    "Toolkit & dữ liệu",
+                    [
+                        Item("1", "Thư mục toolkit"),
+                        Item("2", "input_pdfs  (PDF gốc)"),
+                        Item("3", "output_ocr  (PDF đã OCR)"),
+                        Item("4", f"Thư mục đầu ra gốc ({short(S['out_root'], 24)})"),
+                    ],
+                ),
+                Section(
+                    "Kết quả",
+                    [
+                        Item("5", "giang_bai  (bài giảng)"),
+                        Item("6", "cau_hoi  (câu hỏi)"),
+                        Item("7", "mindmap"),
+                        Item("8", "infographic"),
+                        Item("9", "video"),
+                        Item("10", "Markdown từ Gemini (output_md)"),
+                    ],
+                ),
             ],
         )
-        ch = ask("  Nhập lựa chọn của bạn : ").lower()
+        ch = ui.choice()
         if ch in targets:
             open_folder(targets[ch])
         elif ch in ("0", "q"):
@@ -1411,15 +1286,28 @@ def dir_menu():
         clear()
         specs = dir_specs()
         values = common.read_dir_config()
-        draw_menu(
+        half = (len(specs) + 1) // 2
+        ui.render_menu(
             "SỬA THƯ MỤC INPUT/OUTPUT",
             [
-                "INFO:Enter để dùng thư mục mặc định; đường dẫn tương đối tính từ toolkit",
-                "INFO:Có thể kéo thả nhiều file; dán đường dẫn Windows dạng C:\\... cũng được",
-                "MID",
-                *[f"{i}|{label}" for i, (_, label, _) in enumerate(specs, 1)],
-                "SEP",
-                "0|Quay lại menu chính",
+                Section(
+                    "Nhập liệu & xử lý",
+                    [
+                        Item(str(i), label)
+                        for i, (_, label, _) in enumerate(specs[:half], 1)
+                    ],
+                ),
+                Section(
+                    "Tạo nội dung",
+                    [
+                        Item(str(i), label)
+                        for i, (_, label, _) in enumerate(specs[half:], half + 1)
+                    ],
+                ),
+            ],
+            notes=[
+                "Enter để dùng thư mục mặc định; đường dẫn tương đối tính từ toolkit",
+                "Có thể kéo thả nhiều file; dán đường dẫn Windows dạng C:\\... cũng được",
             ],
         )
         choice = ask("  Chọn lệnh cần sửa: ").lower()
@@ -1429,7 +1317,7 @@ def dir_menu():
             continue
         key_base, label, fields = specs[int(choice) - 1]
         clear()
-        print(f"{B}== {label} =={R}\n")
+        ui.heading(label)
         for field, default in fields:
             key = f"{key_base}_{field}"
             current = values.get(key, "")
@@ -1452,7 +1340,7 @@ def dir_menu():
                 )
                 if paths is None:
                     common.write_dir_config(key, "")
-                    print(f"  Đã lưu: {key}=(mặc định)")
+                    ui.ok(f"Đã lưu: {key}=(mặc định)")
                     continue
                 if not paths:
                     continue
@@ -1461,43 +1349,39 @@ def dir_menu():
                     print(
                         f"  Đã thả file; lệnh OCR chỉ nhận thư mục nên sẽ dùng thư mục cha: {parent}"
                     )
-                    if not ask("  Dùng thư mục này? [y/N] ").lower().startswith("y"):
+                    if not yes("Dùng thư mục này?"):
                         continue
                     paths = [parent]
                 common.write_dir_config(key, "|".join(str(path) for path in paths))
-                print(f"  Đã lưu: {key}={' | '.join(map(str, paths))}")
+                ui.ok(f"Đã lưu: {key}={' | '.join(map(str, paths))}")
                 continue
             print(f"  Nhập thư mục {field} (Enter = {default}):")
             raw = ask("  Đường dẫn: ")
             if not raw:
                 common.write_dir_config(key, "")
-                print(f"  Đã lưu: {key}=(mặc định)")
+                ui.ok(f"Đã lưu: {key}=(mặc định)")
                 continue
             path = common.to_wsl_path(raw)
             if field == "input" and not path.is_dir():
-                print(f"  {RD}Thư mục input không tồn tại:{R} {path}")
+                ui.error("Thư mục input không tồn tại:", str(path))
                 continue
             if field == "output" and not path.exists():
-                if (
-                    ask(f"  Thư mục chưa có. Tạo {path}? [y/N] ")
-                    .lower()
-                    .startswith("y")
-                ):
+                if yes(f"Thư mục chưa có. Tạo {path}?"):
                     path.mkdir(parents=True, exist_ok=True)
                 else:
                     continue
             if not path.is_dir():
-                print(f"  {RD}Đường dẫn không phải thư mục:{R} {path}")
+                ui.error("Đường dẫn không phải thư mục:", str(path))
                 continue
             common.write_dir_config(key, str(path))
-            print(f"  Đã lưu: {key}={path}")
+            ui.ok(f"Đã lưu: {key}={path}")
         pause()
 
 
 # ------------------------------------------------------------------ menu chính
 def run_benh_an_sv():
     clear()
-    print(f"{B}== Xử lý bệnh án bệnh viện =={R}\n")
+    ui.heading("Xử lý bệnh án bệnh viện")
     paths = common.prompt_dropped_paths(
         "  Chọn file bệnh án (.pdf/.txt/.md):",
         "file",
@@ -1512,10 +1396,10 @@ def run_benh_an_sv():
     if not case_path.is_absolute():
         case_path = common.ROOT_DIR / case_path
     if not case_path.is_file():
-        print(f"  {RD}Không tìm thấy file:{R} {case_path}")
+        ui.error("Không tìm thấy file:", str(case_path))
         return
     if case_path.suffix.lower() not in {".pdf", ".txt", ".md"}:
-        print(f"  {RD}Định dạng không hỗ trợ.{R} Chỉ nhận file .pdf, .txt hoặc .md.")
+        ui.error("Định dạng không hỗ trợ.", "Chỉ nhận file .pdf, .txt hoặc .md.")
         return
 
     symptoms_input = ask(
@@ -1538,7 +1422,7 @@ def run_benh_an_sv():
     if not out_dir.is_absolute():
         out_dir = common.ROOT_DIR / out_dir
 
-    force = ask("  Chạy lại từ đầu, bỏ kết quả cũ? [y/N] ").lower().startswith("y")
+    force = yes("Chạy lại từ đầu, bỏ kết quả cũ?")
 
     case_out = out_dir / case_path.stem
     log_path = case_out / "benh_an_sv.log"
@@ -1570,7 +1454,7 @@ def run_benh_an_sv():
 def run_exam_solver():
     common.DE_THI_DIR.mkdir(parents=True, exist_ok=True)
     clear()
-    print(f"{B}== Giải đề y khoa — 5 bước (NotebookLM + LLM) =={R}\n")
+    ui.heading("Giải đề y khoa — 5 bước (NotebookLM + LLM)")
     print(f"  Thư mục đề thi: {common.DE_THI_DIR}")
     supported = (".pdf", ".md", ".txt", ".docx")
     files = sorted(
@@ -1583,17 +1467,17 @@ def run_exam_solver():
     )
     pdfs = [path for path in files if path.suffix.lower() == ".pdf"]
     if not files:
-        print(f"\n  {RD}Chưa có file đề thi trong thư mục trên.{R}")
+        ui.error("Chưa có file đề thi trong thư mục trên.", lead=True)
         print(f"  Hãy bỏ file .pdf, .md, .txt hoặc .docx vào:\n  {common.DE_THI_DIR}")
         legacy_dir = common.REPO_ROOT / "de_thi"
         if legacy_dir.is_dir():
-            print(f"\n  {RD}Phát hiện thư mục cũ còn sót:{R} {legacy_dir}")
+            ui.error("Phát hiện thư mục cũ còn sót:", str(legacy_dir), lead=True)
             print("  Hãy di chuyển đề thi sang workspace/de_thi/ sau refactor.")
         print("  Sau đó chọn lại mục [13].")
         pause()
         return 1
     if not pdfs:
-        print(f"\n  {RD}Hiện pipeline giải đề chỉ đọc được file PDF.{R}")
+        ui.error("Hiện pipeline giải đề chỉ đọc được file PDF.", lead=True)
         print("  Các file đã phát hiện:")
         for path in files:
             print(f"    - {path}")
@@ -1614,98 +1498,105 @@ def main_menu():
     except Exception:  # noqa: BLE001
         if IS_WIN:
             pretty = f"Windows {platform.release()}"
-    handlers = {
-        "1": show_guide,
-        "2": setup_nlm,
-        "3": setup_ocr,
-        "4": do_ocr,
-        "5": md_menu,
-        "6": lambda: exec_uv("src/menus/menu_nguon_gv.py", pause_on_error=False),
-        "7": book_menu,
-        "8": lambda: feature_menu("giang"),
-        "9": lambda: feature_menu("hoi"),
-        "10": lambda: feature_menu("mindmap"),
-        "11": lambda: feature_menu("infographic"),
-        "12": lambda: feature_menu("video"),
-        "13": run_exam_solver,
-        "14": lambda: exec_uv("src/ingest/prompt_van_phong.py"),
-        "15": run_benh_an_sv,
-        "16": obsidian_menu,
-        "17": set_id,
-        "18": status,
-        "19": open_menu,
-        "20": dir_menu,
-    }
-    menu_items = [
-        "CTR:── CÀI ĐẶT & NHẬP LIỆU ──",
-        "1|Hướng dẫn (README.md)",
-        "2|Cài & set-up notebooklm-py",
-        "3|Cài & set-up OCR",
-        "4|OCR PDFs (cả thư mục)",
-        "5|PDF → Markdown bằng Gemini (process_book.py)",
-        "6|Xử lý Slide, Video Bài giảng Giảng viên",
-        "MID",
-        "CTR:── Gemini Notebook ──",
-        "7|Kiểm tra sách: đọc mục lục Chương/Bài",
-        "8|Giảng bài NotebookLM",
-        "9|Tạo câu hỏi NotebookLM",
-        "10|Tạo Mindmap",
-        "11|Tạo Infographic",
-        "12|Tạo Video",
-        "MID",
-        "CTR:── Gemini Notebook + LLM ──",
-        "13|Giải đề y khoa — 5 bước (NotebookLM + LLM)",
-        "14|Promt chatGPT chỉnh văn phong",
-        "15|Xử lý bệnh án bệnh viện",
-        "MID",
-        "CTR:── ĐỒNG BỘ & TIỆN ÍCH ──",
-        "16|Obsidian: đồng bộ vào vault",
-        "17|Đặt ID notebook",
-        "18|Kiểm tra trạng thái",
-        "19|Mở thư mục",
-        "20|Sửa thư mục Input/Output",
+
+    # Một nơi khai báo cả nhãn lẫn hành vi: phím nào làm gì nằm ngay cạnh nhau.
+    sections = [
+        Section(
+            "CÀI ĐẶT & NHẬP LIỆU",
+            [
+                Item("1", "Hướng dẫn (README.md)", action=show_guide),
+                Item("2", "Cài & set-up notebooklm-py", action=setup_nlm),
+                Item("3", "Cài & set-up OCR", action=setup_ocr),
+                Item("4", "OCR PDFs (cả thư mục)", action=do_ocr),
+                Item("5", "PDF → Markdown bằng Gemini (process_book.py)", action=md_menu),
+                Item(
+                    "6",
+                    "Xử lý Slide, Video Bài giảng Giảng viên",
+                    action=lambda: exec_uv("src/menus/menu_nguon_gv.py", pause_on_error=False),
+                ),
+            ],
+        ),
+        Section(
+            "Gemini Notebook",
+            [
+                Item("7", "Kiểm tra sách: đọc mục lục Chương/Bài", action=book_menu),
+                Item("8", "Giảng bài NotebookLM", action=lambda: feature_menu("giang")),
+                Item("9", "Tạo câu hỏi NotebookLM", action=lambda: feature_menu("hoi")),
+                Item("10", "Tạo Mindmap", action=lambda: feature_menu("mindmap")),
+                Item("11", "Tạo Infographic", action=lambda: feature_menu("infographic")),
+                Item("12", "Tạo Video", action=lambda: feature_menu("video")),
+            ],
+        ),
+        Section(
+            "Gemini Notebook + LLM",
+            [
+                Item("13", "Giải đề y khoa — 5 bước (NotebookLM + LLM)", action=run_exam_solver),
+                Item(
+                    "14",
+                    "Promt chatGPT chỉnh văn phong",
+                    action=lambda: exec_uv("src/ingest/prompt_van_phong.py"),
+                ),
+                Item("15", "Xử lý bệnh án bệnh viện", action=run_benh_an_sv),
+            ],
+        ),
+        Section(
+            "ĐỒNG BỘ & TIỆN ÍCH",
+            [
+                Item("16", "Obsidian: đồng bộ vào vault", action=obsidian_menu),
+                Item("17", "Đặt ID notebook", action=set_id),
+                Item("18", "Kiểm tra trạng thái", action=status),
+                Item("19", "Mở thư mục", action=open_menu),
+                Item("20", "Sửa thư mục Input/Output", action=dir_menu),
+            ],
+        ),
     ]
     if full_menu:
-        handlers.update(
-            {
-                "21": lambda: exec_uv("src/menus/menu_bien_tap.py"),
-                "22": lambda: exec_uv("src/llm/cau_hoi_llm.py"),
-            }
+        sections.append(
+            Section(
+                "Developing",
+                [
+                    Item(
+                        "21",
+                        "Biên tập văn phong (lớp viết lại bài giảng)",
+                        action=lambda: exec_uv("src/menus/menu_bien_tap.py"),
+                    ),
+                    Item(
+                        "22",
+                        "Tạo bộ câu hỏi theo chủ đề",
+                        action=lambda: exec_uv("src/llm/cau_hoi_llm.py"),
+                    ),
+                ],
+            )
         )
-        menu_items += [
-            "MID",
-            "CTR:── Developing ──",
-            "21|Biên tập văn phong (lớp viết lại bài giảng)",
-            "22|Tạo bộ câu hỏi theo chủ đề",
-        ]
+    handlers = ui.menu_actions(sections)
+    last_key = max(int(key) for key in handlers)
+
     while True:
         clear()
         has_login = (Path.home() / ".notebooklm").exists()
-        draw_menu(
+        ui.render_menu(
             "BỘ CÔNG CỤ NOTEBOOKLM",
-            [
-                f"CTR:{pretty}",
-                "MID",
-                f"INFO:Notebook ID: {id_short()} | Obsidian: {onoff(S['obs'])}",
-                f"INFO:Notebook: {common.get_notebook_name()}",
-                f"INFO:uv: {yn(UV)} | OCR: {yn(ocr_ready())} | đăng nhập: {yn(has_login)} | Gemini: {yn(has_key())}",
-                "MID",
-                *menu_items,
-                "SEP",
-                "0|Thoát",
+            sections,
+            hero=True,
+            env=pretty,
+            status=[
+                ("Notebook ID", id_short()),
+                ("Obsidian", onoff(S["obs"])),
+                ("Notebook", common.get_notebook_name()),
+                ("uv", yn(UV)),
+                ("OCR", yn(ocr_ready())),
+                ("Đăng nhập", yn(has_login)),
+                ("Gemini", yn(has_key())),
             ],
+            back="Thoát",
+            quit_word="thoát",
         )
-        ch = ask(f"  Nhập lựa chọn của bạn [0-{22 if full_menu else 20}] : ").lower()
+        ch = ui.choice(f"0-{last_key}")
         if ch in ("0", "q"):
             print()
             return
         if ch in handlers:
-            try:
-                handlers[ch]()
-            except Exception as exc:  # noqa: BLE001
-                print(f"\n  {RD}Chức năng gặp lỗi: {type(exc).__name__}: {exc}{R}")
-            finally:
-                common.wait_for_menu()
+            ui.run_action(handlers[ch], after=common.wait_for_menu)
 
 
 if __name__ == "__main__":

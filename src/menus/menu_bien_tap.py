@@ -10,11 +10,11 @@ _DOCMINT_ROOT = next((d for d in (_Path(__file__).resolve(), *_Path(__file__).re
 if str(_DOCMINT_ROOT) not in sys.path:
     sys.path.insert(0, str(_DOCMINT_ROOT))
 """
-Menu phụ [17]: lớp biên tập văn phong (bien_tap.py).
+Menu phụ [21] (Developing, chạy menu.py --full): lớp biên tập văn phong (bien_tap.py).
 
     uv run menu_bien_tap.py
 
-Dùng lại các hàm vẽ khung/chạy lệnh của menu.py (phải nằm cùng thư mục).
+Dùng lại giao diện chung (src/core/ui.py) và các hàm chạy lệnh của menu.py.
 """
 import re
 import sys
@@ -26,14 +26,12 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 import menu as m
-from src.core import common
+from src.core import common, ui
 
 STYLE = common.BIEN_TAP_STYLE_FILE
 
 
-def yes(prompt, default=False):
-    a = m.ask(f"  {prompt} [{'Y/n' if default else 'y/N'}] ").lower()
-    return default if not a else a.startswith("y")
+yes = ui.yes
 
 
 def dirs():
@@ -49,7 +47,10 @@ def run_bt(*extra):
     if not m.need_uv():
         return
     if S()["bt_backend"] == "api" and not m.has_key():
-        print(f"  {m.RD}Chưa có GEMINI_API_KEYS.{m.R} Đặt ở menu chính [5] rồi mục [7], hoặc chọn backend web ở mục [6] bên dưới.")
+        ui.error(
+            "Chưa có GEMINI_API_KEYS.",
+            "Đặt ở menu chính [5] rồi mục [7], hoặc chọn backend web ở mục [6] bên dưới.",
+        )
         return
     flags = ["--backend", S()["bt_backend"], "--thinking", S()["bt_thinking"]]
     if S()["bt_model"]:
@@ -68,26 +69,48 @@ def main_menu():
     while True:
         m.clear()
         raw_in, raw, pol = dirs()
-        m.draw_menu("BIÊN TẬP VĂN PHONG", [
-            f"INFO:Thô (NotebookLM): {count_md(raw_in)} | raw/: {count_md(raw)} | polished/: {count_md(pol)}",
-            f"INFO:Backend: {S()['bt_backend']} | Mức suy luận: {S()['bt_thinking']} | Model: {m.short(S()['bt_model'] or 'mặc định', 18)}",
-            f"INFO:Tóm ý cuối mục: {m.onoff(S()['bt_summary'])} | Groq dự phòng: {m.yn(m.has_groq_key())}",
-            "MID",
-            "1|Chạy thử (2 phần đầu của file đầu tiên, không lưu)",
-            "2|Biên tập toàn bộ thư mục giang_bai",
-            "3|Chọn file theo tên",
-            "4|Làm lại, bỏ cache (--force)",
-            "SEP",
-            f"5|Sửa khung văn phong ({common.BIEN_TAP_STYLE_FILE.name})",
-            "6|Đổi backend: api / web",
-            "7|Đặt model",
-            "8|Đổi mức suy luận",
-            f"9|Dòng Tóm ý cuối mục: {m.onoff(S()['bt_summary'])}",
-            "10|Xem báo cáo gần nhất",
-            "11|Mở thư mục polished",
-            "SEP",
-            "0|Quay lại menu chính"])
-        ch = m.ask("  Nhập lựa chọn của bạn : ").lower()
+        ui.render_menu(
+            "BIÊN TẬP VĂN PHONG",
+            [
+                ui.Section(
+                    "Chạy",
+                    [
+                        ui.Item("1", "Chạy thử (2 phần đầu của file đầu tiên, không lưu)"),
+                        ui.Item("2", "Biên tập toàn bộ thư mục giang_bai"),
+                        ui.Item("3", "Chọn file theo tên"),
+                        ui.Item("4", "Làm lại, bỏ cache (--force)"),
+                    ],
+                ),
+                ui.Section(
+                    "Thiết lập",
+                    [
+                        ui.Item("5", f"Sửa khung văn phong ({common.BIEN_TAP_STYLE_FILE.name})"),
+                        ui.Item("6", "Đổi backend (api / web)", state=S()["bt_backend"]),
+                        ui.Item(
+                            "7",
+                            "Đặt model",
+                            state=m.short(S()["bt_model"] or "mặc định", 18),
+                        ),
+                        ui.Item("8", "Đổi mức suy luận", state=S()["bt_thinking"]),
+                        ui.Item("9", "Dòng Tóm ý cuối mục", state=m.onoff(S()["bt_summary"])),
+                    ],
+                ),
+                ui.Section(
+                    "Kết quả",
+                    [
+                        ui.Item("10", "Xem báo cáo gần nhất"),
+                        ui.Item("11", "Mở thư mục polished"),
+                    ],
+                ),
+            ],
+            status=[
+                ("Thô (NotebookLM)", count_md(raw_in)),
+                ("raw/", count_md(raw)),
+                ("polished/", count_md(pol)),
+                ("Groq dự phòng", m.yn(m.has_groq_key())),
+            ],
+        )
+        ch = ui.choice()
         if ch == "1":
             run_bt("--test")
             m.pause()

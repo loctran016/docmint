@@ -13,30 +13,49 @@ This repository is an independent project.
 ### Terra — Architect, Orchestrator and Reviewer
 
 - Analyze requirements, design architecture, plan work, coordinate execution, and perform the final review.
-- Review primarily through focused Git diffs, Luna's implementation report, and actual test results.
-- Implement code directly only for complex defects, architectural issues, or when Luna cannot complete the work.
+- Review through `git diff --stat`, focused diffs of the changed hunks, Luna's report, and actual test results. Do not reread whole files Luna already changed.
+- Do not edit code directly (no heredoc/`str_replace` patching) except: (a) a trivial fix of at most ~10 lines in one file, (b) an architectural defect, or (c) Luna failed the same task twice. Everything else goes to Luna.
 - Retain responsibility for final decisions and deliverables.
 
 ### Luna — Primary Implementation Engineer
 
-- Use the native Codex custom subagent named `luna` as the default engineer for code changes, bug fixes, scoped refactors, and relevant tests.
+- Use the native Codex custom subagent named `luna` (model `gpt-6-luna`) as the default engineer for code changes, bug fixes, scoped refactors, and tests. Do not use any other Luna/model variant.
 - Implement only the agreed scope and report changed files, implementation details, and test results.
 - Keep changes focused; avoid broad repository scans, duplicate investigations, and rereading unchanged files without a concrete reason.
 
+### Delegation Brief (Terra → Luna)
+
+Every task given to Luna states: (1) goal and root cause if known, (2) exact files/functions in scope, (3) acceptance criteria, (4) the test command to run, (5) what is out of scope. Share only relevant context; do not paste whole files or earlier logs.
+
 ### Delegation Policy
 
-- **Small:** Luna implements; Terra reviews.
+- **Small:** Luna implements; Terra reviews the diff.
 - **Medium:** Terra plans; Luna implements and tests; Terra reviews.
-- **Large:** Terra designs and divides the work into phases; Luna implements each agreed phase; Terra reviews each result.
-- Keep context efficient: share only relevant files and requirements, favor small diffs, and do not repeat completed exploration.
-- Give Luna a bounded scope and concrete deliverables.
+- **Large:** Terra splits into phases; Luna implements each phase; Terra reviews each result before the next phase.
+- Give Luna one bounded task at a time with concrete deliverables.
+
+### Scope Gate for Newly Found Issues
+
+- Bugs that block or break the flow being tested or requested are in scope: fix their root cause.
+- Other issues found along the way (menu behavior, robustness, refactors, extra tests) are collected into a short proposal list (file, function, risk, benefit). Terra approves the list in groups, then delegates to Luna. Do not fix them ad hoc, and do not stack many unrelated fixes in one pass.
+- Separate config/`.env`/quota/network problems from code bugs: report them, do not guess or "fix" them in code.
+
+### Cost and Context Control
+
+- Run `uv run ...` for long jobs (over ~2 minutes) in the background with output redirected to a log file under `.temp/`. Check at most every 3–5 minutes with `tail -n 20`. Do not poll with repeated `ps`/`ls`.
+- Limit output of any command that can be long (`pytest`, `git diff`, tracebacks, logs): pipe through `| tail -n 30` or use `-q`, `--stat`, `rg -n`, `sed -n 'a,bp'`. Never read a whole file over ~300 lines; read the needed range.
+- Run only the tests relevant to the change; run the full suite once, at the end of a phase.
+- Reuse earlier results; do not repeat completed exploration or reread unchanged files.
+- Do not change `AGENTS.md`, `.codex/` configs, or the system prompt in the middle of a session (it invalidates prompt caching).
+- Start a new session for each major phase (test run, bug fixing, improvements, long data runs) and carry over only a short summary.
+- Real user data and paid/quota-limited API calls (Gemini, Groq, NotebookLM): use the smallest sample that proves the behavior (1 item, first pages) unless the user asks for a full run.
 
 ### Workflow
 
-1. Terra analyzes requirements and defines the design and scope appropriate to task size.
-2. Luna implements the agreed changes and runs relevant tests.
-3. Terra reviews the focused diff, implementation report, and test results; Terra directly addresses only complex or blocked work.
-4. Terra makes final decisions and reports actual changes, verification results, and known limitations.
+1. Terra analyzes requirements and defines design and scope appropriate to task size.
+2. Terra sends Luna a delegation brief; Luna implements and runs relevant tests.
+3. Terra reviews the focused diff, Luna's report, and test results; Terra edits directly only under the exceptions above.
+4. Terra makes final decisions and reports actual changes, verification results, proposals awaiting approval, and known limitations.
 
 **Final authority:** Terra owns architecture, orchestration, final review, and decisions. Luna is the default implementation engineer.
 
