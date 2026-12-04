@@ -136,6 +136,23 @@ def resolve_notebook(cli_value=None):
 
 
 # ------------------------------------------------------------------ hỏi
+def _split_note(note, max_chars=1000):
+    """Chia note dài tại ranh giới dòng hoặc từ để gửi lần lượt."""
+    remaining = unicodedata.normalize("NFC", note)
+    parts = []
+    while len(remaining) > max_chars:
+        end = remaining.rfind("\n", 0, max_chars) + 1
+        if end < max_chars // 2:
+            end = remaining.rfind(" ", 0, max_chars) + 1
+        if end <= 0:
+            end = max_chars
+        parts.append(remaining[:end])
+        remaining = remaining[end:]
+    if remaining:
+        parts.append(remaining)
+    return parts
+
+
 async def ask_sources(client, notebook, prompt, source_ids, retries=3):
     """Hỏi với danh sách nguồn đã chọn; thử lại khi lỗi tạm thời. Trả về AskResult hoặc None."""
     for attempt in range(1, retries + 1):
@@ -157,7 +174,9 @@ async def run(args):
     notebook = resolve_notebook(args.notebook)
     await common.log_active_notebook(notebook)
     note = Path(args.note).read_text(encoding="utf-8") if args.note else None
-    prompt = build_prompt(args.mode, args.lesson, note, structured=not args.plain)
+    note_parts = _split_note(note) if args.mode == "kiemtra_note" and note else [note]
+    if not note_parts:
+        note_parts = [note]
 
     async with common.notebooklm_client(chat_timeout=args.timeout) as client:
         sources = await client.sources.list(notebook, statuses={SourceStatus.READY})
@@ -174,11 +193,30 @@ async def run(args):
             if conv:
                 await client.chat.delete_conversation(notebook, conv)
 
-        result = await ask_sources(client, notebook, prompt, [s.id for s in chosen])
+        answers = []
+        for index, part in enumerate(note_parts, 1):
+            if len(note_parts) > 1:
+                print(f"Đang kiểm tra phần {index}/{len(note_parts)} của note...", file=sys.stderr)
+            prompt = build_prompt(args.mode, args.lesson, part, structured=not args.plain)
+            result = await ask_sources(client, notebook, prompt, [s.id for s in chosen])
+            if result is None:
+                if answers and args.out:
+                    partial = Path(args.out).with_suffix(".chua-hoan-thanh.md")
+                    partial.parent.mkdir(parents=True, exist_ok=True)
+                    try:
+                        with partial.open("x", encoding="utf-8") as f:
+                            f.write(f"# Chưa hoàn thành: đã kiểm tra {len(answers)}/{len(note_parts)} phần\n\n")
+                            f.write("\n\n---\n\n".join(answers))
+                        print(f"Đã lưu phần đã kiểm tra: {partial}", file=sys.stderr)
+                    except FileExistsError:
+                        print(f"Không ghi đè kết quả chưa hoàn thành đã có: {partial}", file=sys.stderr)
+                sys.exit(f"Không nhận được câu trả lời từ NotebookLM (phần {index}/{len(note_parts)}).")
+            text = result.answer if args.keep_citations else CITATION.sub("", result.answer)
+            if len(note_parts) > 1:
+                text = f"## Phần {index}/{len(note_parts)}\n\n{text}"
+            answers.append(text)
 
-    if result is None:
-        sys.exit("Không nhận được câu trả lời từ NotebookLM.")
-    text = result.answer if args.keep_citations else CITATION.sub("", result.answer)
+    text = "\n\n---\n\n".join(answers)
     if args.out:
         out = Path(args.out)
         out.parent.mkdir(parents=True, exist_ok=True)

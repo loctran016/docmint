@@ -440,7 +440,10 @@ def resolve_inputs(
             parsed_values = parse_dropped_paths(f'"{cli_values}"')
         else:
             values = [str(value) for value in cli_values]
-            if values and all(
+            direct_paths = [_unicode_path_match(to_wsl_path(value)) for value in values]
+            if direct_paths and all(path.exists() for path in direct_paths):
+                parsed_values = direct_paths
+            elif values and all(
                 re.match(r"^(?:[A-Za-z]:[\\/]|/|~|file://|\\\\wsl(?:\.localhost|\$)\\)",
                          value, flags=re.IGNORECASE)
                 for value in values

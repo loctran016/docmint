@@ -40,6 +40,7 @@ import asyncio
 import os
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,7 +67,11 @@ def source_name(path):
         name = name[: -len(NLM_SUFFIX)]
     elif name.lower().endswith(".md"):
         name = name[:-3]
-    return name.strip()
+    return unicodedata.normalize("NFC", name.strip())
+
+
+def _source_name_key(value):
+    return unicodedata.normalize("NFC", value.strip()).casefold()
 
 
 def wanted(path, tag, explicit):
@@ -84,7 +89,10 @@ def collect(inputs, tag):
     for raw in inputs:
         p = Path(common.to_wsl_path(raw))
         if p.is_file():
-            files.append(p)
+            if p.suffix.lower() == ".md":
+                files.append(p)
+            else:
+                print(f"Không phải file Markdown: {p}")
         elif p.is_dir():
             for f in sorted(p.rglob("*.md")):
                 rel = f.relative_to(p)
@@ -148,20 +156,33 @@ async def main():
     tmpdir = None
     if args.merge_as:
         tmpdir = tempfile.TemporaryDirectory()
-        merged = Path(tmpdir.name) / f"{common.safe_filename(args.merge_as)}.md"
+        merge_name = unicodedata.normalize("NFC", args.merge_as.strip())
+        if not merge_name:
+            sys.exit("Tên nguồn gộp không được để trống.")
+        merged = Path(tmpdir.name) / f"{common.safe_filename(merge_name)}.md"
         parts = [f.read_text(encoding="utf-8").strip() for f in files]
         merged.write_text("\n\n---\n\n".join(parts) + "\n", encoding="utf-8")
-        jobs.append((merged, f"{tag} {args.merge_as}"))
-        print(f"Gộp {len(files)} file thành một nguồn: {tag} {args.merge_as}")
+        jobs.append((merged, f"{tag} {merge_name}"))
+        print(f"Gộp {len(files)} file thành một nguồn: {tag} {merge_name}")
     else:
         for f in files:
             jobs.append((f, f"{tag} {source_name(f)}"))
 
     try:
+        names = [_source_name_key(title) for _, title in jobs]
+        if len(names) != len(set(names)):
+            sys.exit("Nhiều file có cùng tên nguồn; hãy đổi tên file trước khi tải.")
         async with NotebookLMClient.from_storage() as client:
             existing = await client.sources.list(notebook)
-            have = {(s.title or "").strip().lower() for s in existing}
-            todo = [(p, t) for p, t in jobs if t.strip().lower() not in have]
+            have = {_source_name_key(s.title or "") for s in existing}
+            todo = [(p, t) for p, t in jobs if _source_name_key(t) not in have]
+            # Một lượt tải trước có thể đã tạo nguồn nhưng chưa đổi được tên.
+            # Không tải trùng khi tên file còn tồn tại mà chưa có tiền tố.
+            ambiguous = [(p, t) for p, t in todo if _source_name_key(p.name) in have]
+            if ambiguous:
+                for p, t in ambiguous:
+                    print(f"Nguồn '{p.name}' đã tồn tại nhưng chưa có tên '{t}'. Hãy kiểm tra và đổi tên nguồn trước khi tải lại.")
+                sys.exit(1)
             for p, t in jobs:
                 if (p, t) not in todo:
                     print(f"  bỏ qua (đã có): {t}")
@@ -199,7 +220,19 @@ async def main():
             uploaded, failed = [], []
             for p, t in todo:
                 try:
-                    src = await client.sources.add_file(notebook, str(p), title=t)
+                    src = await client.sources.add_file(
+                        notebook, str(p), title=t,
+                        wait=not args.no_wait, wait_timeout=args.wait_timeout,
+                    )
+                    actual = next(
+                        (s for s in await client.sources.list(notebook) if s.id == src.id),
+                        None,
+                    )
+                    if actual is None or _source_name_key(actual.title or "") != _source_name_key(t):
+                        raise RuntimeError(
+                            f"Nguồn đã tạo nhưng chưa xác nhận được tên '{t}' (id={src.id}); "
+                            "hãy kiểm tra và đổi tên trong NotebookLM trước khi tải lại."
+                        )
                     uploaded.append(src)
                     print(f"  đã tải: {t}")
                 except Exception as e:  # noqa: BLE001

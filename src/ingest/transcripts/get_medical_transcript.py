@@ -246,7 +246,7 @@ def stt_groq(meta, args, stt, cookies):
 
 
 def process_video(meta, args, stt, cleaner, cookies, slides_text):
-    import build_transcript as bt
+    from src.ingest.transcripts import build_transcript as bt
     out_dir = Path(args.out)
     target = out_dir / f"{safe_filename(meta['title'])}.md"
     if target.exists() and not args.force and not args.upgrade_stt:
@@ -266,7 +266,7 @@ def run_groq_backend(args):
         from . import groq_stt
     except ImportError:
         import groq_stt
-    import build_transcript as bt
+    from src.ingest.transcripts import build_transcript as bt
     keys = groq_stt.parse_list(os.environ.get("GROQ_API_KEYS"))
     if not keys:
         sys.exit("Chưa có GROQ_API_KEYS. Tạo key miễn phí ở https://console.groq.com/keys rồi ghi vào .env "
@@ -303,6 +303,7 @@ def run_groq_backend(args):
                  "(hoặc YT_COOKIES_FILE=cookies.txt) trong .env.")
 
     done, failed = [], []
+    interrupted = False
     for n, v in enumerate(videos, 1):
         print(f"\n[{n}/{len(videos)}] {v['title']}")
         try:
@@ -312,12 +313,13 @@ def run_groq_backend(args):
             print(f"  ✘ Lỗi: {e}")
             failed.append(v["title"])
         except KeyboardInterrupt:
+            interrupted = True
             print("\nĐã dừng. Các đoạn đã xong được giữ trong .cache, chạy lại để làm tiếp.")
             break
     print(f"\nXong: {len(done)} file trong {args.out}/" + (f" | Lỗi: {len(failed)}" if failed else ""))
     for f in failed:
         print(f"  ✘ {f}")
-    return 1 if failed else 0
+    return 130 if interrupted else (1 if failed else 0)
 
 
 def parse_args():

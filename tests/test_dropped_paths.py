@@ -245,3 +245,14 @@ def test_menu_23_file_for_directory_uses_parent_after_confirmation(tmp_path, mon
 
     values = common.read_dir_config()
     assert values["ocr_pdfs_input"] == str(dropped_file.parent)
+
+
+def test_resolve_inputs_preserves_relative_nfd_path_with_spaces(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    actual = tmp_path / unicodedata.normalize("NFD", "Đái tháo đường.pdf")
+    actual.write_text("test", encoding="utf-8")
+    nfc_name = unicodedata.normalize("NFC", actual.name)
+    paths, is_default = common.resolve_inputs("cli_input", tmp_path, [nfc_name])
+    assert paths == [actual]
+    assert is_default is False

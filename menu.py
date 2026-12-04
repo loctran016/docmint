@@ -312,13 +312,14 @@ def run(cmd, show=True):
         return 127
 
 
-def exec_uv(*args):
+def exec_uv(*args, pause_on_error=True):
     if not need_uv():
         return 1
     rc = run([UV, "run", "--project", str(common.REPO_ROOT), *args])
     if rc != 0:
         print(f"\n  {RD}Chức năng kết thúc với mã lỗi {rc}.{R}")
-        pause()
+        if pause_on_error:
+            pause()
     return rc
 
 
@@ -553,7 +554,7 @@ def md_ask_input():
     return None if paths is None else paths
 
 
-def md_set_key():
+def md_set_key(*, pause_on_success=True):
     print("  Tạo key miễn phí tại: https://aistudio.google.com/apikey")
     print("  (khi dán key sẽ không hiện ký tự trên màn hình)")
     try:
@@ -589,7 +590,8 @@ def md_set_key():
             else " (.env đã có trong .gitignore)."
         )
     )
-    ask("  Nhấn Enter để tiếp tục... ")
+    if pause_on_success:
+        ask("  Nhấn Enter để tiếp tục... ")
 
 
 def md_set_paid_key():
@@ -1488,7 +1490,7 @@ def main_menu():
         "3": setup_ocr,
         "4": do_ocr,
         "5": md_menu,
-        "6": lambda: exec_uv("src/menus/menu_nguon_gv.py"),
+        "6": lambda: exec_uv("src/menus/menu_nguon_gv.py", pause_on_error=False),
         "7": book_menu,
         "8": lambda: feature_menu("giang"),
         "9": lambda: feature_menu("hoi"),

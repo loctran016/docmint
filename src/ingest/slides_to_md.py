@@ -29,6 +29,7 @@ Kết quả: slides_out/<tên>/<tên>.md (có ảnh, cho Obsidian) và <tên>.no
 """
 import argparse
 import gc
+import io
 import json
 import os
 import re
@@ -118,6 +119,11 @@ class Describer:
                     self.idx += 1
                     attempt = 0
                     continue
+                if "504" in msg or "deadline_exceeded" in low:
+                    print(f"   Model '{model}' hết thời gian phản hồi, thử model kế...")
+                    self.idx += 1
+                    attempt = 0
+                    continue
                 if re.search(r"per[\s_]?day|daily", low):
                     print(f"   Model '{model}' hết quota ngày, thử model kế...")
                     self.idx += 1
@@ -202,8 +208,35 @@ def build_outputs(out_dir, stem, src_name, total, img_style):
         obs.append("\n".join(block_obs) + "\n\n")
         nlm.append("\n".join(block_nlm) + "\n\n")
 
-    (out_dir / f"{stem}.md").write_text("".join(obs), encoding="utf-8")
-    (out_dir / f"{stem}.notebooklm.md").write_text("".join(nlm), encoding="utf-8")
+    for path, text in (
+        (out_dir / f"{stem}.md", "".join(obs)),
+        (out_dir / f"{stem}.notebooklm.md", "".join(nlm)),
+    ):
+        if not path.exists() or path.read_text(encoding="utf-8") != text:
+            path.write_text(text, encoding="utf-8")
+
+
+def _write_slide_cache(path: Path, data: dict) -> None:
+    fd, temporary = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as output:
+            json.dump(data, output, ensure_ascii=False, indent=1)
+        os.replace(temporary, path)
+    finally:
+        Path(temporary).unlink(missing_ok=True)
+
+
+def _store_slide_image(path: Path, img: Image.Image) -> bytes:
+    buffer = io.BytesIO()
+    img.save(buffer, "WEBP", quality=85)
+    data = buffer.getvalue()
+    try:
+        with path.open("xb") as output:
+            output.write(data)
+    except FileExistsError:
+        if path.read_bytes() != data:
+            raise FileExistsError(f"Ảnh slide đã tồn tại và khác nội dung: {path}")
+    return data
 
 
 def _convert_slide(src: Path, out_base: Path, describer: Describer, args) -> None:
@@ -230,46 +263,53 @@ def _convert_slide(src: Path, out_base: Path, describer: Describer, args) -> Non
         except PDFError as exc:
             log_pdf_error(pdf_path, exc)
             raise
-        if notes and len(notes) != total:
-            print(f"Cảnh báo: số ghi chú ({len(notes)}) khác số slide ({total}), bỏ qua ghi chú.")
-            notes = []
+        try:
+            if notes and len(notes) != total:
+                print(f"Cảnh báo: số ghi chú ({len(notes)}) khác số slide ({total}), bỏ qua ghi chú.")
+                notes = []
 
-        zoom = fitz.Matrix(DPI / 72, DPI / 72)
-        for i in range(total):
-            n = i + 1
-            cache_file = cache / f"{n:03d}.json"
-            img_name = f"{slug}-{n:03d}.webp"
-            img_path = out_dir / img_name
+            zoom = fitz.Matrix(DPI / 72, DPI / 72)
+            for i in range(total):
+                n = i + 1
+                cache_file = cache / f"{n:03d}.json"
+                img_name = f"{slug}-{n:03d}.webp"
+                img_path = out_dir / img_name
 
-            if cache_file.exists() and img_path.exists():
-                print(f"[{n}/{total}] đã có, bỏ qua")
-                continue
+                if cache_file.exists():
+                    try:
+                        cached = json.loads(cache_file.read_text(encoding="utf-8"))
+                    except (OSError, json.JSONDecodeError) as exc:
+                        raise RuntimeError(f"Checkpoint slide không đọc được: {cache_file}") from exc
+                    if not isinstance(cached, dict) or cached.get("image") != img_name or not img_path.is_file():
+                        raise RuntimeError(f"Checkpoint slide thiếu ảnh hoặc không hợp lệ: {cache_file}")
+                    print(f"[{n}/{total}] đã có, bỏ qua")
+                    continue
 
-            print(f"[{n}/{total}] đang xử lý...")
-            page = doc[i]
-            hint_text = page.get_text().strip()
-            pix = page.get_pixmap(matrix=zoom, alpha=False)
-            img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
-            img.save(img_path, "WEBP", quality=85)
-            img_bytes = img_path.read_bytes()
-            del pix, img
+                print(f"[{n}/{total}] đang xử lý...")
+                page = doc[i]
+                hint_text = page.get_text().strip()
+                pix = page.get_pixmap(matrix=zoom, alpha=False)
+                img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+                img_bytes = _store_slide_image(img_path, img)
+                del pix, img
 
-            hint = ""
-            if hint_text:
-                hint = (
-                    "\n\nText layer trích từ file gốc (có thể thiếu hoặc sai thứ tự, "
-                    "chỉ dùng để đối chiếu chính tả):\n" + hint_text[:3000]
-                )
+                hint = ""
+                if hint_text:
+                    hint = (
+                        "\n\nText layer trích từ file gốc (có thể thiếu hoặc sai thứ tự, "
+                        "chỉ dùng để đối chiếu chính tả):\n" + hint_text[:3000]
+                    )
 
-            data = describer.describe(img_bytes, hint)
-            data["image"] = img_name
-            data["notes"] = notes[i] if notes else ""
-            cache_file.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+                data = describer.describe(img_bytes, hint)
+                data["image"] = img_name
+                data["notes"] = notes[i] if notes else ""
+                _write_slide_cache(cache_file, data)
 
-            gc.collect()
-            time.sleep(args.delay)
+                gc.collect()
+                time.sleep(args.delay)
 
-        doc.close()
+        finally:
+            doc_ctx.__exit__(None, None, None)
 
     build_outputs(out_dir, stem, src.name, total, args.img_style)
     print(f"\nXong! Thư mục: {out_dir}")

@@ -24,7 +24,9 @@ Menu phụ: nguồn giảng viên (transcript, slide), tải nguồn lên notebo
 Dùng lại các hàm vẽ khung/chạy lệnh của menu.py (phải nằm cùng thư mục).
 Muốn gắn vào menu chính: xem mục "Gắn vào menu.py" trong README_nguon_gv.md.
 """
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -35,6 +37,7 @@ if str(ROOT_DIR) not in sys.path:
 import menu as m
 from src.core import common
 from src.core.prompts import render_prompt
+from src.core.quality_check import slugify_vi
 
 
 def has_key():
@@ -49,6 +52,17 @@ def choose(title, options):
         print(f"    [{k}] {label}")
     ch = m.ask("  Chọn: ")
     return options[ch][1] if ch in options else None
+
+
+def _exec_uv(*args):
+    return m.exec_uv(*args, pause_on_error=False)
+
+
+def _lesson_label(value):
+    label = unicodedata.normalize("NFC", value.strip())
+    if re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", label):
+        return label.replace("-", " ").title()
+    return label
 
 
 def pick_mode():
@@ -103,21 +117,19 @@ def do_transcript():
             return
         audio = str(audio_paths[0])
         lang = m.ask("  Ngôn ngữ (vi / en) [vi]: ") or "vi"
-        out = m.ask("  Thư mục kết quả [transcript_out]: ") or "transcript_out"
+        out = m.ask("  Thư mục kết quả [workspace/transcripts]: ") or str(common.TRANSCRIPTS_DIR)
         title = m.ask("  Tiêu đề (Enter = tên file): ")
         if not m.has_groq_key():
             print(
                 f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15]."
             )
-            m.pause()
             return
         args = ["--audio", audio, "--lang", lang, "--out", out]
         if title:
             args += ["--title", title]
         if yes("Chép lại audio, bỏ cache cũ?"):
             args.append("--upgrade-stt")
-        m.exec_uv("src/ingest/transcripts/get_medical_transcript.py", *args)
-        m.pause()
+        _exec_uv("src/ingest/transcripts/get_medical_transcript.py", *args)
         return
 
     print("  Link playlist cũng được.\n")
@@ -132,7 +144,6 @@ def do_transcript():
         print(
             f"  {m.RD}Chưa có GROQ_API_KEYS.{m.R} Đặt trong .env hoặc menu chính [5] → [15]."
         )
-        m.pause()
         return
     else:
         slide_paths = common.prompt_dropped_paths(
@@ -143,13 +154,12 @@ def do_transcript():
             "bỏ qua",
         )
         if slide_paths == []:
-            m.pause()
             return
         if slide_paths:
             extra += ["--slides", str(slide_paths[0])]
         if yes("Chép lại audio, bỏ cache cũ?"):
             extra.append("--upgrade-stt")
-    m.exec_uv(
+    _exec_uv(
         "src/ingest/transcripts/get_medical_transcript.py",
         "--url",
         url,
@@ -157,35 +167,43 @@ def do_transcript():
         lang,
         *extra,
     )
-    m.pause()
 
 
 def do_slides():
     m.clear()
     print(f"{m.B}== Slide → Markdown (Gemini) =={m.R}")
     if not need_key():
-        m.pause()
         return
     paths = common.prompt_dropped_paths(
-        "  Chọn file slide (.pptx / .ppt / .pdf):",
-        "file",
+        "  Chọn file hoặc thư mục slide (.pptx / .ppt / .pdf):",
+        "any",
         [".pptx", ".ppt", ".pdf"],
         False,
         "hủy",
     )
     if not paths:
         return
-    m.exec_uv(
-        "src/ingest/slides_to_md.py", str(paths[0]), "-o", str(common.SLIDES_OUT_DIR)
+    output_paths = common.prompt_dropped_paths(
+        "  Chọn thư mục kết quả để tiếp tục checkpoint:",
+        "dir",
+        None,
+        False,
+        common.SLIDES_OUT_DIR,
     )
-    m.pause()
+    if output_paths == []:
+        return
+    output_dir = output_paths[0] if output_paths else common.SLIDES_OUT_DIR
+    model = m.ask("  Model Gemini (Enter = cấu hình mặc định): ")
+    args = ["src/ingest/slides_to_md.py", str(paths[0]), "-o", str(output_dir)]
+    if model:
+        args.extend(["--model", model])
+    _exec_uv(*args)
 
 
 def do_upload():
     m.clear()
     print(f"{m.B}== Tải nguồn .md lên notebook =={m.R}")
     if not m.need_uv() or not m.need_id():
-        m.pause()
         return
     prefix = choose(
         "Loại nguồn (quyết định tiền tố tên):",
@@ -219,15 +237,13 @@ def do_upload():
     dry = yes("Chỉ xem kế hoạch, chưa tải lên (--dry-run)?", default=True)
     if dry:
         args.append("--dry-run")
-    m.exec_uv(*args)
-    m.pause()
+    _exec_uv(*args)
 
 
 def do_batch():
     m.clear()
     print(f"{m.B}== Giảng bài hàng loạt theo nguồn =={m.R}")
     if not m.need_uv() or not m.need_id():
-        m.pause()
         return
     mode = pick_mode()
     if not mode:
@@ -242,35 +258,35 @@ def do_batch():
         extra += ["--obsidian", "--book", m.S["book"]]
     if yes("XOÁ lịch sử chat trước mỗi bài (không khôi phục được)?"):
         extra.append("--new-each")
-    m.exec_uv("src/notebook/giang_hang_loat.py", mode, *extra)
-    m.pause()
+    _exec_uv("src/notebook/giang_hang_loat.py", mode, *extra)
 
 
 def do_ask():
     m.clear()
     print(f"{m.B}== Hỏi một bài =={m.R}")
     if not m.need_uv() or not m.need_id():
-        m.pause()
         return
-    lesson = m.ask("  Tên bài (Enter để hủy): ")
+    lesson = _lesson_label(m.ask("  Tên bài (Enter để hủy): "))
     if not lesson:
         return
     mode = pick_mode()
     if not mode:
         return
-    out = m.out_root() / "hoi_nguon" / f"{common.safe_filename(lesson)} ({mode}).md"
-    m.exec_uv("src/notebook/ask_notebook.py", mode, lesson, "-o", str(out))
-    print(f"\n  File: {out}")
-    m.pause()
+    out = m.out_root() / "hoi_nguon" / f"{slugify_vi(lesson, fallback='bai-hoc')} ({mode}).md"
+    if out.exists():
+        print(f"  File đã tồn tại, giữ nguyên: {out}")
+        return
+    rc = _exec_uv("src/notebook/ask_notebook.py", mode, lesson, "-o", str(out))
+    if rc == 0:
+        print(f"\n  File: {out}")
 
 
 def do_check_note():
     m.clear()
     print(f"{m.B}== Kiểm tra note của tôi so với nguồn =={m.R}")
     if not m.need_uv() or not m.need_id():
-        m.pause()
         return
-    lesson = m.ask("  Tên bài (Enter để hủy): ")
+    lesson = _lesson_label(m.ask("  Tên bài (Enter để hủy): "))
     if not lesson:
         return
     paths = common.prompt_dropped_paths(
@@ -286,26 +302,28 @@ def do_check_note():
     out = (
         m.out_root()
         / "hoi_nguon"
-        / f"{common.safe_filename(lesson)} (kiem tra note).md"
+        / f"{slugify_vi(lesson, fallback='bai-hoc')} (kiem tra note).md"
     )
-    m.exec_uv(
+    if out.exists():
+        print(f"  File đã tồn tại, giữ nguyên: {out}")
+        return
+    rc = _exec_uv(
         "src/notebook/ask_notebook.py",
         "kiemtra_note",
         lesson,
         "--note",
-        note,
+        str(note),
         "-o",
         str(out),
     )
-    print(f"\n  File: {out}")
-    m.pause()
+    if rc == 0:
+        print(f"\n  File: {out}")
 
 
 def do_artifacts():
     m.clear()
     print(f"{m.B}== Quiz / flashcards / mindmap / infographic theo nguồn =={m.R}")
     if not m.need_uv() or not m.need_id():
-        m.pause()
         return
     kind = choose(
         "Loại cần tạo:",
@@ -324,8 +342,7 @@ def do_artifacts():
     mode = pick_mode()
     if not mode:
         return
-    m.exec_uv("src/notebook/generate_artifacts.py", kind, lesson, "--source", mode)
-    m.pause()
+    _exec_uv("src/notebook/generate_artifacts.py", kind, lesson, "--source", mode)
 
 
 def do_anki():
@@ -349,7 +366,6 @@ def do_anki():
     print("\n  === BẮT ĐẦU PROMPT ===\n")
     print(render_prompt("anki_skill"))
     print("\n  === KẾT THÚC PROMPT ===")
-    m.pause()
 
 
 # ------------------------------------------------------------------ menu
@@ -378,34 +394,27 @@ def main_menu():
             ],
         )
         ch = m.ask("  Nhập lựa chọn của bạn [0-10] : ").lower()
-        if ch == "1":
-            do_transcript()
-        elif ch == "2":
-            do_slides()
-        elif ch == "3":
-            do_upload()
-        elif ch == "4":
-            do_anki()
-        elif ch == "5":
-            do_batch()
-        elif ch == "6":
-            do_ask()
-        elif ch == "7":
-            do_check_note()
-        elif ch == "8":
-            do_artifacts()
-        elif ch == "9":
-            if hasattr(m, "md_set_key"):
-                m.md_set_key()
-            else:
-                print(
-                    "  menu.py của bạn chưa có mục đặt key; tạo file .env với dòng GEMINI_API_KEY=..."
-                )
-                m.pause()
-        elif ch == "10":
-            m.open_folder(m.out_root())
-        elif ch in ("0", "q"):
+        handlers = {
+            "1": do_transcript,
+            "2": do_slides,
+            "3": do_upload,
+            "4": do_anki,
+            "5": do_batch,
+            "6": do_ask,
+            "7": do_check_note,
+            "8": do_artifacts,
+            "9": lambda: m.md_set_key(pause_on_success=False),
+            "10": lambda: m.open_folder(m.out_root()),
+        }
+        if ch in ("0", "q"):
             return
+        if ch in handlers:
+            try:
+                handlers[ch]()
+            except Exception as exc:
+                print(f"\n  {m.RD}Chức năng gặp lỗi: {type(exc).__name__}: {exc}{m.R}")
+            finally:
+                common.wait_for_menu()
 
 
 if __name__ == "__main__":
