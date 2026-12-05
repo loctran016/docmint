@@ -5,6 +5,7 @@ import unicodedata
 from pathlib import Path
 
 import pytest
+from rich.console import Console
 
 from src.core import common
 
@@ -56,6 +57,112 @@ def test_parse_removes_empty_and_duplicate_paths():
     assert common.parse_dropped_paths(" \n\t ") == []
 
 
+def test_to_wsl_path_converts_windows_relative_separators():
+    assert common.to_wsl_path(r"workspace\de_thi") == Path("workspace/de_thi")
+
+
+def test_parse_mixed_windows_and_posix_paths_keeps_each_path_separate():
+    raw = r"C:\Users\a b\x.pdf /home/loc/y.pdf"
+
+    assert common.parse_dropped_paths(raw) == [
+        _expected_windows_path(r"C:\Users\a b\x.pdf"),
+        Path("/home/loc/y.pdf"),
+    ]
+
+
+def test_parse_absolute_valid_then_relative_missing_path(tmp_path, monkeypatch):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    absolute = tmp_path / "absolute valid.pdf"
+    absolute.touch()
+
+    assert common.parse_dropped_paths(f"{absolute} relative-missing.pdf") == [
+        absolute,
+        Path("relative-missing.pdf"),
+    ]
+
+
+def test_parse_absolute_valid_then_home_relative_missing_path(tmp_path, monkeypatch):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    absolute = tmp_path / "absolute valid.pdf"
+    absolute.touch()
+
+    assert common.parse_dropped_paths(f"{absolute} ~/missing.pdf") == [
+        absolute,
+        Path.home() / "missing.pdf",
+    ]
+
+
+def test_parse_absolute_existing_folder_then_relative_missing_path(tmp_path, monkeypatch):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    folder = tmp_path / "absolute existing folder"
+    folder.mkdir()
+
+    assert common.parse_dropped_paths(f"{folder} relative-missing.pdf") == [
+        folder,
+        Path("relative-missing.pdf"),
+    ]
+
+
+def test_parse_relative_shell_escaped_space(tmp_path, monkeypatch):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    source = tmp_path / "relative folder" / "input file.pdf"
+    source.parent.mkdir()
+    source.touch()
+
+    assert common.parse_dropped_paths(r"relative\ folder/input\ file.pdf") == [source]
+
+
+def test_parse_preserves_existing_absolute_unquoted_path_with_spaces(tmp_path):
+    source = tmp_path / "absolute folder" / "valid exam.pdf"
+    source.parent.mkdir()
+    source.touch()
+
+    assert common.parse_dropped_paths(str(source)) == [source]
+
+
+def test_parse_preserves_existing_absolute_folder_with_spaces(tmp_path):
+    folder = tmp_path / "absolute folder with spaces"
+    folder.mkdir()
+
+    assert common.parse_dropped_paths(str(folder)) == [folder]
+
+
+def test_parse_keeps_original_order_for_mixed_quoted_and_unquoted_paths(tmp_path):
+    first = tmp_path / "first path.pdf"
+    second = tmp_path / "second.pdf"
+    third = tmp_path / "third path.pdf"
+    for path in (first, second, third):
+        path.write_text("pdf", encoding="utf-8")
+
+    raw = f'"{first}" {second} "{third}"'
+
+    assert common.parse_dropped_paths(raw) == [first, second, third]
+
+
+@pytest.mark.parametrize(
+    ("uri", "expected"),
+    [
+        ("file://wsl.localhost/Ubuntu/home/loc/a%20b.pdf", Path("/home/loc/a b.pdf")),
+        ("file://localhost/home/loc/a%20b.pdf", Path("/home/loc/a b.pdf")),
+    ],
+)
+def test_file_uri_host_forms(uri, expected):
+    assert common.to_wsl_path(uri) == expected
+
+
+def test_parse_uses_existing_whole_relative_or_absolute_path_before_splitting(tmp_path, monkeypatch):
+    root = tmp_path / "repo"
+    relative_folder = root / "New Folder"
+    relative_folder.mkdir(parents=True)
+    absolute_file = tmp_path / "absolute folder" / "exam.pdf"
+    absolute_file.parent.mkdir()
+    absolute_file.write_text("pdf", encoding="utf-8")
+    monkeypatch.setattr(common, "ROOT_DIR", root)
+
+    assert common.parse_dropped_paths("New Folder") == [relative_folder.resolve()]
+    assert common.parse_dropped_paths(str(absolute_file)) == [absolute_file.resolve()]
+
+
 def test_validate_paths_matches_nfc_input_to_nfd_file(tmp_path):
     nfd_name = unicodedata.normalize("NFD", "Đái tháo đường.pdf")
     actual = tmp_path / nfd_name
@@ -88,6 +195,7 @@ def test_validate_paths_reports_missing_wrong_kind_and_extension(tmp_path):
         "Sai đuôi file (chỉ nhận .pdf)",
         "Đường dẫn không tồn tại",
     ]
+    assert all(Path(path).is_absolute() for path, _ in rejected)
 
 
 def test_prompt_dropped_paths_valid_file_and_rejected_extension(monkeypatch, tmp_path):
@@ -95,7 +203,7 @@ def test_prompt_dropped_paths_valid_file_and_rejected_extension(monkeypatch, tmp
     txt = tmp_path / "b.txt"
     pdf.write_text("pdf", encoding="utf-8")
     txt.write_text("txt", encoding="utf-8")
-    answers = iter([f'"{pdf}" "{txt}"', "y"])
+    answers = iter([f'"{pdf}" "{txt}"', ""])
     monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
 
     result = common.prompt_dropped_paths(
@@ -113,12 +221,13 @@ def test_prompt_enter_returns_default_marker(monkeypatch, tmp_path):
     ) is None
 
 
-def test_prompt_accepts_multiple_files(monkeypatch, tmp_path):
+def test_prompt_accumulates_paths_until_enter_and_deduplicates(monkeypatch, tmp_path):
     first = tmp_path / "a one.pdf"
     second = tmp_path / "b.pdf"
     first.write_text("first", encoding="utf-8")
     second.write_text("second", encoding="utf-8")
-    monkeypatch.setattr(builtins, "input", lambda prompt="": f'"{first}" "{second}"')
+    answers = iter([f'"{first}"', f'"{second}" "{first}"', ""])
+    monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
 
     result = common.prompt_dropped_paths(
         "Nhiều file", "file", [".pdf"], True, tmp_path
@@ -134,7 +243,7 @@ def test_prompt_file_and_directory_cases(monkeypatch, tmp_path):
     pdf.write_text("pdf", encoding="utf-8")
     folder.mkdir()
     bad_file.write_text("txt", encoding="utf-8")
-    answers = iter([str(pdf), str(folder), str(bad_file), "y", ""])
+    answers = iter([str(pdf), "", str(folder), "", str(bad_file), "", ""])
     monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
 
     single = common.prompt_dropped_paths("File", "file", [".pdf"], False, tmp_path)
@@ -146,6 +255,78 @@ def test_prompt_file_and_directory_cases(monkeypatch, tmp_path):
     assert directory == [folder]
     assert invalid == []
     assert default is None
+
+
+def test_prompt_mixed_valid_invalid_drops_invalid_without_confirmation(monkeypatch, tmp_path):
+    pdf = tmp_path / "a [1].pdf"
+    pdf.write_text("pdf", encoding="utf-8")
+    answers = iter([f'"{pdf}" {tmp_path / "missing.pdf"}', ""])
+    monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
+
+    result = common.prompt_dropped_paths("Chọn PDF", "file", ["pdf"], True, tmp_path)
+
+    assert result == [pdf]
+
+
+def test_prompt_mixed_absolute_valid_and_relative_missing_auto_drops(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    pdf = tmp_path / "absolute valid.pdf"
+    pdf.touch()
+    answers = iter([f"{pdf} relative-missing.pdf", ""])
+    monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
+
+    result = common.prompt_dropped_paths("Chọn PDF", "file", ["pdf"], True, tmp_path)
+
+    assert result == [pdf]
+
+
+def test_prompt_keeps_valid_folder_and_drops_relative_missing_file(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    folder = tmp_path / "absolute existing folder"
+    folder.mkdir()
+    answers = iter([f"{folder} relative-missing.pdf", ""])
+    monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
+
+    result = common.prompt_dropped_paths("Chọn đề", "any", ["pdf"], True, tmp_path)
+
+    assert result == [folder]
+
+
+def test_prompt_all_invalid_returns_empty_after_enter(monkeypatch, tmp_path):
+    answers = iter([str(tmp_path / "missing.pdf"), ""])
+    monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
+
+    assert common.prompt_dropped_paths("Chọn PDF", "file", ["pdf"], True, tmp_path) == []
+
+
+def test_prompt_prints_absolute_path_for_rejected_relative_input(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+    answers = iter([r"missing\a.pdf", ""])
+    monkeypatch.setattr(builtins, "input", lambda prompt="": next(answers))
+    from src.core import ui
+
+    with ui.console.capture() as capture:
+        result = common.prompt_dropped_paths("Chọn PDF", "file", ["pdf"], True, tmp_path)
+
+    assert result == []
+    output = capture.get()
+    assert "✘ " in output
+    assert str(tmp_path / "missing" / "a.pdf") in output
+    assert "(File not founded)" in output
+
+
+def test_path_result_keeps_long_path_unwrapped_at_narrow_console(monkeypatch):
+    from src.core import ui
+
+    narrow_console = Console(width=12, theme=ui.THEME, highlight=False)
+    monkeypatch.setattr(ui, "console", narrow_console)
+    long_path = "/tmp/a folder with a long name/[question].pdf"
+
+    with narrow_console.capture() as capture:
+        ui.path_result(long_path, valid=False, detail="File not founded")
+
+    output = capture.get()
+    assert f"✘ {long_path}  (File not founded)" in output
 
 
 def test_resolve_inputs_reads_pipe_separated_paths(tmp_path, monkeypatch):
@@ -214,7 +395,7 @@ def test_menu_23_accepts_dropped_input_with_fake_stdin(tmp_path, monkeypatch):
     monkeypatch.setattr(
         sys,
         "stdin",
-        io.StringIO(f'2\n"{dropped_dir}"\n\n0\n'),
+        io.StringIO(f'2\n"{dropped_dir}"\n\n\n0\n'),
     )
 
     menu.dir_menu()
@@ -238,7 +419,7 @@ def test_menu_23_file_for_directory_uses_parent_after_confirmation(tmp_path, mon
     monkeypatch.setattr(
         sys,
         "stdin",
-        io.StringIO(f'1\n"{dropped_file}"\ny\n\n0\n'),
+        io.StringIO(f'1\n"{dropped_file}"\n\ny\n\n0\n'),
     )
 
     menu.dir_menu()
@@ -255,4 +436,27 @@ def test_resolve_inputs_preserves_relative_nfd_path_with_spaces(tmp_path, monkey
     nfc_name = unicodedata.normalize("NFC", actual.name)
     paths, is_default = common.resolve_inputs("cli_input", tmp_path, [nfc_name])
     assert paths == [actual]
+    assert is_default is False
+
+
+def test_resolve_inputs_resolves_relative_paths_from_root_and_deduplicates(tmp_path, monkeypatch):
+    root = tmp_path / "repo"
+    (root / "New Folder").mkdir(parents=True)
+    monkeypatch.setattr(common, "ROOT_DIR", root)
+    monkeypatch.chdir(tmp_path)
+
+    paths, is_default = common.resolve_inputs(
+        "cli_input", root, [r"New Folder\de_thi", "New Folder/de_thi"]
+    )
+
+    assert paths == [(root / "New Folder" / "de_thi").resolve()]
+    assert is_default is False
+
+
+def test_resolve_dir_converts_windows_relative_path_without_backslash_name(tmp_path, monkeypatch):
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+
+    path, is_default = common.resolve_dir("output", tmp_path, r"output\ket_qua")
+
+    assert path == (tmp_path / "output" / "ket_qua").resolve()
     assert is_default is False

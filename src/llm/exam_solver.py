@@ -1666,6 +1666,108 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def _can_prompt_for_input() -> bool:
+    return bool(
+        getattr(sys.stdin, "isatty", lambda: False)()
+        and getattr(sys.stdout, "isatty", lambda: False)()
+        and not os.getenv("CI")
+    )
+
+
+def _validate_exam_inputs(paths: list[Path], supported: tuple[str, ...]) -> list[Path]:
+    from src.core import ui
+
+    valid_paths: list[Path] = []
+    use_spinner = _can_prompt_for_input() and len(paths) <= 3
+    for path in paths:
+        if use_spinner:
+            with ui.path_status(f"Đang kiểm tra {path}"):
+                time.sleep(0.15)
+                valid, rejected = common.validate_paths([path], kind="any", exts=supported)
+        else:
+            valid, rejected = common.validate_paths([path], kind="any", exts=supported)
+        if valid:
+            ui.path_result(valid[0], valid=True)
+            valid_paths.append(valid[0])
+        else:
+            path_text, reason = rejected[0] if rejected else (str(path), "Đường dẫn không hợp lệ")
+            ui.path_result(
+                path_text,
+                valid=False,
+                detail="File not founded" if reason == "Đường dẫn không tồn tại" else reason,
+            )
+    return valid_paths
+
+
+def _resolve_exam_inputs(cli_values) -> tuple[list[Path], bool]:
+    supported = (".pdf", ".md", ".txt", ".docx")
+    defaults, default_is_default = common.resolve_inputs(
+        "giai_de_input", DEFAULT_INPUT, None
+    )
+    prompted_selection = False
+    if cli_values is None and _can_prompt_for_input():
+        selected = common.prompt_dropped_paths(
+            "Chọn file hoặc thư mục đề thi:",
+            "any",
+            supported,
+            True,
+            " | ".join(map(str, defaults)),
+        )
+        if selected is None:
+            paths, in_default = defaults, default_is_default
+        elif not selected:
+            print("Không có đường dẫn hợp lệ được chọn; dừng trước khi xử lý.")
+            raise SystemExit(1)
+        else:
+            paths, in_default = selected, False
+            prompted_selection = True
+    else:
+        paths, in_default = common.resolve_inputs(
+            "giai_de_input", DEFAULT_INPUT, cli_values
+        )
+
+    if not paths:
+        print("Không có đường dẫn input được cấu hình cho đề thi.")
+        print(f"Hãy chọn thư mục hoặc thêm giai_de_input trong config/dir.txt (mặc định: {DEFAULT_INPUT.resolve()}).")
+        raise SystemExit(1)
+    validated = paths if prompted_selection else _validate_exam_inputs(paths, supported)
+    if not validated:
+        print("Không có đường dẫn input hợp lệ; dừng trước khi xử lý.")
+        print(f"Hãy kiểm tra đường dẫn trong config/dir.txt hoặc chọn lại; mặc định: {DEFAULT_INPUT.resolve()}.")
+        raise SystemExit(1)
+    return validated, in_default
+
+
+def _scan_exam_inputs(input_paths: list[Path], supported: tuple[str, ...]) -> list[Path]:
+    found: list[Path] = []
+    seen: set[str] = set()
+    for input_path in input_paths:
+        if input_path.is_file():
+            candidates = [input_path]
+        else:
+            files = sorted(
+                (path for path in input_path.rglob("*") if path.is_file()),
+                key=lambda path: str(path).casefold(),
+            )
+            if not files:
+                print(f"Thư mục rỗng: {input_path}")
+            else:
+                print(f"Các file tìm thấy trong thư mục {input_path}:")
+                for path in files:
+                    print(f"  - {path}")
+            candidates = [path for path in files if path.suffix.lower() in supported]
+            if files and not candidates:
+                print(f"Thư mục có file nhưng không có định dạng được hỗ trợ: {input_path}")
+        for path in candidates:
+            if path.suffix.lower() not in supported:
+                continue
+            identity = os.path.normcase(os.path.normpath(str(path.resolve())))
+            if identity not in seen:
+                seen.add(identity)
+                found.append(path)
+    return sorted(found, key=lambda path: str(path).casefold())
+
+
 async def _main_async() -> None:
     for stream in (sys.stdin, sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
@@ -1676,9 +1778,8 @@ async def _main_async() -> None:
         os.environ["DEEPSEEK_giai_de"] = "true"
     _configure_deepseek()
     args.subject = _fix_surrogates(args.subject)
-    input_paths, in_default = common.resolve_inputs(
-        "giai_de_input", DEFAULT_INPUT, args.input_path
-    )
+    supported = (".pdf", ".md", ".txt", ".docx")
+    input_paths, in_default = _resolve_exam_inputs(args.input_path)
     out_dir, out_default = common.resolve_dir(
         "giai_de_output", DEFAULT_OUTPUT, str(args.out) if args.out else None
     )
@@ -1686,28 +1787,10 @@ async def _main_async() -> None:
         ("giai_de_input", in_default, ", ".join(map(str, input_paths))),
         ("giai_de_output", out_default, out_dir),
     ])
-    supported = (".pdf", ".md", ".txt", ".docx")
-    found = []
-    seen = set()
-    for input_path in input_paths:
-        if input_path.is_file():
-            candidates = [input_path] if input_path.suffix.lower() in supported else []
-        elif input_path.is_dir():
-            candidates = (
-                path for path in input_path.rglob("*")
-                if path.is_file() and path.suffix.lower() in supported
-            )
-        else:
-            candidates = []
-        for path in candidates:
-            identity = os.path.normcase(os.path.abspath(path))
-            if identity not in seen:
-                seen.add(identity)
-                found.append(path)
-    found.sort(key=lambda path: str(path).lower())
+    found = _scan_exam_inputs(input_paths, supported)
     if not found:
-        print(f"Chưa có file đề thi (.pdf, .md, .txt, .docx) trong: {', '.join(map(str, input_paths))}")
-        print(f"Hãy bỏ file đề thi vào thư mục: {DEFAULT_INPUT.resolve()}")
+        print(f"Không tìm thấy file đề thi được hỗ trợ trong: {', '.join(map(str, input_paths))}")
+        print(f"Hãy đặt file .pdf, .md, .txt hoặc .docx trong thư mục trên; mặc định: {DEFAULT_INPUT.resolve()}.")
         legacy_dir = ROOT_DIR / "de_thi"
         if legacy_dir.is_dir():
             print(f"Phát hiện thư mục đề thi cũ còn sót: {legacy_dir.resolve()}")

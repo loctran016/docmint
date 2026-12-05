@@ -7,6 +7,7 @@ import pytest
 
 from src.core import common
 from src.llm import exam_solver
+from src.llm import exam_preprocessor
 from src.llm.exam_preprocessor import (
     QuestionItem,
     configure_formula_mode,
@@ -514,6 +515,7 @@ def test_main_runs_each_pdf_before_preprocessing_the_next(tmp_path, monkeypatch)
     for path in pdfs:
         path.touch()
     events = []
+    notebook_log_calls = []
 
     monkeypatch.setattr(
         exam_solver,
@@ -534,13 +536,20 @@ def test_main_runs_each_pdf_before_preprocessing_the_next(tmp_path, monkeypatch)
     )
     monkeypatch.setattr(exam_solver, "_load_dotenv_best_effort", lambda: None)
     monkeypatch.setattr(exam_solver, "_configure_deepseek", lambda: False)
+
+    async def mock_log_active_notebook():
+        notebook_log_calls.append("called")
+
+    monkeypatch.setattr(common, "log_active_notebook", mock_log_active_notebook)
+    monkeypatch.setattr(
+        common,
+        "resolve_inputs",
+        lambda name, default, values: ([input_dir], False),
+    )
     monkeypatch.setattr(
         common,
         "resolve_dir",
-        lambda name, default, override=None: (
-            (input_dir if name == "giai_de_input" else tmp_path / "output"),
-            False,
-        ),
+        lambda name, default, override=None: (tmp_path / "output", False),
     )
     monkeypatch.setattr(common, "announce_default_dirs", lambda *args: None)
     monkeypatch.setattr(exam_solver, "detect_subject_slug", lambda path: "test")
@@ -574,6 +583,78 @@ def test_main_runs_each_pdf_before_preprocessing_the_next(tmp_path, monkeypatch)
         ("pipeline-start", "second.pdf"),
         ("pipeline-done", "second.pdf"),
     ]
+    assert notebook_log_calls == ["called"]
+
+
+def test_solver_tty_prompt_uses_effective_configured_default(tmp_path, monkeypatch):
+    input_dir = tmp_path / "configured exams"
+    input_dir.mkdir()
+    config_dir = tmp_path / "config"
+    monkeypatch.setattr(common, "DIR_CONFIG_FILE", config_dir / "dir.txt")
+    common.write_dir_config("giai_de_input", str(input_dir))
+    prompt_calls = []
+
+    monkeypatch.setattr(exam_solver, "_can_prompt_for_input", lambda: True)
+    monkeypatch.setattr(
+        common,
+        "prompt_dropped_paths",
+        lambda *args: prompt_calls.append(args) or None,
+    )
+
+    paths, is_default = exam_solver._resolve_exam_inputs(None)
+
+    assert paths == [input_dir]
+    assert is_default is False
+    assert str(input_dir) in prompt_calls[0][-1]
+
+
+def test_solver_explicit_inputs_drop_missing_and_scan_case_insensitive_pdf(tmp_path, monkeypatch):
+    input_dir = tmp_path / "first folder"
+    input_dir.mkdir()
+    pdf = input_dir / "exam.PDF"
+    pdf.touch()
+    missing = tmp_path / "missing folder"
+    monkeypatch.setattr(exam_solver, "_can_prompt_for_input", lambda: False)
+    monkeypatch.setattr(
+        common,
+        "prompt_dropped_paths",
+        lambda *args: pytest.fail("explicit --in must not prompt"),
+    )
+
+    paths, is_default = exam_solver._resolve_exam_inputs([input_dir, missing])
+    found = exam_solver._scan_exam_inputs(paths, (".pdf", ".md", ".txt", ".docx"))
+
+    assert paths == [input_dir.resolve()]
+    assert is_default is False
+    assert found == [pdf]
+
+
+def test_solver_folder_scan_reports_empty_and_unsupported_directories(tmp_path, capsys):
+    empty = tmp_path / "empty"
+    unsupported = tmp_path / "unsupported"
+    empty.mkdir()
+    unsupported.mkdir()
+    (unsupported / "notes.bin").touch()
+
+    assert exam_solver._scan_exam_inputs([empty, unsupported], (".pdf", ".md")) == []
+    output = capsys.readouterr().out
+    assert f"Thư mục rỗng: {empty}" in output
+    assert f"Thư mục có file nhưng không có định dạng được hỗ trợ: {unsupported}" in output
+
+
+def test_exam_input_prompt_is_disabled_for_ci_tty(monkeypatch):
+    class TTY:
+        @staticmethod
+        def isatty():
+            return True
+
+    fake_sys = types.SimpleNamespace(stdin=TTY(), stdout=TTY())
+    monkeypatch.setattr(exam_solver, "sys", fake_sys)
+    monkeypatch.setattr(exam_preprocessor, "sys", fake_sys)
+    monkeypatch.setenv("CI", "true")
+
+    assert exam_solver._can_prompt_for_input() is False
+    assert exam_preprocessor._can_prompt_for_input() is False
 
 
 def test_llm_router_uses_deepseek_before_gemini(monkeypatch):

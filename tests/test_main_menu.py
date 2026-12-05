@@ -77,6 +77,98 @@ def test_main_menu_full_moves_developing_items_to_highest_numbers(monkeypatch):
     ]
 
 
+def _set_dir_config(monkeypatch, tmp_path, key, value):
+    config_file = tmp_path / "config" / "dir.txt"
+    monkeypatch.setattr(menu.common, "DIR_CONFIG_FILE", config_file)
+    menu.common.write_dir_config(key, str(value))
+    return config_file
+
+
+def test_run_exam_solver_uses_configured_default_and_passes_in(monkeypatch, tmp_path):
+    exam_dir = tmp_path / "configured exams"
+    exam_dir.mkdir()
+    _set_dir_config(monkeypatch, tmp_path, "giai_de_input", exam_dir)
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu, "_can_prompt_for_exam_input", lambda: True)
+    sleep_calls = []
+    monkeypatch.setattr(menu.time, "sleep", lambda duration: sleep_calls.append(duration))
+    prompt_calls = []
+    monkeypatch.setattr(
+        menu.common,
+        "prompt_dropped_paths",
+        lambda *args: prompt_calls.append(args) or None,
+    )
+    calls = []
+    monkeypatch.setattr(menu, "exec_uv", lambda *args: calls.append(args) or 0)
+
+    assert menu.run_exam_solver() == 0
+    assert str(exam_dir) in prompt_calls[0][-1]
+    assert calls == [("-m", "src.llm.exam_solver", "--in", str(exam_dir))]
+    assert sleep_calls == [0.15]
+
+
+def test_run_exam_solver_passes_selected_paths_and_stops_on_all_invalid(monkeypatch, tmp_path):
+    first = tmp_path / "first exams"
+    second = tmp_path / "second exams"
+    first.mkdir()
+    second.mkdir()
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu, "_can_prompt_for_exam_input", lambda: True)
+    monkeypatch.setattr(menu.common, "resolve_inputs", lambda *args: ([tmp_path / "default"], True))
+    selected = iter([[first, second], []])
+    monkeypatch.setattr(menu.common, "prompt_dropped_paths", lambda *args: next(selected))
+    calls = []
+    monkeypatch.setattr(menu, "exec_uv", lambda *args: calls.append(args) or 0)
+
+    assert menu.run_exam_solver() == 0
+    assert calls.pop() == (
+        "-m", "src.llm.exam_solver", "--in", str(first), str(second)
+    )
+    assert menu.run_exam_solver() == 1
+    assert calls == []
+
+
+def test_run_exam_solver_missing_default_does_not_create_workspace_path(monkeypatch, tmp_path):
+    missing = tmp_path / "missing exams"
+    _set_dir_config(monkeypatch, tmp_path, "giai_de_input", missing)
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu, "_can_prompt_for_exam_input", lambda: False)
+    run = []
+    monkeypatch.setattr(menu, "exec_uv", lambda *args: run.append(args) or 0)
+
+    assert menu.run_exam_solver() == 1
+    assert run == []
+    assert not missing.exists()
+
+
+def test_dir_menu_invalid_input_keeps_existing_config(monkeypatch, tmp_path):
+    _set_dir_config(monkeypatch, tmp_path, "giai_de_input", tmp_path / "existing")
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu.ui, "render_menu", lambda *args, **kwargs: None)
+    monkeypatch.setattr(menu, "pause", lambda: None)
+    answers = iter(["3", "", "0"])
+    monkeypatch.setattr(menu, "ask", lambda *args: next(answers))
+    monkeypatch.setattr(menu.common, "prompt_dropped_paths", lambda *args: [])
+
+    menu.dir_menu()
+
+    assert menu.common.read_dir_config()["giai_de_input"] == str(tmp_path / "existing")
+
+
+def test_dir_menu_enter_clears_input_override_to_default(monkeypatch, tmp_path):
+    _set_dir_config(monkeypatch, tmp_path, "giai_de_input", tmp_path / "existing")
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu.ui, "render_menu", lambda *args, **kwargs: None)
+    monkeypatch.setattr(menu, "pause", lambda: None)
+    answers = iter(["3", "", "0"])
+    monkeypatch.setattr(menu, "ask", lambda *args: next(answers))
+    monkeypatch.setattr(menu.common, "prompt_dropped_paths", lambda *args: None)
+
+    menu.dir_menu()
+
+    assert menu.common.read_dir_config()["giai_de_input"] == ""
+
+
 def test_prompt_menu_item_runs_prompt_script(monkeypatch):
     calls = []
     monkeypatch.setattr(menu, "exec_uv", lambda *args, **kwargs: calls.append(args))

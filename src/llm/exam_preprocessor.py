@@ -1540,8 +1540,8 @@ def parse_args() -> argparse.Namespace:
   parser.add_argument(
       "--in",
       dest="input_path",
-      type=Path,
-      default=common.DE_THI_DIR,
+      nargs="*",
+      default=None,
   )
   parser.add_argument(
       "--img-out",
@@ -1571,19 +1571,105 @@ def _load_dotenv_best_effort() -> None:
     load_dotenv(env_path, override=False)
 
 
+def _can_prompt_for_input() -> bool:
+  return bool(
+      getattr(sys.stdin, "isatty", lambda: False)()
+      and getattr(sys.stdout, "isatty", lambda: False)()
+      and not os.getenv("CI")
+  )
+
+
+def _validate_preprocessor_inputs(paths: list[Path]) -> list[Path]:
+  from src.core import ui
+
+  valid_paths: list[Path] = []
+  use_spinner = _can_prompt_for_input() and len(paths) <= 3
+  for path in paths:
+    if use_spinner:
+      with ui.path_status(f"Đang kiểm tra {path}"):
+        time.sleep(0.15)
+        valid, rejected = common.validate_paths([path], kind="any", exts=(".pdf",))
+    else:
+      valid, rejected = common.validate_paths([path], kind="any", exts=(".pdf",))
+    if valid:
+      ui.path_result(valid[0], valid=True)
+      valid_paths.append(valid[0])
+    else:
+      path_text, reason = rejected[0] if rejected else (str(path), "Đường dẫn không hợp lệ")
+      ui.path_result(
+          path_text,
+          valid=False,
+          detail="File not founded" if reason == "Đường dẫn không tồn tại" else reason,
+      )
+  return valid_paths
+
+
+def _resolve_preprocessor_inputs(cli_values) -> list[Path]:
+  defaults, _ = common.resolve_inputs("giai_de_input", common.DE_THI_DIR, None)
+  prompted_selection = False
+  if cli_values is None and _can_prompt_for_input():
+    selected = common.prompt_dropped_paths(
+        "Chọn file hoặc thư mục PDF đề thi:",
+        "any",
+        (".pdf",),
+        True,
+        " | ".join(map(str, defaults)),
+    )
+    if selected is None:
+      paths = defaults
+    elif not selected:
+      print("Không có đường dẫn hợp lệ được chọn; dừng trước khi xử lý.")
+      raise SystemExit(1)
+    else:
+      paths = selected
+      prompted_selection = True
+  else:
+    paths, _ = common.resolve_inputs("giai_de_input", common.DE_THI_DIR, cli_values)
+
+  if not paths:
+    print("Không có đường dẫn input được cấu hình cho đề thi.")
+    print(f"Hãy chọn thư mục hoặc thêm giai_de_input trong config/dir.txt (mặc định: {common.DE_THI_DIR.resolve()}).")
+    raise SystemExit(1)
+  validated = paths if prompted_selection else _validate_preprocessor_inputs(paths)
+  if not validated:
+    print("Không có đường dẫn input hợp lệ; dừng trước khi xử lý.")
+    print(f"Hãy kiểm tra đường dẫn trong config/dir.txt hoặc chọn lại; mặc định: {common.DE_THI_DIR.resolve()}.")
+    raise SystemExit(1)
+  return validated
+
+
 def main() -> None:
   _load_dotenv_best_effort()
   args = parse_args()
-  if args.input_path.is_file():
-    pdfs = [args.input_path] if args.input_path.suffix.lower() == ".pdf" else []
-  else:
-    pdfs = sorted(
-        (path for path in args.input_path.rglob("*.pdf") if path.is_file()),
-        key=lambda path: str(path).lower(),
-    )
+  input_paths = _resolve_preprocessor_inputs(args.input_path)
+  pdfs: list[Path] = []
+  folders_with_files = False
+  for input_path in input_paths:
+    if input_path.is_file():
+      candidates = [input_path]
+    else:
+      files = sorted(
+          (path for path in input_path.rglob("*") if path.is_file()),
+          key=lambda path: str(path).casefold(),
+      )
+      if not files:
+        print(f"Thư mục rỗng: {input_path}")
+      else:
+        folders_with_files = True
+        print(f"Các file tìm thấy trong thư mục {input_path}:")
+        for path in files:
+          print(f"  - {path}")
+        if not any(path.suffix.lower() == ".pdf" for path in files):
+          print(f"Thư mục có file nhưng không có PDF được hỗ trợ: {input_path}")
+      candidates = [path for path in files if path.suffix.lower() == ".pdf"]
+    pdfs.extend(candidates)
+  pdfs = sorted(set(pdfs), key=lambda path: str(path).casefold())
   if not pdfs:
-    print(f"Chưa có file PDF đề thi trong: {args.input_path.resolve()}")
-    print(f"Hãy bỏ file đề thi (.pdf) vào thư mục: {common.DE_THI_DIR.resolve()}")
+    if folders_with_files:
+      print(f"Có file trong thư mục đã chọn nhưng không tìm thấy PDF: {' | '.join(map(str, input_paths))}")
+    else:
+      print(f"Không tìm thấy file PDF trong: {' | '.join(map(str, input_paths))}")
+    print(f"Hãy đặt file đề thi .pdf vào thư mục đã chọn; mặc định: {common.DE_THI_DIR.resolve()}.")
     legacy_dir = common.REPO_ROOT / "de_thi"
     if legacy_dir.is_dir():
       print(f"Phát hiện thư mục đề thi cũ còn sót: {legacy_dir.resolve()}")

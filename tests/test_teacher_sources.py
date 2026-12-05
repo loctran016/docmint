@@ -47,6 +47,59 @@ def test_slides_menu_accepts_directory(monkeypatch, tmp_path):
     assert run.call_args.args[4:] == ("--model", "gemini-3.6-flash")
 
 
+def test_slides_menu_uses_configured_output_default_on_enter(monkeypatch, tmp_path):
+    source = tmp_path / "slides"
+    output = tmp_path / "configured checkpoint"
+    source.mkdir()
+    output.mkdir()
+    config_file = tmp_path / "config" / "dir.txt"
+    monkeypatch.setattr(menu_nguon_gv.common, "DIR_CONFIG_FILE", config_file)
+    menu_nguon_gv.common.write_dir_config("slides_to_md_input", str(source))
+    menu_nguon_gv.common.write_dir_config("slides_to_md_output", str(output))
+    monkeypatch.setattr(menu_nguon_gv.m, "clear", lambda: None)
+    monkeypatch.setattr(menu_nguon_gv, "need_key", lambda: True)
+    monkeypatch.setattr(menu_nguon_gv.m, "ask", lambda _: "")
+    select = Mock(side_effect=[None, None])
+    monkeypatch.setattr(menu_nguon_gv.common, "prompt_dropped_paths", select)
+    run = Mock()
+    monkeypatch.setattr(menu_nguon_gv.m, "exec_uv", run)
+
+    menu_nguon_gv.do_slides()
+
+    assert select.call_args_list[0].args[-1] == str(source.resolve())
+    assert select.call_args_list[1].args[-1] == output.resolve()
+    assert run.call_args.args[3] == str(output.resolve())
+
+
+def test_upload_menu_uses_configured_default_and_stops_on_invalid(monkeypatch, tmp_path):
+    source = tmp_path / "markdown source"
+    source.mkdir()
+    (source / "note.md").write_text("note", encoding="utf-8")
+    config_file = tmp_path / "config" / "dir.txt"
+    monkeypatch.setattr(menu_nguon_gv.common, "DIR_CONFIG_FILE", config_file)
+    menu_nguon_gv.common.write_dir_config("process_book_output", str(source))
+    monkeypatch.setattr(menu_nguon_gv.m, "clear", lambda: None)
+    monkeypatch.setattr(menu_nguon_gv.m, "need_uv", lambda: True)
+    monkeypatch.setattr(menu_nguon_gv.m, "need_id", lambda: True)
+    monkeypatch.setattr(menu_nguon_gv, "choose", lambda *args: "SGK")
+    monkeypatch.setattr(menu_nguon_gv.m, "ask", lambda _: "")
+    monkeypatch.setattr(menu_nguon_gv, "yes", lambda *args, **kwargs: False)
+    prompts = Mock(return_value=None)
+    monkeypatch.setattr(menu_nguon_gv.common, "prompt_dropped_paths", prompts)
+    run = Mock()
+    monkeypatch.setattr(menu_nguon_gv.m, "exec_uv", run)
+
+    menu_nguon_gv.do_upload()
+
+    assert prompts.call_args.args[-1] == source.resolve()
+    assert str(source.resolve()) in run.call_args.args
+
+    prompts.return_value = []
+    run.reset_mock()
+    menu_nguon_gv.do_upload()
+    run.assert_not_called()
+
+
 def test_transcript_import_works_as_package(monkeypatch):
     monkeypatch.delenv("GROQ_API_KEYS", raising=False)
     with pytest.raises(SystemExit, match="GROQ_API_KEYS"):

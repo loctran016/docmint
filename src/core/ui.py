@@ -100,6 +100,20 @@ def logo() -> Text:
     return text
 
 
+def path_status(message: str):
+    """Tạo trạng thái kiểm tra đường dẫn với spinner chuẩn của giao diện."""
+    return console.status(Text(message), spinner="arc")
+
+
+def path_result(path, *, valid: bool, detail: str | None = None) -> None:
+    """In kết quả kiểm tra đường dẫn an toàn với mọi ký tự trong tên path."""
+    marker = "✔" if valid else "✘"
+    line = Text(f"{marker} {path}", style="ok" if valid else "err", no_wrap=True)
+    if detail:
+        line.append(f"  ({detail})", style="err")
+    console.print(line, soft_wrap=True)
+
+
 # ------------------------------------------------------------------ dữ liệu menu
 @dataclass
 class Item:

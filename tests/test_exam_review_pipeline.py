@@ -2,6 +2,9 @@ import asyncio
 import json
 import time
 from pathlib import Path
+import types
+
+import pytest
 
 from src.core import common
 from src.llm import exam_solver
@@ -29,6 +32,90 @@ def _question(**kwargs):
     }
     values.update(kwargs)
     return QuestionItem(**values)
+
+
+def test_preprocessor_tty_prompt_uses_configured_default_on_enter(tmp_path, monkeypatch):
+    configured = tmp_path / "configured exams"
+    configured.mkdir()
+    config_dir = tmp_path / "config"
+    monkeypatch.setattr(common, "DIR_CONFIG_FILE", config_dir / "dir.txt")
+    common.write_dir_config("giai_de_input", str(configured))
+    prompt_calls = []
+    monkeypatch.setattr(exam_preprocessor, "_can_prompt_for_input", lambda: True)
+    monkeypatch.setattr(
+        common,
+        "prompt_dropped_paths",
+        lambda *args: prompt_calls.append(args) or None,
+    )
+
+    assert exam_preprocessor._resolve_preprocessor_inputs(None) == [configured]
+    assert str(configured) in prompt_calls[0][-1]
+
+
+def test_preprocessor_scans_multiple_folders_and_accepts_uppercase_pdf(tmp_path, monkeypatch, capsys):
+    empty = tmp_path / "empty"
+    no_pdf = tmp_path / "no pdf"
+    pdf_dir = tmp_path / "pdfs"
+    for folder in (empty, no_pdf, pdf_dir):
+        folder.mkdir()
+    (no_pdf / "notes.txt").write_text("notes", encoding="utf-8")
+    uppercase_pdf = pdf_dir / "exam.PDF"
+    uppercase_pdf.touch()
+    missing = tmp_path / "missing folder"
+    processed = []
+    monkeypatch.setattr(exam_preprocessor, "_load_dotenv_best_effort", lambda: None)
+    monkeypatch.setattr(
+        exam_preprocessor,
+        "parse_args",
+        lambda: types.SimpleNamespace(
+            input_path=[empty, no_pdf, pdf_dir, missing],
+            img_out=tmp_path / "images",
+            no_ai_review=True,
+            force_review=False,
+        ),
+    )
+    monkeypatch.setattr(
+        exam_preprocessor,
+        "preprocess_pdf",
+        lambda path, *args, **kwargs: processed.append(Path(path)) or [],
+    )
+
+    exam_preprocessor.main()
+
+    output = capsys.readouterr().out
+    assert processed == [uppercase_pdf]
+    assert f"Thư mục rỗng: {empty}" in output
+    assert f"Thư mục có file nhưng không có PDF được hỗ trợ: {no_pdf}" in output
+    assert "File not founded" in output
+    assert "Các file tìm thấy trong thư mục" in output
+    assert not (tmp_path / "images").exists()
+
+
+def test_preprocessor_missing_input_stops_before_creating_output(tmp_path, monkeypatch):
+    missing = tmp_path / "missing.pdf"
+    monkeypatch.setattr(exam_preprocessor, "_can_prompt_for_input", lambda: False)
+    monkeypatch.setattr(common, "ROOT_DIR", tmp_path)
+
+    with pytest.raises(SystemExit) as exc_info:
+        exam_preprocessor._resolve_preprocessor_inputs([missing])
+
+    assert exc_info.value.code == 1
+    assert not (tmp_path / "images").exists()
+
+
+def test_preprocessor_parse_args_preserves_file_uri_with_spaces(tmp_path, monkeypatch):
+    source = tmp_path / "folder with space" / "exam.PDF"
+    source.parent.mkdir()
+    source.touch()
+    uri = source.as_uri()
+    monkeypatch.setattr(exam_preprocessor.sys, "argv", ["exam_preprocessor.py", "--in", uri])
+
+    args = exam_preprocessor.parse_args()
+    paths, is_default = common.resolve_inputs("giai_de_input", common.DE_THI_DIR, args.input_path)
+
+    assert args.input_path == [uri]
+    assert paths == [source]
+    assert is_default is False
 
 
 def test_review_chunks_batch_thirty_questions_across_pages():

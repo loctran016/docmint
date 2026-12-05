@@ -103,7 +103,10 @@ def do_transcript():
             False,
             "hủy",
         )
-        if not audio_paths:
+        if audio_paths == []:
+            ui.warn("Không có file audio hợp lệ; đã hủy.", lead=True)
+            return
+        if audio_paths is None:
             return
         audio = str(audio_paths[0])
         lang = m.ask("  Ngôn ngữ (vi / en) [vi]: ") or "vi"
@@ -140,6 +143,7 @@ def do_transcript():
             "bỏ qua",
         )
         if slide_paths == []:
+            ui.warn("Đường dẫn slide không hợp lệ; đã hủy luồng transcript.", lead=True)
             return
         if slide_paths:
             extra += ["--slides", str(slide_paths[0])]
@@ -160,27 +164,56 @@ def do_slides():
     ui.heading("Slide → Markdown (Gemini)")
     if not need_key():
         return
+    input_defaults, _ = common.resolve_inputs(
+        "slides_to_md_input", common.SLIDES_OUT_DIR, None
+    )
     paths = common.prompt_dropped_paths(
         "  Chọn file hoặc thư mục slide (.pptx / .ppt / .pdf):",
         "any",
         [".pptx", ".ppt", ".pdf"],
-        False,
-        "hủy",
+        True,
+        " | ".join(map(str, input_defaults)),
     )
-    if not paths:
+    if paths == []:
+        ui.warn("Không có file hoặc thư mục slide hợp lệ; đã hủy.", lead=True)
         return
+    if paths is None:
+        paths = input_defaults
+        valid_paths = []
+        for path in paths:
+            valid, rejected = common.validate_paths(
+                [path], kind="any", exts=[".pptx", ".ppt", ".pdf"]
+            )
+            if valid:
+                ui.path_result(valid[0], valid=True)
+                valid_paths.append(valid[0])
+            else:
+                path_text, reason = rejected[0] if rejected else (str(path), "Đường dẫn không hợp lệ")
+                ui.path_result(
+                    path_text,
+                    valid=False,
+                    detail="File not founded" if reason == "Đường dẫn không tồn tại" else reason,
+                )
+        paths = valid_paths
+        if not paths:
+            ui.error("Input slide mặc định không hợp lệ.", "Kiểm tra slides_to_md_input trong config/dir.txt.", lead=True)
+            return
+    output_default, _ = common.resolve_dir(
+        "slides_to_md_output", common.SLIDES_OUT_DIR
+    )
     output_paths = common.prompt_dropped_paths(
         "  Chọn thư mục kết quả để tiếp tục checkpoint:",
         "dir",
         None,
         False,
-        common.SLIDES_OUT_DIR,
+        output_default,
     )
     if output_paths == []:
+        ui.warn("Đường dẫn thư mục kết quả không hợp lệ; đã hủy.", lead=True)
         return
-    output_dir = output_paths[0] if output_paths else common.SLIDES_OUT_DIR
+    output_dir = output_paths[0] if output_paths else output_default
     model = m.ask("  Model Gemini (Enter = cấu hình mặc định): ")
-    args = ["src/ingest/slides_to_md.py", str(paths[0]), "-o", str(output_dir)]
+    args = ["src/ingest/slides_to_md.py", *(str(path) for path in paths), "-o", str(output_dir)]
     if model:
         args.extend(["--model", model])
     _exec_uv(*args)
@@ -201,21 +234,38 @@ def do_upload():
     )
     if not prefix:
         return
-    hints = {
-        "SGK": str(common.OUTPUT_MD_DIR),
-        "GV": str(common.TRANSCRIPTS_DIR),
-        "SLIDE": str(common.SLIDES_OUT_DIR),
+    default_keys = {
+        "SGK": ("process_book_output", common.OUTPUT_MD_DIR),
+        "GV": ("build_transcript_output", common.TRANSCRIPTS_DIR),
+        "SLIDE": ("slides_to_md_output", common.SLIDES_OUT_DIR),
     }
+    default_key, fallback = default_keys[prefix]
+    input_default, _ = common.resolve_dir(default_key, fallback)
     paths = common.prompt_dropped_paths(
         "  Chọn file hoặc thư mục Markdown:",
         "any",
         [".md"],
         False,
-        hints[prefix],
+        input_default,
     )
     if paths == []:
+        ui.warn("Không có file hoặc thư mục Markdown hợp lệ; đã hủy.", lead=True)
         return
-    p = str(paths[0]) if paths else hints[prefix]
+    if paths is None:
+        valid, rejected = common.validate_paths(
+            [input_default], kind="any", exts=[".md"]
+        )
+        if not valid:
+            path_text, reason = rejected[0] if rejected else (str(input_default), "Đường dẫn không hợp lệ")
+            ui.error(
+                "Thư mục nguồn mặc định không hợp lệ:",
+                f"{path_text} — {reason}. Sửa {default_key} trong config/dir.txt.",
+                lead=True,
+            )
+            return
+        p = str(valid[0])
+    else:
+        p = str(paths[0])
     args = ["src/ingest/upload_sources.py", "--prefix", prefix, p]
     merge = m.ask("  Gộp tất cả thành MỘT nguồn tên (Enter = không gộp): ")
     if merge:
@@ -282,7 +332,10 @@ def do_check_note():
         False,
         "hủy",
     )
-    if not paths:
+    if paths == []:
+        ui.warn("File note không hợp lệ; đã hủy.", lead=True)
+        return
+    if paths is None:
         return
     note = paths[0]
     out = (

@@ -1541,6 +1541,10 @@ def dir_menu():
                     ui.ok(f"Đã lưu: {key}=(mặc định)")
                     continue
                 if not paths:
+                    ui.warn(
+                        "Không có đường dẫn hợp lệ; giữ nguyên cấu hình hiện tại.",
+                        lead=True,
+                    )
                     continue
                 if key == "ocr_pdfs_input" and paths[0].is_file():
                     parent = paths[0].parent
@@ -1649,38 +1653,72 @@ def run_benh_an_sv():
         print("  Mở file 04_gui_claude.md để dán sang Claude kiểm tra chéo.")
 
 
+def _can_prompt_for_exam_input() -> bool:
+    return bool(
+        getattr(sys.stdin, "isatty", lambda: False)()
+        and getattr(sys.stdout, "isatty", lambda: False)()
+        and not os.getenv("CI")
+    )
+
+
 def run_exam_solver():
-    common.DE_THI_DIR.mkdir(parents=True, exist_ok=True)
     clear()
     ui.heading("Giải đề y khoa — 5 bước (NotebookLM + LLM)")
-    print(f"  Thư mục đề thi: {common.DE_THI_DIR}")
     supported = (".pdf", ".md", ".txt", ".docx")
-    files = sorted(
-        (
-            path
-            for path in common.DE_THI_DIR.rglob("*")
-            if path.is_file() and path.suffix.lower() in supported
-        ),
-        key=lambda path: str(path).lower(),
-    )
-    pdfs = [path for path in files if path.suffix.lower() == ".pdf"]
-    if not files:
-        ui.error("Chưa có file đề thi trong thư mục trên.", lead=True)
-        print(f"  Hãy bỏ file .pdf, .md, .txt hoặc .docx vào:\n  {common.DE_THI_DIR}")
-        legacy_dir = common.REPO_ROOT / "de_thi"
-        if legacy_dir.is_dir():
-            ui.error("Phát hiện thư mục cũ còn sót:", str(legacy_dir), lead=True)
-            print("  Hãy di chuyển đề thi sang workspace/de_thi/ sau refactor.")
-        print("  Sau đó chọn lại mục [13].")
+    defaults, _ = common.resolve_inputs("giai_de_input", common.DE_THI_DIR, None)
+    already_validated = False
+    if _can_prompt_for_exam_input():
+        selected = common.prompt_dropped_paths(
+            "Chọn file hoặc thư mục đề thi:",
+            "any",
+            supported,
+            True,
+            " | ".join(map(str, defaults)),
+        )
+        if selected is None:
+            input_paths = defaults
+        elif not selected:
+            ui.warn("Không có đường dẫn hợp lệ; chưa chạy giải đề.", lead=True)
+            return 1
+        else:
+            input_paths = selected
+            already_validated = True
+    else:
+        input_paths = defaults
+
+    if already_validated:
+        valid_paths = input_paths
+    else:
+        valid_paths = []
+        use_spinner = _can_prompt_for_exam_input() and len(input_paths) <= 3
+        for path in input_paths:
+            if use_spinner:
+                with ui.path_status(f"Đang kiểm tra {path}"):
+                    time.sleep(0.15)
+                    valid, rejected = common.validate_paths(
+                        [path], kind="any", exts=supported
+                    )
+            else:
+                valid, rejected = common.validate_paths(
+                    [path], kind="any", exts=supported
+                )
+            if valid:
+                ui.path_result(valid[0], valid=True)
+                valid_paths.append(valid[0])
+            else:
+                path_text, reason = rejected[0] if rejected else (str(path), "Đường dẫn không hợp lệ")
+                ui.path_result(
+                    path_text,
+                    valid=False,
+                    detail="File not founded" if reason == "Đường dẫn không tồn tại" else reason,
+                )
+    if not valid_paths:
+        ui.error("Không có đường dẫn input hợp lệ.", lead=True)
+        print("  Hãy kiểm tra giai_de_input trong config/dir.txt hoặc chọn lại đường dẫn.")
+        print(f"  Thư mục mặc định: {common.DE_THI_DIR.resolve()}")
         return 1
-    if not pdfs:
-        ui.error("Hiện pipeline giải đề chỉ đọc được file PDF.", lead=True)
-        print("  Các file đã phát hiện:")
-        for path in files:
-            print(f"    - {path}")
-        print(f"  Hãy chuyển/copy đề thi sang PDF trong:\n  {common.DE_THI_DIR}")
-        return 1
-    return exec_uv("-m", "src.llm.exam_solver")
+    args = ["-m", "src.llm.exam_solver", "--in", *(str(path) for path in valid_paths)]
+    return exec_uv(*args)
 
 
 def main_menu():
