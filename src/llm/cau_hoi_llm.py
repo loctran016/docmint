@@ -15,6 +15,7 @@ import asyncio
 import hashlib
 import json
 import math
+import os
 import random
 import re
 import sys
@@ -147,6 +148,8 @@ def _publish_to_system(paths: list[Path]) -> bool:
 
 
 def _wait() -> None:
+    if os.environ.get("DOCMINT_MENU_PARENT") == "1":
+        return
     fn = getattr(common, "wait_for_menu", None)
     if callable(fn):
         fn()

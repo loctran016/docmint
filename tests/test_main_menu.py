@@ -1,15 +1,45 @@
+import os
+import re
+import select
+import signal
+import subprocess
 import sys
+import time
+
+import pytest
 
 import menu
+from src.core import ui
 
 
-def _show_menu(monkeypatch, *, full=False, choices=("0",)):
+def _kill_test_group(pgid):
+    if pgid is None or pgid == os.getpgrp():
+        return
+    try:
+        os.killpg(pgid, signal.SIGKILL)
+    except ProcessLookupError:
+        pass
+
+
+def _show_menu(monkeypatch, *, full=False, choices=("0",), sections_seen=None):
     rendered = []
     choice_iter = iter(choices)
     monkeypatch.setattr(menu, "clear", lambda: None)
-    monkeypatch.setattr(menu, "draw_menu", lambda _title, items: rendered.extend(items))
-    monkeypatch.setattr(menu, "ask", lambda _prompt: next(choice_iter))
+
+    def render(_title, sections, **_kw):
+        if sections_seen is not None:
+            sections_seen.extend(sections)
+        rendered.extend(
+            f"{item.key}|{item.label}"
+            + (f"|{item.note}" if item.note else "")
+            for section in sections
+            for item in section.items
+        )
+
+    monkeypatch.setattr(menu.ui, "render_menu", render)
+    monkeypatch.setattr(menu.ui, "choice", lambda *_args: next(choice_iter))
     monkeypatch.setattr(menu.common, "get_notebook_name", lambda: "notebook")
+    monkeypatch.setattr(menu.common, "wait_for_menu", lambda: None)
     monkeypatch.setattr(
         sys,
         "argv",
@@ -30,23 +60,558 @@ def test_main_menu_hides_developing_and_renumbers_regular_items(monkeypatch):
 
 
 def test_main_menu_full_moves_developing_items_to_highest_numbers(monkeypatch):
-    items = _show_menu(monkeypatch, full=True)
-    developing_index = items.index("CTR:── Developing ──")
+    sections = []
+    items = _show_menu(monkeypatch, full=True, sections_seen=sections)
 
-    assert items[developing_index : developing_index + 3] == [
-        "CTR:── Developing ──",
-        "21|Biên tập văn phong (lớp viết lại bài giảng)",
-        "22|Tạo bộ câu hỏi theo chủ đề",
+    assert items.index("20|Sửa thư mục Input/Output") < items.index(
+        "21|Biên tập văn phong (lớp viết lại bài giảng)|Developing"
+    )
+    assert (
+        items.index("21|Biên tập văn phong (lớp viết lại bài giảng)|Developing") + 1
+        == items.index("22|Tạo bộ câu hỏi theo chủ đề|Developing")
+    )
+    assert len(sections) == 4
+    assert items[-2:] == [
+        "21|Biên tập văn phong (lớp viết lại bài giảng)|Developing",
+        "22|Tạo bộ câu hỏi theo chủ đề|Developing",
     ]
 
 
 def test_prompt_menu_item_runs_prompt_script(monkeypatch):
     calls = []
     monkeypatch.setattr(menu, "exec_uv", lambda *args, **kwargs: calls.append(args))
-    monkeypatch.setattr(menu.common, "wait_for_menu", lambda: None)
-    _show_menu(
-        monkeypatch,
-        choices=("14", "0"),
-    )
+    _show_menu(monkeypatch, choices=("14", "0"))
 
     assert calls == [("src/ingest/prompt_van_phong.py",)]
+
+
+@pytest.mark.parametrize(
+    ("returncode", "uv_available"),
+    [(0, True), (130, True), (1, True), (1, False)],
+)
+def test_question_script_delegates_one_pause_to_main_menu(
+    monkeypatch, returncode, uv_available
+):
+    waits = []
+    calls = []
+    answers = iter(["22", "0"])
+    parent_env_before = os.environ.get("DOCMINT_MENU_PARENT")
+
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu.ui, "render_menu", lambda *a, **k: None)
+    monkeypatch.setattr(menu.ui, "choice", lambda *a: next(answers))
+    monkeypatch.setattr(menu.common, "get_notebook_name", lambda: "notebook")
+    monkeypatch.setattr(menu.common, "wait_for_menu", lambda: waits.append(1))
+    monkeypatch.setattr(menu, "need_uv", lambda: uv_available)
+    monkeypatch.setattr(menu.ui, "error", lambda *a, **k: None)
+    monkeypatch.setattr(
+        menu,
+        "run",
+        lambda cmd, **kwargs: calls.append((cmd, kwargs)) or returncode,
+    )
+    monkeypatch.setattr(sys, "argv", ["menu.py", "--full"])
+
+    menu.main_menu()
+
+    assert waits == [1]
+    if uv_available:
+        assert calls[0][0][-1] == "src/llm/cau_hoi_llm.py"
+        assert calls[0][1]["child_env"] == {"DOCMINT_MENU_PARENT": "1"}
+    else:
+        assert calls == []
+    assert os.environ.get("DOCMINT_MENU_PARENT") == parent_env_before
+
+
+def test_run_passes_child_environment_without_mutating_parent(monkeypatch):
+    captured = {}
+    parent_env_before = os.environ.get("DOCMINT_MENU_PARENT")
+
+    def fake_run_posix(command, env):
+        captured["command"] = command
+        captured["env"] = env
+        return 0
+
+    monkeypatch.setattr(menu, "IS_WIN", False)
+    monkeypatch.setattr(menu, "_run_posix", fake_run_posix)
+
+    rc = menu.run(
+        ["example-command"],
+        show=False,
+        child_env={"DOCMINT_MENU_PARENT": "1"},
+    )
+
+    assert rc == 0
+    assert captured["env"]["DOCMINT_MENU_PARENT"] == "1"
+    assert os.environ.get("DOCMINT_MENU_PARENT") == parent_env_before
+
+
+def test_ui_ask_preserves_prompt_normalizes_nfc_and_filters_surrogates(monkeypatch):
+    prompts = []
+
+    def fake_input(prompt):
+        prompts.append(prompt)
+        return "A\u0301 test \udcc4\udc90 \ud800\udbff\udc00\udcff\udfff"
+
+    monkeypatch.setattr("builtins.input", fake_input)
+
+    answer = ui.ask("Nhập [SGK]: ")
+
+    assert prompts == ["Nhập [SGK]: "]
+    assert answer == "Á test Đ"
+
+
+def test_ui_error_and_warning_keep_marks_without_color_or_markup(monkeypatch):
+    from io import StringIO
+
+    from rich.console import Console
+
+    monkeypatch.setenv("NO_COLOR", "1")
+    output = StringIO()
+    monkeypatch.setattr(
+        ui,
+        "console",
+        Console(
+            file=output,
+            force_terminal=True,
+            color_system=None,
+            no_color=True,
+            theme=ui.THEME,
+            highlight=False,
+        ),
+    )
+
+    ui.error("Lỗi [bold red] [SGK]", "đường dẫn [1]")
+    ui.warn("Tiếp tục với [y/N]?")
+
+    rendered = output.getvalue()
+    assert "[LỖI]" in rendered
+    assert "[CẢNH BÁO]" in rendered
+    assert "[bold red]" in rendered
+    assert "[SGK]" in rendered
+    assert "[1]" in rendered
+    assert "[y/N]" in rendered
+    assert "\x1b[" not in rendered
+
+
+def test_run_action_pauses_once_then_propagates_keyboard_interrupt():
+    waits = []
+
+    def interrupted_action():
+        raise KeyboardInterrupt
+
+    with pytest.raises(KeyboardInterrupt):
+        ui.run_action(interrupted_action, after=lambda: waits.append(1))
+
+    assert waits == [1]
+
+
+def test_submenu_exit_returns_without_extra_enter(monkeypatch):
+    waits = []
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu.ui, "render_menu", lambda *a, **k: None)
+    answers = iter(["6", "0"])
+    monkeypatch.setattr(menu.ui, "choice", lambda *a: next(answers))
+    monkeypatch.setattr(menu.common, "get_notebook_name", lambda: "notebook")
+    monkeypatch.setattr(menu, "exec_uv", lambda *a, **k: 0)
+    monkeypatch.setattr(menu.common, "wait_for_menu", lambda: waits.append(1))
+
+    menu.main_menu()
+
+    assert waits == []
+
+
+def test_submenu_failure_waits_once(monkeypatch):
+    waits = []
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu.ui, "render_menu", lambda *a, **k: None)
+    answers = iter(["6", "0"])
+    monkeypatch.setattr(menu.ui, "choice", lambda *a: next(answers))
+    monkeypatch.setattr(menu.common, "get_notebook_name", lambda: "notebook")
+    monkeypatch.setattr(menu, "exec_uv", lambda *a, **k: 1)
+    monkeypatch.setattr(menu.common, "wait_for_menu", lambda: waits.append(1))
+
+    menu.main_menu()
+
+    assert len(waits) == 1
+
+
+def test_leaf_item_waits_exactly_once(monkeypatch):
+    waits = []
+    monkeypatch.setattr(menu, "clear", lambda: None)
+    monkeypatch.setattr(menu.ui, "render_menu", lambda *a, **k: None)
+    answers = iter(["18", "0"])
+    monkeypatch.setattr(menu.ui, "choice", lambda *a: next(answers))
+    monkeypatch.setattr(menu.common, "get_notebook_name", lambda: "notebook")
+    monkeypatch.setattr(menu, "status", lambda: None)
+    monkeypatch.setattr(menu.common, "wait_for_menu", lambda: waits.append(1))
+
+    menu.main_menu()
+
+    assert len(waits) == 1
+
+
+def test_run_missing_command_keeps_vietnamese_error_in_tty(monkeypatch):
+    messages = []
+    monkeypatch.setattr(menu.os, "isatty", lambda _fd: True)
+    monkeypatch.setattr(menu.os, "tcgetpgrp", lambda _fd: os.getpgrp())
+    monkeypatch.setattr(
+        menu.ui,
+        "error",
+        lambda *parts, **_kwargs: messages.append(parts),
+    )
+
+    rc = menu.run(["docmint-command-that-does-not-exist"], show=False)
+
+    assert rc == 127
+    assert messages == [("Không tìm thấy lệnh: docmint-command-that-does-not-exist",)]
+
+
+def test_run_ctrl_c_stops_grandchild_and_restores_terminal():
+    if sys.platform == "win32":
+        import pytest
+
+        pytest.skip("PTY Ctrl+C coverage requires POSIX")
+    import pty
+
+    grandchild = (
+        "import signal, time; "
+        "signal.signal(signal.SIGINT, signal.SIG_IGN); "
+        "signal.signal(signal.SIGTERM, signal.SIG_IGN); "
+        "print('GRANDCHILD_READY', flush=True); time.sleep(60)"
+    )
+    child = (
+        "import os, subprocess, sys; "
+        "print(f'COMMAND_PGID={os.getpgrp()}', flush=True); "
+        f"p = subprocess.Popen([sys.executable, '-u', '-c', {grandchild!r}]); "
+        "print(f'GRANDCHILD_PID={p.pid} PGID={os.getpgrp()}', flush=True); "
+        "input('PROMPT> '); input('READY> ')"
+    )
+    driver = (
+        "import os, sys; assert os.getpid() == os.getpgrp(); "
+        f"sys.path.insert(0, {str(menu.common.REPO_ROOT)!r}); "
+        "import menu; "
+        f"rc = menu.run([sys.executable, '-u', '-c', {child!r}], show=False); "
+        "print(f'RETURNED {rc}', flush=True); "
+        "print('MENU_PROMPT>', flush=True); "
+        "print('MENU_GOT:' + input(), flush=True)"
+    )
+    pid, master_fd = pty.fork()
+    if pid == 0:
+        os.chdir(menu.common.REPO_ROOT)
+        os.execv(sys.executable, [sys.executable, "-c", driver])
+
+    output = bytearray()
+
+    def read_until(marker, timeout=8):
+        deadline = time.monotonic() + timeout
+        while marker not in output and time.monotonic() < deadline:
+            ready, _, _ = select.select([master_fd], [], [], 0.1)
+            if ready:
+                try:
+                    output.extend(os.read(master_fd, 4096))
+                except OSError:
+                    break
+        assert marker in output, output.decode(errors="replace")
+
+    grandchild_pid = None
+    group_id = None
+    finished = False
+    try:
+        read_until(b"GRANDCHILD_READY")
+        read_until(b"PROMPT> ")
+        pid_match = re.search(rb"GRANDCHILD_PID=(\d+)", output)
+        assert pid_match, output.decode(errors="replace")
+        grandchild_pid = int(pid_match.group(1))
+        group_match = re.search(rb"PGID=(\d+)", output)
+        assert group_match, output.decode(errors="replace")
+        group_id = int(group_match.group(1))
+        os.write(master_fd, b"interactive-input\n")
+        read_until(b"READY> ")
+
+        os.write(master_fd, b"\x03")
+        time.sleep(0.25)
+        os.write(master_fd, b"\x03")
+        read_until(b"RETURNED 130", timeout=8)
+        read_until(b"MENU_PROMPT>")
+        os.write(master_fd, b"menu-recovered\n")
+        read_until(b"MENU_GOT:menu-recovered")
+
+        deadline = time.monotonic() + 3
+        while time.monotonic() < deadline:
+            try:
+                state = subprocess.run(
+                    ["ps", "-o", "stat=", "-p", str(grandchild_pid)],
+                    capture_output=True,
+                    text=True,
+                    timeout=2,
+                ).stdout.strip()
+            except (FileNotFoundError, subprocess.TimeoutExpired):
+                state = ""
+            if not state or state.startswith("Z"):
+                break
+            time.sleep(0.05)
+        assert not state or state.startswith("Z"), f"grandchild still running: {state}"
+        finished = True
+    finally:
+        if not finished:
+            try:
+                os.write(master_fd, b"\x03")
+            except OSError:
+                pass
+        deadline = time.monotonic() + 2
+        while time.monotonic() < deadline:
+            child_reaped, _ = os.waitpid(pid, os.WNOHANG)
+            if child_reaped:
+                break
+            time.sleep(0.05)
+        else:
+            os.killpg(pid, signal.SIGKILL)
+            os.waitpid(pid, 0)
+        if not finished:
+            if group_id is None:
+                group_match = re.search(rb"PGID=(\d+)", output)
+                group_id = int(group_match.group(1)) if group_match else None
+            _kill_test_group(group_id)
+        os.close(master_fd)
+
+
+def test_run_ctrl_c_immediately_after_terminal_handoff():
+    if sys.platform == "win32":
+        import pytest
+
+        pytest.skip("PTY Ctrl+C coverage requires POSIX")
+    import pty
+
+    command = "print('COMMAND_STARTED', flush=True)"
+    driver = (
+        "import os, signal, sys\n"
+        f"sys.path.insert(0, {str(menu.common.REPO_ROOT)!r})\n"
+        "import menu\n"
+        "set_foreground = menu._set_foreground\n"
+        "def interrupt_now(fd, pgid):\n"
+        "    set_foreground(fd, pgid)\n"
+        "    print(f'COMMAND_PGID={pgid}', flush=True)\n"
+        "    os.killpg(pgid, signal.SIGINT)\n"
+        "menu._set_foreground = interrupt_now\n"
+        f"rc = menu.run([sys.executable, '-u', '-c', {command!r}], show=False)\n"
+        "print(f'RETURNED {rc}', flush=True)\n"
+        "print('MENU_PROMPT>', flush=True)\n"
+        "print('MENU_GOT:' + input(), flush=True)\n"
+    )
+    pid, master_fd = pty.fork()
+    if pid == 0:
+        os.chdir(menu.common.REPO_ROOT)
+        os.execv(sys.executable, [sys.executable, "-c", driver])
+
+    output = bytearray()
+
+    def read_until(marker, timeout=8):
+        deadline = time.monotonic() + timeout
+        while marker not in output and time.monotonic() < deadline:
+            ready, _, _ = select.select([master_fd], [], [], 0.1)
+            if ready:
+                try:
+                    output.extend(os.read(master_fd, 4096))
+                except OSError:
+                    break
+        assert marker in output, output.decode(errors="replace")
+
+    finished = False
+    group_id = None
+    try:
+        read_until(b"RETURNED 130")
+        group_match = re.search(rb"COMMAND_PGID=(\d+)", output)
+        group_id = int(group_match.group(1)) if group_match else None
+        assert b"COMMAND_STARTED" not in output
+        read_until(b"MENU_PROMPT>")
+        os.write(master_fd, b"menu-recovered\n")
+        read_until(b"MENU_GOT:menu-recovered")
+        finished = True
+    finally:
+        if not finished:
+            try:
+                os.write(master_fd, b"\x03")
+            except OSError:
+                pass
+        deadline = time.monotonic() + 2
+        while time.monotonic() < deadline:
+            done, _ = os.waitpid(pid, os.WNOHANG)
+            if done:
+                break
+            time.sleep(0.05)
+        else:
+            os.killpg(pid, signal.SIGKILL)
+            os.waitpid(pid, 0)
+        if not finished:
+            if group_id is None:
+                group_match = re.search(rb"COMMAND_PGID=(\d+)", output)
+                group_id = int(group_match.group(1)) if group_match else None
+            _kill_test_group(group_id)
+        os.close(master_fd)
+
+
+def test_run_ctrl_c_from_non_tty_parent_stops_process_group():
+    if sys.platform == "win32":
+        import pytest
+
+        pytest.skip("POSIX process-group coverage")
+
+    grandchild = (
+        "import signal, time; "
+        "signal.signal(signal.SIGTERM, signal.SIG_IGN); "
+        "print('GRANDCHILD_READY', flush=True); time.sleep(60)"
+    )
+    child = (
+        "import os, subprocess, sys, time; "
+        "print(f'COMMAND_PGID={os.getpgrp()}', flush=True); "
+        f"p = subprocess.Popen([sys.executable, '-u', '-c', {grandchild!r}]); "
+        "print(f'GRANDCHILD_PID={p.pid} PGID={os.getpgrp()}', flush=True); time.sleep(60)"
+    )
+    driver = (
+        f"import sys; sys.path.insert(0, {str(menu.common.REPO_ROOT)!r}); "
+        "import menu; "
+        f"rc = menu.run([sys.executable, '-u', '-c', {child!r}], show=False); "
+        "print(f'RETURNED {rc}', flush=True)"
+    )
+    proc = subprocess.Popen(
+        [sys.executable, "-u", "-c", driver],
+        cwd=menu.common.REPO_ROOT,
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+    )
+    output = bytearray()
+    grandchild_pid = None
+    group_id = None
+    finished = False
+
+    def read_until(marker, timeout=8):
+        deadline = time.monotonic() + timeout
+        while marker not in output and time.monotonic() < deadline:
+            ready, _, _ = select.select([proc.stdout], [], [], 0.1)
+            if ready:
+                output.extend(os.read(proc.stdout.fileno(), 4096))
+        assert marker in output, output.decode(errors="replace")
+
+    try:
+        read_until(b"GRANDCHILD_READY")
+        read_until(b"GRANDCHILD_PID=")
+        pid_match = re.search(rb"GRANDCHILD_PID=(\d+)", output)
+        assert pid_match, output.decode(errors="replace")
+        grandchild_pid = int(pid_match.group(1))
+        group_match = re.search(rb"COMMAND_PGID=(\d+)", output)
+        assert group_match, output.decode(errors="replace")
+        group_id = int(group_match.group(1))
+        os.kill(proc.pid, signal.SIGINT)
+        read_until(b"RETURNED 130")
+
+        try:
+            state = subprocess.run(
+                ["ps", "-o", "stat=", "-p", str(grandchild_pid)],
+                capture_output=True,
+                text=True,
+                timeout=2,
+            ).stdout.strip()
+        except (FileNotFoundError, subprocess.TimeoutExpired):
+            state = ""
+        assert not state or state.startswith("Z"), f"grandchild still running: {state}"
+        finished = True
+    finally:
+        if proc.poll() is None:
+            proc.send_signal(signal.SIGINT)
+            try:
+                proc.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait()
+        if not finished:
+            if group_id is None:
+                group_match = re.search(rb"COMMAND_PGID=(\d+)", output)
+                group_id = int(group_match.group(1)) if group_match else None
+            _kill_test_group(group_id)
+        proc.stdout.close()
+        proc.stdin.close()
+
+
+def test_run_nested_tty_command_restores_outer_terminal():
+    if sys.platform == "win32":
+        import pytest
+
+        pytest.skip("PTY terminal-group coverage requires POSIX")
+    import pty
+
+    nested = (
+        "import os; print(f'NESTED_COMMAND_PID={os.getpid()}', flush=True); "
+        "print(f'NESTED_PGID={os.getpgrp()}', flush=True); "
+        "print('NESTED_PROMPT>', flush=True); "
+        "print('NESTED_GOT:' + input(), flush=True)"
+    )
+    outer = (
+        "import sys, menu; "
+        f"rc = menu.run([sys.executable, '-u', '-c', {nested!r}], show=False); "
+        "print(f'INNER_RC={rc}', flush=True); "
+        "print('OUTER_PROMPT>', flush=True); "
+        "print('OUTER_GOT:' + input(), flush=True)"
+    )
+    driver = (
+        f"import sys; sys.path.insert(0, {str(menu.common.REPO_ROOT)!r}); "
+        "import menu; "
+        f"rc = menu.run([sys.executable, '-u', '-c', {outer!r}], show=False); "
+        "print(f'OUTER_RC={rc}', flush=True)"
+    )
+    pid, master_fd = pty.fork()
+    if pid == 0:
+        os.chdir(menu.common.REPO_ROOT)
+        os.execv(sys.executable, [sys.executable, "-c", driver])
+
+    output = bytearray()
+
+    def read_until(marker, timeout=8):
+        deadline = time.monotonic() + timeout
+        while marker not in output and time.monotonic() < deadline:
+            ready, _, _ = select.select([master_fd], [], [], 0.1)
+            if ready:
+                try:
+                    output.extend(os.read(master_fd, 4096))
+                except OSError:
+                    break
+        assert marker in output, output.decode(errors="replace")
+
+    nested_pid = None
+    nested_pgid = None
+    finished = False
+    try:
+        read_until(b"NESTED_PROMPT>")
+        pid_match = re.search(rb"NESTED_COMMAND_PID=(\d+)", output)
+        assert pid_match, output.decode(errors="replace")
+        nested_pid = int(pid_match.group(1))
+        pgid_match = re.search(rb"NESTED_PGID=(\d+)", output)
+        assert pgid_match, output.decode(errors="replace")
+        nested_pgid = int(pgid_match.group(1))
+        os.write(master_fd, b"nested-input\n")
+        read_until(b"OUTER_PROMPT>")
+        os.write(master_fd, b"outer-input\n")
+        read_until(b"OUTER_GOT:outer-input")
+        read_until(b"OUTER_RC=0")
+        finished = True
+    finally:
+        if not finished:
+            try:
+                os.write(master_fd, b"\x03")
+            except OSError:
+                pass
+        deadline = time.monotonic() + 2
+        while time.monotonic() < deadline:
+            done, _ = os.waitpid(pid, os.WNOHANG)
+            if done:
+                break
+            time.sleep(0.05)
+        else:
+            os.killpg(pid, signal.SIGKILL)
+            os.waitpid(pid, 0)
+        if not finished:
+            if nested_pgid is None:
+                pgid_match = re.search(rb"NESTED_PGID=(\d+)", output)
+                nested_pgid = int(pgid_match.group(1)) if pgid_match else None
+            _kill_test_group(nested_pgid)
+        os.close(master_fd)

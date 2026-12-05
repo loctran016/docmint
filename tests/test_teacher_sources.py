@@ -337,9 +337,9 @@ def test_lesson_names_keep_display_and_use_slug(monkeypatch, tmp_path, value, sl
 @pytest.mark.parametrize("raises", [False, True])
 def test_teacher_menu_waits_after_cancel_or_error(monkeypatch, raises):
     answers = iter(["1", "0"])
-    monkeypatch.setattr(menu_nguon_gv.m, "ask", lambda _: next(answers))
+    monkeypatch.setattr(menu_nguon_gv.ui, "choice", lambda *_args: next(answers))
     monkeypatch.setattr(menu_nguon_gv.m, "clear", lambda: None)
-    monkeypatch.setattr(menu_nguon_gv.m, "draw_menu", lambda *a: None)
+    monkeypatch.setattr(menu_nguon_gv.ui, "render_menu", lambda *a, **k: None)
     monkeypatch.setattr(menu_nguon_gv.m, "id_short", lambda: "test")
     monkeypatch.setattr(menu_nguon_gv, "has_key", lambda: False)
     def handler():
@@ -354,9 +354,9 @@ def test_teacher_menu_waits_after_cancel_or_error(monkeypatch, raises):
 
 def test_teacher_menu_key_item_waits_once(monkeypatch):
     answers = iter(["9", "0"])
-    monkeypatch.setattr(menu_nguon_gv.m, "ask", lambda _: next(answers))
+    monkeypatch.setattr(menu_nguon_gv.ui, "choice", lambda *_args: next(answers))
     monkeypatch.setattr(menu_nguon_gv.m, "clear", lambda: None)
-    monkeypatch.setattr(menu_nguon_gv.m, "draw_menu", lambda *a: None)
+    monkeypatch.setattr(menu_nguon_gv.ui, "render_menu", lambda *a, **k: None)
     monkeypatch.setattr(menu_nguon_gv.m, "id_short", lambda: "test")
     monkeypatch.setattr(menu_nguon_gv, "has_key", lambda: False)
     set_key = Mock()
@@ -418,9 +418,9 @@ def test_transcript_resumes_cached_whisper_chunks(monkeypatch, tmp_path):
 def test_main_menu_avoids_double_pause_for_teacher_submenu_failure(monkeypatch):
     import menu
     answers = iter(["6", "0"])
-    monkeypatch.setattr(menu, "ask", lambda _: next(answers))
+    monkeypatch.setattr(menu.ui, "choice", lambda *_args: next(answers))
     monkeypatch.setattr(menu, "clear", lambda: None)
-    monkeypatch.setattr(menu, "draw_menu", lambda *a: None)
+    monkeypatch.setattr(menu.ui, "render_menu", lambda *a, **k: None)
     monkeypatch.setattr(menu, "id_short", lambda: "test")
     monkeypatch.setattr(menu, "ocr_ready", lambda: False)
     monkeypatch.setattr(menu, "has_key", lambda: False)

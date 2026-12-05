@@ -29,6 +29,7 @@ nên nhãn có dấu ngoặc vuông như "[SGK]", "[1]", "[y/N]" luôn in nguyê
 
 from __future__ import annotations
 
+import unicodedata
 from dataclasses import dataclass, field
 from itertools import combinations
 from typing import Callable, Iterable, Sequence
@@ -58,7 +59,6 @@ THEME = Theme(
         "err": "bold red",
         "warn": "bold yellow",
         "muted": "dim",
-        "prompt": "bold",
     }
 )
 
@@ -103,13 +103,18 @@ def logo() -> Text:
 # ------------------------------------------------------------------ dữ liệu menu
 @dataclass
 class Item:
-    """Một dòng trong menu. `state` hiện ở bên phải (BẬT/TẮT, giá trị đang chọn...)."""
+    """Một dòng trong menu. `state` hiện ở bên phải (BẬT/TẮT, giá trị đang chọn...).
+
+    `submenu=True`: mục mở một menu con; thoát bình thường thì về menu chính
+    ngay, không cần bấm thêm Enter.
+    """
 
     key: str
     label: str
     state: str | None = None
     note: str | None = None
     action: Callable[[], object] | None = None
+    submenu: bool = False
 
 
 @dataclass
@@ -461,11 +466,11 @@ def _message(mark: str, mark_style: str, title: str, detail: str, lead: bool) ->
 
 def error(title: str, detail: str = "", *, lead: bool = False) -> None:
     """Dòng lỗi: phần `title` in đỏ, `detail` (hướng dẫn xử lý) in thường."""
-    _message("", "err", title, detail, lead)
+    _message("[LỖI]", "err", title, detail, lead)
 
 
 def warn(title: str, detail: str = "", *, lead: bool = False) -> None:
-    _message("", "warn", title, detail, lead)
+    _message("[CẢNH BÁO]", "warn", title, detail, lead)
 
 
 def ok(title: str, detail: str = "", *, lead: bool = False) -> None:
@@ -481,23 +486,37 @@ def command(cmd: str) -> None:
 
 # ------------------------------------------------------------------ nhập liệu
 def _clean(value: str) -> str:
-    return value.encode("utf-8", "surrogateescape").decode("utf-8", "ignore")
+    value = "".join(
+        character
+        for character in value
+        if not (
+            0xD800 <= ord(character) <= 0xDFFF
+            and not 0xDC80 <= ord(character) <= 0xDCFF
+        )
+    )
+    value = value.encode("utf-8", "surrogateescape").decode("utf-8", "ignore")
+    return unicodedata.normalize("NFC", value)
 
 
 def ask(prompt: str = "") -> str:
-    """Hỏi một dòng. Ctrl+C / Ctrl+D trả về chuỗi rỗng thay vì ném lỗi."""
+    """Hỏi một dòng. Ctrl+C / Ctrl+D trả về chuỗi rỗng thay vì ném lỗi.
+
+    `prompt` được truyền thẳng cho input() để readline biết độ dài prompt:
+    Backspace/xoá dòng chỉ xoá phần đã gõ, không xoá nhầm prompt.
+    """
     try:
-        console.print(Text(prompt, style="prompt"), end="", soft_wrap=True)
-        return _clean(input()).strip()
+        return _clean(input(prompt)).strip()
     except (EOFError, KeyboardInterrupt):
-        console.print()
+        print()
         return ""
 
 
 def yes(prompt: str, default: bool = False) -> bool:
     """Câu hỏi có/không. Enter = `default`."""
     answer = ask(f"  {prompt} [{'Y/n' if default else 'y/N'}] ").lower()
-    return default if not answer else answer.startswith("y")
+    if not answer:
+        return default
+    return answer in {"y", "yes", "c", "co"}
 
 
 def choice(hint_text: str = "") -> str:
@@ -531,15 +550,27 @@ def choose(title: str, options: dict[str, tuple[str, object]]) -> object | None:
 def run_action(
     action: Callable[[], object],
     after: Callable[[], object] | None = None,
+    *,
+    pause_on_success: bool = True,
 ) -> None:
-    """Chạy một chức năng: lỗi bất ngờ được báo gọn, và luôn gọi `after` (thường là chờ Enter)."""
+    """Chạy một chức năng: lỗi bất ngờ được báo gọn, `after` thường là chờ Enter.
+
+    `pause_on_success=False` dành cho mục mở menu con: thoát bình thường (None/0)
+    thì về menu chính ngay, chỉ dừng lại khi có lỗi.
+    """
     try:
-        action()
-    except Exception as exc:  # noqa: BLE001
-        error(f"Chức năng gặp lỗi: {type(exc).__name__}: {exc}", lead=True)
-    finally:
+        result = action()
+    except KeyboardInterrupt:
         if after is not None:
             after()
+        raise
+    except Exception as exc:  # noqa: BLE001
+        error(f"Chức năng gặp lỗi: {type(exc).__name__}: {exc}", lead=True)
+        if after is not None:
+            after()
+        return
+    if after is not None and (pause_on_success or result not in (None, 0)):
+        after()
 
 
 # ------------------------------------------------------------------ tương thích cũ

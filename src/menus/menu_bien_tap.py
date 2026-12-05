@@ -145,6 +145,7 @@ def main_menu():
             m.toggle("bt_summary")
         elif ch == "10":
             m.view_text(dirs()[2] / "_bao_cao.md")
+            m.pause()
         elif ch == "11":
             m.open_folder(dirs()[2])
         elif ch in ("0", "q"):

@@ -16,9 +16,11 @@ import json
 import os
 import platform
 import re
+import signal
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 os.environ.setdefault("PYTHONUNBUFFERED", "1")
@@ -231,7 +233,203 @@ def show_cmd(cmd):
     )
 
 
-def run(cmd, show=True):
+_POSIX_SUPERVISOR = """
+import json, os, signal, subprocess, sys, time
+
+ready_fd = int(sys.argv[1])
+gate_fd = int(sys.argv[2])
+command = json.loads(sys.argv[3])
+group_id = os.getpgrp()
+signal.signal(signal.SIGINT, signal.SIG_IGN)
+signal.signal(signal.SIGTERM, signal.SIG_IGN)
+worker_pid = os.fork()
+if worker_pid:
+    os.close(ready_fd)
+    os.close(gate_fd)
+    _, status = os.waitpid(worker_pid, 0)
+    if os.WIFEXITED(status):
+        os._exit(os.WEXITSTATUS(status))
+    os._exit(128 + os.WTERMSIG(status))
+
+interrupted = [False]
+signal.signal(signal.SIGINT, lambda *_: interrupted.__setitem__(0, True))
+signal.signal(signal.SIGTERM, signal.SIG_DFL)
+os.write(ready_fd, b"1")
+os.close(ready_fd)
+os.read(gate_fd, 1)
+os.close(gate_fd)
+try:
+    child = subprocess.Popen(command) if not interrupted[0] else None
+    while child is not None and child.poll() is None and not interrupted[0]:
+        try:
+            child.wait(timeout=0.1)
+        except subprocess.TimeoutExpired:
+            pass
+    if interrupted[0]:
+        signal.signal(signal.SIGINT, signal.SIG_IGN)
+        os.setpgid(0, 0)
+        try:
+            os.killpg(group_id, signal.SIGTERM)
+        except ProcessLookupError:
+            pass
+        deadline = time.monotonic() + 2
+        while time.monotonic() < deadline:
+            try:
+                os.killpg(group_id, 0)
+            except ProcessLookupError:
+                break
+            time.sleep(0.05)
+        try:
+            os.killpg(group_id, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+        os._exit(130)
+    result = child.returncode if child is not None else 0
+except FileNotFoundError:
+    os.write(2, ("Không tìm thấy lệnh: " + command[0] + "\\n").encode("utf-8"))
+    result = 127
+except OSError as exc:
+    os.write(2, (str(exc) + "\\n").encode())
+    result = 127
+os._exit(result if result >= 0 else 128 - result)
+"""
+
+
+def _set_foreground(fd, pgid):
+    """Change the terminal foreground group while suppressing SIGTTOU."""
+    previous = signal.signal(signal.SIGTTOU, signal.SIG_IGN)
+    try:
+        os.tcsetpgrp(fd, pgid)
+    finally:
+        signal.signal(signal.SIGTTOU, previous)
+
+
+def _stop_process_group(proc, pgid):
+    """Terminate the launched command and every descendant in its group."""
+    try:
+        os.killpg(pgid, signal.SIGTERM)
+    except ProcessLookupError:
+        pass
+    deadline = time.monotonic() + 2.0
+    while time.monotonic() < deadline:
+        try:
+            os.killpg(pgid, 0)
+        except ProcessLookupError:
+            break
+        time.sleep(0.05)
+    try:
+        os.killpg(pgid, signal.SIGKILL)
+    except ProcessLookupError:
+        pass
+    try:
+        proc.wait(timeout=2)
+    except subprocess.TimeoutExpired:
+        proc.kill()
+        proc.wait()
+
+
+def _command_exists(command, env):
+    if os.path.dirname(command):
+        path = Path(command)
+        if not path.is_absolute():
+            path = common.REPO_ROOT / path
+        return path.exists()
+    return shutil.which(command, path=env.get("PATH")) is not None
+
+
+def _run_posix(cmd, env):
+    """Run in a foreground process group with a signal-aware supervisor."""
+    tty_fd = 0
+    interactive = False
+    original_foreground = None
+    if os.isatty(tty_fd):
+        try:
+            foreground = os.tcgetpgrp(tty_fd)
+        except OSError:
+            pass
+        else:
+            if foreground == os.getpgrp():
+                interactive = True
+                original_foreground = foreground
+    if interactive and not _command_exists(cmd[0], env):
+        raise FileNotFoundError(cmd[0])
+    gate_read = gate_write = ready_read = ready_write = None
+    foreground_changed = False
+    interrupted = False
+    previous_int = None
+    proc = None
+    try:
+        launch_cmd = cmd
+        if sys.version_info >= (3, 11):
+            popen_options = {"process_group": 0}
+        else:
+            popen_options = {"preexec_fn": os.setpgrp}
+        if interactive:
+            gate_read, gate_write = os.pipe()
+            ready_read, ready_write = os.pipe()
+            launch_cmd = [
+                sys.executable,
+                "-c",
+                _POSIX_SUPERVISOR,
+                str(ready_write),
+                str(gate_read),
+                json.dumps(cmd),
+            ]
+            popen_options["pass_fds"] = (ready_write, gate_read)
+        proc = subprocess.Popen(
+            launch_cmd,
+            env=env,
+            cwd=common.REPO_ROOT,
+            **popen_options,
+        )
+        if gate_read is not None:
+            os.close(gate_read)
+            gate_read = None
+            os.close(ready_write)
+            ready_write = None
+            ready_signal = os.read(ready_read, 1)
+            os.close(ready_read)
+            ready_read = None
+            if ready_signal != b"1":
+                raise RuntimeError("Không khởi động được bộ giám sát tiến trình.")
+            _set_foreground(tty_fd, proc.pid)
+            foreground_changed = True
+            os.write(gate_write, b"1")
+            os.close(gate_write)
+            gate_write = None
+        result = proc.wait()
+        if interactive and result in (-signal.SIGKILL, -signal.SIGINT):
+            ui.warn("(đã dừng)", lead=True)
+            return 130
+        return result
+    except KeyboardInterrupt:
+        interrupted = True
+        previous_int = signal.signal(signal.SIGINT, signal.SIG_IGN)
+        ui.warn("(đã dừng)", lead=True)
+        return 130
+    except BrokenPipeError:
+        interrupted = True
+        previous_int = signal.signal(signal.SIGINT, signal.SIG_IGN)
+        ui.warn("(đã dừng)", lead=True)
+        return 130
+    finally:
+        if gate_read is not None:
+            os.close(gate_read)
+        if ready_read is not None:
+            os.close(ready_read)
+        if ready_write is not None:
+            os.close(ready_write)
+        if gate_write is not None:
+            os.close(gate_write)
+        if proc is not None and (interrupted or gate_write is not None):
+            _stop_process_group(proc, proc.pid)
+        if foreground_changed:
+            _set_foreground(tty_fd, original_foreground)
+        if previous_int is not None:
+            signal.signal(signal.SIGINT, previous_int)
+
+
+def run(cmd, show=True, *, child_env=None):
     env = os.environ.copy()
     env.pop("VIRTUAL_ENV", None)
     env.update(
@@ -242,10 +440,15 @@ def run(cmd, show=True):
             "PYTHONUNBUFFERED": "1",
         }
     )
+    if child_env:
+        env.update(child_env)
     if show:
         ui.command(show_cmd(cmd))
     try:
-        return subprocess.run(cmd, env=env, cwd=common.REPO_ROOT).returncode
+        if IS_WIN:
+            # Windows process-tree cancellation remains on the existing path.
+            return subprocess.run(cmd, env=env, cwd=common.REPO_ROOT).returncode
+        return _run_posix(cmd, env)
     except KeyboardInterrupt:
         ui.warn("(đã dừng)", lead=True)
         return 130
@@ -254,10 +457,13 @@ def run(cmd, show=True):
         return 127
 
 
-def exec_uv(*args, pause_on_error=True):
+def exec_uv(*args, pause_on_error=False, child_env=None):
     if not need_uv():
         return 1
-    rc = run([UV, "run", "--project", str(common.REPO_ROOT), *args])
+    rc = run(
+        [UV, "run", "--project", str(common.REPO_ROOT), *args],
+        child_env=child_env,
+    )
     if rc != 0:
         ui.error(f"Chức năng kết thúc với mã lỗi {rc}.", lead=True)
         if pause_on_error:
@@ -313,7 +519,6 @@ def view_text(path):
     path = Path(path)
     if not path.exists():
         ui.error(f"Không thấy {path}")
-        pause()
         return
     if shutil.which("less"):
         subprocess.run(["less", "-R", str(path)])
@@ -321,7 +526,6 @@ def view_text(path):
         subprocess.run(["notepad", str(path)])
     else:
         print(path.read_text(encoding="utf-8"))
-        pause()
 
 
 # ------------------------------------------------------------------ 1-4. hướng dẫn, cài đặt, OCR
@@ -335,7 +539,6 @@ def setup_nlm():
     exec_uv("src/ingest/setup_notebooklm.py")
     if not get_id():
         ui.warn("Bước tiếp theo:", "chọn [17] ở menu chính để đặt ID notebook.", lead=True)
-    pause()
 
 
 def setup_ocr():
@@ -343,7 +546,6 @@ def setup_ocr():
     ui.heading("Cài & set-up OCR", gap=False)
     exec_uv("src/ingest/setup_ocr.py")
     ocr_ready(refresh=True)
-    pause()
 
 
 def do_ocr():
@@ -355,7 +557,6 @@ def do_ocr():
             "(thiếu Tesseract tiếng Việt hoặc Ghostscript). "
             "Hãy chọn [3] ở menu chính trước.",
         )
-        pause()
         return
     paths = common.prompt_dropped_paths(
         "  Chọn thư mục chứa các file PDF:",
@@ -365,14 +566,12 @@ def do_ocr():
         common.DEFAULT_INPUT_PDFS,
     )
     if paths == []:
-        pause()
         return
     d = paths[0] if paths else common.DEFAULT_INPUT_PDFS
     if d.is_file():
         parent = d.parent
         print(f"  Đã thả file; OCR nhận thư mục nên sẽ dùng thư mục cha: {parent}")
         if not yes("Dùng thư mục này?"):
-            pause()
             return
         d = parent
     if d == common.DEFAULT_INPUT_PDFS and d.is_dir():
@@ -386,7 +585,6 @@ def do_ocr():
     print()
     if yes("Mở thư mục output_ocr?"):
         open_folder(common.DEFAULT_OUTPUT_OCR)
-    pause()
 
 
 # ------------------------------------------------------------------ 5. PDF -> Markdown bằng Gemini
@@ -811,6 +1009,7 @@ def book_menu():
             pause()
         elif ch == "3":
             view_text(out_root() / "muc_luc" / "muc_luc.md")
+            pause()
         elif ch == "4":
             print(
                 "  Nhập đường dẫn file PDF hoặc thư mục (Enter = tự tìm trong output_ocr/ rồi input_pdfs/)"
@@ -1184,7 +1383,6 @@ def status():
                     "--json",
                 ]
             )
-    pause()
 
 
 # ------------------------------------------------------------------ 20. mở thư mục
@@ -1474,7 +1672,6 @@ def run_exam_solver():
             ui.error("Phát hiện thư mục cũ còn sót:", str(legacy_dir), lead=True)
             print("  Hãy di chuyển đề thi sang workspace/de_thi/ sau refactor.")
         print("  Sau đó chọn lại mục [13].")
-        pause()
         return 1
     if not pdfs:
         ui.error("Hiện pipeline giải đề chỉ đọc được file PDF.", lead=True)
@@ -1482,7 +1679,6 @@ def run_exam_solver():
         for path in files:
             print(f"    - {path}")
         print(f"  Hãy chuyển/copy đề thi sang PDF trong:\n  {common.DE_THI_DIR}")
-        pause()
         return 1
     return exec_uv("-m", "src.llm.exam_solver")
 
@@ -1508,23 +1704,24 @@ def main_menu():
                 Item("2", "Cài & set-up notebooklm-py", action=setup_nlm),
                 Item("3", "Cài & set-up OCR", action=setup_ocr),
                 Item("4", "OCR PDFs (cả thư mục)", action=do_ocr),
-                Item("5", "PDF → Markdown bằng Gemini (process_book.py)", action=md_menu),
+                Item("5", "PDF → Markdown bằng Gemini (process_book.py)", action=md_menu, submenu=True),
                 Item(
                     "6",
                     "Xử lý Slide, Video Bài giảng Giảng viên",
                     action=lambda: exec_uv("src/menus/menu_nguon_gv.py", pause_on_error=False),
+                    submenu=True,
                 ),
             ],
         ),
         Section(
             "Gemini Notebook",
             [
-                Item("7", "Kiểm tra sách: đọc mục lục Chương/Bài", action=book_menu),
-                Item("8", "Giảng bài NotebookLM", action=lambda: feature_menu("giang")),
-                Item("9", "Tạo câu hỏi NotebookLM", action=lambda: feature_menu("hoi")),
-                Item("10", "Tạo Mindmap", action=lambda: feature_menu("mindmap")),
-                Item("11", "Tạo Infographic", action=lambda: feature_menu("infographic")),
-                Item("12", "Tạo Video", action=lambda: feature_menu("video")),
+                Item("7", "Kiểm tra sách: đọc mục lục Chương/Bài", action=book_menu, submenu=True),
+                Item("8", "Giảng bài NotebookLM", action=lambda: feature_menu("giang"), submenu=True),
+                Item("9", "Tạo câu hỏi NotebookLM", action=lambda: feature_menu("hoi"), submenu=True),
+                Item("10", "Tạo Mindmap", action=lambda: feature_menu("mindmap"), submenu=True),
+                Item("11", "Tạo Infographic", action=lambda: feature_menu("infographic"), submenu=True),
+                Item("12", "Tạo Video", action=lambda: feature_menu("video"), submenu=True),
             ],
         ),
         Section(
@@ -1542,33 +1739,39 @@ def main_menu():
         Section(
             "ĐỒNG BỘ & TIỆN ÍCH",
             [
-                Item("16", "Obsidian: đồng bộ vào vault", action=obsidian_menu),
-                Item("17", "Đặt ID notebook", action=set_id),
+                Item("16", "Obsidian: đồng bộ vào vault", action=obsidian_menu, submenu=True),
+                Item("17", "Đặt ID notebook", action=set_id, submenu=True),
                 Item("18", "Kiểm tra trạng thái", action=status),
-                Item("19", "Mở thư mục", action=open_menu),
-                Item("20", "Sửa thư mục Input/Output", action=dir_menu),
+                Item("19", "Mở thư mục", action=open_menu, submenu=True),
+                Item("20", "Sửa thư mục Input/Output", action=dir_menu, submenu=True),
             ],
         ),
     ]
     if full_menu:
-        sections.append(
-            Section(
-                "Developing",
-                [
-                    Item(
-                        "21",
-                        "Biên tập văn phong (lớp viết lại bài giảng)",
-                        action=lambda: exec_uv("src/menus/menu_bien_tap.py"),
+        sections[-1].items.extend(
+            [
+                Item(
+                    "21",
+                    "Biên tập văn phong (lớp viết lại bài giảng)",
+                    note="Developing",
+                    action=lambda: exec_uv("src/menus/menu_bien_tap.py"),
+                    submenu=True,
+                ),
+                Item(
+                    "22",
+                    "Tạo bộ câu hỏi theo chủ đề",
+                    note="Developing",
+                    action=lambda: exec_uv(
+                        "src/llm/cau_hoi_llm.py",
+                        child_env={"DOCMINT_MENU_PARENT": "1"},
                     ),
-                    Item(
-                        "22",
-                        "Tạo bộ câu hỏi theo chủ đề",
-                        action=lambda: exec_uv("src/llm/cau_hoi_llm.py"),
-                    ),
-                ],
-            )
+                ),
+            ]
         )
     handlers = ui.menu_actions(sections)
+    submenu_keys = {
+        item.key for section in sections for item in section.items if item.submenu
+    }
     last_key = max(int(key) for key in handlers)
 
     while True:
@@ -1596,7 +1799,11 @@ def main_menu():
             print()
             return
         if ch in handlers:
-            ui.run_action(handlers[ch], after=common.wait_for_menu)
+            ui.run_action(
+                handlers[ch],
+                after=common.wait_for_menu,
+                pause_on_success=ch not in submenu_keys,
+            )
 
 
 if __name__ == "__main__":

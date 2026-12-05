@@ -1,7 +1,7 @@
 import pytest
 
 from src.core.quality_check import slugify_vi
-from src.llm.cau_hoi_llm import _ask_settings
+from src.llm.cau_hoi_llm import _ask_settings, _wait
 
 
 LEGACY_SLUG_OPTIONS = {
@@ -44,3 +44,21 @@ def test_ask_settings_preserves_unicode_subject_name(
 )
 def test_shared_slugifier_preserves_question_flow_legacy_ids(text, expected_slug):
     assert slugify_vi(text, **LEGACY_SLUG_OPTIONS) == expected_slug
+
+
+def test_question_script_waits_standalone_but_delegates_from_main_menu(monkeypatch):
+    waits = []
+    monkeypatch.setattr(
+        "src.llm.cau_hoi_llm.common.wait_for_menu",
+        lambda: waits.append("standalone"),
+    )
+    monkeypatch.delenv("DOCMINT_MENU_PARENT", raising=False)
+
+    _wait()
+
+    assert waits == ["standalone"]
+    monkeypatch.setenv("DOCMINT_MENU_PARENT", "1")
+
+    _wait()
+
+    assert waits == ["standalone"]

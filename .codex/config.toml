@@ -1,6 +1,8 @@
 # Main agent: Terra
 model = "gpt-6.1-terra"
 model_reasoning_effort = "medium"
+approval_policy = "never"
+sandbox_mode = "workspace-write"
 
 # Native subagent configuration
 [agents]
